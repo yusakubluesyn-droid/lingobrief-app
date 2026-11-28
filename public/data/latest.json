@@ -1,376 +1,417 @@
 {
-  "date": "2026-11-28",
-  "category": "Military & Geopolitics",
-  "source": "BBC World",
-  "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-11-29",
+  "category": "Environment",
+  "source": "BBC Science & Environment",
+  "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
   "lesson": {
-    "title_en": "Spanish PM and rivals rally supporters in final pitch for votes",
-    "title_fr": "Le Premier ministre espagnol et ses rivaux rassemblent leurs partisans lors du dernier appel aux votes",
+    "title_en": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+    "title_fr": "Aucun niveau élevé de plomb dans l'eau potable après l'explosion dans l'Iowa, selon l'EPA",
     "vocab": {
       "w1": {
-        "en": "hurling insults",
-        "fr": "lancer des insultes",
-        "pos": "動詞句",
-        "lemma": "lancer",
-        "cognate": "なし (insult と insulte は同語源)",
-        "ja": "浴びせるように悪口を言う、侮辱を投げつける",
-        "note": "英語の hurl は「強く投げつける」を意味し、悪口を発する表現として用いられます。フランス語では lancer des insultes または lancer des invectives と表現します。"
+        "en": "detonation site",
+        "fr": "site de détonation",
+        "pos": "名詞",
+        "lemma": "site de détonation",
+        "cognate": "site",
+        "ja": "爆破現場、起爆地",
+        "note": "detonation（爆破・起爆）と site（場所）の複合語。軍事や防災関連ニュースで頻出します。"
       },
       "w2": {
-        "en": "defying the polls",
-        "fr": "défier les sondages",
-        "pos": "動詞句",
-        "lemma": "défier",
-        "cognate": "defy - défier (完全同語源)",
-        "ja": "世論調査の予想を覆す、反する",
-        "note": "defy と défier はラテン語 disfidare に由来する同語源（コグネイト）です。"
+        "en": "detonated",
+        "fr": "a fait exploser",
+        "pos": "動詞",
+        "lemma": "faire exploser",
+        "cognate": "détoner",
+        "ja": "爆发させた、爆破した",
+        "note": "英語の detonate は他動詞「起爆させる」の意味。フランス語では faire exploser や détoner で表現されます。"
       },
       "w3": {
-        "en": "coalition",
-        "fr": "coalition",
-        "pos": "名詞",
-        "lemma": "coalition",
-        "cognate": "coalition - coalition (同形同義)",
-        "ja": "連立、連立政権",
-        "note": "英仏共通の語彙で、政治の文脈で「連立（政権）」を意味します。"
+        "en": "toxic explosives",
+        "fr": "explosifs toxiques",
+        "pos": "名詞句",
+        "lemma": "explosif toxique",
+        "cognate": "toxique",
+        "ja": "有毒爆発物",
+        "note": "フランス語では修飾形容詞 toxiques が名詞 explosives の後ろに置かれます。"
       },
       "w4": {
-        "en": "good governance",
-        "fr": "bonne gouvernance",
-        "pos": "名詞句",
-        "lemma": "gouvernance",
-        "cognate": "governance - gouvernance (同語源)",
-        "ja": "善政、良好な統治",
-        "note": "governance はフランス語 gouvernance から英語に入った借用語です。"
+        "en": "elevated",
+        "fr": "élevés",
+        "pos": "形容詞",
+        "lemma": "élevé",
+        "cognate": "élever",
+        "ja": "（数値・濃度が）高い、上昇した",
+        "note": "環境・医療データなどで「通常より高数値の」を表す標準的な単語です。"
       },
       "w5": {
-        "en": "evading",
-        "fr": "éluder",
-        "pos": "動詞",
-        "lemma": "éluder",
-        "cognate": "evade - évider / éluder (ラテン語 evadere 近縁)",
-        "ja": "（質問や責任を）巧みにかわす、回避する",
-        "note": "英語の evade はフランス語では éluder や esquiver（かわす）が自然な訳語となります。"
+        "en": "volatile",
+        "fr": "instable",
+        "pos": "形容詞",
+        "lemma": "instable",
+        "cognate": "volatile",
+        "ja": "揮発性の、爆発しやすい、不安定な",
+        "note": "化学物質が不安定で自然発火・爆発の危険がある状態を指します。"
       },
       "w6": {
-        "en": "left-wing",
-        "fr": "de gauche",
-        "pos": "形容詞句",
-        "lemma": "gauche",
-        "cognate": "なし",
-        "ja": "左派の、革新系の",
-        "note": "英語の wing（翼・派閥）に対応するフランス語政治用語は単純に de gauche（左派の）となります。"
+        "en": "was met with",
+        "fr": "a suscité",
+        "pos": "動詞句",
+        "lemma": "susciter",
+        "cognate": null,
+        "ja": "〜を引き起こした、〜を呼んだ",
+        "note": "「〜な反応・懸念を浴びた」という意味。フランス語では susciter（引き起こす）を能動態で用いるのが自然です。"
       },
       "w7": {
-        "en": "in quick succession",
-        "fr": "coup sur coup",
-        "pos": "副詞句",
-        "lemma": "coup",
-        "cognate": "succession - succession (同語源)",
-        "ja": "相次いで、立て続けに",
-        "note": "フランス語の慣用表現 coup sur coup は短期間に連続して起こる出来事を表します。"
+        "en": "intake",
+        "fr": "prise d'eau",
+        "pos": "名詞",
+        "lemma": "prise d'eau",
+        "cognate": null,
+        "ja": "取水口、取り込み口",
+        "note": "インフラや水質検査で「原水を引き入れる場所」を指す専門用語です。"
       },
       "w8": {
-        "en": "turnout",
-        "fr": "taux de participation",
+        "en": "consecutive",
+        "fr": "consécutives",
+        "pos": "形容詞",
+        "lemma": "consécutif",
+        "cognate": "consécutif",
+        "ja": "連続した",
+        "note": "時間や数字の連続を表します（30 consecutive hours = 30時間連続で）。"
+      },
+      "w9": {
+        "en": "airborne",
+        "fr": "dans l'air",
+        "pos": "形容詞",
+        "lemma": "dans l'air",
+        "cognate": "air",
+        "ja": "空気中の、浮遊している",
+        "note": "airborne lead（大気中の鉛）のように、空気中を漂う物質の形容に使われます。"
+      },
+      "w10": {
+        "en": "baseline",
+        "fr": "niveau de référence",
         "pos": "名詞",
-        "lemma": "participation",
-        "cognate": "participation - participation (同語源)",
-        "ja": "投票率、参加者数",
-        "note": "選挙における turnout はフランス語で taux de participation または単に participation と呼びます。"
+        "lemma": "niveau de référence",
+        "cognate": "référence",
+        "ja": "基準値、ベースライン",
+        "note": "変化や影響を正確に比較計測するための「事前測定値」を意味します。"
       },
       "w30": {
-        "en": "nod",
-        "fr": "clin d'œil",
-        "pos": "名詞",
-        "lemma": "clin d'œil",
-        "cognate": "なし",
-        "ja": "（承認・言及の）配慮、目くばせ",
-        "note": "in a nod to は「〜を意識して/〜に言及して」という意味の表現。"
+        "en": "carry out",
+        "fr": "exécuter / mener à bien",
+        "pos": "動詞句",
+        "lemma": "exécuter",
+        "cognate": "同源語なし (英語: carry out / 仏語: exécuter)",
+        "ja": "（計画・任務などを）実行する、執り行う",
+        "note": "「計画や任務を実行に移す」という意味の主要動詞句。フランス語では exécuter や mener à bien などが対応します。"
       },
       "w31": {
-        "en": "betrayed",
-        "fr": "trahi",
-        "pos": "動詞（過去分詞）",
-        "lemma": "trahir",
-        "cognate": "英語 betray / 仏 trahir（ラテン語 tradere 由来）",
-        "ja": "裏切った",
-        "note": "フランス語 trahir は「秘密を漏らす」「裏切る」の意。"
+        "en": "public outcry",
+        "fr": "un tollé général / l'indignation publique",
+        "pos": "名詞句",
+        "lemma": "tollé",
+        "cognate": "同源語なし",
+        "ja": "世論の猛反発、世間の抗議の声",
+        "note": "一般市民からの強い反対や非難の声を指します。フランス語の tollé は「大声での反対・非難」を意味する名詞です。"
       },
       "w32": {
-        "en": "rally",
-        "fr": "rassemblement",
-        "pos": "名詞",
-        "lemma": "rassemblement",
-        "cognate": "英語 rally は古仏語 rallier（再集結する）に由来",
-        "ja": "政治集会、決起集会",
-        "note": "仏語 rassemblement は人々が再び集まる（rassembler）ことに由来。"
+        "en": "deemed",
+        "fr": "jugées / estimées",
+        "pos": "動詞 (過去分詞)",
+        "lemma": "juger",
+        "cognate": "英語 deem と仏語 juger は非同源（judge と juger が同源）",
+        "ja": "〜とみなされた、判断された",
+        "note": "deem は「〜だと判断する」というフォーマルな語。フランス語では juger や estimer を用いて受動的・叙述的に表現します。"
       },
       "w33": {
-        "en": "venue",
-        "fr": "lieu",
-        "pos": "名詞",
-        "lemma": "lieu",
-        "cognate": "英語 venue は古仏語 venue（来ること）に由来",
-        "ja": "会場、開催地",
-        "note": "仏語 lieu は「場所」全般を指す一般的な単語。"
+        "en": "shelter-in-place advisory",
+        "fr": "une consigne de confinement",
+        "pos": "名詞句",
+        "lemma": "consigne",
+        "cognate": "同源語なし",
+        "ja": "屋内退避勧告、屋内待機指示",
+        "note": "有害物質漏洩や災害時に建物内にとどまるよう促す勧告。フランス語では consigne de confinement と表現します。"
       },
       "w34": {
-        "en": "homeland",
-        "fr": "patrie",
+        "en": "inhalation",
+        "fr": "l'inhalation",
         "pos": "名詞",
-        "lemma": "patrie",
-        "cognate": "ラテン語 patria 由来（英 patriot 等と同系）",
-        "ja": "祖国、母国",
-        "note": "patrie は感情的な響きを持つ「祖国」を意味する言葉。"
+        "lemma": "inhalation",
+        "cognate": "英語 inhalation と仏語 inhalation は完全同源 (ラテン語 inhalare 由来)",
+        "ja": "吸入、息と一緒に吸い込むこと",
+        "note": "有害気体や粉塵を吸い込むこと。英仏で綴りが同じ同源語（女性名詞）です。"
       },
       "w35": {
-        "en": "chanting",
-        "fr": "scander",
-        "pos": "動詞（現在分詞/動名詞）",
-        "lemma": "scander",
-        "cognate": "英語 chant / 仏 chanter（歌う）",
-        "ja": "（スローガンなどを）繰り返し叫ぶ",
-        "note": "仏語 scander は韻律に合わせて区切って発声・連呼することを指す。"
+        "en": "ingestion",
+        "fr": "l'ingestion",
+        "pos": "名詞",
+        "lemma": "ingestion",
+        "cognate": "英語 ingestion と仏語 ingestion は完全同源 (ラテン語 ingerere 由来)",
+        "ja": "摂取、口から飲み込むこと",
+        "note": "体内へ飲み込むこと。inhalation（吸入）と対で使われることが多い表現です。"
       },
       "w36": {
-        "en": "heralded",
-        "fr": "annoncé",
-        "pos": "動詞（過去形/過去分詞）",
-        "lemma": "annoncer",
-        "cognate": "英 announce / 仏 annoncer",
-        "ja": "〜の到来を告げた、前触れとなった",
-        "note": "herald は新時代の到来などを予言・告知すること。"
+        "en": "degraded",
+        "fr": "dégradés",
+        "pos": "動詞 (過去分詞)",
+        "lemma": "dégrader",
+        "cognate": "英語 degrade と仏語 dégrader は同源語 (ラテン語 degradare 由来)",
+        "ja": "（品質や状態が）劣化する、傷む",
+        "note": "物質や薬品が経年変化で劣化することを表します。仏語でも se dégrader や dégradé を使います。"
       },
       "w37": {
-        "en": "transition",
-        "fr": "transition",
+        "en": "susceptible to",
+        "fr": "sensibles à / sujets à",
+        "pos": "形容詞句",
+        "lemma": "sensible",
+        "cognate": "英 susceptible と仏 susceptible は同源だが、仏語 susceptible は「怒りっぽい」の意味が強いため「影響を受けやすい」には sensible à / sujet à を用いる",
+        "ja": "〜の影響を受けやすい、〜に敏感な",
+        "note": "英語の susceptible to は「衝撃や変化に影響されやすい」状態。フランス語では sensible à や sujet à を使うのが自然です。"
+      },
+      "w38": {
+        "en": "pushback",
+        "fr": "une forte opposition / une résistance",
         "pos": "名詞",
-        "lemma": "transition",
-        "cognate": "完全な同源語（英 transition / 仏 transition）",
-        "ja": "移行、転換",
-        "note": "スペイン史において la Transición はフランコ独裁から民主主義への移行期を指す。"
+        "lemma": "opposition",
+        "cognate": "同源語なし",
+        "ja": "反発、抵抗、反対意見",
+        "note": "決定や計画に対する周囲からの反発・抵抗を意味する報道・ビジネスで頻出の語です。"
+      },
+      "w39": {
+        "en": "cleared the way",
+        "fr": "a ouvert la voie / a donné le feu vert",
+        "pos": "動詞句",
+        "lemma": "ouvrir",
+        "cognate": "同源語なし",
+        "ja": "（〜への）障害を取り除いた、道を切り開いた",
+        "note": "裁判所などが法的な障害をなくし進行を認めたことを示す慣用句。フランス語の ouvrir la voie に相当します。"
       }
     },
     "paragraphs": [
       {
-        "en_tagged": "Pedro SÃ¡nchez accused his opponents of <w id='w1'>hurling insults</w> and lies but his conservative rival has promised a new era of politics",
-        "fr_b2_tagged": "Pedro Sánchez a accusé ses adversaires de <w id='w1'>lancer des insultes</w> et des mensonges, mais son rival conservateur a promis une nouvelle ère politique.",
-        "fr_a2_tagged": "Pedro Sánchez a dit que ses opposants aimaient <w id='w1'>dire des insultes</w> et mentir, mais son rival conservateur a promis une nouvelle façon de faire de la politique."
+        "en_tagged": "Smoke appears after explosion heard in Iowa near Army <w id='w1'>detonation site</w>",
+        "fr_b2_tagged": "De la fumée apparaît après une explosion entendue en Iowa près d'un <w id='w1'>site de détonation</w> de l'armée.",
+        "fr_a2_tagged": "De la fumée arrive après une explosion en Iowa près d'un <w id='w1'>site de détonation</w> militaire."
       },
       {
-        "en_tagged": "Spain's main party leaders have held their final rallies ahead of Sunday's election, with Socialist Prime Minister Pedro SÃ¡nchez saying he is confident of <w id='w2'>defying the polls</w>.",
-        "fr_b2_tagged": "Les principaux chefs de parti espagnols ont tenu leurs derniers rassemblements avant le scrutin de dimanche, le premier ministre socialiste Pedro Sánchez se disant confiant quant au fait de <w id='w2'>défier les sondages</w>.",
-        "fr_a2_tagged": "Les grands leaders politiques d'Espagne ont fait leurs derniers discours avant l'élection de dimanche, et Pedro Sánchez pense pouvoir <w id='w2'>gagner contre les sondages</w>."
+        "en_tagged": "Days after the US military <w id='w2'>detonated</w> nearly five tonnes of <w id='w3'>toxic explosives</w> in Iowa, there were no indications of <w id='w4'>elevated</w> lead levels in local drinking water, the Environmental Protection Agency (EPA) said.",
+        "fr_b2_tagged": "Quelques jours après que l'armée américaine <w id='w2'>a fait exploser</w> près de cinq tonnes d'<w id='w3'>explosifs toxiques</w> en Iowa, rien n'indiquait des niveaux <w id='w4'>élevés</w> de plomb dans l'eau potable locale, a déclaré l'Agence pour la protection de l'environnement (EPA).",
+        "fr_a2_tagged": "Quelques jours après que l'armée américaine <w id='w2'>a fait exploser</w> cinq tonnes d'<w id='w3'>explosifs toxiques</w> en Iowa, l'eau potable n'a pas de niveaux <w id='w4'>élevés</w> de plomb, selon l'EPA."
       },
       {
-        "en_tagged": "\"I cannot imagine us losing,\" he said, posing for selfies with supporters in red T-shirts and accusing conservative rival Alberto NÃºÃ±ez FeijÃ³o of planning a <w id='w3'>coalition</w> with the far right.",
-        "fr_b2_tagged": "« Je ne peux pas nous imaginer perdre », a-t-il déclaré, posant pour des selfies avec des partisans en t-shirt rouge et accusant son rival conservateur Alberto Núñez Feijóo de préparer une <w id='w3'>coalition</w> avec l'extrême droite.",
-        "fr_a2_tagged": "« Je ne pense pas que nous allons perdre », a-t-il dit, en faisant des photos avec ses partisans et en disant que son rival préparait une <w id='w3'>alliance</w> avec l'extrême droite."
+        "en_tagged": "The military's plan to blow up lead azide, a <w id='w5'>volatile</w> compound reportedly at risk of exploding on its own, <w id='w6'>was met with</w> public concern across the country about potentially dangerous levels of pollution in the air and water.",
+        "fr_b2_tagged": "Le projet de l'armée de faire sauter de l'azoture de plomb, un composé <w id='w5'>instable</w> risquant d'exploser tout seul, <w id='w6'>a suscité</w> l'inquiétude du public dans tout le pays quant aux risques de pollution de l'air et de l'eau.",
+        "fr_a2_tagged": "Le projet de l'armée de détruire un produit chimique <w id='w5'>instable</w> <w id='w6'>a suscité</w> de la peur dans le pays à cause de la pollution de l'air et de l'eau."
       },
       {
-        "en_tagged": "FeijÃ³o's People's Party (PP) is narrowly ahead in the polls, and in the final hours of the campaign he travelled first to Barcelona and then Seville, promising voters a new political era of \"truth, decency and <w id='w4'>good governance</w>\".",
-        "fr_b2_tagged": "Le Parti populaire (PP) de Feijóo devance de peu les sondages et, dans les dernières heures de la campagne, il s'est d'abord rendu à Barcelone puis à Séville, promettant aux électeurs une nouvelle ère politique de « vérité, de décence et de <w id='w4'>bonne gouvernance</w> ».",
-        "fr_a2_tagged": "Le parti de Feijóo est un peu en avance dans les sondages. À la fin de sa campagne, il a promis aux gens un <w id='w4'>bon gouvernement</w> honnête et juste."
+        "en_tagged": "But the EPA said it found no lead in 38 samples taken from public water supplies after the 25 November detonation.",
+        "fr_b2_tagged": "Mais l'EPA a déclaré n'avoir trouvé aucun plomb dans 38 échantillons prélevés dans le réseau d'eau public après la détonation du 25 novembre.",
+        "fr_a2_tagged": "Mais l'EPA dit qu'il n'y a pas de plomb dans les 38 échantillons d'eau pris après l'explosion du 25 novembre."
       },
       {
-        "en_tagged": "He accused SÃ¡nchez of <w id='w5'>evading</w> questions on key issues like corruption, rail disasters, immigration and the national debt.",
-        "fr_b2_tagged": "Il a accusé Sánchez d'<w id='w5'>éluder</w> les questions sur des thèmes clés tels que la corruption, les catastrophes ferroviaires, l'immigration et la dette nationale.",
-        "fr_a2_tagged": "Il a reproché à Sánchez d'<w id='w5'>éviter</w> les questions importantes sur la corruption, les accidents de train et la dette."
+        "en_tagged": "The agency said it had tested \"samples of finished treated drinking water and untreated water at the <w id='w7'>intake</w>\".",
+        "fr_b2_tagged": "L'agence a précisé avoir analysé des « échantillons d'eau potable traitée et d'eau non traitée à la <w id='w7'>prise d'eau</w> ».",
+        "fr_a2_tagged": "L'agence dit qu'elle a testé de l'eau potable et de l'eau non traitée à la <w id='w7'>prise d'eau</w>."
       },
       {
-        "en_tagged": "Alberto NÃºÃ±ez FeijÃ³o's PP holds a narrow lead in the opinion polls",
-        "fr_b2_tagged": "Le PP d'Alberto Núñez Feijóo conserve une courte avance dans les sondages d'opinion.",
-        "fr_a2_tagged": "Le parti d'Alberto Núñez Feijóo a une petite avance dans les sondages."
+        "en_tagged": "\"We will continue to provide updates in the coming days as new lab results for over 3,200 air, soil, dust and water samples (collected pre and post detonation) rapidly return and get validated,\" it posted on X.",
+        "fr_b2_tagged": "« Nous continuerons de fournir des mises à jour dans les prochains jours au fur et à mesure que les nouveaux résultats de laboratoire pour plus de 3 200 échantillons d'air, de sol, de poussière et d'eau (prélevés avant et après la détonation) arriveront et seront validés », a-t-elle publié sur X.",
+        "fr_a2_tagged": "« Nous allons donner d'autres informations très bientôt, quand les résultats de plus de 3 200 tests d'air, de sol et d'eau seront prêts », a-t-elle écrit sur X."
       },
       {
-        "en_tagged": "The Socialist leader heads one of Europe's few <w id='w6'>left-wing</w> governments, and with the French presidential elections five months away, there is a real chance that two of the continent's biggest economies could move to the right <w id='w7'>in quick succession</w>.",
-        "fr_b2_tagged": "Le dirigeant socialiste est à la tête de l'un des rares gouvernements <w id='w6'>de gauche</w> d'Europe et, à cinq mois de l'élection présidentielle française, il existe un risque réel de voir deux des plus grandes économies du continent basculer à droite <w id='w7'>coup sur coup</w>.",
-        "fr_a2_tagged": "Ce chef socialiste dirige un gouvernement <w id='w6'>de gauche</w>. Avec les élections en France dans cinq mois, deux grands pays pourraient passer à droite <w id='w7'>l'un après l'autre</w>."
+        "en_tagged": "A team of 300 personnel and contractors spent 30 <w id='w8'>consecutive</w> hours after the blast   collecting samples and monitoring for <w id='w9'>airborne</w> lead.",
+        "fr_b2_tagged": "Une équipe de 300 personnes et sous-traitants a passé 30 heures <w id='w8'>consécutives</w> après l'explosion à prélever des échantillons et à surveiller le plomb <w id='w9'>dans l'air</w>.",
+        "fr_a2_tagged": "Une équipe de 300 personnes a travaillé pendant 30 heures <w id='w8'>consécutives</w> pour prendre des échantillons et chercher le plomb <w id='w9'>dans l'air</w>."
       },
       {
-        "en_tagged": "Almost 39 million people have a vote in Spain and while commentators expect a high <w id='w8'>turnout</w>, most polls have suggested a close finish. Under Spanish electoral law, no polls have been published since Monday.",
-        "fr_b2_tagged": "Près de 39 millions de personnes ont le droit de voter en Espagne et, bien que les commentateurs prévoient un fort <w id='w8'>taux de participation</w>, la plupart des sondages annoncent un résultat très serré. Conformément à la loi électorale espagnole, aucun sondage n'a été publié depuis lundi.",
-        "fr_a2_tagged": "Presque 39 millions d'Espagnols peuvent voter. Les experts attendent une forte <w id='w8'>participation</w>, mais le résultat sera très proche. La loi interdit de publier des sondages depuis lundi."
+        "en_tagged": "Before the detonation, they sampled 35 drinking water sources across Iowa, Illinois and Missouri to \"set a <w id='w10'>baseline</w>\", the EPA said.",
+        "fr_b2_tagged": "Avant la détonation, ils ont prélevé des échantillons dans 35 sources d'eau potable en Iowa, Illinois et Missouri afin d'« établir un <w id='w10'>niveau de référence</w> », a indiqué l'EPA.",
+        "fr_a2_tagged": "Avant l'explosion, ils ont testé 35 sources d'eau potable pour avoir un <w id='w10'>niveau de référence</w>, selon l'EPA."
       },
       {
-        "en_tagged": "\"This time, yes, we're going to do it,\" FeijÃ³o told PP supporters, in a <w id='w30'>nod</w> to his failure to form a government three years ago despite winning most seats.",
-        "fr_b2_tagged": "« Cette fois-ci, oui, nous allons y arriver », a déclaré Feijóo aux partisans du PP, dans un <w id='w30'>clin d'œil</w> à son échec à former un gouvernement il y a trois ans malgré l'obtention de la majorité des sièges.",
-        "fr_a2_tagged": "« Cette fois, nous allons réussir », a dit Feijóo aux sympathisants du PP. C'était un <w id='w30'>clin d'œil</w> à son échec d'il y a trois ans, quand il n'a pas pu former de gouvernement."
+        "en_tagged": "The plan to <w id='w30'>carry out</w> the explosion was paused several times before the blast following <w id='w31'>public outcry</w> and legal challenges over fears about health and environmental impacts.",
+        "fr_b2_tagged": "Le projet visant à <w id='w30'>exécuter</w> l'explosion a été suspendu à plusieurs reprises avant le tir, à la suite d'un <w id='w31'>tollé général</w> et de recours en justice liés aux craintes concernant les impacts sanitaires et environnementaux.",
+        "fr_a2_tagged": "Le projet pour <w id='w30'>faire</w> l'explosion a été arrêté plusieurs fois avant l'explosion, après <w id='w31'>l'indignation publique</w> et des problèmes juridiques concernant la santé et l'environnement."
       },
       {
-        "en_tagged": "Abascal said on Friday that SÃ¡nchez's government had '<w id='w31'>betrayed</w>' Spaniards",
-        "fr_b2_tagged": "Abascal a déclaré vendredi que le gouvernement de Sánchez avait « <w id='w31'>trahi</w> » les Espagnols.",
-        "fr_a2_tagged": "Abascal a dit vendredi que le gouvernement de Sánchez avait <w id='w31'>trahi</w> les Espagnols."
+        "en_tagged": "In recent weeks, the US Army scheduled and rescheduled the detonation, hoping to carry out the task before colder winter temperatures set in, as these were <w id='w32'>deemed</w> to raise the risk of an uncontrolled explosion.",
+        "fr_b2_tagged": "Ces dernières semaines, l'armée américaine a planifié puis reprogrammé la détonation, espérant mener à bien cette tâche avant l'arrivée des températures hivernales plus froides, car celles-ci étaient <w id='w32'>jugées</w> susceptibles d'augmenter le risque d'une explosion incontrôlée.",
+        "fr_a2_tagged": "Ces dernières semaines, l'armée américaine a changé les dates de la détonation. Elle voulait faire le travail avant le froid de l'hiver, car ces températures étaient <w id='w32'>considérées</w> comme augmentant le risque d'explosion."
       },
       {
-        "en_tagged": "If he gets to form a government this time, it will be with the support of anti-immigration party Vox, led by Santiago Abascal, whose final <w id='w32'>rally</w> took place in front of thousands of people in a bull-ring in Valencia on Spain's east coast.",
-        "fr_b2_tagged": "S'il parvient à former un gouvernement cette fois, ce sera avec le soutien du parti anti-immigration Vox, dirigé par Santiago Abascal, dont le dernier <w id='w32'>rassemblement</w> a eu lieu devant des milliers de personnes dans des arènes à Valence, sur la côte est de l'Espagne.",
-        "fr_a2_tagged": "S'il peut former un gouvernement, ce sera avec l'aide du parti Vox. Ce parti est contre l'immigration et dirigé par Santiago Abascal. Son dernier grand <w id='w32'>rassemblement</w> s'est déroulé à Valence avec des milliers de personnes."
+        "en_tagged": "Ahead of the blast, it warned residents of Middletown, Iowa, about \"potential exposure to toxic lead dust\". It also created an optional evacuation zone and issued a <w id='w33'>shelter-in-place advisory</w> ahead of the detonation.",
+        "fr_b2_tagged": "Avant l'explosion, elle a averti les habitants de Middletown, dans l'Iowa, d'une « exposition potentielle à de la poussière de plomb toxique ». Elle a également créé une zone d'évacuation facultative et émis une <w id='w33'>consigne de confinement</w> avant la détonation.",
+        "fr_a2_tagged": "Avant l'explosion, elle a prévenu les habitants de Middletown, en Iowa, contre la poussière de plomb. Elle a aussi créé une zone d'évacuation et donné une <w id='w33'>consigne de confinement</w> avant la détonation."
       },
       {
-        "en_tagged": "The <w id='w33'>venue</w> was filled with Spanish flags and green Vox banners, and one of the biggest cheers of the night came when the secretary general of the party called for \"less burka and less halal\".",
-        "fr_b2_tagged": "Le <w id='w33'>lieu</w> était rempli de drapeaux espagnols et de bannières vertes de Vox, et l'une des plus grandes clameurs de la soirée s'est produite lorsque le secrétaire général du parti a réclamé « moins de burqa et moins de halal ».",
-        "fr_a2_tagged": "Le <w id='w33'>lieu</w> était plein de drapeaux espagnols et de bannières vertes. La foule a beaucoup applaudi quand le secrétaire général a demandé « moins de burqa et moins de halal »."
+        "en_tagged": "The EPA says no level of lead exposure is considered safe. Lead exposure through <w id='w34'>inhalation</w> or <w id='w35'>ingestion</w> can pose serious health risks to humans and animals, particularly children.",
+        "fr_b2_tagged": "L'EPA affirme qu'aucun niveau d'exposition au plomb n'est sans danger. L'exposition au plomb par <w id='w34'>inhalation</w> ou <w id='w35'>ingestion</w> peut poser de graves risques pour la santé des humains et des animaux, en particulier des enfants.",
+        "fr_a2_tagged": "L'EPA dit que l'exposition au plomb est toujours dangereuse. L'exposition au plomb par <w id='w34'>l'inhalation</w> ou <w id='w35'>l'ingestion</w> est très dangereuse pour les hommes et les animaux, surtout les enfants."
       },
       {
-        "en_tagged": "Ignacio Garriga said he was not acting out of hatred but love for the <w id='w34'>homeland</w>.",
-        "fr_b2_tagged": "Ignacio Garriga a affirmé qu'il n'agissait pas par haine, mais par amour pour la <w id='w34'>patrie</w>.",
-        "fr_a2_tagged": "Ignacio Garriga a dit qu'il n'agissait pas par haine, mais par amour de la <w id='w34'>patrie</w>."
+        "en_tagged": "The explosives had been in storage for around 20 years and had <w id='w36'>degraded</w> through a process known as recrystallisation. This made them more <w id='w37'>susceptible to</w> accidental detonation from friction or other movement.",
+        "fr_b2_tagged": "Les explosifs étaient stockés depuis environ 20 ans et s'étaient <w id='w36'>dégradés</w> à la suite d'un processus appelé recristallisation. Cela les rendait plus <w id='w37'>sensibles à</w> une détonation accidentelle due aux frottements ou à d'autres mouvements.",
+        "fr_a2_tagged": "Les explosifs étaient stockés depuis environ 20 ans et s'étaient <w id='w36'>abîmés</w> avec le temps. Cela les rendait plus <w id='w37'>sujets à</w> une explosion accidentelle à cause du frottement ou du mouvement."
       },
       {
-        "en_tagged": "A small section of the crowd could be heard <w id='w35'>chanting</w> \"Viva Franco\" in reference to the dictator, whose death in 1975 <w id='w36'>heralded</w> the start of Spain's <w id='w37'>transition</w> to democracy.",
-        "fr_b2_tagged": "Une petite partie de la foule pouvait être entendue en train de <w id='w35'>scander</w> « Viva Franco » en référence au dictateur, dont la mort en 1975 avait <w id='w36'>annoncé</w> le début de la <w id='w37'>transition</w> de l'Espagne vers la démocratie.",
-        "fr_a2_tagged": "Quelques personnes ont commencé à <w id='w35'>scander</w> « Viva Franco ». Franco était un dictateur. Sa mort en 1975 a <w id='w36'>annoncé</w> le début de la <w id='w37'>transition</w> vers la démocratie en Espagne."
+        "en_tagged": "The Army faced <w id='w38'>pushback</w> from residents and political leaders alike, and there were legal challenges on environmental and health grounds aimed at preventing the detonation from going ahead.",
+        "fr_b2_tagged": "L'armée a fait face à une forte <w id='w38'>opposition</w> de la part des résidents et des responsables politiques, et des recours juridiques fondés sur des motifs environnementaux et sanitaires visaient à empêcher l'explosion.",
+        "fr_a2_tagged": "L'armée a rencontré une <w id='w38'>résistance</w> des habitants et des politiciens, et il y a eu des contestations juridiques pour arrêter la détonation."
       },
       {
-        "en_tagged": "A number of first-time voters at the rally said they were supporting Vox because of its policies on immigration.",
-        "fr_b2_tagged": "Plusieurs personnes votant pour la première fois lors du rassemblement ont déclaré soutenir Vox en raison de sa politique sur l'immigration.",
-        "fr_a2_tagged": "Des jeunes qui votent pour la première fois ont dit qu'ils soutenaient Vox pour sa politique d'immigration."
+        "en_tagged": "But on Monday, an appeals court <w id='w39'>cleared the way</w> for the blast. It said that, while the concerns were valid, the risk posed by a potential uncontrolled explosion was greater.",
+        "fr_b2_tagged": "Mais lundi, une cour d'appel a <w id='w39'>ouvert la voie</w> à l'explosion. Elle a déclaré que, bien que les inquiétudes soient valides, le risque posé par une éventuelle explosion incontrôlée était plus grand.",
+        "fr_a2_tagged": "Mais lundi, un tribunal d'appel a <w id='w39'>donné le feu vert</w> pour l'explosion. Il a dit que, même si les peurs étaient réelles, le danger d'une explosion non contrôlée était plus grand."
       }
     ],
     "expressions": [
       {
-        "en_phrase": "defying the polls",
-        "academic_alt": "contradicting statistical projections",
-        "fr_phrase": "défier les sondages",
-        "cognate_hint": "英語の defy とフランス語の défier (挑む・逆らう) は同語源 (ラテン語 dis- + fidare)。",
-        "ja_explanation": "「世論調査の予想を覆す、裏切る」という意味。選挙報道や市場予測などのアカデミック・ジャーナリズム文脈で多用されます。"
+        "en_phrase": "elevated lead levels",
+        "academic_alt": "increased concentrations of lead",
+        "fr_phrase": "niveaux élevés de plomb",
+        "cognate_hint": "elevated と élevé は同語源（ラテン語 elevatus）。",
+        "ja_explanation": "「elevated」は「高くなった、上昇した」を意味するフォーマルな形容詞です。環境科学や医学などで、基準値を超えた数値（elevated risk, elevated levels）を表す際に頻出します。"
       },
       {
-        "en_phrase": "final pitch for votes",
-        "academic_alt": "ultimate campaign appeal to the electorate",
-        "fr_phrase": "l'ultime appel aux votes",
-        "cognate_hint": "pitch は英語特有の説得行動ですが、appeal / appel は英仏共通の同根語です。",
-        "ja_explanation": "pitch は「売り込み・アピール」の意味。final pitch で投票直前の「最後の演説・有権者への最終アピール」を指します。"
+        "en_phrase": "met with public concern",
+        "academic_alt": "engendered widespread public apprehension",
+        "fr_phrase": "susciter l'inquiétude du public",
+        "cognate_hint": "concern（懸念）はフランス語の concernement / inquiétude に対応。",
+        "ja_explanation": "「be met with ~」で「（世間の反応など）を受ける」という意味になります。政府や組織の決定に対する社会的な懸念や反対意見を客観的に報じる際の典型表現です。"
       },
       {
-        "en_phrase": "in quick succession",
-        "academic_alt": "in rapid sequence",
-        "fr_phrase": "en succession rapide",
-        "cognate_hint": "succession は英仏共通語 (連続、継承)。ラテン語 succedere (後に続く) 由来。",
-        "ja_explanation": "「立て続けに、間を置かず連続して」。政治的出来事や経済的変動が短期間に相次いで起こる様子を記述するフォーマルな表現です。"
+        "en_phrase": "deemed to raise the risk",
+        "academic_alt": "adjudged to augment the probability of risk",
+        "fr_phrase": "jugé comme augmentant le risque",
+        "cognate_hint": "risk と risque は完全な同語源同義語。",
+        "ja_explanation": "「deem A to do」の受動態「be deemed to...」は「〜と判断される、見なされる」という意味の堅い表現です。学術論文や公的文書で判断の根拠を説明する際に多用されます。"
       },
       {
-        "en_phrase": "heralded the start of",
-        "academic_alt": "signaled the commencement of",
-        "fr_phrase": "annoncer le début de",
-        "cognate_hint": "英語 herald (先触れ) は古フランス語 heraut 由来の語彙的つながりがあります。",
-        "ja_explanation": "「〜の始まりを告げる、もたらす」。歴史の転換点や新時代の到来を説明する際によく使われる高品位な表現です。"
+        "en_phrase": "cleared the way for",
+        "academic_alt": "facilitated the execution of / paved the way for",
+        "fr_phrase": "ouvrir la voie à",
+        "cognate_hint": "way（道）と voie（道）の直訳的構成が共通。",
+        "ja_explanation": "「clear the way for ~」は「〜への障害を取り除き、道を開く」という重要イディオムです。裁判所の判決や法改正によって計画が進められるようになった文脈でよく使われます。"
       }
     ],
     "slash_reading": [
       {
-        "fr_original": "Le Premier ministre espagnol / a rassemblé ses partisans / avant les élections.",
-        "en_meaning": "The Spanish Prime Minister / gathered his supporters / before the elections.",
-        "ja_meaning": "スペインの首相は / 選挙の前に / 支持者らを再結集させた。",
+        "fr_original": "L'EPA n'a trouvé aucun niveau élevé de plomb dans l'eau potable.",
+        "en_meaning": "The EPA found no elevated level of lead in drinking water.",
+        "ja_meaning": "EPA（環境保護庁）は飲料水から高濃度の鉛を検出しなかった。",
         "chunks": [
           {
             "role": "S",
-            "text": "Le Premier ministre espagnol",
-            "note": "主語: 男性名詞 Premier ministre (首相) + 形容詞 espagnol (スペインの)"
+            "text": "L'EPA",
+            "note": "主語（環境保護庁）"
           },
           {
             "role": "V",
-            "text": "a rassemblé",
-            "note": "動詞: 助動詞 avoir + 過去分詞 rassemblé (複合過去形「集めた」)"
+            "text": "n'a trouvé aucun",
+            "note": "動詞（複合過去形の否定: ne...aucun「一つも〜ない」）"
           },
           {
             "role": "O",
-            "text": "ses partisans",
-            "note": "目的語: 所有形容詞 ses (彼の) + 複名詞 partisans (支持者たち)"
+            "text": "niveau élevé de plomb",
+            "note": "目的語（鉛の高い数値）"
           },
           {
             "role": "M",
-            "text": "avant les élections",
-            "note": "修飾語: 前置詞 avant (〜の前に) + 複名詞 les élections (選挙)"
+            "text": "dans l'eau potable.",
+            "note": "前置詞句（飲料水の中で）"
           }
         ],
         "verbs": [
           {
-            "word": "a rassemblé",
-            "lemma": "rassembler",
+            "word": "a trouvé",
+            "lemma": "trouver",
             "tense": "複合過去",
-            "meaning": "集めた、再結集させた"
+            "meaning": "見つけた、検出した"
           }
         ]
       },
       {
-        "fr_original": "Les sondages montrent / une victoire étroite / du parti conservateur.",
-        "en_meaning": "The polls show / a narrow victory / for the conservative party.",
-        "ja_meaning": "世論調査は示している / 僅差の勝利を / 保守党の。",
+        "fr_original": "Les autorités surveillent la qualité de l'eau après l'explosion.",
+        "en_meaning": "The authorities are monitoring the water quality after the explosion.",
+        "ja_meaning": "当局は爆発後、水の品質を監視している。",
         "chunks": [
           {
             "role": "S",
-            "text": "Les sondages",
-            "note": "主語: 複数名詞 sondages (世論調査)"
+            "text": "Les autorités",
+            "note": "主語（当局・行政機関）"
           },
           {
             "role": "V",
-            "text": "montrent",
-            "note": "動詞: montrer (示す) の三人称複数現在形"
+            "text": "surveillent",
+            "note": "動詞（直説法現在3人称複数）"
           },
           {
             "role": "O",
-            "text": "une victoire étroite du parti conservateur",
-            "note": "目的語: 僅差の勝利 (victoire étroite) + 所有 (du parti conservateur)"
+            "text": "la qualité de l'eau",
+            "note": "目的語（水質）"
+          },
+          {
+            "role": "M",
+            "text": "après l'explosion.",
+            "note": "前置詞句（爆発の後に）"
           }
         ],
         "verbs": [
           {
-            "word": "montrent",
-            "lemma": "montrer",
-            "tense": "現在形",
-            "meaning": "示す、表している"
+            "word": "surveillent",
+            "lemma": "surveiller",
+            "tense": "直説法現在",
+            "meaning": "監視する、見張る"
           }
         ]
       }
     ],
     "travel_apps": [
       {
-        "from_news_fr": "rassembler",
-        "from_news_ja": "集める、再結集する",
-        "situation": "パリの現地ツアーに参加し、ガイドに再集合の場所を聞くとき",
-        "travel_fr": "Où allons-nous nous rassembler après la visite ?",
-        "travel_ja": "見学の後、私たちはどこで集合しますか？",
-        "tip": "旅行中は再帰動詞 se rassembler (集合する) の形でよく使われます。se retrouver (再会する・待ち合わせる) も同様によく使えます。"
+        "from_news_fr": "eau potable",
+        "from_news_ja": "飲料水",
+        "situation": "パリのホテルや街中で水を補給したい時",
+        "travel_fr": "Est-ce que l'eau du robinet est potable ici ?",
+        "travel_ja": "ここの水道水は飲めますか？",
+        "tip": "フランスの水道水は基本的に飲用可能（eau potable）です。レストランで無料の水道水が欲しい時は「Une carafe d'eau, s'il vous plaît.（水の一差しをください）」と頼むのが一般的です。"
       },
       {
-        "from_news_fr": "sondage",
-        "from_news_ja": "世論調査、アンケート",
-        "situation": "ホテルや観光案内所でアンケート協力を頼まれたとき",
-        "travel_fr": "Est-ce que c'est un court sondage ?",
-        "travel_ja": "これは短いアンケートですか？",
-        "tip": "sondage は政治の世論調査だけでなく、顧客アンケートなどにも使われる一般的な単語です。"
+        "from_news_fr": "risques",
+        "from_news_ja": "リスク、危険",
+        "situation": "アクティビティや現地ツアーに参加する際",
+        "travel_fr": "Y a-t-il des risques pour la santé ?",
+        "travel_ja": "健康上のリスクはありますか？",
+        "tip": "「risk」はフランス語で「risque（リスク）」と言います。持病やアレルギーがある際、スタッフに安全性を確認する場面で役立ちます。"
       }
     ],
     "quiz": {
       "q1": {
-        "question": "The young candidate managed to win the election in spite of all predictions, effectively _____ the polls.",
+        "question": "The court ruling finally _____ the way for the military operation to proceed.",
         "options": [
-          "defying",
-          "heralded",
-          "pitching",
-          "evading"
+          "cleared",
+          "cleaned",
+          "opened",
+          "built"
         ],
         "answer": 0,
-        "explanation": "「世論調査の予想を覆す」は defy the polls です。ここでは現在分詞 defying が正解となります。"
+        "explanation": "「clear the way for ~」で「〜の障害を取り除き、道を開く・進行を可能にする」という慣用表現になります。"
       },
       "q2": {
-        "question": "フランス語の単語「sondage」の意味として最も適切なものはどれですか？",
+        "question": "ニュース記事に登場するフランス語「eau potable」の「potable」の日本語の意味として最も適したものはどれですか？",
         "options": [
-          "1. 投票箱",
-          "2. 世論調査・アンケート",
-          "3. 政治演説",
-          "4. 連立政権"
+          "汚染された",
+          "飲用可能な",
+          "加熱された",
+          "有料の"
         ],
         "answer": 1,
-        "explanation": "sondage は「世論調査」や「アンケート」を意味するフランス語の名詞です。"
+        "explanation": "「potable」は「飲んでも安全な、飲用に適した」という意味の形容詞です。"
       },
       "q3": {
-        "prompt": "「複数の主要経済国において保守政権が相次いで誕生している」という文脈を、記事内の表現を用いて英文にしなさい。",
-        "model_answer": "Conservative governments are coming to power in quick succession across several major economies.",
-        "notes": "in quick succession（立て続けに）、come to power（政権に就く）というアカデミックな表現を使用しています。"
+        "prompt": "「環境保護庁は制御爆破の後、厳格なサンプル調査を通じて大気および水質の安全性を確認した」という内容の学術的で洗練された英語文を作成してください。",
+        "model_answer": "Following the controlled detonation, the Environmental Protection Agency confirmed the safety of local air and water supplies through rigorous sampling.",
+        "notes": "「controlled detonation（制御爆破）」や「rigorous sampling（厳密な標本採取・検査）」などの学術単語を組み込むことで、英検1級レベルの文脈にふさわしいアカデミックな表現になります。"
       }
     }
   }

@@ -1,0 +1,418 @@
+{
+  "date": "2026-11-29",
+  "category": "Environment",
+  "source": "BBC Science & Environment",
+  "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+  "lesson": {
+    "title_en": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+    "title_fr": "Aucun niveau élevé de plomb dans l'eau potable après l'explosion dans l'Iowa, selon l'EPA",
+    "vocab": {
+      "w1": {
+        "en": "detonation site",
+        "fr": "site de détonation",
+        "pos": "名詞",
+        "lemma": "site de détonation",
+        "cognate": "site",
+        "ja": "爆破現場、起爆地",
+        "note": "detonation（爆破・起爆）と site（場所）の複合語。軍事や防災関連ニュースで頻出します。"
+      },
+      "w2": {
+        "en": "detonated",
+        "fr": "a fait exploser",
+        "pos": "動詞",
+        "lemma": "faire exploser",
+        "cognate": "détoner",
+        "ja": "爆发させた、爆破した",
+        "note": "英語の detonate は他動詞「起爆させる」の意味。フランス語では faire exploser や détoner で表現されます。"
+      },
+      "w3": {
+        "en": "toxic explosives",
+        "fr": "explosifs toxiques",
+        "pos": "名詞句",
+        "lemma": "explosif toxique",
+        "cognate": "toxique",
+        "ja": "有毒爆発物",
+        "note": "フランス語では修飾形容詞 toxiques が名詞 explosives の後ろに置かれます。"
+      },
+      "w4": {
+        "en": "elevated",
+        "fr": "élevés",
+        "pos": "形容詞",
+        "lemma": "élevé",
+        "cognate": "élever",
+        "ja": "（数値・濃度が）高い、上昇した",
+        "note": "環境・医療データなどで「通常より高数値の」を表す標準的な単語です。"
+      },
+      "w5": {
+        "en": "volatile",
+        "fr": "instable",
+        "pos": "形容詞",
+        "lemma": "instable",
+        "cognate": "volatile",
+        "ja": "揮発性の、爆発しやすい、不安定な",
+        "note": "化学物質が不安定で自然発火・爆発の危険がある状態を指します。"
+      },
+      "w6": {
+        "en": "was met with",
+        "fr": "a suscité",
+        "pos": "動詞句",
+        "lemma": "susciter",
+        "cognate": null,
+        "ja": "〜を引き起こした、〜を呼んだ",
+        "note": "「〜な反応・懸念を浴びた」という意味。フランス語では susciter（引き起こす）を能動態で用いるのが自然です。"
+      },
+      "w7": {
+        "en": "intake",
+        "fr": "prise d'eau",
+        "pos": "名詞",
+        "lemma": "prise d'eau",
+        "cognate": null,
+        "ja": "取水口、取り込み口",
+        "note": "インフラや水質検査で「原水を引き入れる場所」を指す専門用語です。"
+      },
+      "w8": {
+        "en": "consecutive",
+        "fr": "consécutives",
+        "pos": "形容詞",
+        "lemma": "consécutif",
+        "cognate": "consécutif",
+        "ja": "連続した",
+        "note": "時間や数字の連続を表します（30 consecutive hours = 30時間連続で）。"
+      },
+      "w9": {
+        "en": "airborne",
+        "fr": "dans l'air",
+        "pos": "形容詞",
+        "lemma": "dans l'air",
+        "cognate": "air",
+        "ja": "空気中の、浮遊している",
+        "note": "airborne lead（大気中の鉛）のように、空気中を漂う物質の形容に使われます。"
+      },
+      "w10": {
+        "en": "baseline",
+        "fr": "niveau de référence",
+        "pos": "名詞",
+        "lemma": "niveau de référence",
+        "cognate": "référence",
+        "ja": "基準値、ベースライン",
+        "note": "変化や影響を正確に比較計測するための「事前測定値」を意味します。"
+      },
+      "w30": {
+        "en": "carry out",
+        "fr": "exécuter / mener à bien",
+        "pos": "動詞句",
+        "lemma": "exécuter",
+        "cognate": "同源語なし (英語: carry out / 仏語: exécuter)",
+        "ja": "（計画・任務などを）実行する、執り行う",
+        "note": "「計画や任務を実行に移す」という意味の主要動詞句。フランス語では exécuter や mener à bien などが対応します。"
+      },
+      "w31": {
+        "en": "public outcry",
+        "fr": "un tollé général / l'indignation publique",
+        "pos": "名詞句",
+        "lemma": "tollé",
+        "cognate": "同源語なし",
+        "ja": "世論の猛反発、世間の抗議の声",
+        "note": "一般市民からの強い反対や非難の声を指します。フランス語の tollé は「大声での反対・非難」を意味する名詞です。"
+      },
+      "w32": {
+        "en": "deemed",
+        "fr": "jugées / estimées",
+        "pos": "動詞 (過去分詞)",
+        "lemma": "juger",
+        "cognate": "英語 deem と仏語 juger は非同源（judge と juger が同源）",
+        "ja": "〜とみなされた、判断された",
+        "note": "deem は「〜だと判断する」というフォーマルな語。フランス語では juger や estimer を用いて受動的・叙述的に表現します。"
+      },
+      "w33": {
+        "en": "shelter-in-place advisory",
+        "fr": "une consigne de confinement",
+        "pos": "名詞句",
+        "lemma": "consigne",
+        "cognate": "同源語なし",
+        "ja": "屋内退避勧告、屋内待機指示",
+        "note": "有害物質漏洩や災害時に建物内にとどまるよう促す勧告。フランス語では consigne de confinement と表現します。"
+      },
+      "w34": {
+        "en": "inhalation",
+        "fr": "l'inhalation",
+        "pos": "名詞",
+        "lemma": "inhalation",
+        "cognate": "英語 inhalation と仏語 inhalation は完全同源 (ラテン語 inhalare 由来)",
+        "ja": "吸入、息と一緒に吸い込むこと",
+        "note": "有害気体や粉塵を吸い込むこと。英仏で綴りが同じ同源語（女性名詞）です。"
+      },
+      "w35": {
+        "en": "ingestion",
+        "fr": "l'ingestion",
+        "pos": "名詞",
+        "lemma": "ingestion",
+        "cognate": "英語 ingestion と仏語 ingestion は完全同源 (ラテン語 ingerere 由来)",
+        "ja": "摂取、口から飲み込むこと",
+        "note": "体内へ飲み込むこと。inhalation（吸入）と対で使われることが多い表現です。"
+      },
+      "w36": {
+        "en": "degraded",
+        "fr": "dégradés",
+        "pos": "動詞 (過去分詞)",
+        "lemma": "dégrader",
+        "cognate": "英語 degrade と仏語 dégrader は同源語 (ラテン語 degradare 由来)",
+        "ja": "（品質や状態が）劣化する、傷む",
+        "note": "物質や薬品が経年変化で劣化することを表します。仏語でも se dégrader や dégradé を使います。"
+      },
+      "w37": {
+        "en": "susceptible to",
+        "fr": "sensibles à / sujets à",
+        "pos": "形容詞句",
+        "lemma": "sensible",
+        "cognate": "英 susceptible と仏 susceptible は同源だが、仏語 susceptible は「怒りっぽい」の意味が強いため「影響を受けやすい」には sensible à / sujet à を用いる",
+        "ja": "〜の影響を受けやすい、〜に敏感な",
+        "note": "英語の susceptible to は「衝撃や変化に影響されやすい」状態。フランス語では sensible à や sujet à を使うのが自然です。"
+      },
+      "w38": {
+        "en": "pushback",
+        "fr": "une forte opposition / une résistance",
+        "pos": "名詞",
+        "lemma": "opposition",
+        "cognate": "同源語なし",
+        "ja": "反発、抵抗、反対意見",
+        "note": "決定や計画に対する周囲からの反発・抵抗を意味する報道・ビジネスで頻出の語です。"
+      },
+      "w39": {
+        "en": "cleared the way",
+        "fr": "a ouvert la voie / a donné le feu vert",
+        "pos": "動詞句",
+        "lemma": "ouvrir",
+        "cognate": "同源語なし",
+        "ja": "（〜への）障害を取り除いた、道を切り開いた",
+        "note": "裁判所などが法的な障害をなくし進行を認めたことを示す慣用句。フランス語の ouvrir la voie に相当します。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "Smoke appears after explosion heard in Iowa near Army <w id='w1'>detonation site</w>",
+        "fr_b2_tagged": "De la fumée apparaît après une explosion entendue en Iowa près d'un <w id='w1'>site de détonation</w> de l'armée.",
+        "fr_a2_tagged": "De la fumée arrive après une explosion en Iowa près d'un <w id='w1'>site de détonation</w> militaire."
+      },
+      {
+        "en_tagged": "Days after the US military <w id='w2'>detonated</w> nearly five tonnes of <w id='w3'>toxic explosives</w> in Iowa, there were no indications of <w id='w4'>elevated</w> lead levels in local drinking water, the Environmental Protection Agency (EPA) said.",
+        "fr_b2_tagged": "Quelques jours après que l'armée américaine <w id='w2'>a fait exploser</w> près de cinq tonnes d'<w id='w3'>explosifs toxiques</w> en Iowa, rien n'indiquait des niveaux <w id='w4'>élevés</w> de plomb dans l'eau potable locale, a déclaré l'Agence pour la protection de l'environnement (EPA).",
+        "fr_a2_tagged": "Quelques jours après que l'armée américaine <w id='w2'>a fait exploser</w> cinq tonnes d'<w id='w3'>explosifs toxiques</w> en Iowa, l'eau potable n'a pas de niveaux <w id='w4'>élevés</w> de plomb, selon l'EPA."
+      },
+      {
+        "en_tagged": "The military's plan to blow up lead azide, a <w id='w5'>volatile</w> compound reportedly at risk of exploding on its own, <w id='w6'>was met with</w> public concern across the country about potentially dangerous levels of pollution in the air and water.",
+        "fr_b2_tagged": "Le projet de l'armée de faire sauter de l'azoture de plomb, un composé <w id='w5'>instable</w> risquant d'exploser tout seul, <w id='w6'>a suscité</w> l'inquiétude du public dans tout le pays quant aux risques de pollution de l'air et de l'eau.",
+        "fr_a2_tagged": "Le projet de l'armée de détruire un produit chimique <w id='w5'>instable</w> <w id='w6'>a suscité</w> de la peur dans le pays à cause de la pollution de l'air et de l'eau."
+      },
+      {
+        "en_tagged": "But the EPA said it found no lead in 38 samples taken from public water supplies after the 25 November detonation.",
+        "fr_b2_tagged": "Mais l'EPA a déclaré n'avoir trouvé aucun plomb dans 38 échantillons prélevés dans le réseau d'eau public après la détonation du 25 novembre.",
+        "fr_a2_tagged": "Mais l'EPA dit qu'il n'y a pas de plomb dans les 38 échantillons d'eau pris après l'explosion du 25 novembre."
+      },
+      {
+        "en_tagged": "The agency said it had tested \"samples of finished treated drinking water and untreated water at the <w id='w7'>intake</w>\".",
+        "fr_b2_tagged": "L'agence a précisé avoir analysé des « échantillons d'eau potable traitée et d'eau non traitée à la <w id='w7'>prise d'eau</w> ».",
+        "fr_a2_tagged": "L'agence dit qu'elle a testé de l'eau potable et de l'eau non traitée à la <w id='w7'>prise d'eau</w>."
+      },
+      {
+        "en_tagged": "\"We will continue to provide updates in the coming days as new lab results for over 3,200 air, soil, dust and water samples (collected pre and post detonation) rapidly return and get validated,\" it posted on X.",
+        "fr_b2_tagged": "« Nous continuerons de fournir des mises à jour dans les prochains jours au fur et à mesure que les nouveaux résultats de laboratoire pour plus de 3 200 échantillons d'air, de sol, de poussière et d'eau (prélevés avant et après la détonation) arriveront et seront validés », a-t-elle publié sur X.",
+        "fr_a2_tagged": "« Nous allons donner d'autres informations très bientôt, quand les résultats de plus de 3 200 tests d'air, de sol et d'eau seront prêts », a-t-elle écrit sur X."
+      },
+      {
+        "en_tagged": "A team of 300 personnel and contractors spent 30 <w id='w8'>consecutive</w> hours after the blast   collecting samples and monitoring for <w id='w9'>airborne</w> lead.",
+        "fr_b2_tagged": "Une équipe de 300 personnes et sous-traitants a passé 30 heures <w id='w8'>consécutives</w> après l'explosion à prélever des échantillons et à surveiller le plomb <w id='w9'>dans l'air</w>.",
+        "fr_a2_tagged": "Une équipe de 300 personnes a travaillé pendant 30 heures <w id='w8'>consécutives</w> pour prendre des échantillons et chercher le plomb <w id='w9'>dans l'air</w>."
+      },
+      {
+        "en_tagged": "Before the detonation, they sampled 35 drinking water sources across Iowa, Illinois and Missouri to \"set a <w id='w10'>baseline</w>\", the EPA said.",
+        "fr_b2_tagged": "Avant la détonation, ils ont prélevé des échantillons dans 35 sources d'eau potable en Iowa, Illinois et Missouri afin d'« établir un <w id='w10'>niveau de référence</w> », a indiqué l'EPA.",
+        "fr_a2_tagged": "Avant l'explosion, ils ont testé 35 sources d'eau potable pour avoir un <w id='w10'>niveau de référence</w>, selon l'EPA."
+      },
+      {
+        "en_tagged": "The plan to <w id='w30'>carry out</w> the explosion was paused several times before the blast following <w id='w31'>public outcry</w> and legal challenges over fears about health and environmental impacts.",
+        "fr_b2_tagged": "Le projet visant à <w id='w30'>exécuter</w> l'explosion a été suspendu à plusieurs reprises avant le tir, à la suite d'un <w id='w31'>tollé général</w> et de recours en justice liés aux craintes concernant les impacts sanitaires et environnementaux.",
+        "fr_a2_tagged": "Le projet pour <w id='w30'>faire</w> l'explosion a été arrêté plusieurs fois avant l'explosion, après <w id='w31'>l'indignation publique</w> et des problèmes juridiques concernant la santé et l'environnement."
+      },
+      {
+        "en_tagged": "In recent weeks, the US Army scheduled and rescheduled the detonation, hoping to carry out the task before colder winter temperatures set in, as these were <w id='w32'>deemed</w> to raise the risk of an uncontrolled explosion.",
+        "fr_b2_tagged": "Ces dernières semaines, l'armée américaine a planifié puis reprogrammé la détonation, espérant mener à bien cette tâche avant l'arrivée des températures hivernales plus froides, car celles-ci étaient <w id='w32'>jugées</w> susceptibles d'augmenter le risque d'une explosion incontrôlée.",
+        "fr_a2_tagged": "Ces dernières semaines, l'armée américaine a changé les dates de la détonation. Elle voulait faire le travail avant le froid de l'hiver, car ces températures étaient <w id='w32'>considérées</w> comme augmentant le risque d'explosion."
+      },
+      {
+        "en_tagged": "Ahead of the blast, it warned residents of Middletown, Iowa, about \"potential exposure to toxic lead dust\". It also created an optional evacuation zone and issued a <w id='w33'>shelter-in-place advisory</w> ahead of the detonation.",
+        "fr_b2_tagged": "Avant l'explosion, elle a averti les habitants de Middletown, dans l'Iowa, d'une « exposition potentielle à de la poussière de plomb toxique ». Elle a également créé une zone d'évacuation facultative et émis une <w id='w33'>consigne de confinement</w> avant la détonation.",
+        "fr_a2_tagged": "Avant l'explosion, elle a prévenu les habitants de Middletown, en Iowa, contre la poussière de plomb. Elle a aussi créé une zone d'évacuation et donné une <w id='w33'>consigne de confinement</w> avant la détonation."
+      },
+      {
+        "en_tagged": "The EPA says no level of lead exposure is considered safe. Lead exposure through <w id='w34'>inhalation</w> or <w id='w35'>ingestion</w> can pose serious health risks to humans and animals, particularly children.",
+        "fr_b2_tagged": "L'EPA affirme qu'aucun niveau d'exposition au plomb n'est sans danger. L'exposition au plomb par <w id='w34'>inhalation</w> ou <w id='w35'>ingestion</w> peut poser de graves risques pour la santé des humains et des animaux, en particulier des enfants.",
+        "fr_a2_tagged": "L'EPA dit que l'exposition au plomb est toujours dangereuse. L'exposition au plomb par <w id='w34'>l'inhalation</w> ou <w id='w35'>l'ingestion</w> est très dangereuse pour les hommes et les animaux, surtout les enfants."
+      },
+      {
+        "en_tagged": "The explosives had been in storage for around 20 years and had <w id='w36'>degraded</w> through a process known as recrystallisation. This made them more <w id='w37'>susceptible to</w> accidental detonation from friction or other movement.",
+        "fr_b2_tagged": "Les explosifs étaient stockés depuis environ 20 ans et s'étaient <w id='w36'>dégradés</w> à la suite d'un processus appelé recristallisation. Cela les rendait plus <w id='w37'>sensibles à</w> une détonation accidentelle due aux frottements ou à d'autres mouvements.",
+        "fr_a2_tagged": "Les explosifs étaient stockés depuis environ 20 ans et s'étaient <w id='w36'>abîmés</w> avec le temps. Cela les rendait plus <w id='w37'>sujets à</w> une explosion accidentelle à cause du frottement ou du mouvement."
+      },
+      {
+        "en_tagged": "The Army faced <w id='w38'>pushback</w> from residents and political leaders alike, and there were legal challenges on environmental and health grounds aimed at preventing the detonation from going ahead.",
+        "fr_b2_tagged": "L'armée a fait face à une forte <w id='w38'>opposition</w> de la part des résidents et des responsables politiques, et des recours juridiques fondés sur des motifs environnementaux et sanitaires visaient à empêcher l'explosion.",
+        "fr_a2_tagged": "L'armée a rencontré une <w id='w38'>résistance</w> des habitants et des politiciens, et il y a eu des contestations juridiques pour arrêter la détonation."
+      },
+      {
+        "en_tagged": "But on Monday, an appeals court <w id='w39'>cleared the way</w> for the blast. It said that, while the concerns were valid, the risk posed by a potential uncontrolled explosion was greater.",
+        "fr_b2_tagged": "Mais lundi, une cour d'appel a <w id='w39'>ouvert la voie</w> à l'explosion. Elle a déclaré que, bien que les inquiétudes soient valides, le risque posé par une éventuelle explosion incontrôlée était plus grand.",
+        "fr_a2_tagged": "Mais lundi, un tribunal d'appel a <w id='w39'>donné le feu vert</w> pour l'explosion. Il a dit que, même si les peurs étaient réelles, le danger d'une explosion non contrôlée était plus grand."
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "elevated lead levels",
+        "academic_alt": "increased concentrations of lead",
+        "fr_phrase": "niveaux élevés de plomb",
+        "cognate_hint": "elevated と élevé は同語源（ラテン語 elevatus）。",
+        "ja_explanation": "「elevated」は「高くなった、上昇した」を意味するフォーマルな形容詞です。環境科学や医学などで、基準値を超えた数値（elevated risk, elevated levels）を表す際に頻出します。"
+      },
+      {
+        "en_phrase": "met with public concern",
+        "academic_alt": "engendered widespread public apprehension",
+        "fr_phrase": "susciter l'inquiétude du public",
+        "cognate_hint": "concern（懸念）はフランス語の concernement / inquiétude に対応。",
+        "ja_explanation": "「be met with ~」で「（世間の反応など）を受ける」という意味になります。政府や組織の決定に対する社会的な懸念や反対意見を客観的に報じる際の典型表現です。"
+      },
+      {
+        "en_phrase": "deemed to raise the risk",
+        "academic_alt": "adjudged to augment the probability of risk",
+        "fr_phrase": "jugé comme augmentant le risque",
+        "cognate_hint": "risk と risque は完全な同語源同義語。",
+        "ja_explanation": "「deem A to do」の受動態「be deemed to...」は「〜と判断される、見なされる」という意味の堅い表現です。学術論文や公的文書で判断の根拠を説明する際に多用されます。"
+      },
+      {
+        "en_phrase": "cleared the way for",
+        "academic_alt": "facilitated the execution of / paved the way for",
+        "fr_phrase": "ouvrir la voie à",
+        "cognate_hint": "way（道）と voie（道）の直訳的構成が共通。",
+        "ja_explanation": "「clear the way for ~」は「〜への障害を取り除き、道を開く」という重要イディオムです。裁判所の判決や法改正によって計画が進められるようになった文脈でよく使われます。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "L'EPA n'a trouvé aucun niveau élevé de plomb dans l'eau potable.",
+        "en_meaning": "The EPA found no elevated level of lead in drinking water.",
+        "ja_meaning": "EPA（環境保護庁）は飲料水から高濃度の鉛を検出しなかった。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "L'EPA",
+            "note": "主語（環境保護庁）"
+          },
+          {
+            "role": "V",
+            "text": "n'a trouvé aucun",
+            "note": "動詞（複合過去形の否定: ne...aucun「一つも〜ない」）"
+          },
+          {
+            "role": "O",
+            "text": "niveau élevé de plomb",
+            "note": "目的語（鉛の高い数値）"
+          },
+          {
+            "role": "M",
+            "text": "dans l'eau potable.",
+            "note": "前置詞句（飲料水の中で）"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "a trouvé",
+            "lemma": "trouver",
+            "tense": "複合過去",
+            "meaning": "見つけた、検出した"
+          }
+        ]
+      },
+      {
+        "fr_original": "Les autorités surveillent la qualité de l'eau après l'explosion.",
+        "en_meaning": "The authorities are monitoring the water quality after the explosion.",
+        "ja_meaning": "当局は爆発後、水の品質を監視している。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Les autorités",
+            "note": "主語（当局・行政機関）"
+          },
+          {
+            "role": "V",
+            "text": "surveillent",
+            "note": "動詞（直説法現在3人称複数）"
+          },
+          {
+            "role": "O",
+            "text": "la qualité de l'eau",
+            "note": "目的語（水質）"
+          },
+          {
+            "role": "M",
+            "text": "après l'explosion.",
+            "note": "前置詞句（爆発の後に）"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "surveillent",
+            "lemma": "surveiller",
+            "tense": "直説法現在",
+            "meaning": "監視する、見張る"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "eau potable",
+        "from_news_ja": "飲料水",
+        "situation": "パリのホテルや街中で水を補給したい時",
+        "travel_fr": "Est-ce que l'eau du robinet est potable ici ?",
+        "travel_ja": "ここの水道水は飲めますか？",
+        "tip": "フランスの水道水は基本的に飲用可能（eau potable）です。レストランで無料の水道水が欲しい時は「Une carafe d'eau, s'il vous plaît.（水の一差しをください）」と頼むのが一般的です。"
+      },
+      {
+        "from_news_fr": "risques",
+        "from_news_ja": "リスク、危険",
+        "situation": "アクティビティや現地ツアーに参加する際",
+        "travel_fr": "Y a-t-il des risques pour la santé ?",
+        "travel_ja": "健康上のリスクはありますか？",
+        "tip": "「risk」はフランス語で「risque（リスク）」と言います。持病やアレルギーがある際、スタッフに安全性を確認する場面で役立ちます。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "The court ruling finally _____ the way for the military operation to proceed.",
+        "options": [
+          "cleared",
+          "cleaned",
+          "opened",
+          "built"
+        ],
+        "answer": 0,
+        "explanation": "「clear the way for ~」で「〜の障害を取り除き、道を開く・進行を可能にする」という慣用表現になります。"
+      },
+      "q2": {
+        "question": "ニュース記事に登場するフランス語「eau potable」の「potable」の日本語の意味として最も適したものはどれですか？",
+        "options": [
+          "汚染された",
+          "飲用可能な",
+          "加熱された",
+          "有料の"
+        ],
+        "answer": 1,
+        "explanation": "「potable」は「飲んでも安全な、飲用に適した」という意味の形容詞です。"
+      },
+      "q3": {
+        "prompt": "「環境保護庁は制御爆破の後、厳格なサンプル調査を通じて大気および水質の安全性を確認した」という内容の学術的で洗練された英語文を作成してください。",
+        "model_answer": "Following the controlled detonation, the Environmental Protection Agency confirmed the safety of local air and water supplies through rigorous sampling.",
+        "notes": "「controlled detonation（制御爆破）」や「rigorous sampling（厳密な標本採取・検査）」などの学術単語を組み込むことで、英検1級レベルの文脈にふさわしいアカデミックな表現になります。"
+      }
+    }
+  }
+}
