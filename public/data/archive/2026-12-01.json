@@ -1,0 +1,416 @@
+{
+  "date": "2026-12-01",
+  "category": "Military & Geopolitics",
+  "source": "BBC World",
+  "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+  "lesson": {
+    "title_en": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+    "title_fr": "La droite espagnole cherche une coalition alors que le Premier ministre démissionne de son poste de chef de parti après sa défaite électorale",
+    "vocab": {
+      "w1": {
+        "en": "governing coalition",
+        "fr": "coalition gouvernementale",
+        "pos": "名詞句",
+        "lemma": "coalition gouvernementale",
+        "cognate": "英語の coalition + governmental と同語根",
+        "ja": "連立政権",
+        "note": "複数の政党が協力して政権を維持・運営する枠組みを指します。"
+      },
+      "w2": {
+        "en": "opens the door to",
+        "fr": "ouvre la porte à",
+        "pos": "動詞句",
+        "lemma": "ouvrir la porte à",
+        "cognate": "英語の open the door to と直訳対応",
+        "ja": "〜の可能性を開く、〜の道を開く",
+        "note": "新しい事態や変化が実現可能になるきっかけを作ることを表現します。"
+      },
+      "w3": {
+        "en": "far-right",
+        "fr": "extrême droite",
+        "pos": "形容詞/名詞句",
+        "lemma": "extrême droite",
+        "cognate": "英語の extreme (極度の) + right/droite (右) と同語根",
+        "ja": "極右の、極右政党",
+        "note": "政治的スペクトラムにおいて最も右派・保守主義的な立場を指します。"
+      },
+      "w4": {
+        "en": "resignation",
+        "fr": "démission",
+        "pos": "名詞",
+        "lemma": "démission",
+        "cognate": "英語の resign (辞任する) とラテン語語根 (resignare) を共有",
+        "ja": "辞任、辞職",
+        "note": "役職や職務を自ら退くことを意味します。"
+      },
+      "w5": {
+        "en": "sweeping change",
+        "fr": "changement radical",
+        "pos": "名詞句",
+        "lemma": "changement radical",
+        "cognate": "changement (変化) + radical (抜本的な)",
+        "ja": "全面的・抜本的な変化",
+        "note": "sweeping は「一掃するような、広範囲に及ぶ」を意味する形容詞です。"
+      },
+      "w6": {
+        "en": "no matter who",
+        "fr": "peu importe qui",
+        "pos": "接続詞的表現",
+        "lemma": "peu importe qui",
+        "cognate": "peu (少し) + importe (重要である)",
+        "ja": "誰にであれ、誰が〜しようとも",
+        "note": "譲歩を表す構文で、フランス語の peu importe も同様のニュアンスを持ちます。"
+      },
+      "w7": {
+        "en": "picked up",
+        "fr": "a remporté",
+        "pos": "動詞句（過去形）",
+        "lemma": "remporter",
+        "cognate": "re- + porter (運ぶ・持ち帰る)",
+        "ja": "（票などを）獲得した、得た",
+        "note": "選挙などで票や議席を増やす・勝ち取る文脈でよく使われます。"
+      },
+      "w8": {
+        "en": "ally",
+        "fr": "allié",
+        "pos": "名詞",
+        "lemma": "allié",
+        "cognate": "英語の ally と同語根 (ラテン語 alligare)",
+        "ja": "同盟（国・党）、協力者",
+        "note": "政治や軍事における協力関係にある政党や国を指します。"
+      },
+      "w9": {
+        "en": "sea-change",
+        "fr": "changement profond",
+        "pos": "名詞",
+        "lemma": "changement profond",
+        "cognate": "シェイクスピア由来の英熟語",
+        "ja": "大転換、激変",
+        "note": "元々はシェイクスピアの『テンペスト』由来で、劇的な構造的変化を意味します。"
+      },
+      "w30": {
+        "en": "in reference to",
+        "fr": "faisant référence à",
+        "pos": "熟語",
+        "lemma": "faire référence à",
+        "cognate": "référence",
+        "ja": "〜に言及して、〜に関連して",
+        "note": "特定の人物や主張に触れる際によく使われる前置詞的表現です。"
+      },
+      "w31": {
+        "en": "reach an agreement",
+        "fr": "parvenir à un accord",
+        "pos": "動詞句",
+        "lemma": "parvenir à un accord",
+        "cognate": "accord",
+        "ja": "合意に達する",
+        "note": "« parvenir à » は「（努力の末に）〜に達する」を意味する重要動詞です。"
+      },
+      "w32": {
+        "en": "coalition",
+        "fr": "coalition",
+        "pos": "名詞",
+        "lemma": "coalition",
+        "cognate": "coalition",
+        "ja": "連立、同盟",
+        "note": "政治用語として「連立政権（gouvernement de coalition）」の文脈で頻出します。"
+      },
+      "w33": {
+        "en": "outlined",
+        "fr": "a exposé",
+        "pos": "動詞",
+        "lemma": "exposer",
+        "cognate": "exposer",
+        "ja": "〜の概要を述べた",
+        "note": "outline は「〜の骨子を述べる」の意味。フランス語では exposer や présenter が対応します。"
+      },
+      "w34": {
+        "en": "priorities",
+        "fr": "priorités",
+        "pos": "名詞",
+        "lemma": "priorité",
+        "cognate": "priorité",
+        "ja": "優先事項",
+        "note": "英語 priority と仏語 priorité は同源語（cognate）です。"
+      },
+      "w35": {
+        "en": "deregulation",
+        "fr": "déréglementation",
+        "pos": "名詞",
+        "lemma": "déréglementation",
+        "cognate": "déréglementation",
+        "ja": "規制緩和",
+        "note": "フランス語では dérégulation よりも déréglementation が一般的によく用いられます。"
+      },
+      "w36": {
+        "en": "tax cuts",
+        "fr": "baisses d'impôts",
+        "pos": "名詞句",
+        "lemma": "baisse d'impôts",
+        "cognate": "impôt",
+        "ja": "減税",
+        "note": "baisse d'impôts や réduction d'impôts と表現されます。"
+      },
+      "w37": {
+        "en": "influx",
+        "fr": "afflux",
+        "pos": "名詞",
+        "lemma": "afflux",
+        "cognate": "afflux",
+        "ja": "流入、押し寄せ",
+        "note": "人や資金などが大量に押し寄せることを意味します。"
+      },
+      "w38": {
+        "en": "restore",
+        "fr": "restaurer",
+        "pos": "動詞",
+        "lemma": "restaurer",
+        "cognate": "restaurer",
+        "ja": "〜を回復する、取り戻す",
+        "note": "名誉や制度などを元の良好な状態に戻すことを意味します。"
+      },
+      "w39": {
+        "en": "trampled upon",
+        "fr": "piétinée",
+        "pos": "動詞句",
+        "lemma": "piétiner",
+        "cognate": "piétiner",
+        "ja": "踏みにじられた",
+        "note": "piétiner は物理的に「踏みにじる」ほか、権利や尊厳を「ないがしろにする」際にも使われます。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "From L-R: Conservative Alberto NÃºÃ±ez FeijÃ³o and Socialist Pedro SÃ¡nchez",
+        "fr_b2_tagged": "De gauche à droite : le conservateur Alberto NÃºÃ±ez FeijÃ³o et le socialiste Pedro SÃ¡nchez",
+        "fr_a2_tagged": "De gauche à droite : Alberto NÃºÃ±ez FeijÃ³o (conservateur) et Pedro SÃ¡nchez (socialiste)"
+      },
+      {
+        "en_tagged": "Right-wing parties in Spain are expected to start talks to form a <w id='w1'>governing coalition</w> following their victory over Prime Minister Pedro SÃ¡nchez.",
+        "fr_b2_tagged": "En Espagne, les partis de droite devraient entamer des discussions pour former une <w id='w1'>coalition gouvernementale</w> après leur victoire face au Premier ministre Pedro SÃ¡nchez.",
+        "fr_a2_tagged": "En Espagne, les partis de droite vont parler pour créer une <w id='w1'>coalition gouvernementale</w> après leur victoire contre le Premier ministre Pedro SÃ¡nchez."
+      },
+      {
+        "en_tagged": "Conservative People's Party (PP) leader Alberto NÃºÃ±ez FeijÃ³o's win <w id='w2'>opens the door to</w> the <w id='w3'>far-right</w> Vox party taking a share of power for the first time in more than half a century.",
+        "fr_b2_tagged": "La victoire du leader du Parti populaire conservateur (PP), Alberto NÃºÃ±ez FeijÃ³o, <w id='w2'>ouvre la porte à</w> une participation au pouvoir du parti d'<w id='w3'>extrême droite</w> Vox, pour la première fois depuis plus d'un demi-siècle.",
+        "fr_a2_tagged": "La victoire d'Alberto NÃºÃ±ez FeijÃ³o (parti PP) <w id='w2'>ouvre la porte à</w> l'<w id='w3'>extrême droite</w> (Vox) pour entrer au gouvernement pour la première fois depuis 50 ans."
+      },
+      {
+        "en_tagged": "Between them, the PP and the anti-immigration Vox won more than 48.6% of the vote, far ahead of SÃ¡nchez's Socialists and their allies.",
+        "fr_b2_tagged": "Ensemble, le PP et le parti anti-immigration Vox ont obtenu plus de 48,6 % des voix, loin devant les socialistes de SÃ¡nchez et leurs alliés.",
+        "fr_a2_tagged": "Ensemble, le PP et Vox ont gagné plus de 48,6 % des voix, loin devant les socialistes et leurs alliés."
+      },
+      {
+        "en_tagged": "SÃ¡nchez said his \"progressive bloc\" had not been strong enough, before announcing his <w id='w4'>resignation</w> as his party's leader.",
+        "fr_b2_tagged": "SÃ¡nchez a déclaré que son « bloc progressiste » n'avait pas été assez fort, avant d'annoncer sa <w id='w4'>démission</w> de la tête de son parti.",
+        "fr_a2_tagged": "SÃ¡nchez a dit que son groupe n'était pas assez fort, puis il a annoncé sa <w id='w4'>démission</w> de son poste de chef du parti."
+      },
+      {
+        "en_tagged": "\"Spain has called for change - and <w id='w5'>sweeping change</w>,\" FeijÃ³o told supporters, promising that his party would try to govern for everyone, \"<w id='w6'>no matter who</w> they voted for\".",
+        "fr_b2_tagged": "« L'Espagne a réclamé du changement - et un <w id='w5'>changement radical</w> », a déclaré FeijÃ³o à ses partisans, promettant que son parti essaierait de gouverner pour tous, « <w id='w6'>peu importe qui</w> ils ont voté ».",
+        "fr_a2_tagged": "« L'Espagne veut un changement et un <w id='w5'>changement radical</w> », a dit FeijÃ³o, en promettant de gouverner pour tous, « <w id='w6'>peu importe pour qui</w> les gens ont voté »."
+      },
+      {
+        "en_tagged": "The conservatives <w id='w7'>picked up</w> more than a million more votes than they did three years ago.",
+        "fr_b2_tagged": "Les conservateurs ont <w id='w7'>remporté</w> plus d'un million de voix de plus qu'il y a trois ans.",
+        "fr_a2_tagged": "Les conservateurs ont <w id='w7'>gagné</w> plus d'un million de votes de plus qu'il y a trois ans."
+      },
+      {
+        "en_tagged": "Their share of the vote - combined with Vox and a small centre-right <w id='w8'>ally</w> in the Navarra region - means the right is heading for a 10-seat majority in parliament, signalling a clear <w id='w9'>sea-change</w> in Spanish politics.",
+        "fr_b2_tagged": "Leur part de voix - combinée à Vox et à un petit <w id='w8'>allié</w> du centre droit en Navarre - signifie que la droite se dirige vers une majorité de 10 sièges au parlement, marquant un <w id='w9'>changement profond</w> dans la politique espagnole.",
+        "fr_a2_tagged": "Leur pourcentage de votes avec Vox et un petit <w id='w8'>allié</w> donne à la droite la majorité au parlement, ce qui montre un <w id='w9'>changement profond</w> dans la politique en Espagne."
+      },
+      {
+        "en_tagged": "It was, in Vox leader Santiago Abascal's words, \"mission accomplished, he's leaving, he's leaving\", <w id='w30'>in reference to</w> the defeated SÃ¡nchez.",
+        "fr_b2_tagged": "C'était, selon les mots du chef de Vox Santiago Abascal, « mission accomplie, il part, il part », <w id='w30'>faisant référence à</w> Sánchez, battu.",
+        "fr_a2_tagged": "Le chef de Vox, Santiago Abascal, a dit : « mission accomplie, il part », <w id='w30'>en parlant de</w> Sánchez qui a perdu."
+      },
+      {
+        "en_tagged": "The two parties will still have to <w id='w31'>reach an agreement</w> on any <w id='w32'>coalition</w>, and it will take some time before FeijÃ³o can become prime minister.",
+        "fr_b2_tagged": "Les deux partis devront encore <w id='w31'>parvenir à un accord</w> sur une éventuelle <w id='w32'>coalition</w>, et il faudra du temps avant que Feijóo ne devienne premier ministre.",
+        "fr_a2_tagged": "Les deux partis doivent <w id='w31'>trouver un accord</w> pour une <w id='w32'>coalition</w>, et Feijóo ne sera pas premier ministre tout de suite."
+      },
+      {
+        "en_tagged": "Speaking on Monday, Abascal told supporters that his party would make use of the votes they received and <w id='w33'>outlined</w> several <w id='w34'>priorities</w> if his party was to form part of the government.",
+        "fr_b2_tagged": "S'exprimant lundi, Abascal a déclaré aux partisans que son parti utiliserait les voix reçues et a <w id='w33'>exposé</w> plusieurs <w id='w34'>priorités</w> si son parti devait faire partie du gouvernement.",
+        "fr_a2_tagged": "Lundi, Abascal a dit à ses partisans qu'il utiliserait leurs votes. Il a <w id='w33'>présenté</w> ses <w id='w34'>priorités</w> s'il entre au gouvernement."
+      },
+      {
+        "en_tagged": "Those included <w id='w35'>deregulation</w> of the economy, changes to migration policy and <w id='w36'>tax cuts</w>, he said.",
+        "fr_b2_tagged": "Celles-ci comprenaient la <w id='w35'>déréglementation</w> de l'économie, des changements dans la politique migratoire et des <w id='w36'>baisses d'impôts</w>, a-t-il dit.",
+        "fr_a2_tagged": "Ces priorités sont la <w id='w35'>déréglementation</w> de l'économie, la politique de migration et des <w id='w36'>réductions d'impôts</w>."
+      },
+      {
+        "en_tagged": "Another demand in coalition talks will be \"reclaiming Ceuta\", Abascal added, after the Spanish exclave saw an <w id='w37'>influx</w> of 70,000 people from Morocco in July.",
+        "fr_b2_tagged": "Une autre exigence lors des négociations de coalition sera de « réclamer Ceuta », a ajouté Abascal, après que l'enclave espagnole a connu un <w id='w37'>afflux</w> de 70 000 personnes en provenance du Maroc en juillet.",
+        "fr_a2_tagged": "Il demande aussi de « reprendre Ceuta », car cette ville a vu un <w id='w37'>grand nombre</w> de 70 000 personnes venir du Maroc en juillet."
+      },
+      {
+        "en_tagged": "The Vox leader said he would \"<w id='w38'>restore</w> the national dignity of the Spanish people, which has been <w id='w39'>trampled upon</w> and stolen by the occupation of Ceuta\".",
+        "fr_b2_tagged": "Le chef de Vox a déclaré qu'il allait « <w id='w38'>restaurer</w> la dignité nationale du peuple espagnol, qui a été <w id='w39'>piétinée</w> et volée par l'occupation de Ceuta ».",
+        "fr_a2_tagged": "Le chef de Vox veut « <w id='w38'>rendre</w> sa dignité au peuple espagnol, qui a été <w id='w39'>foulée aux pieds</w> à Ceuta »."
+      },
+      {
+        "en_tagged": "Most of the people who arrived in Ceuta in July have already been removed.",
+        "fr_b2_tagged": "La plupart des personnes arrivées à Ceuta en juillet ont déjà été renvoyées.",
+        "fr_a2_tagged": "La majorité des gens arrivés à Ceuta en juillet sont déjà partis."
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "to form a governing coalition",
+        "academic_alt": "to establish a coalition government",
+        "fr_phrase": "former une coalition de gouvernement",
+        "cognate_hint": "coalition は英仏同型 (coalition)",
+        "ja_explanation": "「連立政権を形成する」という意味の表現。学術的・報道的な文脈で頻出します。フランス語でも coalition は同形同義で用いられます。"
+      },
+      {
+        "en_phrase": "opens the door to...",
+        "academic_alt": "paves the way for...",
+        "fr_phrase": "ouvre la voie à...",
+        "cognate_hint": "ouvre (open), voie (way/door)",
+        "ja_explanation": "「〜への道を開く」「〜の可能性を生み出す」という比喩表現。論文やニュースで、ある出来事が特定の展開を引き起こす起爆剤となる場合によく使われます。"
+      },
+      {
+        "en_phrase": "signalling a clear sea-change",
+        "academic_alt": "indicating a profound transformation",
+        "fr_phrase": "marquant un changement radical",
+        "cognate_hint": "radical は英語の radical と同型",
+        "ja_explanation": "sea-change はシェイクスピア由来の表現で「劇的な変化・大変動」を意味します。アカデミックな書き書き換えるなら profound transformation や paradigm shift などが好まれます。"
+      },
+      {
+        "en_phrase": "reach an agreement",
+        "academic_alt": "attain a consensus",
+        "fr_phrase": "parvenir à un accord",
+        "cognate_hint": "accord は英語の accord と同語源",
+        "ja_explanation": "「合意に達する」の標準的な表現。論文や外交文書などでは attain a consensus や negotiate a binding agreement など、より精緻な語彙に言い換えられます。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "Les partis de droite en Espagne cherchent à former une coalition après leur victoire.",
+        "en_meaning": "Right-wing parties in Spain are seeking to form a coalition after their victory.",
+        "ja_meaning": "スペインの右派政党は勝利の後、連立政権の形成を目指しています。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Les partis de droite en Espagne",
+            "note": "主語：「スペインの右派政党」"
+          },
+          {
+            "role": "V",
+            "text": "cherchent",
+            "note": "動詞：chercher à + 不定詞「〜しようと努める・目指す」"
+          },
+          {
+            "role": "O",
+            "text": "à former une coalition",
+            "note": "目的語：「連立を形成すること」"
+          },
+          {
+            "role": "M",
+            "text": "après leur victoire",
+            "note": "前置詞句（修飾語）：「彼らの勝利の後」"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "cherchent",
+            "lemma": "chercher",
+            "tense": "直説法現在",
+            "meaning": "探す、〜しようとする"
+          },
+          {
+            "word": "former",
+            "lemma": "former",
+            "tense": "不定詞（原形）",
+            "meaning": "形成する"
+          }
+        ]
+      },
+      {
+        "fr_original": "Le chef des conservateurs a promis qu'il essaierait de gouverner pour tous les citoyens.",
+        "en_meaning": "The leader of the conservatives promised that he would try to govern for all citizens.",
+        "ja_meaning": "保守派の党首は、すべての市民のために執政するよう努めると約束しました。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Le chef des conservateurs",
+            "note": "主語：「保守派のリーダー/党首」"
+          },
+          {
+            "role": "V",
+            "text": "a promis",
+            "note": "動詞：promettreの複合過去「約束した」"
+          },
+          {
+            "role": "O",
+            "text": "qu'il essaierait de gouverner pour tous les citoyens",
+            "note": "目的語節：「すべての市民のために治めようと試みることを」"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "a promis",
+            "lemma": "promettre",
+            "tense": "複合過去",
+            "meaning": "約束した"
+          },
+          {
+            "word": "essaierait",
+            "lemma": "essayer",
+            "tense": "条件法現在（主節が過去の時制の一致）",
+            "meaning": "〜しようとするだろう"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "demande",
+        "from_news_ja": "要望・要求",
+        "situation": "ホテルのフロントで部屋に関する希望を伝える時",
+        "travel_fr": "J'ai une petite demande concernant ma chambre.",
+        "travel_ja": "部屋に関して少しお願い（要望）があります。",
+        "tip": "demande はニュースでは「要求事項」ですが、旅先では「ちょっとしたお願い」として丁寧なリクエストの切り出しに使えます。"
+      },
+      {
+        "from_news_fr": "accord",
+        "from_news_ja": "合意・同意",
+        "situation": "カフェやショップで相手の提案や確認に同意する時",
+        "travel_fr": "D'accord, je vais prendre ce menu.",
+        "travel_ja": "了解しました、こちらのセットメニューにします。",
+        "tip": "ニュースでの reach an agreement (atteindre un accord) の accord ですが、旅行会話では D'accord! (了解！OK！) として頻繁に使います。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "The electoral victory of the opposition party paved the way for a profound _____ in the nation's political landscape.",
+        "options": [
+          "sea-change",
+          "sea-level",
+          "sea-side",
+          "sea-line"
+        ],
+        "answer": 0,
+        "explanation": "「sea-change」は劇的な大変化・変革を意味する慣用表現で、社会や政治構造の劇的な転換を描写する際によく使われます。"
+      },
+      "q2": {
+        "question": "ニュース本文に関連するフランス語の単語「victoire」の意味として最も適切なものはどれですか？",
+        "options": [
+          "敗北",
+          "勝利",
+          "交渉",
+          "辞任"
+        ],
+        "answer": 1,
+        "explanation": "「victoire」は英語の victory に相当するフランス語で、「勝利」を意味します。（対義語は défaite）"
+      },
+      "q3": {
+        "prompt": "選挙結果を受けて連立政権の交渉が必要不可欠であることを説明するアカデミックな英文を1文で記述してください。",
+        "model_answer": "Following the decisive election outcome, political factions must negotiate strategically to establish a viable governing coalition.",
+        "notes": "decisive election outcome（決定的な選挙結果）、negotiate strategically（戦略的に交渉する）、viable governing coalition（実行可能な連立政権）などの学術的で洗練された英作文表現を活用しています。"
+      }
+    }
+  }
+}

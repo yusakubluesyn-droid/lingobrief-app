@@ -1,406 +1,415 @@
 {
-  "date": "2026-11-30",
-  "category": "Economy",
-  "source": "BBC Business",
-  "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-01",
+  "category": "Military & Geopolitics",
+  "source": "BBC World",
+  "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
   "lesson": {
-    "title_en": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-    "title_fr": "Un hiver rigoureux en Europe pourrait faire grimper encore plus les prix de l'énergie, prévient le chef de l'agence",
+    "title_en": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+    "title_fr": "La droite espagnole cherche une coalition alors que le Premier ministre démissionne de son poste de chef de parti après sa défaite électorale",
     "vocab": {
       "w1": {
-        "en": "harsh winter",
-        "fr": "hiver rigoureux",
+        "en": "governing coalition",
+        "fr": "coalition gouvernementale",
         "pos": "名詞句",
-        "lemma": "hiver rigoureux",
-        "cognate": "rigoureux（英: rigorous と同語源）",
-        "ja": "厳しい冬、厳冬",
-        "note": "気候が非常に過酷な冬を指します。フランス語の rigoureux は「厳格な」のほかに天候について「厳しい、極寒の」という意味を持ちます。"
+        "lemma": "coalition gouvernementale",
+        "cognate": "英語の coalition + governmental と同語根",
+        "ja": "連立政権",
+        "note": "複数の政党が協力して政権を維持・運営する枠組みを指します。"
       },
       "w2": {
-        "en": "soar",
-        "fr": "exploser",
-        "pos": "動詞",
-        "lemma": "exploser",
-        "cognate": "exploser（英: explode と同語源）",
-        "ja": "急上昇する、跳ね上がる",
-        "note": "物価や数値が急激に上昇する様子を表します。B2レベルでは augmenter fortement の代わりに monter en flèche や exploser が好まれます。"
+        "en": "opens the door to",
+        "fr": "ouvre la porte à",
+        "pos": "動詞句",
+        "lemma": "ouvrir la porte à",
+        "cognate": "英語の open the door to と直訳対応",
+        "ja": "〜の可能性を開く、〜の道を開く",
+        "note": "新しい事態や変化が実現可能になるきっかけを作ることを表現します。"
       },
       "w3": {
-        "en": "surge",
-        "fr": "envolée",
-        "pos": "名詞",
-        "lemma": "envolée",
-        "cognate": "envoler（飛翔する）",
-        "ja": "急騰、急増",
-        "note": "価格などの急激な高騰を表す名詞。l'envolée des prix（価格の高騰）はニュースで頻出のジャーナリスティックな表現です。"
+        "en": "far-right",
+        "fr": "extrême droite",
+        "pos": "形容詞/名詞句",
+        "lemma": "extrême droite",
+        "cognate": "英語の extreme (極度の) + right/droite (右) と同語根",
+        "ja": "極右の、極右政党",
+        "note": "政治的スペクトラムにおいて最も右派・保守主義的な立場を指します。"
       },
       "w4": {
-        "en": "domestic customers",
-        "fr": "clients résidentiels",
-        "pos": "名詞句",
-        "lemma": "client résidentiel",
-        "cognate": "résidentiel（英: residential と同語源）",
-        "ja": "一般家庭顧客、民生用需要家",
-        "note": "産業用（industrial）顧客に対する「家庭用・個人向け」の顧客や契約者を指す経済・エネルギー用語です。"
+        "en": "resignation",
+        "fr": "démission",
+        "pos": "名詞",
+        "lemma": "démission",
+        "cognate": "英語の resign (辞任する) とラテン語語根 (resignare) を共有",
+        "ja": "辞任、辞職",
+        "note": "役職や職務を自ら退くことを意味します。"
       },
       "w5": {
-        "en": "wholesale prices",
-        "fr": "prix de gros",
+        "en": "sweeping change",
+        "fr": "changement radical",
         "pos": "名詞句",
-        "lemma": "prix de gros",
-        "cognate": "gros（英: gross と関連）",
-        "ja": "卸売価格",
-        "note": "小売価格（prix au détail）に対する概念です。gros は「大きい、大口の」を意味します。"
+        "lemma": "changement radical",
+        "cognate": "changement (変化) + radical (抜本的な)",
+        "ja": "全面的・抜本的な変化",
+        "note": "sweeping は「一掃するような、広範囲に及ぶ」を意味する形容詞です。"
       },
       "w6": {
-        "en": "resolved",
-        "fr": "résolu",
-        "pos": "形容詞（過去分詞）",
-        "lemma": "résoudre",
-        "cognate": "résoudre（英: resolve と同語源）",
-        "ja": "解決された",
-        "note": "動詞 résoudre（解決する）の過去分詞。紛争や問題が「解決を見る」という文脈で使われます。"
+        "en": "no matter who",
+        "fr": "peu importe qui",
+        "pos": "接続詞的表現",
+        "lemma": "peu importe qui",
+        "cognate": "peu (少し) + importe (重要である)",
+        "ja": "誰にであれ、誰が〜しようとも",
+        "note": "譲歩を表す構文で、フランス語の peu importe も同様のニュアンスを持ちます。"
       },
       "w7": {
-        "en": "feed through to",
-        "fr": "se répercuter sur",
-        "pos": "句動詞",
-        "lemma": "se répercuter",
-        "cognate": "répercuter（英: repercuss と同語源）",
-        "ja": "（価格などに）影響が波及する、跳ね返る",
-        "note": "一次的なコスト上昇が最終的な製品価格や消費者の負担へ「順次反映される」現象を表す重要熟語です。"
+        "en": "picked up",
+        "fr": "a remporté",
+        "pos": "動詞句（過去形）",
+        "lemma": "remporter",
+        "cognate": "re- + porter (運ぶ・持ち帰る)",
+        "ja": "（票などを）獲得した、得た",
+        "note": "選挙などで票や議席を増やす・勝ち取る文脈でよく使われます。"
       },
       "w8": {
-        "en": "fertilisers",
-        "fr": "engrais",
+        "en": "ally",
+        "fr": "allié",
         "pos": "名詞",
-        "lemma": "engrais",
-        "cognate": "engraisser（太らせる、肥沃にする）",
-        "ja": "肥料",
-        "note": "天然ガスは化学肥料の主原料であるため、エネルギー危機に伴い肥料価格（prix des engrais）の高騰が問題となりました。"
+        "lemma": "allié",
+        "cognate": "英語の ally と同語根 (ラテン語 alligare)",
+        "ja": "同盟（国・党）、協力者",
+        "note": "政治や軍事における協力関係にある政党や国を指します。"
       },
       "w9": {
-        "en": "substantially",
-        "fr": "considérablement",
-        "pos": "副詞",
-        "lemma": "considérablement",
-        "cognate": "considérable（英: considerable と同語源）",
-        "ja": "大幅に、著しく",
-        "note": "数量や程度が非常に大きいことを強調する副詞。fortement よりもフォーマルな報道・論文的響きを持ちます。"
-      },
-      "w10": {
-        "en": "credible pathway",
-        "fr": "trajectoire crédible",
-        "pos": "名詞句",
-        "lemma": "trajectoire crédible",
-        "cognate": "trajectoire（英: trajectory）、crédible（英: credible）",
-        "ja": "実現可能性のある道筋、説得力のあるシナリオ",
-        "note": "政策や経済予測において、根拠に基づいた「推移のシナリオ・計画」を示す際によく用いられる表現です。"
+        "en": "sea-change",
+        "fr": "changement profond",
+        "pos": "名詞",
+        "lemma": "changement profond",
+        "cognate": "シェイクスピア由来の英熟語",
+        "ja": "大転換、激変",
+        "note": "元々はシェイクスピアの『テンペスト』由来で、劇的な構造的変化を意味します。"
       },
       "w30": {
-        "en": "regulator",
-        "fr": "régulateur",
-        "pos": "名詞",
-        "lemma": "régulateur",
-        "cognate": "英語の regulator と同語源（ラテン語 regulare に由来）",
-        "ja": "規制機関、監督機関",
-        "note": "市場や業界を監督・調整する公的機関を指します。フランス語でも同形に近い régulateur が用いられます。"
+        "en": "in reference to",
+        "fr": "faisant référence à",
+        "pos": "熟語",
+        "lemma": "faire référence à",
+        "cognate": "référence",
+        "ja": "〜に言及して、〜に関連して",
+        "note": "特定の人物や主張に触れる際によく使われる前置詞的表現です。"
       },
       "w31": {
-        "en": "forthcoming",
-        "fr": "prochain",
-        "pos": "形容詞",
-        "lemma": "prochain",
-        "cognate": null,
-        "ja": "今度の、近く起こる",
-        "note": "近い将来に発生・予定されている出来事を表します。フランス語では « prochain » や « à venir » が対応します。"
+        "en": "reach an agreement",
+        "fr": "parvenir à un accord",
+        "pos": "動詞句",
+        "lemma": "parvenir à un accord",
+        "cognate": "accord",
+        "ja": "合意に達する",
+        "note": "« parvenir à » は「（努力の末に）〜に達する」を意味する重要動詞です。"
       },
       "w32": {
-        "en": "wholesale",
-        "fr": "de gros",
-        "pos": "形容詞",
-        "lemma": "gros",
-        "cognate": null,
-        "ja": "卸売の、問屋の",
-        "note": "小売 (retail / au détail) に対する語。「卸売価格」は英語で wholesale prices、フランス語で prix de gros と表現します。"
+        "en": "coalition",
+        "fr": "coalition",
+        "pos": "名詞",
+        "lemma": "coalition",
+        "cognate": "coalition",
+        "ja": "連立、同盟",
+        "note": "政治用語として「連立政権（gouvernement de coalition）」の文脈で頻出します。"
       },
       "w33": {
-        "en": "price cap",
-        "fr": "plafonnement des prix",
-        "pos": "名詞句",
-        "lemma": "plafonnement des prix",
-        "cognate": null,
-        "ja": "価格上限（制度）",
-        "note": "消費者保護のために設定される料金の上限。フランス語では ceiling（天井）を意味する « plafond » から派生した « plafonnement » を使います。"
+        "en": "outlined",
+        "fr": "a exposé",
+        "pos": "動詞",
+        "lemma": "exposer",
+        "cognate": "exposer",
+        "ja": "〜の概要を述べた",
+        "note": "outline は「〜の骨子を述べる」の意味。フランス語では exposer や présenter が対応します。"
       },
       "w34": {
-        "en": "in one go",
-        "fr": "en une seule fois",
-        "pos": "副詞句",
-        "lemma": "en une seule fois",
-        "cognate": null,
-        "ja": "一挙に、一度に",
-        "note": "段階を踏まず一気に変化が起きる様子を表す熟語表現です。"
+        "en": "priorities",
+        "fr": "priorités",
+        "pos": "名詞",
+        "lemma": "priorité",
+        "cognate": "priorité",
+        "ja": "優先事項",
+        "note": "英語 priority と仏語 priorité は同源語（cognate）です。"
       },
       "w35": {
-        "en": "sustained",
-        "fr": "maintenu",
-        "pos": "形容詞（分詞）",
-        "lemma": "maintenir",
-        "cognate": "英語の sustain と動詞 maintain はラテン語 sustinere/manutenere に由来",
-        "ja": "持続された、維持された",
-        "note": "特定の状態や上昇傾向がそのまま続く様子を表します。"
+        "en": "deregulation",
+        "fr": "déréglementation",
+        "pos": "名詞",
+        "lemma": "déréglementation",
+        "cognate": "déréglementation",
+        "ja": "規制緩和",
+        "note": "フランス語では dérégulation よりも déréglementation が一般的によく用いられます。"
       },
       "w36": {
-        "en": "debt",
-        "fr": "endettement",
-        "pos": "名詞",
-        "lemma": "endettement",
-        "cognate": "英語の debt は古フランス語 dette に由来",
-        "ja": "負債、借金、債務",
-        "note": "未払い料金や借金を表します。フランス語の endettement は借金の状態や累積を指します。"
+        "en": "tax cuts",
+        "fr": "baisses d'impôts",
+        "pos": "名詞句",
+        "lemma": "baisse d'impôts",
+        "cognate": "impôt",
+        "ja": "減税",
+        "note": "baisse d'impôts や réduction d'impôts と表現されます。"
       },
       "w37": {
-        "en": "emergency support",
-        "fr": "aide d'urgence",
-        "pos": "名詞句",
-        "lemma": "aide d'urgence",
-        "cognate": null,
-        "ja": "緊急支援",
-        "note": "困窮した世帯に提供される緊急的な金銭・物資支援を指します。"
+        "en": "influx",
+        "fr": "afflux",
+        "pos": "名詞",
+        "lemma": "afflux",
+        "cognate": "afflux",
+        "ja": "流入、押し寄せ",
+        "note": "人や資金などが大量に押し寄せることを意味します。"
+      },
+      "w38": {
+        "en": "restore",
+        "fr": "restaurer",
+        "pos": "動詞",
+        "lemma": "restaurer",
+        "cognate": "restaurer",
+        "ja": "〜を回復する、取り戻す",
+        "note": "名誉や制度などを元の良好な状態に戻すことを意味します。"
+      },
+      "w39": {
+        "en": "trampled upon",
+        "fr": "piétinée",
+        "pos": "動詞句",
+        "lemma": "piétiner",
+        "cognate": "piétiner",
+        "ja": "踏みにじられた",
+        "note": "piétiner は物理的に「踏みにじる」ほか、権利や尊厳を「ないがしろにする」際にも使われます。"
       }
     },
     "paragraphs": [
       {
-        "en_tagged": "The head of the International Energy Agency has warned \"even higher\" energy prices could be on the way if there is a \"<w id='w1'>harsh winter</w>\" in Europe.",
-        "fr_b2_tagged": "Le chef de l'Agence internationale de l'énergie a prévenu que des prix de l'énergie « encore plus élevés » pourraient survenir en cas d'<w id='w1'>hiver rigoureux</w> en Europe.",
-        "fr_a2_tagged": "Le chef de l'Agence internationale de l'énergie a dit que les prix de l'énergie peuvent monter s'il y a un <w id='w1'>hiver très froid</w> en Europe."
+        "en_tagged": "From L-R: Conservative Alberto NÃºÃ±ez FeijÃ³o and Socialist Pedro SÃ¡nchez",
+        "fr_b2_tagged": "De gauche à droite : le conservateur Alberto NÃºÃ±ez FeijÃ³o et le socialiste Pedro SÃ¡nchez",
+        "fr_a2_tagged": "De gauche à droite : Alberto NÃºÃ±ez FeijÃ³o (conservateur) et Pedro SÃ¡nchez (socialiste)"
       },
       {
-        "en_tagged": "Speaking to the BBC's Sunday with Laura Kuenssberg, Fatih Birol said it was \"impossible\" to imagine the energy system returning to how it was before the Iran war.",
-        "fr_b2_tagged": "S'exprimant dans l'émission Sunday with Laura Kuenssberg sur la BBC, Fatih Birol a déclaré qu'il était « impossible » d'imaginer un retour du système énergétique à son état antérieur à la guerre en Iran.",
-        "fr_a2_tagged": "Fatih Birol a dit à la BBC qu'il est « impossible » d'imaginer le système énergétique revenir comme avant la guerre en Iran."
+        "en_tagged": "Right-wing parties in Spain are expected to start talks to form a <w id='w1'>governing coalition</w> following their victory over Prime Minister Pedro SÃ¡nchez.",
+        "fr_b2_tagged": "En Espagne, les partis de droite devraient entamer des discussions pour former une <w id='w1'>coalition gouvernementale</w> après leur victoire face au Premier ministre Pedro SÃ¡nchez.",
+        "fr_a2_tagged": "En Espagne, les partis de droite vont parler pour créer une <w id='w1'>coalition gouvernementale</w> après leur victoire contre le Premier ministre Pedro SÃ¡nchez."
       },
       {
-        "en_tagged": "Energy bills are set to <w id='w2'>soar</w> by 26% for millions of UK households in January 2027 after a <w id='w3'>surge</w> in gas prices since the war began in February this year pushed up the cap for <w id='w4'>domestic customers</w>.",
-        "fr_b2_tagged": "Les factures d'énergie devraient <w id='w2'>exploser</w> de 26 % pour des millions de foyers britanniques en janvier 2027, après qu'une <w id='w3'>envolée</w> des prix du gaz depuis le début de la guerre en février a fait grimper le plafond pour les <w id='w4'>clients résidentiels</w>.",
-        "fr_a2_tagged": "Les factures d'énergie vont <w id='w2'>augmenter très fort</w> de 26 % pour des millions de ménages en janvier 2027, après une <w id='w3'>forte hausse</w> des prix du gaz qui a augmenté le plafond pour les <w id='w4'>clients particuliers</w>."
+        "en_tagged": "Conservative People's Party (PP) leader Alberto NÃºÃ±ez FeijÃ³o's win <w id='w2'>opens the door to</w> the <w id='w3'>far-right</w> Vox party taking a share of power for the first time in more than half a century.",
+        "fr_b2_tagged": "La victoire du leader du Parti populaire conservateur (PP), Alberto NÃºÃ±ez FeijÃ³o, <w id='w2'>ouvre la porte à</w> une participation au pouvoir du parti d'<w id='w3'>extrême droite</w> Vox, pour la première fois depuis plus d'un demi-siècle.",
+        "fr_a2_tagged": "La victoire d'Alberto NÃºÃ±ez FeijÃ³o (parti PP) <w id='w2'>ouvre la porte à</w> l'<w id='w3'>extrême droite</w> (Vox) pour entrer au gouvernement pour la première fois depuis 50 ans."
       },
       {
-        "en_tagged": "However, Birol warned <w id='w5'>wholesale prices</w> could go even higher if the conflict, which he called \"the largest energy security threat in history\", is not <w id='w6'>resolved</w>.",
-        "fr_b2_tagged": "Cependant, Birol a averti que les <w id='w5'>prix de gros</w> pourraient grimper encore davantage si le conflit, qu'il a qualifié de « plus grande menace pour la sécurité énergétique de l'histoire », n'était pas <w id='w6'>résolu</w>.",
-        "fr_a2_tagged": "Mais Birol a dit que les <w id='w5'>prix de gros</w> peuvent monter encore plus si le conflit n'est pas <w id='w6'>réglé</w>."
+        "en_tagged": "Between them, the PP and the anti-immigration Vox won more than 48.6% of the vote, far ahead of SÃ¡nchez's Socialists and their allies.",
+        "fr_b2_tagged": "Ensemble, le PP et le parti anti-immigration Vox ont obtenu plus de 48,6 % des voix, loin devant les socialistes de SÃ¡nchez et leurs alliés.",
+        "fr_a2_tagged": "Ensemble, le PP et Vox ont gagné plus de 48,6 % des voix, loin devant les socialistes et leurs alliés."
       },
       {
-        "en_tagged": "Higher global prices <w id='w7'>feed through to</w> UK domestic energy bills and affect the wider economy, through fuel prices and other rising costs.",
-        "fr_b2_tagged": "La hausse des prix mondiaux <w id='w7'>se répercute sur</w> les factures d'énergie des ménages britanniques et touche l'ensemble de l'économie, à travers le coût du carburant et d'autres hausses.",
-        "fr_a2_tagged": "Les prix mondiaux plus hauts <w id='w7'>touchent aussi</w> les factures d'énergie au Royaume-Uni et toute l'économie avec les prix de l'essence."
+        "en_tagged": "SÃ¡nchez said his \"progressive bloc\" had not been strong enough, before announcing his <w id='w4'>resignation</w> as his party's leader.",
+        "fr_b2_tagged": "SÃ¡nchez a déclaré que son « bloc progressiste » n'avait pas été assez fort, avant d'annoncer sa <w id='w4'>démission</w> de la tête de son parti.",
+        "fr_a2_tagged": "SÃ¡nchez a dit que son groupe n'était pas assez fort, puis il a annoncé sa <w id='w4'>démission</w> de son poste de chef du parti."
       },
       {
-        "en_tagged": "\"Oil prices, gas prices, natural gas prices, <w id='w8'>fertilisers</w>, all of them increased <w id='w9'>substantially</w>,\" Birol said.",
-        "fr_b2_tagged": "« Les prix du pétrole, du gaz, du gaz naturel, les <w id='w8'>engrais</w>, tous ont augmenté <w id='w9'>considérablement</w> », a déclaré Birol.",
-        "fr_a2_tagged": "« Les prix du pétrole, du gaz, les <w id='w8'>engrais</w>, tout a augmenté <w id='w9'>beaucoup</w> », a dit Birol."
+        "en_tagged": "\"Spain has called for change - and <w id='w5'>sweeping change</w>,\" FeijÃ³o told supporters, promising that his party would try to govern for everyone, \"<w id='w6'>no matter who</w> they voted for\".",
+        "fr_b2_tagged": "« L'Espagne a réclamé du changement - et un <w id='w5'>changement radical</w> », a déclaré FeijÃ³o à ses partisans, promettant que son parti essaierait de gouverner pour tous, « <w id='w6'>peu importe qui</w> ils ont voté ».",
+        "fr_a2_tagged": "« L'Espagne veut un changement et un <w id='w5'>changement radical</w> », a dit FeijÃ³o, en promettant de gouverner pour tous, « <w id='w6'>peu importe pour qui</w> les gens ont voté »."
       },
       {
-        "en_tagged": "\"The vase is broken. Once it is broken, you cannot bring it back together,\" he added.",
-        "fr_b2_tagged": "« Le vase est brisé. Une fois brisé, on ne peut plus le recoller », a-t-il ajouté.",
-        "fr_a2_tagged": "« Le vase est cassé. Quand il est cassé, on ne peut pas le réparer », a-t-il ajouté."
+        "en_tagged": "The conservatives <w id='w7'>picked up</w> more than a million more votes than they did three years ago.",
+        "fr_b2_tagged": "Les conservateurs ont <w id='w7'>remporté</w> plus d'un million de voix de plus qu'il y a trois ans.",
+        "fr_a2_tagged": "Les conservateurs ont <w id='w7'>gagné</w> plus d'un million de votes de plus qu'il y a trois ans."
       },
       {
-        "en_tagged": "\"In my view, most importantly, I don't see any <w id='w10'>credible pathway</w> for the energy system, global energy system goes back where it was before the war.\"",
-        "fr_b2_tagged": "« Selon moi, et c'est le plus important, je ne vois aucune <w id='w10'>trajectoire crédible</w> pour que le système énergétique mondial revienne à sa situation d'avant la guerre. »",
-        "fr_a2_tagged": "« À mon avis, je ne vois pas de <w id='w10'>chemin crédible</w> pour que le système énergétique mondial retourne comme avant la guerre. »"
+        "en_tagged": "Their share of the vote - combined with Vox and a small centre-right <w id='w8'>ally</w> in the Navarra region - means the right is heading for a 10-seat majority in parliament, signalling a clear <w id='w9'>sea-change</w> in Spanish politics.",
+        "fr_b2_tagged": "Leur part de voix - combinée à Vox et à un petit <w id='w8'>allié</w> du centre droit en Navarre - signifie que la droite se dirige vers une majorité de 10 sièges au parlement, marquant un <w id='w9'>changement profond</w> dans la politique espagnole.",
+        "fr_a2_tagged": "Leur pourcentage de votes avec Vox et un petit <w id='w8'>allié</w> donne à la droite la majorité au parlement, ce qui montre un <w id='w9'>changement profond</w> dans la politique en Espagne."
       },
       {
-        "en_tagged": "Ofgem, the energy <w id='w30'>regulator</w> for Great Britain, has said <w id='w31'>forthcoming</w> energy price rises in January have been driven entirely by higher <w id='w32'>wholesale</w> costs faced by suppliers owing, primarily, to the Iran war.",
-        "fr_b2_tagged": "Ofgem, le <w id='w30'>régulateur</w> de l'énergie en Grande-Bretagne, a déclaré que la <w id='w31'>prochaine</w> hausse des prix de l'énergie en janvier était entièrement due à l'augmentation des coûts de <w id='w32'>gros</w> supportés par les fournisseurs, en raison principalement de la guerre en Iran.",
-        "fr_a2_tagged": "Ofgem est le <w id='w30'>régulateur</w> de l'énergie en Grande-Bretagne. Il a dit que la <w id='w31'>prochaine</w> hausse des prix en janvier vient des prix de <w id='w32'>gros</w> plus élevés pour les fournisseurs, à cause de la guerre en Iran."
+        "en_tagged": "It was, in Vox leader Santiago Abascal's words, \"mission accomplished, he's leaving, he's leaving\", <w id='w30'>in reference to</w> the defeated SÃ¡nchez.",
+        "fr_b2_tagged": "C'était, selon les mots du chef de Vox Santiago Abascal, « mission accomplie, il part, il part », <w id='w30'>faisant référence à</w> Sánchez, battu.",
+        "fr_a2_tagged": "Le chef de Vox, Santiago Abascal, a dit : « mission accomplie, il part », <w id='w30'>en parlant de</w> Sánchez qui a perdu."
       },
       {
-        "en_tagged": "Ofgem's energy <w id='w33'>price cap</w>, adjusted four times a year, aims to protect customers by limiting how much household energy prices can rise <w id='w34'>in one go</w>.",
-        "fr_b2_tagged": "Le <w id='w33'>plafonnement des prix</w> de l'énergie d'Ofgem, ajusté quatre fois par an, vise à protéger les consommateurs en limitant l'augmentation des prix de l'énergie domestique <w id='w34'>en une seule fois</w>.",
-        "fr_a2_tagged": "Le <w id='w33'>plafond des prix</w> de l'énergie change quatre fois par an. Il protège les clients et empêche les prix de monter trop vite <w id='w34'>en une seule fois</w>."
+        "en_tagged": "The two parties will still have to <w id='w31'>reach an agreement</w> on any <w id='w32'>coalition</w>, and it will take some time before FeijÃ³o can become prime minister.",
+        "fr_b2_tagged": "Les deux partis devront encore <w id='w31'>parvenir à un accord</w> sur une éventuelle <w id='w32'>coalition</w>, et il faudra du temps avant que Feijóo ne devienne premier ministre.",
+        "fr_a2_tagged": "Les deux partis doivent <w id='w31'>trouver un accord</w> pour une <w id='w32'>coalition</w>, et Feijóo ne sera pas premier ministre tout de suite."
       },
       {
-        "en_tagged": "Wholesale gas prices, paid by suppliers, were up 33% in the last three months, the period used to set the January to March cap. They have more than doubled since late 2025.",
-        "fr_b2_tagged": "Les prix du gaz en gros payés par les fournisseurs ont augmenté de 33 % au cours des trois derniers mois, période utilisée pour fixer le plafond de janvier à mars. Ils ont plus que doublé depuis la fin de l'année 2025.",
-        "fr_a2_tagged": "Les prix du gaz payés par les fournisseurs ont augmenté de 33 % ces trois derniers mois. Ces mois servent à fixer le plafond pour janvier à mars. Les prix ont plus que doublé depuis fin 2025."
+        "en_tagged": "Speaking on Monday, Abascal told supporters that his party would make use of the votes they received and <w id='w33'>outlined</w> several <w id='w34'>priorities</w> if his party was to form part of the government.",
+        "fr_b2_tagged": "S'exprimant lundi, Abascal a déclaré aux partisans que son parti utiliserait les voix reçues et a <w id='w33'>exposé</w> plusieurs <w id='w34'>priorités</w> si son parti devait faire partie du gouvernement.",
+        "fr_a2_tagged": "Lundi, Abascal a dit à ses partisans qu'il utiliserait leurs votes. Il a <w id='w33'>présenté</w> ses <w id='w34'>priorités</w> s'il entre au gouvernement."
       },
       {
-        "en_tagged": "A typical energy bill, combining gas and electricity, for households will increase by about Â£37 a month in the first three months of 2027, although the price will depend on how much energy a household uses, so it could be closer to Â£60 extra a month in winter.",
-        "fr_b2_tagged": "Une facture d'énergie moyenne, combinant gaz et électricité, augmentera d'environ Â£37 par mois pour les ménages durant les trois premiers mois de 2027, bien que le montant dépende de la consommation du foyer, pouvant atteindre près de Â£60 de plus par mois en hiver.",
-        "fr_a2_tagged": "Une facture d'énergie normale (gaz et électricité) va augmenter d'environ Â£37 par mois au début de 2027. Mais cela dépend de la consommation de la maison, donc cela pourrait être environ Â£60 de plus par mois en hiver."
+        "en_tagged": "Those included <w id='w35'>deregulation</w> of the economy, changes to migration policy and <w id='w36'>tax cuts</w>, he said.",
+        "fr_b2_tagged": "Celles-ci comprenaient la <w id='w35'>déréglementation</w> de l'économie, des changements dans la politique migratoire et des <w id='w36'>baisses d'impôts</w>, a-t-il dit.",
+        "fr_a2_tagged": "Ces priorités sont la <w id='w35'>déréglementation</w> de l'économie, la politique de migration et des <w id='w36'>réductions d'impôts</w>."
       },
       {
-        "en_tagged": "A household using a typical amount of energy in England, Scotland and Wales and paying by direct debit, would see their annual bill rise from Â£1,723 to Â£2,166 if the increase was <w id='w35'>sustained</w> for a year, Ofgem said.",
-        "fr_b2_tagged": "Un ménage ayant une consommation moyenne en Angleterre, en Écosse et au Pays de Galles, et payant par prélèvement automatique, verrait sa facture annuelle passer de Â£1 723 à Â£2 166 si cette hausse était <w id='w35'>maintenue</w> pendant un an, selon Ofgem.",
-        "fr_a2_tagged": "Une famille qui consomme une quantité normale d'énergie et paie par prélèvement automatique verra sa facture passer de Â£1 723 à Â£2 166 par an si l'augmentation est <w id='w35'>maintenue</w> toute l'année, dit Ofgem."
+        "en_tagged": "Another demand in coalition talks will be \"reclaiming Ceuta\", Abascal added, after the Spanish exclave saw an <w id='w37'>influx</w> of 70,000 people from Morocco in July.",
+        "fr_b2_tagged": "Une autre exigence lors des négociations de coalition sera de « réclamer Ceuta », a ajouté Abascal, après que l'enclave espagnole a connu un <w id='w37'>afflux</w> de 70 000 personnes en provenance du Maroc en juillet.",
+        "fr_a2_tagged": "Il demande aussi de « reprendre Ceuta », car cette ville a vu un <w id='w37'>grand nombre</w> de 70 000 personnes venir du Maroc en juillet."
       },
       {
-        "en_tagged": "Charities and suppliers expect <w id='w36'>debt</w> to rise and a wave of people to need <w id='w37'>emergency support</w>.",
-        "fr_b2_tagged": "Les associations caritatives et les fournisseurs s'attendent à ce que l'<w id='w36'>endettement</w> augmente et qu'une vague de personnes ait besoin d'une <w id='w37'>aide d'urgence</w>.",
-        "fr_a2_tagged": "Les associations et les fournisseurs pensent que la <w id='w36'>dette</w> va augmenter et que beaucoup de gens vont avoir besoin d'un <w id='w37'>soutien d'urgence</w>."
+        "en_tagged": "The Vox leader said he would \"<w id='w38'>restore</w> the national dignity of the Spanish people, which has been <w id='w39'>trampled upon</w> and stolen by the occupation of Ceuta\".",
+        "fr_b2_tagged": "Le chef de Vox a déclaré qu'il allait « <w id='w38'>restaurer</w> la dignité nationale du peuple espagnol, qui a été <w id='w39'>piétinée</w> et volée par l'occupation de Ceuta ».",
+        "fr_a2_tagged": "Le chef de Vox veut « <w id='w38'>rendre</w> sa dignité au peuple espagnol, qui a été <w id='w39'>foulée aux pieds</w> à Ceuta »."
       },
       {
-        "en_tagged": "The price per unit of energy could go up again in April if, as Birol suggests, wholesale prices continue to rise. The April price cap will be based on what happens to gas prices over the next three months.",
-        "fr_b2_tagged": "Le prix par unité d'énergie pourrait augmenter à nouveau en avril si, comme le suggère Birol, les prix de gros continuent de monter. Le plafond d'avril sera fondé sur l'évolution des prix du gaz au cours des trois prochains mois.",
-        "fr_a2_tagged": "Le prix de l'énergie peut encore monter en avril si les prix de gros continuent d'augmenter, comme le pense Birol. Le plafond d'avril dépendra des prix du gaz pendant les trois prochains mois."
+        "en_tagged": "Most of the people who arrived in Ceuta in July have already been removed.",
+        "fr_b2_tagged": "La plupart des personnes arrivées à Ceuta en juillet ont déjà été renvoyées.",
+        "fr_a2_tagged": "La majorité des gens arrivés à Ceuta en juillet sont déjà partis."
       }
     ],
     "expressions": [
       {
-        "en_phrase": "feed through to",
-        "academic_alt": "permeate into / transpire into",
-        "fr_phrase": "se répercuter sur",
-        "cognate_hint": "英語 feed through と 仏語 répercuter は「影響が波及して届く」概念で一致します。",
-        "ja_explanation": "「（コストや影響が）〜へと波及する、順次転嫁される」という意味。学術論文では permeate into や directly impact などの表現で再現されます。"
+        "en_phrase": "to form a governing coalition",
+        "academic_alt": "to establish a coalition government",
+        "fr_phrase": "former une coalition de gouvernement",
+        "cognate_hint": "coalition は英仏同型 (coalition)",
+        "ja_explanation": "「連立政権を形成する」という意味の表現。学術的・報道的な文脈で頻出します。フランス語でも coalition は同形同義で用いられます。"
       },
       {
-        "en_phrase": "credible pathway",
-        "academic_alt": "plausible trajectory / viable mechanism",
-        "fr_phrase": "trajectoire crédible",
-        "cognate_hint": "credible (英) と crédible (仏)、pathway (英) と trajectoire (仏) は概念的に対応しています。",
-        "ja_explanation": "「説得力のある／現実的な道のり・シナリオ」。論文で将来の気候変動シナリオや政策立案を語る際、plausible trajectory や viable mechanism などと言い換えられます。"
+        "en_phrase": "opens the door to...",
+        "academic_alt": "paves the way for...",
+        "fr_phrase": "ouvre la voie à...",
+        "cognate_hint": "ouvre (open), voie (way/door)",
+        "ja_explanation": "「〜への道を開く」「〜の可能性を生み出す」という比喩表現。論文やニュースで、ある出来事が特定の展開を引き起こす起爆剤となる場合によく使われます。"
       },
       {
-        "en_phrase": "driven entirely by",
-        "academic_alt": "attributable exclusively to",
-        "fr_phrase": "entièrement alimenté par",
-        "cognate_hint": "driven (英) の「〜に駆動された」は、仏語の alimenté par（〜によって供給・誘発された）に対応します。",
-        "ja_explanation": "「完全に〜によって引き起こされた」。要因分析の論文では attributable exclusively to や stems solely from などの厳密な表現が使われます。"
+        "en_phrase": "signalling a clear sea-change",
+        "academic_alt": "indicating a profound transformation",
+        "fr_phrase": "marquant un changement radical",
+        "cognate_hint": "radical は英語の radical と同型",
+        "ja_explanation": "sea-change はシェイクスピア由来の表現で「劇的な変化・大変動」を意味します。アカデミックな書き書き換えるなら profound transformation や paradigm shift などが好まれます。"
       },
       {
-        "en_phrase": "if the increase was sustained for a year",
-        "academic_alt": "should the escalation persist over a one-year period",
-        "fr_phrase": "si la hausse se maintenait pendant un an",
-        "cognate_hint": "sustain (英) と maintenir (仏) は「維持する・持続させる」で同義です。",
-        "ja_explanation": "仮定法を用いた「上昇が1年間継続した場合」。学術記述では Should + S + V の倒置表現や、increase を escalation や growth に置換して厳密性を高めます。"
+        "en_phrase": "reach an agreement",
+        "academic_alt": "attain a consensus",
+        "fr_phrase": "parvenir à un accord",
+        "cognate_hint": "accord は英語の accord と同語源",
+        "ja_explanation": "「合意に達する」の標準的な表現。論文や外交文書などでは attain a consensus や negotiate a binding agreement など、より精緻な語彙に言い換えられます。"
       }
     ],
     "slash_reading": [
       {
-        "fr_original": "Un hiver rigoureux en Europe peut faire augmenter le coût de l'énergie.",
-        "en_meaning": "A harsh winter in Europe can increase the cost of energy.",
-        "ja_meaning": "ヨーロッパにおける厳しい冬は、エネルギーのコストを引き上げる可能性があります。",
+        "fr_original": "Les partis de droite en Espagne cherchent à former une coalition après leur victoire.",
+        "en_meaning": "Right-wing parties in Spain are seeking to form a coalition after their victory.",
+        "ja_meaning": "スペインの右派政党は勝利の後、連立政権の形成を目指しています。",
         "chunks": [
           {
             "role": "S",
-            "text": "Un hiver rigoureux en Europe",
-            "note": "主語：「ヨーロッパの厳しい冬」"
+            "text": "Les partis de droite en Espagne",
+            "note": "主語：「スペインの右派政党」"
           },
           {
             "role": "V",
-            "text": "peut faire augmenter",
-            "note": "動詞句：使役表現 faire + 不定詞「〜を引き上げ得る」"
+            "text": "cherchent",
+            "note": "動詞：chercher à + 不定詞「〜しようと努める・目指す」"
           },
           {
             "role": "O",
-            "text": "le coût de l'énergie",
-            "note": "目的語：「エネルギーの費用」"
+            "text": "à former une coalition",
+            "note": "目的語：「連立を形成すること」"
+          },
+          {
+            "role": "M",
+            "text": "après leur victoire",
+            "note": "前置詞句（修飾語）：「彼らの勝利の後」"
           }
         ],
         "verbs": [
           {
-            "word": "peut",
-            "lemma": "pouvoir",
-            "tense": "現在形",
-            "meaning": "〜できる、〜する可能性がある"
+            "word": "cherchent",
+            "lemma": "chercher",
+            "tense": "直説法現在",
+            "meaning": "探す、〜しようとする"
           },
           {
-            "word": "augmenter",
-            "lemma": "augmenter",
+            "word": "former",
+            "lemma": "former",
             "tense": "不定詞（原形）",
-            "meaning": "増える、引き上げる"
+            "meaning": "形成する"
           }
         ]
       },
       {
-        "fr_original": "Les prix augmentent rapidement parce que la demande de gaz est très forte.",
-        "en_meaning": "Prices are rising rapidly because the demand for gas is very high.",
-        "ja_meaning": "ガスの需要が非常に強いため、価格が急速に上昇しています。",
+        "fr_original": "Le chef des conservateurs a promis qu'il essaierait de gouverner pour tous les citoyens.",
+        "en_meaning": "The leader of the conservatives promised that he would try to govern for all citizens.",
+        "ja_meaning": "保守派の党首は、すべての市民のために執政するよう努めると約束しました。",
         "chunks": [
           {
             "role": "S",
-            "text": "Les prix",
-            "note": "主語：「価格は」"
+            "text": "Le chef des conservateurs",
+            "note": "主語：「保守派のリーダー/党首」"
           },
           {
             "role": "V",
-            "text": "augmentent",
-            "note": "動詞：「上昇している」"
+            "text": "a promis",
+            "note": "動詞：promettreの複合過去「約束した」"
           },
           {
-            "role": "M",
-            "text": "rapidement",
-            "note": "修飾語（副詞）：「急速に」"
-          },
-          {
-            "role": "M",
-            "text": "parce que la demande de gaz est très forte",
-            "note": "理由節：「ガスの需要がとても強いので」"
+            "role": "O",
+            "text": "qu'il essaierait de gouverner pour tous les citoyens",
+            "note": "目的語節：「すべての市民のために治めようと試みることを」"
           }
         ],
         "verbs": [
           {
-            "word": "augmentent",
-            "lemma": "augmenter",
-            "tense": "現在形",
-            "meaning": "上昇する"
+            "word": "a promis",
+            "lemma": "promettre",
+            "tense": "複合過去",
+            "meaning": "約束した"
           },
           {
-            "word": "est",
-            "lemma": "être",
-            "tense": "現在形",
-            "meaning": "〜である"
+            "word": "essaierait",
+            "lemma": "essayer",
+            "tense": "条件法現在（主節が過去の時制の一致）",
+            "meaning": "〜しようとするだろう"
           }
         ]
       }
     ],
     "travel_apps": [
       {
-        "from_news_fr": "le coût",
-        "from_news_ja": "費用、コスト",
-        "situation": "パリの美術館やホテルの受付で料金を確認するとき",
-        "travel_fr": "Quel est le coût de l'entrée s'il vous plaît ?",
-        "travel_ja": "入場料はおくらですか？",
-        "tip": "「C'est combien ?（いくらですか？）」よりも Quel est le coût... ? や Combien coûte... ? の方が丁寧な響きになります。"
+        "from_news_fr": "demande",
+        "from_news_ja": "要望・要求",
+        "situation": "ホテルのフロントで部屋に関する希望を伝える時",
+        "travel_fr": "J'ai une petite demande concernant ma chambre.",
+        "travel_ja": "部屋に関して少しお願い（要望）があります。",
+        "tip": "demande はニュースでは「要求事項」ですが、旅先では「ちょっとしたお願い」として丁寧なリクエストの切り出しに使えます。"
       },
       {
-        "from_news_fr": "l'hiver",
-        "from_news_ja": "冬",
-        "situation": "旅行先で現地のカフェの店員と季節の気候について雑談するとき",
-        "travel_fr": "Il fait très froid cet hiver à Paris.",
-        "travel_ja": "今年の冬のパリはとても寒いですね。",
-        "tip": "天気や気候の話は天候を表す非人称の「Il fait + 形容詞」が基本です。寒いときは「Il fait froid」と言います。"
+        "from_news_fr": "accord",
+        "from_news_ja": "合意・同意",
+        "situation": "カフェやショップで相手の提案や確認に同意する時",
+        "travel_fr": "D'accord, je vais prendre ce menu.",
+        "travel_ja": "了解しました、こちらのセットメニューにします。",
+        "tip": "ニュースでの reach an agreement (atteindre un accord) の accord ですが、旅行会話では D'accord! (了解！OK！) として頻繁に使います。"
       }
     ],
     "quiz": {
       "q1": {
-        "question": "Higher wholesale gas costs are expected to _____ to retail consumer bills by early next year.",
+        "question": "The electoral victory of the opposition party paved the way for a profound _____ in the nation's political landscape.",
         "options": [
-          "feed through",
-          "bring back",
-          "set off",
-          "hold up"
+          "sea-change",
+          "sea-level",
+          "sea-side",
+          "sea-line"
         ],
         "answer": 0,
-        "explanation": "「feed through to 〜」で「（卸売コストなどが）小売価格や顧客請求額へと波及する・順次影響を与える」という意味になります。"
+        "explanation": "「sea-change」は劇的な大変化・変革を意味する慣用表現で、社会や政治構造の劇的な転換を描写する際によく使われます。"
       },
       "q2": {
-        "question": "ニュース本文や例文に出てきたフランス語の動詞 'augmenter' の意味として正しいものはどれですか？",
+        "question": "ニュース本文に関連するフランス語の単語「victoire」の意味として最も適切なものはどれですか？",
         "options": [
-          "減少する",
-          "上昇する・増やす",
-          "維持する",
-          "解決する"
+          "敗北",
+          "勝利",
+          "交渉",
+          "辞任"
         ],
         "answer": 1,
-        "explanation": "'augmenter' は英語の 'augment' や 'increase' に相当し、「上がる、増加する、増やす」を意味します。"
+        "explanation": "「victoire」は英語の victory に相当するフランス語で、「勝利」を意味します。（対義語は défaite）"
       },
       "q3": {
-        "prompt": "「世界的なエネルギー価格の急騰は、広範なマクロ経済においてインフレ圧力を悪化させる可能性が高い。」という内容を、学術的な英語1文で書いてください。",
-        "model_answer": "A surge in global energy prices is highly likely to exacerbate inflationary pressures across the broader macroeconomic landscape.",
-        "notes": "「急騰」を surge、「悪化させる」を exacerbate、「インフレ圧力」を inflationary pressures、「広範なマクロ経済」を broader macroeconomic landscape と表現することで、論文に適したフォーマルな文体になります。"
+        "prompt": "選挙結果を受けて連立政権の交渉が必要不可欠であることを説明するアカデミックな英文を1文で記述してください。",
+        "model_answer": "Following the decisive election outcome, political factions must negotiate strategically to establish a viable governing coalition.",
+        "notes": "decisive election outcome（決定的な選挙結果）、negotiate strategically（戦略的に交渉する）、viable governing coalition（実行可能な連立政権）などの学術的で洗練された英作文表現を活用しています。"
       }
     }
   }
