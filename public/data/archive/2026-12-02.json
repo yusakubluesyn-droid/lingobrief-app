@@ -1,0 +1,392 @@
+{
+  "date": "2026-12-02",
+  "category": "Economy",
+  "source": "BBC Business",
+  "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+  "lesson": {
+    "title_en": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+    "title_fr": "Jensen Huang affirme au Congrès américain qu'il ne pense pas avoir fourni d'informations sensibles à un espion chinois présumé",
+    "vocab": {
+      "w1": {
+        "en": "embattled",
+        "fr": "en difficulté",
+        "pos": "形容詞",
+        "lemma": "en difficulté",
+        "cognate": "(なし)",
+        "ja": "苦境に立たされた、過激な批判にさらされている",
+        "note": "スキャンダルや相次ぐ問題で追い込まれた指導者や組織に対して、報道記事で頻出する動詞由来の形容詞。"
+      },
+      "w2": {
+        "en": "closed-door",
+        "fr": "à huis clos",
+        "pos": "形容詞 / 副詞句",
+        "lemma": "à huis clos",
+        "cognate": "(なし)",
+        "ja": "非公開の、密室での",
+        "note": "公聴会や会議が一般・メディアに対して非公開で行われることを意味する。フランス語の「à huis clos」は法律・公的文脈の定形表現。"
+      },
+      "w3": {
+        "en": "lawmakers",
+        "fr": "parlementaires",
+        "pos": "名詞",
+        "lemma": "parlementaire",
+        "cognate": "parlementaire",
+        "ja": "議員、立法者",
+        "note": "米国議会（Congress）のメンバーを指すジャーナリスティックな語。フランス語では「parlementaires」や「députés/sénateurs」と訳される。"
+      },
+      "w4": {
+        "en": "advanced",
+        "fr": "de pointe",
+        "pos": "形容詞",
+        "lemma": "de pointe",
+        "cognate": "avancé",
+        "ja": "最先端の、高度な",
+        "note": "最先端の半導体や技術を指す際、フランス語では「de pointe」（先端の）や「avancé」がよく用いられる。"
+      },
+      "w5": {
+        "en": "extramarital",
+        "fr": "extraconjugal",
+        "pos": "形容詞",
+        "lemma": "extraconjugal",
+        "cognate": "extraconjugal",
+        "ja": "婚外の、不倫の",
+        "note": "extra-（枠外の）+ marital/conjugal（配偶の）。フランス語の「liaison extraconjugale」で「不倫関係」を意味する。"
+      },
+      "w6": {
+        "en": "intelligence asset",
+        "fr": "agent d'information",
+        "pos": "名詞句",
+        "lemma": "agent d'information",
+        "cognate": "intelligence",
+        "ja": "諜報協力者、情報源となる関係者",
+        "note": "諜報機関によって情報収集のために利用・協力させている人物を指す安全保障用語。"
+      },
+      "w7": {
+        "en": "briefing",
+        "fr": "briefing",
+        "pos": "名詞",
+        "lemma": "briefing",
+        "cognate": "briefing",
+        "ja": "事前説明、ブリーフィング",
+        "note": "安全保障上の注意事項や情報を伝える説明会。英語からの借用としてフランス語でもそのまま「briefing」が使われる。"
+      },
+      "w8": {
+        "en": "alleged",
+        "fr": "soupçonné",
+        "pos": "形容詞 / 動詞の過去分詞",
+        "lemma": "soupçonner",
+        "cognate": "(なし)",
+        "ja": "〜とされる、容疑のある",
+        "note": "確定していない段階での容疑を報道する際の重要語。フランス語では「présumé」や「soupçonné」、または接続法が使われる。"
+      },
+      "w9": {
+        "en": "speculation",
+        "fr": "spéculation",
+        "pos": "名詞",
+        "lemma": "spéculation",
+        "cognate": "spéculation",
+        "ja": "憶測、推測",
+        "note": "根拠のない推測を指す。「groundless speculation」はフランス語で「spéculation infondée」と表現される。"
+      },
+      "w30": {
+        "en": "restricted chips",
+        "fr": "puces restreintes",
+        "pos": "名詞句",
+        "lemma": "puce restreinte",
+        "cognate": "英語の restricted chip と構造が似ています。",
+        "ja": "制限されたチップ",
+        "note": "輸出規制の文脈でよく使われる表現です。"
+      },
+      "w31": {
+        "en": "diverting",
+        "fr": "détournant",
+        "pos": "動詞（分詞）",
+        "lemma": "détourner",
+        "cognate": "英語の divert から派生した表現ではありませんが、意味の対応関係を意識しましょう。",
+        "ja": "転用している",
+        "note": "正規の経路から別の場所へ不正に回すことを指します。"
+      },
+      "w32": {
+        "en": "complied with",
+        "fr": "s'est conformé à",
+        "pos": "動詞句",
+        "lemma": "se conformer à",
+        "cognate": "なし",
+        "ja": "遵守した",
+        "note": "法律や規則に従うという意味の硬い表現です。"
+      },
+      "w33": {
+        "en": "acknowledged",
+        "fr": "reconnu",
+        "pos": "動詞",
+        "lemma": "reconnaître",
+        "cognate": "なし",
+        "ja": "認めた",
+        "note": "事実や過ちを公に認める際に用いられます。"
+      },
+      "w34": {
+        "en": "unfaithful",
+        "fr": "infidèle",
+        "pos": "形容詞",
+        "lemma": "infidèle",
+        "cognate": "英語の unfaithful と語源的に対応する部分があります。",
+        "ja": "不実な",
+        "note": "配偶者に対して浮気をした状態を表します。"
+      },
+      "w35": {
+        "en": "turmoil",
+        "fr": "tumulte",
+        "pos": "名詞",
+        "lemma": "tumulte",
+        "cognate": "フランス語の tumulte が英語に入ったものです。",
+        "ja": "混乱",
+        "note": "組織や心理状態が激しく揺れ動く様子を示します。"
+      },
+      "w36": {
+        "en": "fell short of",
+        "fr": "n'a pas été à la hauteur de",
+        "pos": "動詞句",
+        "lemma": "être à la hauteur de",
+        "cognate": "なし",
+        "ja": "〜に満たなかった",
+        "note": "期待や基準を下回る場合に使う慣用句です。"
+      },
+      "w37": {
+        "en": "reinstated",
+        "fr": "réintégré",
+        "pos": "形容詞（分詞）",
+        "lemma": "réintégrer",
+        "cognate": "英語の reinstate と語源を共有します。",
+        "ja": "復帰させられた",
+        "note": "解任や退任の後に元の地位に戻ることを意味します。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "The BBC's Tom Bateman was there when Nvidia's <w id='w1'>embattled</w> CEO arrived to meet members of the US Congress.",
+        "fr_b2_tagged": "Tom Bateman, de la BBC, était présent lorsque le PDG <w id='w1'>en difficulté</w> de Nvidia est arrivé pour rencontrer des membres du Congrès américain.",
+        "fr_a2_tagged": "Tom Bateman de la BBC était là quand le chef <w id='w1'>en difficulté</w> de Nvidia est arrivé pour rencontrer des membres du Congrès américain."
+      },
+      {
+        "en_tagged": "Nvidia chief executive Jensen Huang has said he does not believe he gave information about his company to a suspected Chinese spy with whom he had an affair.",
+        "fr_b2_tagged": "Le directeur général de Nvidia, Jensen Huang, a déclaré qu'il ne pensait pas avoir transmis d'informations sur son entreprise à une espionne chinoise présumée avec laquelle il avait eu une liaison.",
+        "fr_a2_tagged": "Le grand patron de Nvidia, Jensen Huang, a dit qu'il ne pense pas avoir donné d'informations sur sa société à une espionne chinoise avec qui il a eu une relation."
+      },
+      {
+        "en_tagged": "\"I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang,\" he said in prepared remarks released ahead of a <w id='w2'>closed-door</w> hearing with <w id='w3'>lawmakers</w> on Capitol Hill on Tuesday.",
+        "fr_b2_tagged": "« Je ne pense pas avoir jamais fourni d'informations sensibles ou confidentielles sur Nvidia ou quoi que ce soit d'autre à Alice Huang », a-t-il déclaré dans des remarques préparées et publiées avant une audience <w id='w2'>à huis clos</w> avec des <w id='w3'>parlementaires</w> au Capitole mardi.",
+        "fr_a2_tagged": "« Je ne pense pas avoir donné des informations secrètes sur Nvidia à Alice Huang », a-t-il dit avant une réunion <w id='w2'>à huis clos</w> avec des <w id='w3'>parlementaires</w> mardi."
+      },
+      {
+        "en_tagged": "Huang faces questions from two congressional committees about his company's <w id='w4'>advanced</w> computer chips possibly ending up in the hands of China.",
+        "fr_b2_tagged": "Jensen Huang fait face aux questions de deux commissions parlementaires sur la possibilité que des puces informatiques <w id='w4'>de pointe</w> de son entreprise se soient retrouvées entre les mains de la Chine.",
+        "fr_a2_tagged": "Jensen Huang répond aux questions de deux commissions sur le fait que des puces <w id='w4'>de pointe</w> de son entreprise sont peut-être allées en Chine."
+      },
+      {
+        "en_tagged": "It comes after he returned to lead Nvidia after being forced to resign last month following news of <w id='w5'>extramarital</w> affairs, including that with Alice Huang.",
+        "fr_b2_tagged": "Cela intervient après son retour à la tête de Nvidia, alors qu'il avait été contraint de démissionner le mois dernier à la suite de la révélation de liaisons <w id='w5'>extraconjugales</w>, notamment avec Alice Huang.",
+        "fr_a2_tagged": "Cela arrive après son retour chez Nvidia, après sa démission du mois dernier à cause de relations <w id='w5'>extraconjugales</w>, comme celle avec Alice Huang."
+      },
+      {
+        "en_tagged": "\"I did not believe she [Alice Huang] was a Chinese <w id='w6'>intelligence asset</w> or a spy, and I never received what is known as a defensive intelligence <w id='w7'>briefing</w> about her from the US government,\" Jensen Huang's statement said.",
+        "fr_b2_tagged": "« Je ne pensais pas qu'elle était un <w id='w6'>agent d'information</w> chinois ou une espionne, et je n'ai jamais reçu de <w id='w7'>briefing</w> de renseignement défensif à son sujet de la part du gouvernement américain », indique la déclaration de Jensen Huang.",
+        "fr_a2_tagged": "« Je ne pensais pas qu'elle était un <w id='w6'>agent d'information</w> ou une espionne, et je n'ai jamais eu de <w id='w7'>briefing</w> de sécurité sur elle », a écrit Jensen Huang."
+      },
+      {
+        "en_tagged": "Alice Huang, who is not related to Jensen Huang, is a former executive at Nvidia's Singapore-based customer Megaspeed and is <w id='w8'>alleged</w> to have been working with Chinese intelligence.",
+        "fr_b2_tagged": "Alice Huang, qui n'a pas de lien de parenté avec Jensen Huang, est une ancienne dirigeante de Megaspeed, un client de Nvidia basé à Singapour, et est <w id='w8'>soupçonnée</w> d'avoir travaillé avec les services de renseignement chinois.",
+        "fr_a2_tagged": "Alice Huang, qui n'est pas de la famille de Jensen Huang, est une ancienne responsable d'une entreprise cliente à Singapour, et elle est <w id='w8'>soupçonnée</w> d'avoir travaillé pour la Chine."
+      },
+      {
+        "en_tagged": "China has rejected allegations of a spying operation targeting Jensen Huang, describing these as \"groundless <w id='w9'>speculation</w>\".",
+        "fr_b2_tagged": "La Chine a rejeté les accusations d'opération d'espionnage visant Jensen Huang, qualifiant celles-ci de « <w id='w9'>spéculations</w> infondées ».",
+        "fr_a2_tagged": "La Chine a rejeté les accusations d'espionnage contre Jensen Huang, disant qu'il s'agit de « <w id='w9'>spéculations</w> sans preuves »."
+      },
+      {
+        "en_tagged": "Huang said it was his belief that \"Nvidia has not sold <w id='w30'>restricted chips</w> to any customer it believed was <w id='w31'>diverting</w> or would divert chips to China\".",
+        "fr_b2_tagged": "Huang a déclaré qu'il était convaincu que « Nvidia n'a vendu aucune <w id='w30'>puces restreintes</w> à aucun client dont il pensait qu'il <w id='w31'>détournait</w> ou détournerait des puces vers la Chine ».",
+        "fr_a2_tagged": "Huang a dit qu'il croyait que « Nvidia n'a pas vendu de <w id='w30'>puces restreintes</w> à un client qui <w id='w31'>détournait</w> des puces vers la Chine »."
+      },
+      {
+        "en_tagged": "He added that Megaspeed \"did not divert chips to China, to the best of my knowledge\", and said Nvidia has <w id='w32'>complied with</w> all national security and export control laws that apply to the firm.",
+        "fr_b2_tagged": "Il a ajouté que Megaspeed « n'a pas détourné de puces vers la Chine, au meilleur de ma connaissance », et a affirmé que Nvidia s'est <w id='w32'>conformé à</w> toutes les lois de sécurité nationale et de contrôle des exportations applicables à l'entreprise.",
+        "fr_a2_tagged": "Il a dit aussi que Megaspeed « n'a pas envoyé de puces en Chine, selon lui », et que Nvidia a <w id='w32'>respecté</w> toutes les lois."
+      },
+      {
+        "en_tagged": "Huang in his statement also <w id='w33'>acknowledged</w> making \"serious mistakes in my personal life\".",
+        "fr_b2_tagged": "Dans sa déclaration, Huang a également <w id='w33'>reconnu</w> avoir commis « de graves erreurs dans ma vie personnelle ».",
+        "fr_a2_tagged": "Huang a aussi <w id='w33'>reconnu</w> des « erreurs graves dans sa vie privée »."
+      },
+      {
+        "en_tagged": "\"I was <w id='w34'>unfaithful</w> to my wife. My actions hurt her, our children, and our families. I hope they will heal,\" his statement reads, adding that his extramarital affairs \"brought <w id='w35'>turmoil</w> to the company that my colleagues and I worked so hard to build\".",
+        "fr_b2_tagged": "« J'ai été <w id='w34'>infidèle</w> à ma femme. Mes actions l'ont blessée, ainsi que nos enfants et nos familles. J'espère qu'ils guériront », peut-on lire dans sa déclaration, qui ajoute que ses relations extra-conjugales ont « apporté le <w id='w35'>tumulte</w> dans l'entreprise que mes collègues et moi avons tant travaillée à bâtir ».",
+        "fr_a2_tagged": "« J'ai été <w id='w34'>infidèle</w> à ma femme. Mes actes l'ont blessée, ainsi que nos enfants. J'espère qu'ils vont guérir », dit-il, en ajoutant que ses affaires ont apporté du <w id='w35'>désordre</w> dans l'entreprise."
+      },
+      {
+        "en_tagged": "\"I <w id='w36'>fell short of</w> the standards expected of everyone at Nvidia. I take full responsibility for these mistakes, and I am deeply sorry.\"",
+        "fr_b2_tagged": "« Je <w id='w36'>n'ai pas été à la hauteur des</w> normes attendues de chacun chez Nvidia. J'assume l'entière responsabilité de ces erreurs et je suis profondément désolé. »",
+        "fr_a2_tagged": "« Je <w id='w36'>n'ai pas atteint</w> les normes de Nvidia. Je prends la responsabilité de ces erreurs et je suis désolé. »"
+      },
+      {
+        "en_tagged": "A hallway packed full of reporters shouted questions at Huang as he walked into the hearing room but he did not respond.",
+        "fr_b2_tagged": "Un couloir rempli de journalistes a crié des questions à Huang alors qu'il entrait dans la salle d'audience, mais il n'a pas répondu.",
+        "fr_a2_tagged": "Un couloir plein de journalistes a posé des questions à Huang quand il est entré dans la salle, mais il n'a rien dit."
+      },
+      {
+        "en_tagged": "Asked at the White House about Huang's appearance, President Donald Trump - who intervened to help Huang be <w id='w37'>reinstated</w> - said he \"always felt very good about him\" and called him a \"great gentleman\".",
+        "fr_b2_tagged": "Interrogé à la Maison-Blanche sur l'apparition de Huang, le président Donald Trump — qui est intervenu pour aider Huang à être <w id='w37'>réintégré</w> — a déclaré qu'il avait « toujours eu un très bon sentiment à son égard » et l'a qualifié de « grand gentleman ».",
+        "fr_a2_tagged": "Interrogé à la Maison-Blanche, le président Donald Trump — qui a aidé Huang à être <w id='w37'>réintégré</w> — a dit qu'il avait « toujours eu une bonne opinion de lui »."
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "sensitive or confidential information",
+        "academic_alt": "classified or proprietary data",
+        "fr_phrase": "des informations sensibles ou confidentielles",
+        "cognate_hint": "confidential と confidentiel は同語源（ラテン語 confidentia）。",
+        "ja_explanation": "機密情報・部外秘データを指す標準的な表現。学術・ビジネス文書では classified（機密指定された）や proprietary（所有権・専有権のある）などの語が好まれます。"
+      },
+      {
+        "en_phrase": "fall short of the standards",
+        "academic_alt": "fail to satisfy the prescribed benchmarks",
+        "fr_phrase": "ne pas être à la hauteur des normes",
+        "cognate_hint": "standard と norme は「標準・規範」として意味的に対応。",
+        "ja_explanation": "「基準や期待に届かない・達しない」を意味する重要表現。学術論文での成果不足の言及や、公的な謝罪文で行動が基準に満たなかったことを述べる際によく使われます。"
+      },
+      {
+        "en_phrase": "to the best of my knowledge",
+        "academic_alt": "insofar as currently available evidence indicates",
+        "fr_phrase": "à ma connaissance",
+        "cognate_hint": "connaissance（知識）は know（知る）に対応。",
+        "ja_explanation": "「私の知る限りでは」。議会証言や学術的な議論において、自身の発言の適用範囲を自覚している情報範囲に限定するヘッジング（主張の和らげ）表現です。"
+      },
+      {
+        "en_phrase": "take full responsibility",
+        "academic_alt": "assume comprehensive accountability",
+        "fr_phrase": "assumer la pleine responsabilité",
+        "cognate_hint": "responsibility と responsabilité は同語源。",
+        "ja_explanation": "「全責任を負う」。公的な謝罪や説明責任を述べる場面の定型句。学術・ビジネスの文脈では assume accountability（説明責任を引き受ける）も頻出します。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "Jensen Huang a déclaré qu'il n'avait pas fourni d'informations confidentielles.",
+        "en_meaning": "Jensen Huang declared that he had not provided confidential information.",
+        "ja_meaning": "ジェンスン・フアン氏は機密情報を提供していないと述べた。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Jensen Huang",
+            "note": "主語（人名）"
+          },
+          {
+            "role": "V",
+            "text": "a déclaré",
+            "note": "動詞（複合過去：述べた）"
+          },
+          {
+            "role": "O",
+            "text": "qu'il n'avait pas fourni d'informations confidentielles",
+            "note": "目的語となる従属節（～を提供しなかったということ）"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "a déclaré",
+            "lemma": "déclarer",
+            "tense": "複合過去",
+            "meaning": "述べる、宣言する"
+          },
+          {
+            "word": "avait fourni",
+            "lemma": "fournir",
+            "tense": "大過去",
+            "meaning": "提供する"
+          }
+        ]
+      },
+      {
+        "fr_original": "Nvidia a respecté toutes les lois sur le contrôle des exportations.",
+        "en_meaning": "Nvidia complied with all export control laws.",
+        "ja_meaning": "Nvidiaは輸出管理に関するすべての法律を遵守した。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Nvidia",
+            "note": "主語（企業名）"
+          },
+          {
+            "role": "V",
+            "text": "a respecté",
+            "note": "動詞（複合過去：遵守した）"
+          },
+          {
+            "role": "O",
+            "text": "toutes les lois",
+            "note": "目的語（すべての法律を）"
+          },
+          {
+            "role": "M",
+            "text": "sur le contrôle des exportations",
+            "note": "修飾語句（輸出管理に関する）"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "a respecté",
+            "lemma": "respecter",
+            "tense": "複合過去",
+            "meaning": "遵守する、尊重する"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "informations",
+        "from_news_ja": "情報",
+        "situation": "観光案内所（Office de tourisme）でパンフレットや案内を頼む時",
+        "travel_fr": "Bonjour, je voudrais des informations sur les visitesのヴィル, s'il vous plaît.",
+        "travel_ja": "こんにちは、市内観光についての情報をいただけますか？",
+        "tip": "フランス語で「情報」は通例、複数形の「des informations」で使われます。簡略化して「des infos」と表現されることも多いです。"
+      },
+      {
+        "from_news_fr": "responsabilité",
+        "from_news_ja": "責任",
+        "situation": "ホテルや駅でトラブルが発生し、責任者と話したい時",
+        "travel_fr": "Qui est le responsable de l'hôtel, s'il vous plaît ?",
+        "travel_ja": "こちらのホテルの責任者（マネージャー）はどなたですか？",
+        "tip": "形容詞・名詞の「responsable（責任者）」を覚えておくと、トラブル対応時にスムーズに担当者を呼んでもらうことができます。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "The experimental results _____ expected standards, prompting the research team to revise their hypothesis.",
+        "options": [
+          "fell short of",
+          "took full of",
+          "brought turmoil to",
+          "complied with all"
+        ],
+        "answer": 0,
+        "explanation": "「fall short of」で「（基準や期待）に達しない」という意味になります。本文中では「I fell short of the standards expected...」として登場しました。"
+      },
+      "q2": {
+        "question": "本文の「à ma connaissance」に対応するフランス語フレーズの意味として、最も適切な日本語はどれですか？",
+        "options": [
+          "私の経験から言えば",
+          "私の知る限りでは",
+          "私の個人的な意見では",
+          "私の責任において"
+        ],
+        "answer": 1,
+        "explanation": "「à ma connaissance」は英語の「to the best of my knowledge」に相当し、「私の知る限りでは」という意味を表します。"
+      },
+      "q3": {
+        "prompt": "ニュースのトピック（企業のコンプライアンス）に関連して、「企業は輸出管理法を遵守する厳格な責任を負っている」という意味の学術的英作文を作成しなさい。",
+        "model_answer": "Corporations bear a strict responsibility to fully comply with export control regulations.",
+        "notes": "「責任を負う」は bear/assume responsibility、「遵守する」は comply with、「輸出管理法・規制」は export control regulations/laws を用いると学術的で洗練された表現になります。"
+      }
+    }
+  }
+}
