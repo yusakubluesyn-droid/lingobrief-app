@@ -1,391 +1,394 @@
 {
-  "date": "2026-12-02",
-  "category": "Economy",
-  "source": "BBC Business",
-  "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-03",
+  "category": "Military & Geopolitics",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/features/2026/12/2/why-are-democrats-seeking-to-block-trumps-nuclear-deal-with-saudi-arabia?traffic_source=rss",
   "lesson": {
-    "title_en": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-    "title_fr": "Jensen Huang affirme au Congrès américain qu'il ne pense pas avoir fourni d'informations sensibles à un espion chinois présumé",
+    "title_en": "Why are Democrats seeking to block Trump’s nuclear deal with Saudi Arabia?",
+    "title_fr": "Pourquoi les démocrates cherchent-ils à bloquer l'accord nucléaire de Trump avec l'Arabie saoudite ?",
     "vocab": {
       "w1": {
-        "en": "embattled",
-        "fr": "en difficulté",
-        "pos": "形容詞",
-        "lemma": "en difficulté",
-        "cognate": "(なし)",
-        "ja": "苦境に立たされた、過激な批判にさらされている",
-        "note": "スキャンダルや相次ぐ問題で追い込まれた指導者や組織に対して、報道記事で頻出する動詞由来の形容詞。"
+        "en": "resolution",
+        "fr": "résolution",
+        "pos": "名詞",
+        "lemma": "résolution",
+        "cognate": "ラテン語由来の共通語根",
+        "ja": "決議案",
+        "note": "政治や議会の文脈でよく使われる公式な決定・議案です。"
       },
       "w2": {
-        "en": "closed-door",
-        "fr": "à huis clos",
-        "pos": "形容詞 / 副詞句",
-        "lemma": "à huis clos",
-        "cognate": "(なし)",
-        "ja": "非公開の、密室での",
-        "note": "公聴会や会議が一般・メディアに対して非公開で行われることを意味する。フランス語の「à huis clos」は法律・公的文脈の定形表現。"
+        "en": "civilian",
+        "fr": "civil",
+        "pos": "形容詞",
+        "lemma": "civil",
+        "cognate": "英語のcivilとほぼ同じ綴り",
+        "ja": "民間の、原子力の平和利用の",
+        "note": "軍事（military）の対義語として用いられます。"
       },
       "w3": {
-        "en": "lawmakers",
-        "fr": "parlementaires",
+        "en": "opponents",
+        "fr": "opposants",
         "pos": "名詞",
-        "lemma": "parlementaire",
-        "cognate": "parlementaire",
-        "ja": "議員、立法者",
-        "note": "米国議会（Congress）のメンバーを指すジャーナリスティックな語。フランス語では「parlementaires」や「députés/sénateurs」と訳される。"
+        "lemma": "opposant",
+        "cognate": "反対者を意味するフランス語と英語の同系語",
+        "ja": "反対派、反対者",
+        "note": "政策や法案に反対する人々を指します。"
       },
       "w4": {
-        "en": "advanced",
-        "fr": "de pointe",
-        "pos": "形容詞",
-        "lemma": "de pointe",
-        "cognate": "avancé",
-        "ja": "最先端の、高度な",
-        "note": "最先端の半導体や技術を指す際、フランス語では「de pointe」（先端の）や「avancé」がよく用いられる。"
+        "en": "arms race",
+        "fr": "course aux armements",
+        "pos": "名詞句",
+        "lemma": "course aux armements",
+        "cognate": "なし",
+        "ja": "軍拡競争",
+        "note": "国家間における軍事力・兵器の拡張競争を表す定型表現です。"
       },
       "w5": {
-        "en": "extramarital",
-        "fr": "extraconjugal",
-        "pos": "形容詞",
-        "lemma": "extraconjugal",
-        "cognate": "extraconjugal",
-        "ja": "婚外の、不倫の",
-        "note": "extra-（枠外の）+ marital/conjugal（配偶の）。フランス語の「liaison extraconjugale」で「不倫関係」を意味する。"
+        "en": "proposal",
+        "fr": "proposition",
+        "pos": "名詞",
+        "lemma": "proposition",
+        "cognate": "proposalと語源が同じ",
+        "ja": "提案",
+        "note": "計画や意見を公に提示することを指します。"
       },
       "w6": {
-        "en": "intelligence asset",
-        "fr": "agent d'information",
-        "pos": "名詞句",
-        "lemma": "agent d'information",
-        "cognate": "intelligence",
-        "ja": "諜報協力者、情報源となる関係者",
-        "note": "諜報機関によって情報収集のために利用・協力させている人物を指す安全保障用語。"
+        "en": "pact",
+        "fr": "pacte",
+        "pos": "名詞",
+        "lemma": "pacte",
+        "cognate": "pactとフランス語のpacte",
+        "ja": "条約、協定",
+        "note": "国家間の厳粛な合意や協定を意味します。"
       },
       "w7": {
-        "en": "briefing",
-        "fr": "briefing",
+        "en": "exports",
+        "fr": "exportations",
         "pos": "名詞",
-        "lemma": "briefing",
-        "cognate": "briefing",
-        "ja": "事前説明、ブリーフィング",
-        "note": "安全保障上の注意事項や情報を伝える説明会。英語からの借用としてフランス語でもそのまま「briefing」が使われる。"
+        "lemma": "exportation",
+        "cognate": "exportと共通の語源",
+        "ja": "輸出",
+        "note": "経済・貿易の文脈で頻出する語彙です。"
       },
       "w8": {
-        "en": "alleged",
-        "fr": "soupçonné",
-        "pos": "形容詞 / 動詞の過去分詞",
-        "lemma": "soupçonner",
-        "cognate": "(なし)",
-        "ja": "〜とされる、容疑のある",
-        "note": "確定していない段階での容疑を報道する際の重要語。フランス語では「présumé」や「soupçonné」、または接続法が使われる。"
+        "en": "governs",
+        "fr": "régit",
+        "pos": "動詞",
+        "lemma": "régir",
+        "cognate": "ガバナンス（governance）と同系統",
+        "ja": "支配する、規定する",
+        "note": "法律や規則が対象を管轄・規律する場合に使われます。"
       },
       "w9": {
-        "en": "speculation",
-        "fr": "spéculation",
+        "en": "enrichment",
+        "fr": "enrichissement",
         "pos": "名詞",
-        "lemma": "spéculation",
-        "cognate": "spéculation",
-        "ja": "憶測、推測",
-        "note": "根拠のない推測を指す。「groundless speculation」はフランス語で「spéculation infondée」と表現される。"
+        "lemma": "enrichissement",
+        "cognate": "enrich（豊かにする）の派生語",
+        "ja": "濃縮",
+        "note": "原子力分野ではウランの濃縮プロセスを指します。"
+      },
+      "w10": {
+        "en": "consent",
+        "fr": "consentement",
+        "pos": "名詞",
+        "lemma": "consentement",
+        "cognate": "consent（同意する）の名詞形",
+        "ja": "同意、承認",
+        "note": "公式な許可や承諾を意味します。"
       },
       "w30": {
-        "en": "restricted chips",
-        "fr": "puces restreintes",
-        "pos": "名詞句",
-        "lemma": "puce restreinte",
-        "cognate": "英語の restricted chip と構造が似ています。",
-        "ja": "制限されたチップ",
-        "note": "輸出規制の文脈でよく使われる表現です。"
+        "en": "safeguards",
+        "fr": "garanties",
+        "pos": "名詞",
+        "lemma": "garantie",
+        "cognate": "英語の guarantee に関連します",
+        "ja": "安全措置、保障措置",
+        "note": "原子力分野や国際法において、兵器転用を防ぐための査察や規則を指す重要な語です。"
       },
       "w31": {
-        "en": "diverting",
-        "fr": "détournant",
-        "pos": "動詞（分詞）",
-        "lemma": "détourner",
-        "cognate": "英語の divert から派生した表現ではありませんが、意味の対応関係を意識しましょう。",
-        "ja": "転用している",
-        "note": "正規の経路から別の場所へ不正に回すことを指します。"
+        "en": "continuous session",
+        "fr": "session continue",
+        "pos": "名詞句",
+        "lemma": "session continue",
+        "cognate": "英語の session と continuous から直感的に理解できます",
+        "ja": "継続会期",
+        "note": "議会の活動期間が中断なく続くことを表し、審査期間の計算に関わります。"
       },
       "w32": {
-        "en": "complied with",
-        "fr": "s'est conformé à",
-        "pos": "動詞句",
-        "lemma": "se conformer à",
-        "cognate": "なし",
-        "ja": "遵守した",
-        "note": "法律や規則に従うという意味の硬い表現です。"
+        "en": "joint resolution",
+        "fr": "résolution conjointe",
+        "pos": "名詞句",
+        "lemma": "résolution conjointe",
+        "cognate": "resolution はフランス語の résolution です",
+        "ja": "共同決議",
+        "note": "アメリカ議会の両院が共同で提出・採択する議案の一種です。"
       },
       "w33": {
-        "en": "acknowledged",
-        "fr": "reconnu",
-        "pos": "動詞",
-        "lemma": "reconnaître",
-        "cognate": "なし",
-        "ja": "認めた",
-        "note": "事実や過ちを公に認める際に用いられます。"
+        "en": "gripped",
+        "fr": "en proie",
+        "pos": "形容詞的表現",
+        "lemma": "en proie",
+        "cognate": "直訳ではなく「～の餌食となっている、に襲われている」という意味になります",
+        "ja": "（危機や恐怖などに）捉えられた、苦しめられている",
+        "note": "感情や状況が強く支配している状態を描写するジャーナリズム表現です。"
       },
       "w34": {
-        "en": "unfaithful",
-        "fr": "infidèle",
-        "pos": "形容詞",
-        "lemma": "infidèle",
-        "cognate": "英語の unfaithful と語源的に対応する部分があります。",
-        "ja": "不実な",
-        "note": "配偶者に対して浮気をした状態を表します。"
+        "en": "chambers",
+        "fr": "chambres",
+        "pos": "名詞",
+        "lemma": "chambre",
+        "cognate": "英語の chamber と同じ語源です",
+        "ja": "（議会の）院",
+        "note": "アメリカの上院（Senate）と下院（House of Representatives）の両方を指します。"
       },
       "w35": {
-        "en": "turmoil",
-        "fr": "tumulte",
-        "pos": "名詞",
-        "lemma": "tumulte",
-        "cognate": "フランス語の tumulte が英語に入ったものです。",
-        "ja": "混乱",
-        "note": "組織や心理状態が激しく揺れ動く様子を示します。"
+        "en": "override",
+        "fr": "surmonter",
+        "pos": "動詞",
+        "lemma": "surmonter",
+        "cognate": "特になし",
+        "ja": "（拒否権などを）覆す、無効にする",
+        "note": "大統領の拒否権（veto）を議会が再議決によって無効化する場合に使われます。"
       },
       "w36": {
-        "en": "fell short of",
-        "fr": "n'a pas été à la hauteur de",
-        "pos": "動詞句",
-        "lemma": "être à la hauteur de",
-        "cognate": "なし",
-        "ja": "〜に満たなかった",
-        "note": "期待や基準を下回る場合に使う慣用句です。"
+        "en": "normalise",
+        "fr": "normaliser",
+        "pos": "動詞",
+        "lemma": "normaliser",
+        "cognate": "英語の normalize とスペルがほぼ同じです",
+        "ja": "正常化する",
+        "note": "国家間の外交関係などを元通り、あるいは正常な状態に戻すことを指します。"
       },
       "w37": {
-        "en": "reinstated",
-        "fr": "réintégré",
-        "pos": "形容詞（分詞）",
-        "lemma": "réintégrer",
-        "cognate": "英語の reinstate と語源を共有します。",
-        "ja": "復帰させられた",
-        "note": "解任や退任の後に元の地位に戻ることを意味します。"
+        "en": "submitted",
+        "fr": "soumis",
+        "pos": "動詞（過去分詞）",
+        "lemma": "soumettre",
+        "cognate": "英語の submit とはラテン語源を共有します",
+        "ja": "提出した",
+        "note": "法案や文書を公式に権限のある機関や人物に差し出す際に用いるフォーマルな語です。"
       }
     },
     "paragraphs": [
       {
-        "en_tagged": "The BBC's Tom Bateman was there when Nvidia's <w id='w1'>embattled</w> CEO arrived to meet members of the US Congress.",
-        "fr_b2_tagged": "Tom Bateman, de la BBC, était présent lorsque le PDG <w id='w1'>en difficulté</w> de Nvidia est arrivé pour rencontrer des membres du Congrès américain.",
-        "fr_a2_tagged": "Tom Bateman de la BBC était là quand le chef <w id='w1'>en difficulté</w> de Nvidia est arrivé pour rencontrer des membres du Congrès américain."
+        "en_tagged": "US senators are days away from voting on a <w id='w1'>resolution</w> to block a <w id='w2'>civilian</w> nuclear agreement with Saudi Arabia.",
+        "fr_b2_tagged": "Les sénateurs américains sont sur le point de voter une <w id='w1'>résolution</w> visant à bloquer un accord nucléaire <w id='w2'>civil</w> avec l'Arabie saoudite.",
+        "fr_a2_tagged": "Les sénateurs des États-Unis vont bientôt voter une <w id='w1'>résolution</w> pour bloquer un accord nucléaire <w id='w2'>civil</w> avec l'Arabie saoudite."
       },
       {
-        "en_tagged": "Nvidia chief executive Jensen Huang has said he does not believe he gave information about his company to a suspected Chinese spy with whom he had an affair.",
-        "fr_b2_tagged": "Le directeur général de Nvidia, Jensen Huang, a déclaré qu'il ne pensait pas avoir transmis d'informations sur son entreprise à une espionne chinoise présumée avec laquelle il avait eu une liaison.",
-        "fr_a2_tagged": "Le grand patron de Nvidia, Jensen Huang, a dit qu'il ne pense pas avoir donné d'informations sur sa société à une espionne chinoise avec qui il a eu une relation."
+        "en_tagged": "Two United States senators leading an effort to block US President Donald Trump’s <w id='w2'>civilian</w> nuclear agreement with Saudi Arabia say they expect a Senate floor vote as early as this week.",
+        "fr_b2_tagged": "Deux sénateurs américains qui mènent les efforts pour bloquer l'accord nucléaire <w id='w2'>civil</w> du président américain Donald Trump avec l'Arabie saoudite affirment s'attendre à un vote en séance plénière au Sénat dès cette semaine.",
+        "fr_a2_tagged": "Deux sénateurs américains qui veulent bloquer l'accord nucléaire <w id='w2'>civil</w> du président Donald Trump avec l'Arabie saoudite disent qu'ils attendent un vote au Sénat dès cette semaine."
       },
       {
-        "en_tagged": "\"I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang,\" he said in prepared remarks released ahead of a <w id='w2'>closed-door</w> hearing with <w id='w3'>lawmakers</w> on Capitol Hill on Tuesday.",
-        "fr_b2_tagged": "« Je ne pense pas avoir jamais fourni d'informations sensibles ou confidentielles sur Nvidia ou quoi que ce soit d'autre à Alice Huang », a-t-il déclaré dans des remarques préparées et publiées avant une audience <w id='w2'>à huis clos</w> avec des <w id='w3'>parlementaires</w> au Capitole mardi.",
-        "fr_a2_tagged": "« Je ne pense pas avoir donné des informations secrètes sur Nvidia à Alice Huang », a-t-il dit avant une réunion <w id='w2'>à huis clos</w> avec des <w id='w3'>parlementaires</w> mardi."
+        "en_tagged": "<w id='w3'>Opponents</w> warn the deal could bring Saudi Arabia closer to being able to build a nuclear weapon and fuel a regional <w id='w4'>arms race</w>.",
+        "fr_b2_tagged": "Les <w id='w3'>opposants</w> préviennent que cet accord pourrait rapprocher l'Arabie saoudite de la capacité de fabriquer une arme nucléaire et alimenter une <w id='w4'>course aux armements</w> régionale.",
+        "fr_a2_tagged": "Les <w id='w3'>opposants</w> préviennent que cet accord peut aider l'Arabie saoudite à construire une arme nucléaire et créer une <w id='w4'>course aux armements</w> dans la région."
       },
       {
-        "en_tagged": "Huang faces questions from two congressional committees about his company's <w id='w4'>advanced</w> computer chips possibly ending up in the hands of China.",
-        "fr_b2_tagged": "Jensen Huang fait face aux questions de deux commissions parlementaires sur la possibilité que des puces informatiques <w id='w4'>de pointe</w> de son entreprise se soient retrouvées entre les mains de la Chine.",
-        "fr_a2_tagged": "Jensen Huang répond aux questions de deux commissions sur le fait que des puces <w id='w4'>de pointe</w> de son entreprise sont peut-être allées en Chine."
+        "en_tagged": "Trump announced the <w id='w5'>proposal</w> in July and submitted it to Congress in August, opening a review period during which lawmakers can block it.",
+        "fr_b2_tagged": "Trump a annoncé cette <w id='w5'>proposition</w> en juillet et l'a soumise au Congrès en août, ouvrant une période d'examen durant laquelle les législateurs peuvent la bloquer.",
+        "fr_a2_tagged": "Trump a annoncé cette <w id='w5'>proposition</w> en juillet et l'a envoyée au Congrès en août, ce qui permet aux députés de l'examiner et de la bloquer."
       },
       {
-        "en_tagged": "It comes after he returned to lead Nvidia after being forced to resign last month following news of <w id='w5'>extramarital</w> affairs, including that with Alice Huang.",
-        "fr_b2_tagged": "Cela intervient après son retour à la tête de Nvidia, alors qu'il avait été contraint de démissionner le mois dernier à la suite de la révélation de liaisons <w id='w5'>extraconjugales</w>, notamment avec Alice Huang.",
-        "fr_a2_tagged": "Cela arrive après son retour chez Nvidia, après sa démission du mois dernier à cause de relations <w id='w5'>extraconjugales</w>, comme celle avec Alice Huang."
+        "en_tagged": "The proposed 30-year <w id='w6'>pact</w> would provide a framework for US <w id='w7'>exports</w> of <w id='w2'>civilian</w> nuclear material, equipment and technology to Saudi Arabia.",
+        "fr_b2_tagged": "Ce <w id='w6'>pacte</w> proposé d'une durée de 30 ans fournirait un cadre pour les <w id='w7'>exportations</w> américaines de matériel, d'équipements et de technologie nucléaires <w id='w2'>civils</w> vers l'Arabie saoudite.",
+        "fr_a2_tagged": "Ce <w id='w6'>pacte</w> de 30 ans donnerait un cadre pour les <w id='w7'>exportations</w> américaines de matériel, d'équipements et de technologie nucléaires <w id='w2'>civils</w> vers l'Arabie saoudite."
       },
       {
-        "en_tagged": "\"I did not believe she [Alice Huang] was a Chinese <w id='w6'>intelligence asset</w> or a spy, and I never received what is known as a defensive intelligence <w id='w7'>briefing</w> about her from the US government,\" Jensen Huang's statement said.",
-        "fr_b2_tagged": "« Je ne pensais pas qu'elle était un <w id='w6'>agent d'information</w> chinois ou une espionne, et je n'ai jamais reçu de <w id='w7'>briefing</w> de renseignement défensif à son sujet de la part du gouvernement américain », indique la déclaration de Jensen Huang.",
-        "fr_a2_tagged": "« Je ne pensais pas qu'elle était un <w id='w6'>agent d'information</w> ou une espionne, et je n'ai jamais eu de <w id='w7'>briefing</w> de sécurité sur elle », a écrit Jensen Huang."
+        "en_tagged": "Known as a Section 123 agreement after the provision of US law that <w id='w8'>governs</w> such deals, it would allow US companies to pursue contracts to build reactors in the kingdom. Any reactor purchase would be a separate commercial decision.",
+        "fr_b2_tagged": "Connu sous le nom d'accord de l'article 123, du nom de la disposition de la loi américaine qui <w id='w8'>régit</w> de tels accords, il permettrait aux entreprises américaines de briguer des contrats pour construire des réacteurs dans le royaume. Tout achat de réacteur constituerait une décision commerciale distincte.",
+        "fr_a2_tagged": "Connu comme un accord de l'article 123 selon la loi américaine qui <w id='w8'>régit</w> ces accords, il permettrait aux entreprises américaines de chercher des contrats pour construire des réacteurs dans le royaume. Chaque achat de réacteur serait une décision commerciale séparée."
       },
       {
-        "en_tagged": "Alice Huang, who is not related to Jensen Huang, is a former executive at Nvidia's Singapore-based customer Megaspeed and is <w id='w8'>alleged</w> to have been working with Chinese intelligence.",
-        "fr_b2_tagged": "Alice Huang, qui n'a pas de lien de parenté avec Jensen Huang, est une ancienne dirigeante de Megaspeed, un client de Nvidia basé à Singapour, et est <w id='w8'>soupçonnée</w> d'avoir travaillé avec les services de renseignement chinois.",
-        "fr_a2_tagged": "Alice Huang, qui n'est pas de la famille de Jensen Huang, est une ancienne responsable d'une entreprise cliente à Singapour, et elle est <w id='w8'>soupçonnée</w> d'avoir travaillé pour la Chine."
+        "en_tagged": "The agreement also calls for a two-year study of whether domestic uranium <w id='w9'>enrichment</w> would be commercially viable.",
+        "fr_b2_tagged": "L'accord prévoit également une étude de deux ans pour déterminer si l'<w id='w9'>enrichissement</w> d'uranium sur place serait commercialement viable.",
+        "fr_a2_tagged": "L'accord demande aussi une étude de deux ans pour voir si l'<w id='w9'>enrichissement</w> d'uranium dans le pays est rentable commercialement."
       },
       {
-        "en_tagged": "China has rejected allegations of a spying operation targeting Jensen Huang, describing these as \"groundless <w id='w9'>speculation</w>\".",
-        "fr_b2_tagged": "La Chine a rejeté les accusations d'opération d'espionnage visant Jensen Huang, qualifiant celles-ci de « <w id='w9'>spéculations</w> infondées ».",
-        "fr_a2_tagged": "La Chine a rejeté les accusations d'espionnage contre Jensen Huang, disant qu'il s'agit de « <w id='w9'>spéculations</w> sans preuves »."
+        "en_tagged": "Saudi Arabia would need further US <w id='w10'>consent</w> for <w id='w9'>enrichment</w> covered by the deal, and a separate safeguards agreement would have to be in force before Washington could give that <w id='w10'>consent</w> or support a Saudi <w id='w9'>enrichment</w> facility.",
+        "fr_b2_tagged": "L'Arabie saoudite aurait besoin d'un nouveau <w id='w10'>consentement</w> américain pour l'<w id='w9'>enrichissement</w> couvert par l'accord, et un accord de garanties distinct devrait être en vigueur avant que Washington ne puisse donner ce <w id='w10'>consentement</w> ou soutenir une installation d'<w id='w9'>enrichissement</w> saoudienne.",
+        "fr_a2_tagged": "L'Arabie saoudite aurait besoin d'un autre <w id='w10'>consentement</w> des États-Unis pour l'<w id='w9'>enrichissement</w> inclus dans l'accord, et un autre accord de sécurité devrait être appliqué avant que Washington ne donne ce <w id='w10'>consentement</w> ou aide une usine d'<w id='w9'>enrichissement</w> saoudienne."
       },
       {
-        "en_tagged": "Huang said it was his belief that \"Nvidia has not sold <w id='w30'>restricted chips</w> to any customer it believed was <w id='w31'>diverting</w> or would divert chips to China\".",
-        "fr_b2_tagged": "Huang a déclaré qu'il était convaincu que « Nvidia n'a vendu aucune <w id='w30'>puces restreintes</w> à aucun client dont il pensait qu'il <w id='w31'>détournait</w> ou détournerait des puces vers la Chine ».",
-        "fr_a2_tagged": "Huang a dit qu'il croyait que « Nvidia n'a pas vendu de <w id='w30'>puces restreintes</w> à un client qui <w id='w31'>détournait</w> des puces vers la Chine »."
+        "en_tagged": "US law requires agreements covering significant civilian nuclear cooperation to include non-proliferation <w id='w30'>safeguards</w> against the use of transferred material and technology to develop nuclear weapons.",
+        "fr_b2_tagged": "La loi américaine exige que les accords portant sur une coopération nucléaire civile significative incluent des <w id='w30'>garanties</w> de non-prolifération contre l'utilisation de matières et de technologies transférées pour développer des armes nucléaires.",
+        "fr_a2_tagged": "La loi américaine demande que les accords sur le nucléaire civil aient des <w id='w30'>garanties</w> pour ne pas fabriquer d'armes nucléaires avec le matériel donné."
       },
       {
-        "en_tagged": "He added that Megaspeed \"did not divert chips to China, to the best of my knowledge\", and said Nvidia has <w id='w32'>complied with</w> all national security and export control laws that apply to the firm.",
-        "fr_b2_tagged": "Il a ajouté que Megaspeed « n'a pas détourné de puces vers la Chine, au meilleur de ma connaissance », et a affirmé que Nvidia s'est <w id='w32'>conformé à</w> toutes les lois de sécurité nationale et de contrôle des exportations applicables à l'entreprise.",
-        "fr_a2_tagged": "Il a dit aussi que Megaspeed « n'a pas envoyé de puces en Chine, selon lui », et que Nvidia a <w id='w32'>respecté</w> toutes les lois."
+        "en_tagged": "Congress has 90 days of <w id='w31'>continuous session</w> to review the proposal. The agreement could enter into force as early as December if Congress does not block it.",
+        "fr_b2_tagged": "Le Congrès dispose de 90 jours de <w id='w31'>session continue</w> pour examiner la proposition. L'accord pourrait entrer en vigueur dès le mois de décembre si le Congrès ne le bloque pas.",
+        "fr_a2_tagged": "Le Congrès a 90 jours pour regarder la proposition. L'accord peut commencer en décembre si le Congrès ne l'arrête pas."
       },
       {
-        "en_tagged": "Huang in his statement also <w id='w33'>acknowledged</w> making \"serious mistakes in my personal life\".",
-        "fr_b2_tagged": "Dans sa déclaration, Huang a également <w id='w33'>reconnu</w> avoir commis « de graves erreurs dans ma vie personnelle ».",
-        "fr_a2_tagged": "Huang a aussi <w id='w33'>reconnu</w> des « erreurs graves dans sa vie privée »."
+        "en_tagged": "Democratic Senators Ed Markey of Massachusetts and Jeff Merkley of Oregon announced a <w id='w32'>joint resolution</w> to block the deal in October. In a joint statement, they said, “Trump should not be sharing nuclear bomb technology with a nation that US intelligence says may want nuclear weapons.”",
+        "fr_b2_tagged": "Les sénateurs démocrates Ed Markey du Massachusetts et Jeff Merkley de l'Oregon ont annoncé une <w id='w32'>résolution conjointe</w> pour bloquer l'accord en octobre. Dans une déclaration commune, ils ont déclaré : « Trump ne devrait pas partager la technologie des bombes nucléaires avec une nation que les services de renseignement américains disent vouloir potentiellement des armes nucléaires. »",
+        "fr_a2_tagged": "Les sénateurs démocrates Ed Markey et Jeff Merkley ont annoncé une <w id='w32'>résolution conjointe</w> en octobre pour bloquer l'accord. Ils ont dit que Trump ne doit pas donner de technologies nucléaires à un pays qui veut peut-être des armes."
       },
       {
-        "en_tagged": "\"I was <w id='w34'>unfaithful</w> to my wife. My actions hurt her, our children, and our families. I hope they will heal,\" his statement reads, adding that his extramarital affairs \"brought <w id='w35'>turmoil</w> to the company that my colleagues and I worked so hard to build\".",
-        "fr_b2_tagged": "« J'ai été <w id='w34'>infidèle</w> à ma femme. Mes actions l'ont blessée, ainsi que nos enfants et nos familles. J'espère qu'ils guériront », peut-on lire dans sa déclaration, qui ajoute que ses relations extra-conjugales ont « apporté le <w id='w35'>tumulte</w> dans l'entreprise que mes collègues et moi avons tant travaillée à bâtir ».",
-        "fr_a2_tagged": "« J'ai été <w id='w34'>infidèle</w> à ma femme. Mes actes l'ont blessée, ainsi que nos enfants. J'espère qu'ils vont guérir », dit-il, en ajoutant que ses affaires ont apporté du <w id='w35'>désordre</w> dans l'entreprise."
+        "en_tagged": "In the House, Democrats led by Representative Gregory Meeks introduced a separate measure in September.",
+        "fr_b2_tagged": "À la Chambre des représentants, les démocrates dirigés par le représentant Gregory Meeks ont présenté une mesure distincte en septembre.",
+        "fr_a2_tagged": "À la Chambre, les démocrates, guidés par Gregory Meeks, ont proposé un autre texte en septembre."
       },
       {
-        "en_tagged": "\"I <w id='w36'>fell short of</w> the standards expected of everyone at Nvidia. I take full responsibility for these mistakes, and I am deeply sorry.\"",
-        "fr_b2_tagged": "« Je <w id='w36'>n'ai pas été à la hauteur des</w> normes attendues de chacun chez Nvidia. J'assume l'entière responsabilité de ces erreurs et je suis profondément désolé. »",
-        "fr_a2_tagged": "« Je <w id='w36'>n'ai pas atteint</w> les normes de Nvidia. Je prends la responsabilité de ces erreurs et je suis désolé. »"
+        "en_tagged": "“A region already <w id='w33'>gripped</w> by conflict and escalation does not need another nuclear power,” the House Democrats wrote in a joint statement on the resolution.",
+        "fr_b2_tagged": "« Une région déjà <w id='w33'>en proie</w> au conflit et à l'escalade n'a pas besoin d'une autre puissance nucléaire », ont écrit les démocrates de la Chambre dans une déclaration commune sur la résolution.",
+        "fr_a2_tagged": "« Une région qui a déjà des conflits n'a pas besoin d'un autre pays nucléaire », ont écrit les démocrates dans un communiqué."
       },
       {
-        "en_tagged": "A hallway packed full of reporters shouted questions at Huang as he walked into the hearing room but he did not respond.",
-        "fr_b2_tagged": "Un couloir rempli de journalistes a crié des questions à Huang alors qu'il entrait dans la salle d'audience, mais il n'a pas répondu.",
-        "fr_a2_tagged": "Un couloir plein de journalistes a posé des questions à Huang quand il est entré dans la salle, mais il n'a rien dit."
+        "en_tagged": "To block the pact, both <w id='w34'>chambers</w> would have to pass a joint resolution that becomes law before the review period ends. If Trump vetoed it, Congress would need a two-thirds majority in each <w id='w34'>chamber</w> to <w id='w35'>override</w> him.",
+        "fr_b2_tagged": "Pour bloquer le pacte, les deux <w id='w34'>chambres</w> devraient adopter une résolution conjointe qui devienne loi avant la fin de la période d'examen. Si Trump y mettait son veto, le Congrès aurait besoin d'une majorité des deux tiers dans chaque <w id='w34'>chambre</w> pour le <w id='w35'>surmonter</w>.",
+        "fr_a2_tagged": "Pour bloquer l'accord, les deux <w id='w34'>chambres</w> doivent voter une résolution. Si Trump dit non, il faut une grande majorité dans chaque <w id='w34'>chambre</w> pour changer sa décision."
       },
       {
-        "en_tagged": "Asked at the White House about Huang's appearance, President Donald Trump - who intervened to help Huang be <w id='w37'>reinstated</w> - said he \"always felt very good about him\" and called him a \"great gentleman\".",
-        "fr_b2_tagged": "Interrogé à la Maison-Blanche sur l'apparition de Huang, le président Donald Trump — qui est intervenu pour aider Huang à être <w id='w37'>réintégré</w> — a déclaré qu'il avait « toujours eu un très bon sentiment à son égard » et l'a qualifié de « grand gentleman ».",
-        "fr_a2_tagged": "Interrogé à la Maison-Blanche, le président Donald Trump — qui a aidé Huang à être <w id='w37'>réintégré</w> — a dit qu'il avait « toujours eu une bonne opinion de lui »."
+        "en_tagged": "In July, Trump wrote on Truth Social that Saudi Arabia would have to <w id='w36'>normalise</w> ties with Israel by joining the Abraham Accords before the nuclear deal could go ahead. He <w id='w37'>submitted</w> the pact to Congress the following month.",
+        "fr_b2_tagged": "En juillet, Trump a écrit sur Truth Social que l'Arabie saoudite devrait <w id='w36'>normaliser</w> ses liens avec Israël en rejoignant les accords d'Abraham avant que l'accord nucléaire ne puisse avancer. Il a <w id='w37'>soumis</w> le pacte au Congrès le mois suivant.",
+        "fr_a2_tagged": "En juillet, Trump a écrit sur Truth Social que l'Arabie saoudite doit <w id='w36'>normaliser</w> ses relations avec Israël avec les accords d'Abraham avant l'accord nucléaire. Il a <w id='w37'>donné</w> l'accord au Congrès le mois suivant."
       }
     ],
     "expressions": [
       {
-        "en_phrase": "sensitive or confidential information",
-        "academic_alt": "classified or proprietary data",
-        "fr_phrase": "des informations sensibles ou confidentielles",
-        "cognate_hint": "confidential と confidentiel は同語源（ラテン語 confidentia）。",
-        "ja_explanation": "機密情報・部外秘データを指す標準的な表現。学術・ビジネス文書では classified（機密指定された）や proprietary（所有権・専有権のある）などの語が好まれます。"
+        "en_phrase": "seeking to block",
+        "academic_alt": "endeavoring to obstruct",
+        "fr_phrase": "cherchent à bloquer",
+        "cognate_hint": "block はフランス语の bloquer と同系統です。",
+        "ja_explanation": "英検準1級レベルの頻出語 seek (to do) は「～しようと努める・試みる」という意味で、try よりフォーマルで論説文で多用されます。"
       },
       {
-        "en_phrase": "fall short of the standards",
-        "academic_alt": "fail to satisfy the prescribed benchmarks",
-        "fr_phrase": "ne pas être à la hauteur des normes",
-        "cognate_hint": "standard と norme は「標準・規範」として意味的に対応。",
-        "ja_explanation": "「基準や期待に届かない・達しない」を意味する重要表現。学術論文での成果不足の言及や、公的な謝罪文で行動が基準に満たなかったことを述べる際によく使われます。"
+        "en_phrase": "fuel a regional arms race",
+        "academic_alt": "catalyze a regional proliferation dynamic",
+        "fr_phrase": "alimenter une course aux armements régionale",
+        "cognate_hint": "region -> région, arm -> arme, race -> c'est un faux ami partiel, mais course aux armements est l'équivalent fixe.",
+        "ja_explanation": "fuel は名詞の「燃料」だけでなく、動詞で「（火に油を注ぐように）感情や事態を悪化させる・助長する」という意味の高度な表現です。"
       },
       {
-        "en_phrase": "to the best of my knowledge",
-        "academic_alt": "insofar as currently available evidence indicates",
-        "fr_phrase": "à ma connaissance",
-        "cognate_hint": "connaissance（知識）は know（知る）に対応。",
-        "ja_explanation": "「私の知る限りでは」。議会証言や学術的な議論において、自身の発言の適用範囲を自覚している情報範囲に限定するヘッジング（主張の和らげ）表現です。"
+        "en_phrase": "enter into force",
+        "academic_alt": "take effect / become operative",
+        "fr_phrase": "entrer en vigueur",
+        "cognate_hint": "force は仏語の force と同義で、法律などが効力を持つ状態になることを示します。",
+        "ja_explanation": "条約や協定、法律が「発効する」という意味の極めて法的な重要表現です。英検の長文読解やエッセイで頻出します。"
       },
       {
-        "en_phrase": "take full responsibility",
-        "academic_alt": "assume comprehensive accountability",
-        "fr_phrase": "assumer la pleine responsabilité",
-        "cognate_hint": "responsibility と responsabilité は同語源。",
-        "ja_explanation": "「全責任を負う」。公的な謝罪や説明責任を述べる場面の定型句。学術・ビジネスの文脈では assume accountability（説明責任を引き受ける）も頻出します。"
+        "en_phrase": "override a veto",
+        "academic_alt": "set aside a presidential rejection",
+        "fr_phrase": "contourner un veto",
+        "cognate_hint": "veto は国際共通語であり、français でもそのまま veto と言います。",
+        "ja_explanation": "アメリカの三権分立における「拒否権を覆す（再可決する）」という政治・法律文脈の必須コロケーションです。"
       }
     ],
     "slash_reading": [
       {
-        "fr_original": "Jensen Huang a déclaré qu'il n'avait pas fourni d'informations confidentielles.",
-        "en_meaning": "Jensen Huang declared that he had not provided confidential information.",
-        "ja_meaning": "ジェンスン・フアン氏は機密情報を提供していないと述べた。",
+        "fr_original": "Les sénateurs américains s'apprêtent à voter sur une résolution.",
+        "en_meaning": "US senators are about to vote on a resolution.",
+        "ja_meaning": "米国の上院議員らは決議案の採決を間近に控えている。",
         "chunks": [
           {
             "role": "S",
-            "text": "Jensen Huang",
-            "note": "主語（人名）"
+            "text": "Les sénateurs américains",
+            "note": "主語（複数形）"
           },
           {
             "role": "V",
-            "text": "a déclaré",
-            "note": "動詞（複合過去：述べた）"
+            "text": "s'apprêtent à voter",
+            "note": "代動詞s'apprêter à + 不定詞（～する準備ができている・～しようとしている）"
           },
           {
-            "role": "O",
-            "text": "qu'il n'avait pas fourni d'informations confidentielles",
-            "note": "目的語となる従属節（～を提供しなかったということ）"
+            "role": "M",
+            "text": "sur une résolution",
+            "note": "前置詞surによる対象の修飾"
           }
         ],
         "verbs": [
           {
-            "word": "a déclaré",
-            "lemma": "déclarer",
-            "tense": "複合過去",
-            "meaning": "述べる、宣言する"
-          },
-          {
-            "word": "avait fourni",
-            "lemma": "fournir",
-            "tense": "大過去",
-            "meaning": "提供する"
+            "word": "s'apprêtent",
+            "lemma": "s'apprêter",
+            "tense": "現在形",
+            "meaning": "～しようとしている"
           }
         ]
       },
       {
-        "fr_original": "Nvidia a respecté toutes les lois sur le contrôle des exportations.",
-        "en_meaning": "Nvidia complied with all export control laws.",
-        "ja_meaning": "Nvidiaは輸出管理に関するすべての法律を遵守した。",
+        "fr_original": "L'accord pourrait entrer en vigueur en décembre.",
+        "en_meaning": "The agreement could enter into force in December.",
+        "ja_meaning": "その協定は12月にも発効する可能性がある。",
         "chunks": [
           {
             "role": "S",
-            "text": "Nvidia",
-            "note": "主語（企業名）"
+            "text": "L'accord",
+            "note": "主語（男性単数）"
           },
           {
             "role": "V",
-            "text": "a respecté",
-            "note": "動詞（複合過去：遵守した）"
+            "text": "pourrait",
+            "note": "助動詞pouvoirの条件法現在（婉曲的な可能性）"
           },
           {
-            "role": "O",
-            "text": "toutes les lois",
-            "note": "目的語（すべての法律を）"
+            "role": "V",
+            "text": "entrer en vigueur",
+            "note": "本動詞の不定詞（発効する）"
           },
           {
             "role": "M",
-            "text": "sur le contrôle des exportations",
-            "note": "修飾語句（輸出管理に関する）"
+            "text": "en décembre",
+            "note": "時を表す副詞句"
           }
         ],
         "verbs": [
           {
-            "word": "a respecté",
-            "lemma": "respecter",
-            "tense": "複合過去",
-            "meaning": "遵守する、尊重する"
+            "word": "pourrait",
+            "lemma": "pouvoir",
+            "tense": "条件法現在",
+            "meaning": "～かもしれない"
           }
         ]
       }
     ],
     "travel_apps": [
       {
-        "from_news_fr": "informations",
-        "from_news_ja": "情報",
-        "situation": "観光案内所（Office de tourisme）でパンフレットや案内を頼む時",
-        "travel_fr": "Bonjour, je voudrais des informations sur les visitesのヴィル, s'il vous plaît.",
-        "travel_ja": "こんにちは、市内観光についての情報をいただけますか？",
-        "tip": "フランス語で「情報」は通例、複数形の「des informations」で使われます。簡略化して「des infos」と表現されることも多いです。"
+        "from_news_fr": "entrer en vigueur",
+        "from_news_ja": "発効する",
+        "situation": "美術館やメトロの新しい料金制度・ルールについて尋ねる時",
+        "travel_fr": "Quand est-ce que ce nouveau tarif entre en vigueur ?",
+        "travel_ja": "この新しい料金はいつから適用（発効）されますか？",
+        "tip": "tarif（料金）や règle（規則）がいつから有効になるか尋ねる際に便利な表現です。"
       },
       {
-        "from_news_fr": "responsabilité",
-        "from_news_ja": "責任",
-        "situation": "ホテルや駅でトラブルが発生し、責任者と話したい時",
-        "travel_fr": "Qui est le responsable de l'hôtel, s'il vous plaît ?",
-        "travel_ja": "こちらのホテルの責任者（マネージャー）はどなたですか？",
-        "tip": "形容詞・名詞の「responsable（責任者）」を覚えておくと、トラブル対応時にスムーズに担当者を呼んでもらうことができます。"
+        "from_news_fr": "résolution",
+        "from_news_ja": "決議・解決",
+        "situation": "ホテルの予約トラブルなどで問題の解決を求める時",
+        "travel_fr": "Je souhaite une résolution rapide de ce problème de réservation.",
+        "travel_ja": "この予約問題の迅速な解決を希望します。",
+        "tip": "travel_fr のように「問題の解決」という意味でも resolution は使えます。"
       }
     ],
     "quiz": {
       "q1": {
-        "question": "The experimental results _____ expected standards, prompting the research team to revise their hypothesis.",
+        "question": "Opponents warn the deal could _____ a regional arms race in the Middle East.",
         "options": [
-          "fell short of",
-          "took full of",
-          "brought turmoil to",
-          "complied with all"
+          "fuel",
+          "extinguish",
+          "suppress",
+          "mitigate"
         ],
         "answer": 0,
-        "explanation": "「fall short of」で「（基準や期待）に達しない」という意味になります。本文中では「I fell short of the standards expected...」として登場しました。"
+        "explanation": "文脈上、「軍拡競争に火をつける、助長する」という意味の動詞が必要であり、fuel が適切です。"
       },
       "q2": {
-        "question": "本文の「à ma connaissance」に対応するフランス語フレーズの意味として、最も適切な日本語はどれですか？",
+        "question": "フランス語の「entrer en vigueur」の意味として正しいものはどれか。",
         "options": [
-          "私の経験から言えば",
-          "私の知る限りでは",
-          "私の個人的な意見では",
-          "私の責任において"
+          "力を入れて入る",
+          "効力を生じる（発効する）",
+          "強引に交渉する",
+          "有効期限を延ばす"
         ],
         "answer": 1,
-        "explanation": "「à ma connaissance」は英語の「to the best of my knowledge」に相当し、「私の知る限りでは」という意味を表します。"
+        "explanation": "entrer en vigueur は法律や条約などが「発効する、施行される」という意味の定型表現です。"
       },
       "q3": {
-        "prompt": "ニュースのトピック（企業のコンプライアンス）に関連して、「企業は輸出管理法を遵守する厳格な責任を負っている」という意味の学術的英作文を作成しなさい。",
-        "model_answer": "Corporations bear a strict responsibility to fully comply with export control regulations.",
-        "notes": "「責任を負う」は bear/assume responsibility、「遵守する」は comply with、「輸出管理法・規制」は export control regulations/laws を用いると学術的で洗練された表現になります。"
+        "prompt": "サウジアラビアとの原子力協定締結が地域情勢に与える影響について、英語で1文で述べなさい。",
+        "model_answer": "Critics argue that sharing civilian nuclear technology with Saudi Arabia risks igniting a dangerous proliferation cascade across the Middle East.",
+        "notes": "risks igniting（引き起こすリスクがある）、proliferation cascade（拡散の連鎖＝連鎖的な核保有の動き）などの高度な英検語彙を用いて論理的にまとめています。"
       }
     }
   }

@@ -1,0 +1,395 @@
+{
+  "date": "2026-12-03",
+  "category": "Military & Geopolitics",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/features/2026/12/2/why-are-democrats-seeking-to-block-trumps-nuclear-deal-with-saudi-arabia?traffic_source=rss",
+  "lesson": {
+    "title_en": "Why are Democrats seeking to block Trump’s nuclear deal with Saudi Arabia?",
+    "title_fr": "Pourquoi les démocrates cherchent-ils à bloquer l'accord nucléaire de Trump avec l'Arabie saoudite ?",
+    "vocab": {
+      "w1": {
+        "en": "resolution",
+        "fr": "résolution",
+        "pos": "名詞",
+        "lemma": "résolution",
+        "cognate": "ラテン語由来の共通語根",
+        "ja": "決議案",
+        "note": "政治や議会の文脈でよく使われる公式な決定・議案です。"
+      },
+      "w2": {
+        "en": "civilian",
+        "fr": "civil",
+        "pos": "形容詞",
+        "lemma": "civil",
+        "cognate": "英語のcivilとほぼ同じ綴り",
+        "ja": "民間の、原子力の平和利用の",
+        "note": "軍事（military）の対義語として用いられます。"
+      },
+      "w3": {
+        "en": "opponents",
+        "fr": "opposants",
+        "pos": "名詞",
+        "lemma": "opposant",
+        "cognate": "反対者を意味するフランス語と英語の同系語",
+        "ja": "反対派、反対者",
+        "note": "政策や法案に反対する人々を指します。"
+      },
+      "w4": {
+        "en": "arms race",
+        "fr": "course aux armements",
+        "pos": "名詞句",
+        "lemma": "course aux armements",
+        "cognate": "なし",
+        "ja": "軍拡競争",
+        "note": "国家間における軍事力・兵器の拡張競争を表す定型表現です。"
+      },
+      "w5": {
+        "en": "proposal",
+        "fr": "proposition",
+        "pos": "名詞",
+        "lemma": "proposition",
+        "cognate": "proposalと語源が同じ",
+        "ja": "提案",
+        "note": "計画や意見を公に提示することを指します。"
+      },
+      "w6": {
+        "en": "pact",
+        "fr": "pacte",
+        "pos": "名詞",
+        "lemma": "pacte",
+        "cognate": "pactとフランス語のpacte",
+        "ja": "条約、協定",
+        "note": "国家間の厳粛な合意や協定を意味します。"
+      },
+      "w7": {
+        "en": "exports",
+        "fr": "exportations",
+        "pos": "名詞",
+        "lemma": "exportation",
+        "cognate": "exportと共通の語源",
+        "ja": "輸出",
+        "note": "経済・貿易の文脈で頻出する語彙です。"
+      },
+      "w8": {
+        "en": "governs",
+        "fr": "régit",
+        "pos": "動詞",
+        "lemma": "régir",
+        "cognate": "ガバナンス（governance）と同系統",
+        "ja": "支配する、規定する",
+        "note": "法律や規則が対象を管轄・規律する場合に使われます。"
+      },
+      "w9": {
+        "en": "enrichment",
+        "fr": "enrichissement",
+        "pos": "名詞",
+        "lemma": "enrichissement",
+        "cognate": "enrich（豊かにする）の派生語",
+        "ja": "濃縮",
+        "note": "原子力分野ではウランの濃縮プロセスを指します。"
+      },
+      "w10": {
+        "en": "consent",
+        "fr": "consentement",
+        "pos": "名詞",
+        "lemma": "consentement",
+        "cognate": "consent（同意する）の名詞形",
+        "ja": "同意、承認",
+        "note": "公式な許可や承諾を意味します。"
+      },
+      "w30": {
+        "en": "safeguards",
+        "fr": "garanties",
+        "pos": "名詞",
+        "lemma": "garantie",
+        "cognate": "英語の guarantee に関連します",
+        "ja": "安全措置、保障措置",
+        "note": "原子力分野や国際法において、兵器転用を防ぐための査察や規則を指す重要な語です。"
+      },
+      "w31": {
+        "en": "continuous session",
+        "fr": "session continue",
+        "pos": "名詞句",
+        "lemma": "session continue",
+        "cognate": "英語の session と continuous から直感的に理解できます",
+        "ja": "継続会期",
+        "note": "議会の活動期間が中断なく続くことを表し、審査期間の計算に関わります。"
+      },
+      "w32": {
+        "en": "joint resolution",
+        "fr": "résolution conjointe",
+        "pos": "名詞句",
+        "lemma": "résolution conjointe",
+        "cognate": "resolution はフランス語の résolution です",
+        "ja": "共同決議",
+        "note": "アメリカ議会の両院が共同で提出・採択する議案の一種です。"
+      },
+      "w33": {
+        "en": "gripped",
+        "fr": "en proie",
+        "pos": "形容詞的表現",
+        "lemma": "en proie",
+        "cognate": "直訳ではなく「～の餌食となっている、に襲われている」という意味になります",
+        "ja": "（危機や恐怖などに）捉えられた、苦しめられている",
+        "note": "感情や状況が強く支配している状態を描写するジャーナリズム表現です。"
+      },
+      "w34": {
+        "en": "chambers",
+        "fr": "chambres",
+        "pos": "名詞",
+        "lemma": "chambre",
+        "cognate": "英語の chamber と同じ語源です",
+        "ja": "（議会の）院",
+        "note": "アメリカの上院（Senate）と下院（House of Representatives）の両方を指します。"
+      },
+      "w35": {
+        "en": "override",
+        "fr": "surmonter",
+        "pos": "動詞",
+        "lemma": "surmonter",
+        "cognate": "特になし",
+        "ja": "（拒否権などを）覆す、無効にする",
+        "note": "大統領の拒否権（veto）を議会が再議決によって無効化する場合に使われます。"
+      },
+      "w36": {
+        "en": "normalise",
+        "fr": "normaliser",
+        "pos": "動詞",
+        "lemma": "normaliser",
+        "cognate": "英語の normalize とスペルがほぼ同じです",
+        "ja": "正常化する",
+        "note": "国家間の外交関係などを元通り、あるいは正常な状態に戻すことを指します。"
+      },
+      "w37": {
+        "en": "submitted",
+        "fr": "soumis",
+        "pos": "動詞（過去分詞）",
+        "lemma": "soumettre",
+        "cognate": "英語の submit とはラテン語源を共有します",
+        "ja": "提出した",
+        "note": "法案や文書を公式に権限のある機関や人物に差し出す際に用いるフォーマルな語です。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "US senators are days away from voting on a <w id='w1'>resolution</w> to block a <w id='w2'>civilian</w> nuclear agreement with Saudi Arabia.",
+        "fr_b2_tagged": "Les sénateurs américains sont sur le point de voter une <w id='w1'>résolution</w> visant à bloquer un accord nucléaire <w id='w2'>civil</w> avec l'Arabie saoudite.",
+        "fr_a2_tagged": "Les sénateurs des États-Unis vont bientôt voter une <w id='w1'>résolution</w> pour bloquer un accord nucléaire <w id='w2'>civil</w> avec l'Arabie saoudite."
+      },
+      {
+        "en_tagged": "Two United States senators leading an effort to block US President Donald Trump’s <w id='w2'>civilian</w> nuclear agreement with Saudi Arabia say they expect a Senate floor vote as early as this week.",
+        "fr_b2_tagged": "Deux sénateurs américains qui mènent les efforts pour bloquer l'accord nucléaire <w id='w2'>civil</w> du président américain Donald Trump avec l'Arabie saoudite affirment s'attendre à un vote en séance plénière au Sénat dès cette semaine.",
+        "fr_a2_tagged": "Deux sénateurs américains qui veulent bloquer l'accord nucléaire <w id='w2'>civil</w> du président Donald Trump avec l'Arabie saoudite disent qu'ils attendent un vote au Sénat dès cette semaine."
+      },
+      {
+        "en_tagged": "<w id='w3'>Opponents</w> warn the deal could bring Saudi Arabia closer to being able to build a nuclear weapon and fuel a regional <w id='w4'>arms race</w>.",
+        "fr_b2_tagged": "Les <w id='w3'>opposants</w> préviennent que cet accord pourrait rapprocher l'Arabie saoudite de la capacité de fabriquer une arme nucléaire et alimenter une <w id='w4'>course aux armements</w> régionale.",
+        "fr_a2_tagged": "Les <w id='w3'>opposants</w> préviennent que cet accord peut aider l'Arabie saoudite à construire une arme nucléaire et créer une <w id='w4'>course aux armements</w> dans la région."
+      },
+      {
+        "en_tagged": "Trump announced the <w id='w5'>proposal</w> in July and submitted it to Congress in August, opening a review period during which lawmakers can block it.",
+        "fr_b2_tagged": "Trump a annoncé cette <w id='w5'>proposition</w> en juillet et l'a soumise au Congrès en août, ouvrant une période d'examen durant laquelle les législateurs peuvent la bloquer.",
+        "fr_a2_tagged": "Trump a annoncé cette <w id='w5'>proposition</w> en juillet et l'a envoyée au Congrès en août, ce qui permet aux députés de l'examiner et de la bloquer."
+      },
+      {
+        "en_tagged": "The proposed 30-year <w id='w6'>pact</w> would provide a framework for US <w id='w7'>exports</w> of <w id='w2'>civilian</w> nuclear material, equipment and technology to Saudi Arabia.",
+        "fr_b2_tagged": "Ce <w id='w6'>pacte</w> proposé d'une durée de 30 ans fournirait un cadre pour les <w id='w7'>exportations</w> américaines de matériel, d'équipements et de technologie nucléaires <w id='w2'>civils</w> vers l'Arabie saoudite.",
+        "fr_a2_tagged": "Ce <w id='w6'>pacte</w> de 30 ans donnerait un cadre pour les <w id='w7'>exportations</w> américaines de matériel, d'équipements et de technologie nucléaires <w id='w2'>civils</w> vers l'Arabie saoudite."
+      },
+      {
+        "en_tagged": "Known as a Section 123 agreement after the provision of US law that <w id='w8'>governs</w> such deals, it would allow US companies to pursue contracts to build reactors in the kingdom. Any reactor purchase would be a separate commercial decision.",
+        "fr_b2_tagged": "Connu sous le nom d'accord de l'article 123, du nom de la disposition de la loi américaine qui <w id='w8'>régit</w> de tels accords, il permettrait aux entreprises américaines de briguer des contrats pour construire des réacteurs dans le royaume. Tout achat de réacteur constituerait une décision commerciale distincte.",
+        "fr_a2_tagged": "Connu comme un accord de l'article 123 selon la loi américaine qui <w id='w8'>régit</w> ces accords, il permettrait aux entreprises américaines de chercher des contrats pour construire des réacteurs dans le royaume. Chaque achat de réacteur serait une décision commerciale séparée."
+      },
+      {
+        "en_tagged": "The agreement also calls for a two-year study of whether domestic uranium <w id='w9'>enrichment</w> would be commercially viable.",
+        "fr_b2_tagged": "L'accord prévoit également une étude de deux ans pour déterminer si l'<w id='w9'>enrichissement</w> d'uranium sur place serait commercialement viable.",
+        "fr_a2_tagged": "L'accord demande aussi une étude de deux ans pour voir si l'<w id='w9'>enrichissement</w> d'uranium dans le pays est rentable commercialement."
+      },
+      {
+        "en_tagged": "Saudi Arabia would need further US <w id='w10'>consent</w> for <w id='w9'>enrichment</w> covered by the deal, and a separate safeguards agreement would have to be in force before Washington could give that <w id='w10'>consent</w> or support a Saudi <w id='w9'>enrichment</w> facility.",
+        "fr_b2_tagged": "L'Arabie saoudite aurait besoin d'un nouveau <w id='w10'>consentement</w> américain pour l'<w id='w9'>enrichissement</w> couvert par l'accord, et un accord de garanties distinct devrait être en vigueur avant que Washington ne puisse donner ce <w id='w10'>consentement</w> ou soutenir une installation d'<w id='w9'>enrichissement</w> saoudienne.",
+        "fr_a2_tagged": "L'Arabie saoudite aurait besoin d'un autre <w id='w10'>consentement</w> des États-Unis pour l'<w id='w9'>enrichissement</w> inclus dans l'accord, et un autre accord de sécurité devrait être appliqué avant que Washington ne donne ce <w id='w10'>consentement</w> ou aide une usine d'<w id='w9'>enrichissement</w> saoudienne."
+      },
+      {
+        "en_tagged": "US law requires agreements covering significant civilian nuclear cooperation to include non-proliferation <w id='w30'>safeguards</w> against the use of transferred material and technology to develop nuclear weapons.",
+        "fr_b2_tagged": "La loi américaine exige que les accords portant sur une coopération nucléaire civile significative incluent des <w id='w30'>garanties</w> de non-prolifération contre l'utilisation de matières et de technologies transférées pour développer des armes nucléaires.",
+        "fr_a2_tagged": "La loi américaine demande que les accords sur le nucléaire civil aient des <w id='w30'>garanties</w> pour ne pas fabriquer d'armes nucléaires avec le matériel donné."
+      },
+      {
+        "en_tagged": "Congress has 90 days of <w id='w31'>continuous session</w> to review the proposal. The agreement could enter into force as early as December if Congress does not block it.",
+        "fr_b2_tagged": "Le Congrès dispose de 90 jours de <w id='w31'>session continue</w> pour examiner la proposition. L'accord pourrait entrer en vigueur dès le mois de décembre si le Congrès ne le bloque pas.",
+        "fr_a2_tagged": "Le Congrès a 90 jours pour regarder la proposition. L'accord peut commencer en décembre si le Congrès ne l'arrête pas."
+      },
+      {
+        "en_tagged": "Democratic Senators Ed Markey of Massachusetts and Jeff Merkley of Oregon announced a <w id='w32'>joint resolution</w> to block the deal in October. In a joint statement, they said, “Trump should not be sharing nuclear bomb technology with a nation that US intelligence says may want nuclear weapons.”",
+        "fr_b2_tagged": "Les sénateurs démocrates Ed Markey du Massachusetts et Jeff Merkley de l'Oregon ont annoncé une <w id='w32'>résolution conjointe</w> pour bloquer l'accord en octobre. Dans une déclaration commune, ils ont déclaré : « Trump ne devrait pas partager la technologie des bombes nucléaires avec une nation que les services de renseignement américains disent vouloir potentiellement des armes nucléaires. »",
+        "fr_a2_tagged": "Les sénateurs démocrates Ed Markey et Jeff Merkley ont annoncé une <w id='w32'>résolution conjointe</w> en octobre pour bloquer l'accord. Ils ont dit que Trump ne doit pas donner de technologies nucléaires à un pays qui veut peut-être des armes."
+      },
+      {
+        "en_tagged": "In the House, Democrats led by Representative Gregory Meeks introduced a separate measure in September.",
+        "fr_b2_tagged": "À la Chambre des représentants, les démocrates dirigés par le représentant Gregory Meeks ont présenté une mesure distincte en septembre.",
+        "fr_a2_tagged": "À la Chambre, les démocrates, guidés par Gregory Meeks, ont proposé un autre texte en septembre."
+      },
+      {
+        "en_tagged": "“A region already <w id='w33'>gripped</w> by conflict and escalation does not need another nuclear power,” the House Democrats wrote in a joint statement on the resolution.",
+        "fr_b2_tagged": "« Une région déjà <w id='w33'>en proie</w> au conflit et à l'escalade n'a pas besoin d'une autre puissance nucléaire », ont écrit les démocrates de la Chambre dans une déclaration commune sur la résolution.",
+        "fr_a2_tagged": "« Une région qui a déjà des conflits n'a pas besoin d'un autre pays nucléaire », ont écrit les démocrates dans un communiqué."
+      },
+      {
+        "en_tagged": "To block the pact, both <w id='w34'>chambers</w> would have to pass a joint resolution that becomes law before the review period ends. If Trump vetoed it, Congress would need a two-thirds majority in each <w id='w34'>chamber</w> to <w id='w35'>override</w> him.",
+        "fr_b2_tagged": "Pour bloquer le pacte, les deux <w id='w34'>chambres</w> devraient adopter une résolution conjointe qui devienne loi avant la fin de la période d'examen. Si Trump y mettait son veto, le Congrès aurait besoin d'une majorité des deux tiers dans chaque <w id='w34'>chambre</w> pour le <w id='w35'>surmonter</w>.",
+        "fr_a2_tagged": "Pour bloquer l'accord, les deux <w id='w34'>chambres</w> doivent voter une résolution. Si Trump dit non, il faut une grande majorité dans chaque <w id='w34'>chambre</w> pour changer sa décision."
+      },
+      {
+        "en_tagged": "In July, Trump wrote on Truth Social that Saudi Arabia would have to <w id='w36'>normalise</w> ties with Israel by joining the Abraham Accords before the nuclear deal could go ahead. He <w id='w37'>submitted</w> the pact to Congress the following month.",
+        "fr_b2_tagged": "En juillet, Trump a écrit sur Truth Social que l'Arabie saoudite devrait <w id='w36'>normaliser</w> ses liens avec Israël en rejoignant les accords d'Abraham avant que l'accord nucléaire ne puisse avancer. Il a <w id='w37'>soumis</w> le pacte au Congrès le mois suivant.",
+        "fr_a2_tagged": "En juillet, Trump a écrit sur Truth Social que l'Arabie saoudite doit <w id='w36'>normaliser</w> ses relations avec Israël avec les accords d'Abraham avant l'accord nucléaire. Il a <w id='w37'>donné</w> l'accord au Congrès le mois suivant."
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "seeking to block",
+        "academic_alt": "endeavoring to obstruct",
+        "fr_phrase": "cherchent à bloquer",
+        "cognate_hint": "block はフランス语の bloquer と同系統です。",
+        "ja_explanation": "英検準1級レベルの頻出語 seek (to do) は「～しようと努める・試みる」という意味で、try よりフォーマルで論説文で多用されます。"
+      },
+      {
+        "en_phrase": "fuel a regional arms race",
+        "academic_alt": "catalyze a regional proliferation dynamic",
+        "fr_phrase": "alimenter une course aux armements régionale",
+        "cognate_hint": "region -> région, arm -> arme, race -> c'est un faux ami partiel, mais course aux armements est l'équivalent fixe.",
+        "ja_explanation": "fuel は名詞の「燃料」だけでなく、動詞で「（火に油を注ぐように）感情や事態を悪化させる・助長する」という意味の高度な表現です。"
+      },
+      {
+        "en_phrase": "enter into force",
+        "academic_alt": "take effect / become operative",
+        "fr_phrase": "entrer en vigueur",
+        "cognate_hint": "force は仏語の force と同義で、法律などが効力を持つ状態になることを示します。",
+        "ja_explanation": "条約や協定、法律が「発効する」という意味の極めて法的な重要表現です。英検の長文読解やエッセイで頻出します。"
+      },
+      {
+        "en_phrase": "override a veto",
+        "academic_alt": "set aside a presidential rejection",
+        "fr_phrase": "contourner un veto",
+        "cognate_hint": "veto は国際共通語であり、français でもそのまま veto と言います。",
+        "ja_explanation": "アメリカの三権分立における「拒否権を覆す（再可決する）」という政治・法律文脈の必須コロケーションです。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "Les sénateurs américains s'apprêtent à voter sur une résolution.",
+        "en_meaning": "US senators are about to vote on a resolution.",
+        "ja_meaning": "米国の上院議員らは決議案の採決を間近に控えている。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Les sénateurs américains",
+            "note": "主語（複数形）"
+          },
+          {
+            "role": "V",
+            "text": "s'apprêtent à voter",
+            "note": "代動詞s'apprêter à + 不定詞（～する準備ができている・～しようとしている）"
+          },
+          {
+            "role": "M",
+            "text": "sur une résolution",
+            "note": "前置詞surによる対象の修飾"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "s'apprêtent",
+            "lemma": "s'apprêter",
+            "tense": "現在形",
+            "meaning": "～しようとしている"
+          }
+        ]
+      },
+      {
+        "fr_original": "L'accord pourrait entrer en vigueur en décembre.",
+        "en_meaning": "The agreement could enter into force in December.",
+        "ja_meaning": "その協定は12月にも発効する可能性がある。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "L'accord",
+            "note": "主語（男性単数）"
+          },
+          {
+            "role": "V",
+            "text": "pourrait",
+            "note": "助動詞pouvoirの条件法現在（婉曲的な可能性）"
+          },
+          {
+            "role": "V",
+            "text": "entrer en vigueur",
+            "note": "本動詞の不定詞（発効する）"
+          },
+          {
+            "role": "M",
+            "text": "en décembre",
+            "note": "時を表す副詞句"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "pourrait",
+            "lemma": "pouvoir",
+            "tense": "条件法現在",
+            "meaning": "～かもしれない"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "entrer en vigueur",
+        "from_news_ja": "発効する",
+        "situation": "美術館やメトロの新しい料金制度・ルールについて尋ねる時",
+        "travel_fr": "Quand est-ce que ce nouveau tarif entre en vigueur ?",
+        "travel_ja": "この新しい料金はいつから適用（発効）されますか？",
+        "tip": "tarif（料金）や règle（規則）がいつから有効になるか尋ねる際に便利な表現です。"
+      },
+      {
+        "from_news_fr": "résolution",
+        "from_news_ja": "決議・解決",
+        "situation": "ホテルの予約トラブルなどで問題の解決を求める時",
+        "travel_fr": "Je souhaite une résolution rapide de ce problème de réservation.",
+        "travel_ja": "この予約問題の迅速な解決を希望します。",
+        "tip": "travel_fr のように「問題の解決」という意味でも resolution は使えます。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "Opponents warn the deal could _____ a regional arms race in the Middle East.",
+        "options": [
+          "fuel",
+          "extinguish",
+          "suppress",
+          "mitigate"
+        ],
+        "answer": 0,
+        "explanation": "文脈上、「軍拡競争に火をつける、助長する」という意味の動詞が必要であり、fuel が適切です。"
+      },
+      "q2": {
+        "question": "フランス語の「entrer en vigueur」の意味として正しいものはどれか。",
+        "options": [
+          "力を入れて入る",
+          "効力を生じる（発効する）",
+          "強引に交渉する",
+          "有効期限を延ばす"
+        ],
+        "answer": 1,
+        "explanation": "entrer en vigueur は法律や条約などが「発効する、施行される」という意味の定型表現です。"
+      },
+      "q3": {
+        "prompt": "サウジアラビアとの原子力協定締結が地域情勢に与える影響について、英語で1文で述べなさい。",
+        "model_answer": "Critics argue that sharing civilian nuclear technology with Saudi Arabia risks igniting a dangerous proliferation cascade across the Middle East.",
+        "notes": "risks igniting（引き起こすリスクがある）、proliferation cascade（拡散の連鎖＝連鎖的な核保有の動き）などの高度な英検語彙を用いて論理的にまとめています。"
+      }
+    }
+  }
+}
