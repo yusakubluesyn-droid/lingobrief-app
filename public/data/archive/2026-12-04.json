@@ -1,0 +1,397 @@
+{
+  "date": "2026-12-04",
+  "category": "Technology",
+  "source": "BBC Technology",
+  "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+  "lesson": {
+    "title_en": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "title_fr": "Jensen Huang déclare que des puces d'IA ont été introduites en Chine en fraude lors d'une audition sénatoriale houleuse",
+    "vocab": {
+      "w1": {
+        "en": "grilling",
+        "fr": "interrogatoire serré",
+        "pos": "名詞",
+        "lemma": "interrogatoire serré",
+        "cognate": "なし",
+        "ja": "厳しい尋問",
+        "note": "政治家やメディアによる厳しい追及や尋問を表す表現です。"
+      },
+      "w2": {
+        "en": "billionaire",
+        "fr": "milliardaire",
+        "pos": "名詞",
+        "lemma": "milliardaire",
+        "cognate": "milliardaire (仏)",
+        "ja": "大富豪、ビリオネア",
+        "note": "英語とフランス語で綴りと意味が非常によく似ている同根語です。"
+      },
+      "w3": {
+        "en": "smuggled",
+        "fr": "introduits clandestinement",
+        "pos": "動詞（過去分詞）",
+        "lemma": "introduire clandestinement",
+        "cognate": "なし",
+        "ja": "密輸された",
+        "note": "法律や規制を破って不法に持ち込まれることを意味します。"
+      },
+      "w4": {
+        "en": "regretfully",
+        "fr": "avec regret",
+        "pos": "副詞",
+        "lemma": "avec regret",
+        "cognate": "なし",
+        "ja": "残念ながら",
+        "note": "遺憾の意を示す際に使われる丁寧な表現です。"
+      },
+      "w5": {
+        "en": "reinstated",
+        "fr": "réintégré",
+        "pos": "動詞（過去分詞）",
+        "lemma": "réintégrer",
+        "cognate": "réintégrer (仏)",
+        "ja": "復職させられた",
+        "note": "一度解任されたり辞任したりした人が、再び元の役職に戻ることです。"
+      },
+      "w6": {
+        "en": "damaging",
+        "fr": "nuisible",
+        "pos": "形容詞",
+        "lemma": "nuisible",
+        "cognate": "なし",
+        "ja": "打撃を与える、有害な",
+        "note": "評判や立場などに悪影響を及ぼす様子を表します。"
+      },
+      "w7": {
+        "en": "extramarital",
+        "fr": "extramarital",
+        "pos": "形容詞",
+        "lemma": "extramarital",
+        "cognate": "extramarital (仏)",
+        "ja": "結婚外の、不倫の",
+        "note": "配偶者以外の相手との関係を表す専門的な形容詞です。"
+      },
+      "w8": {
+        "en": "stepped down",
+        "fr": "a démissionné",
+        "pos": "動詞句",
+        "lemma": "démissionner",
+        "cognate": "なし",
+        "ja": "辞任した",
+        "note": "役職や地位から自発的に身を引くことを意味する一般的なイディオムです。"
+      },
+      "w30": {
+        "en": "Acknowledging",
+        "fr": "Reconnaissant",
+        "pos": "動詞 (分詞)",
+        "lemma": "reconnaître",
+        "cognate": "アノレッジ (承認・認知)",
+        "ja": "認めること",
+        "note": "分詞構文で「〜を認めて」という意味を表します。"
+      },
+      "w31": {
+        "en": "sensitive information",
+        "fr": "informations sensibles",
+        "pos": "名詞句",
+        "lemma": "information sensible",
+        "cognate": "センシティブ・インフォメーション",
+        "ja": "機密情報",
+        "note": "安全保障や個人情報などの重大な秘密情報を指す頻出表現です。"
+      },
+      "w32": {
+        "en": "investigation",
+        "fr": "enquête",
+        "pos": "名詞",
+        "lemma": "enquête",
+        "cognate": "インベスティゲーション",
+        "ja": "調査、捜査",
+        "note": "公的な機関や企業による徹底的な調べを表します。"
+      },
+      "w33": {
+        "en": "evidence",
+        "fr": "preuves",
+        "pos": "名詞",
+        "lemma": "preuve",
+        "cognate": "エビデンス",
+        "ja": "証拠",
+        "note": "主張や疑惑を裏付ける根拠。"
+      },
+      "w34": {
+        "en": "authorities",
+        "fr": "autorités",
+        "pos": "名詞",
+        "lemma": "autorité",
+        "cognate": "オーソリティ",
+        "ja": "当局",
+        "note": "政府や警察などの公的機関を指します。"
+      },
+      "w35": {
+        "en": "suspicions",
+        "fr": "soupçons",
+        "pos": "名詞",
+        "lemma": "soupçon",
+        "cognate": "サスピション (サスペクションの類縁)",
+        "ja": "疑惑、嫌疑",
+        "note": "確証はないが怪しむ気持ちや状況。"
+      },
+      "w36": {
+        "en": "diverted",
+        "fr": "détournées",
+        "pos": "動詞 (受動分詞)",
+        "lemma": "détourner",
+        "cognate": "ダイバート (迂回・流用)",
+        "ja": "流用された、転売された",
+        "note": "本来の目的地とは違う場所に不正に回されること。"
+      },
+      "w37": {
+        "en": "impression",
+        "fr": "impression",
+        "pos": "名詞",
+        "lemma": "impression",
+        "cognate": "インプレッション",
+        "ja": "印象",
+        "note": "「〜という印象を受けた」のように使います。"
+      },
+      "w38": {
+        "en": "astounding",
+        "fr": "stupéfiant",
+        "pos": "形容詞",
+        "lemma": "stupéfiant",
+        "cognate": "アスタウンディング",
+        "ja": "驚くべき、呆れた",
+        "note": "信じられないほど意外である様子を表します。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "Watch: Key moments from Jensen Huangâs first public US Senate hearing",
+        "fr_b2_tagged": "Regardez : Les moments clés de la première audition publique de Jensen Huang au Sénat américain",
+        "fr_a2_tagged": "Regardez : Les moments importants de la première audition de Jensen Huang au Sénat des États-Unis"
+      },
+      {
+        "en_tagged": "Nvidia boss Jensen Huang has told US senators he believes the firm's AI chips were <w id='w3'>smuggled</w> into China, during a fierce three-hour <w id='w1'>grilling</w> on Capitol Hill.",
+        "fr_b2_tagged": "Le patron de Nvidia, Jensen Huang, a déclaré aux sénateurs américains qu'il pensait que les puces d'intelligence artificielle de l'entreprise avaient été <w id='w3'>introduites clandestinement</w> en Chine, lors d'un <w id='w1'>interrogatoire serré</w> de trois heures sur Capitol Hill.",
+        "fr_a2_tagged": "Le chef de Nvidia, Jensen Huang, a dit aux sénateurs américains qu'il pense que les puces IA de l'entreprise ont été <w id='w3'>entrées en cachette</w> en Chine, pendant un <w id='w1'>interrogatoire difficile</w> de trois heures au Capitole."
+      },
+      {
+        "en_tagged": "In his first public questioning since he admitted having an affair with a woman suspected of being a Chinese spy, the tech <w id='w2'>billionaire</w> was accused by lawmakers of lying, corruption and endangering national security.",
+        "fr_b2_tagged": "Lors de sa première comparution publique depuis qu'il a admis avoir eu une liaison avec une femme soupçonnée d'être une espionne chinoise, le <w id='w2'>milliardaire</w> de la tech a été accusé par des élus de mensonge, de corruption et de mise en danger de la sécurité nationale.",
+        "fr_a2_tagged": "Pour sa première question publique depuis qu'il a avoué une relation avec une femme soupçonnée d'être une espionne chinoise, le <w id='w2'>milliardaire</w> de la technologie a été accusé par les politiciens de mentir, de corruption et de mettre en danger la sécurité du pays."
+      },
+      {
+        "en_tagged": "Huang told the hearing that \"<w id='w4'>regretfully</w>, I do believe that computers are being smuggled with our chips in it\", but argued such activity did not stem directly from the company, but from customers.",
+        "fr_b2_tagged": "Huang a déclaré lors de l'audition que \"<w id='w4'>avec regret</w>, je crois effectivement que des ordinateurs sont passés en theorie en contrebande avec nos puces dedans\", mais a soutenu qu'une telle activité ne provenait pas directement de l'entreprise, mais des clients.",
+        "fr_a2_tagged": "Huang a dit à l'audition que \"<w id='w4'>malheureusement</w>, je crois que des ordinateurs sont transportés en cachette avec nos puces\", mais il a dit que cela ne vient pas directement de l'entreprise, mais des clients."
+      },
+      {
+        "en_tagged": "Held just over a week after Nvidia's board <w id='w5'>reinstated</w> Huang as its CEO at the urging of President Donald Trump, the hearing at times appeared deeply emotional and <w id='w6'>damaging</w> for the Nvidia boss.",
+        "fr_b2_tagged": "Tenue un peu plus d'une semaine après que le conseil d'administration de Nvidia a <w id='w5'>réintégré</w> Huang dans ses fonctions de PDG à la demande du président Donald Trump, l'audition a parfois semblé profondément émotionnelle et <w id='w6'>nuisible</w> pour le patron de Nvidia.",
+        "fr_a2_tagged": "Faite un peu plus d'une semaine après que le conseil de Nvidia a <w id='w5'>remis</w> Huang comme PDG à la demande du président Donald Trump, l'audition a semblé parfois très émotive et <w id='w6'>mauvaise</w> pour le chef de Nvidia."
+      },
+      {
+        "en_tagged": "In an interview during the hearing, Trump told the New York Times that he still supported Huang, but he could \"very easily change my mind\" in the coming days.",
+        "fr_b2_tagged": "Dans une interview accordée pendant l'audition, Trump a déclaré au New York Times qu'il soutenait toujours Huang, mais qu'il pouvait \"très facilement changer d'avis\" dans les jours à venir.",
+        "fr_a2_tagged": "Dans une interview pendant l'audition, Trump a dit au New York Times qu'il soutenait encore Huang, mais qu'il pouvait \"changer d'avis très facilement\" dans les prochains jours."
+      },
+      {
+        "en_tagged": "Senators asked repeatedly about Alice Huang, with whom he had an <w id='w7'>extramarital</w> affair and who US officials have accused of having links to Chinese intelligence.",
+        "fr_b2_tagged": "Les sénateurs ont interrogé à plusieurs reprises sur Alice Huang, avec qui il a eu une liaison <w id='w7'>extramaritale</w> et que les responsables américains ont accusée d'avoir des liens avec le renseignement chinois.",
+        "fr_a2_tagged": "Les sénateurs ont posé des questions plusieurs fois sur Alice Huang, avec qui il a eu une relation <w id='w7'>hors mariage</w> et que les officiels américains accusent d'avoir des liens avec les services secrets chinois."
+      },
+      {
+        "en_tagged": "Huang had <w id='w8'>stepped down</w> from his job as CEO when his affair came to light, but was reinstated to the top job just 11 days after leaving.",
+        "fr_b2_tagged": "Huang avait <w id='w8'>démissionné</w> de son poste de PDG lorsque sa liaison a été révélée, mais a été rétabli dans ses fonctions de dirigeant seulement 11 jours après son départ.",
+        "fr_a2_tagged": "Huang avait <w id='w8'>quitté</w> son travail de PDG quand sa liaison a été su, mais il a retrouvé le poste principal seulement 11 jours après son départ."
+      },
+      {
+        "en_tagged": "<w id='w30'>Acknowledging</w> the affair, the tech billionaire told lawmakers he had had a sexual relationship with her, but denied sharing <w id='w31'>sensitive information</w> or having any knowledge that she was a Chinese spy.",
+        "fr_b2_tagged": "<w id='w30'>Reconnaissant</w> la liaison, le milliardaire de la tech a déclaré aux législateurs qu'il avait eu une relation sexuelle avec elle, mais a nié avoir partagé des <w id='w31'>informations sensibles</w> ou avoir eu la moindre connaissance qu'elle était une espionne chinoise.",
+        "fr_a2_tagged": "Il a admis l'affaire amoureuse aux députés. Il a dit qu'il avait eu une relation avec elle, mais il a refusé l'idée d'avoir partagé des <w id='w31'>informations sensibles</w>."
+      },
+      {
+        "en_tagged": "Asked if he believed Megaspeed, the company linked to Alice Huang, had transferred chips to companies in China, Huang replied: \"Based on our <w id='w32'>investigation</w>, we found no <w id='w33'>evidence</w> that the claims were true.\"",
+        "fr_b2_tagged": "Interrogé sur la question de savoir s'il croyait que Megaspeed, l'entreprise liée à Alice Huang, avait transféré des puces à des entreprises en Chine, Huang a répondu : « D'après notre <w id='w32'>enquête</w>, nous n'avons trouvé aucune <w id='w33'>preuve</w> que ces allégations soient vraies. »",
+        "fr_a2_tagged": "On lui a demandé si Megaspeed avait envoyé des puces en Chine. Huang a répondu : « Selon notre <w id='w32'>enquête</w>, il n'y a pas de <w id='w33'>preuve</w>. »"
+      },
+      {
+        "en_tagged": "US <w id='w34'>authorities</w> have been investigating Megaspeed, the biggest buyer of Nvidia chips in South East Asia, since 2024 over <w id='w35'>suspicions</w> it had helped to ship Nvidia's advanced chips to China.",
+        "fr_b2_tagged": "Les <w id='w34'>autorités</w> américaines enquêtent sur Megaspeed, le plus grand acheteur de puces Nvidia en Asie du Sud-Est, depuis 2024 en raison de <w id='w35'>soupçons</w> selon lesquels l'entreprise aurait aidé à expédier des puces avancées de Nvidia en Chine.",
+        "fr_a2_tagged": "Les <w id='w34'>autorités</w> des États-Unis enquêtent sur Megaspeed depuis 2024 à cause de <w id='w35'>soupçons</w> de livraison de puces en Chine."
+      },
+      {
+        "en_tagged": "He said Nvidia employees had carried out site visits in Malaysia, where Megaspeed had data centre operations, and had found no evidence of chips being <w id='w36'>diverted</w>.",
+        "fr_b2_tagged": "Il a déclaré que des employés de Nvidia avaient effectué des visites de sites en Malaisie, où Megaspeed exploitait des centres de données, et n'avaient trouvé aucune preuve que des puces avaient été <w id='w36'>détournées</w>.",
+        "fr_a2_tagged": "Il a dit que des employés de Nvidia ont visité la Malaisie et n'ont pas trouvé de puces <w id='w36'>détournées</w>."
+      },
+      {
+        "en_tagged": "However Huang added that during a site visit in 2025 \"we got the <w id='w37'>impression</w> they did not want us to look at some of the boxes, for whatever reason\".",
+        "fr_b2_tagged": "Cependant, Huang a ajouté que lors d'une visite de site en 2025, « nous avons eu l'<w id='w37'>impression</w> qu'ils ne voulaient pas que nous regardions certaines boîtes, pour une raison quelconque ».",
+        "fr_a2_tagged": "Mais Huang a ajouté qu'en 2025, « nous avons eu l'<w id='w37'>impression</w> qu'ils cachaient des boîtes »."
+      },
+      {
+        "en_tagged": "\"So when [Nvidia's lawyer] Tim Teter learned about that, he put them on the no-ship list,\" he added.",
+        "fr_b2_tagged": "« Alors, lorsque [l'avocat de Nvidia] Tim Teter l'a appris, il les a inscrits sur la liste des entreprises interdites de livraison », a-t-il ajouté.",
+        "fr_a2_tagged": "« Alors, quand l'avocat Tim Teter a su cela, il les a mis sur la liste noire », a-t-il dit."
+      },
+      {
+        "en_tagged": "One of the lawmakers, Senator Catherine Cortez Masto, said it was \"<w id='w38'>astounding</w>\" that Huang had still been in a relationship with Alice Huang in early 2026, given Megaspeed had been put on the \"no-ship list\"  in June 2025.",
+        "fr_b2_tagged": "L'une des législateurs, la sénatrice Catherine Cortez Masto, a déclaré qu'il était « <w id='w38'>stupéfiant</w> » que Huang ait encore eu une relation avec Alice Huang au début de 2026, étant donné que Megaspeed avait été placé sur la « liste d'interdiction d'expédition » en juin 2025.",
+        "fr_a2_tagged": "Une sénatrice, Catherine Cortez Masto, a dit que c'était « <w id='w38'>stupéfiant</w> » que Huang soit encore avec Alice Huang en 2026."
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "bruising Senate hearing",
+        "academic_alt": "a contentious legislative interrogation",
+        "fr_phrase": "une audition sénatoriale houleuse",
+        "cognate_hint": "audience / sénatoriale",
+        "ja_explanation": "英検準1級レベルの「bruising（手厳しい、打撃を与える）」を用いた表現。学術・ニュース英語では議論や公聴会が激しいものだったことを表す際によく使われます。"
+      },
+      {
+        "en_phrase": "stem directly from",
+        "academic_alt": "originate primarily from",
+        "fr_phrase": "provenir directement de",
+        "cognate_hint": "provenir / directement",
+        "ja_explanation": "「～に端を発する、～から直接生じる」という意味の熟語。原因や起因を説明する学術的なエッセイやレポートで非常に有用です。"
+      },
+      {
+        "en_phrase": "come to light",
+        "academic_alt": "be brought to public attention",
+        "fr_phrase": "être mis en lumière",
+        "cognate_hint": "lumière / illumination",
+        "ja_explanation": "秘密や事実などが「明るみに出る、露見する」という意味のイディオム。アカデミックな文脈では \"be revealed\" などに言い換えられます。"
+      },
+      {
+        "en_phrase": "find no evidence",
+        "academic_alt": "yield no empirical proof",
+        "fr_phrase": "ne trouver aucune preuve",
+        "cognate_hint": "évidence / preuve",
+        "ja_explanation": "「証拠が見つからない」という意味で、調査や研究の報告を行う際に必須となる定型表現です。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "Le patron de Nvidia a déclaré qu'il croyait que des puces avaient été introduites en Chine.",
+        "en_meaning": "The Nvidia boss stated that he believed chips had been smuggled into China.",
+        "ja_meaning": "エヌビディアのボスは、チップが中国に密輸されたと信じていると述べた。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Le patron de Nvidia",
+            "note": "主語（名詞句）"
+          },
+          {
+            "role": "V",
+            "text": "a déclaré",
+            "note": "複合過去形"
+          },
+          {
+            "role": "O",
+            "text": "qu'il croyait",
+            "note": "接続詞 que に続く従属節"
+          },
+          {
+            "role": "M",
+            "text": "que des puces avaient été introduites en Chine",
+            "note": "受動態（複合過去の過去分詞）を用いた目的節"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "a déclaré",
+            "lemma": "déclarer",
+            "tense": "複合過去",
+            "meaning": "宣言した、述べた"
+          },
+          {
+            "word": "croyait",
+            "lemma": "croire",
+            "tense": "半過去",
+            "meaning": "信じていた"
+          }
+        ]
+      },
+      {
+        "fr_original": "Les autorités américaines enquêtent sur cette entreprise depuis deux mille vingt-quatre.",
+        "en_meaning": "US authorities have been investigating this company since 2024.",
+        "ja_meaning": "米当局は2024年からこの企業を調査している。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Les autorités américaines",
+            "note": "主語（複数形）"
+          },
+          {
+            "role": "V",
+            "text": "enquêtent",
+            "note": "現在形"
+          },
+          {
+            "role": "O",
+            "text": "sur cette entreprise",
+            "note": "前置詞 sur を伴う目的語"
+          },
+          {
+            "role": "M",
+            "text": "depuis deux mille vingt-quatre",
+            "note": "継続を表す副詞句"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "enquêtent",
+            "lemma": "enquêter",
+            "tense": "現在",
+            "meaning": "調査する"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "enquêter sur",
+        "from_news_ja": "〜を調査する",
+        "situation": "ホテルや空港で荷物や忘れ物を確認してもらう時",
+        "travel_fr": "Pourriez-vous enquêter sur la perte de ma valise, s'il vous plaît ?",
+        "travel_ja": "私のスーツケースの紛失について調べていただけますか？",
+        "tip": "travel_frの「Pourriez-vous ~」は旅行で非常に重宝する丁寧な依頼表現です。"
+      },
+      {
+        "from_news_fr": "trouver des preuves",
+        "from_news_ja": "証拠を見つける",
+        "situation": "お店や観光地で落とし物を探してもらう時",
+        "travel_fr": "Avez-vous pu trouver des indices concernant mon passeport ?",
+        "travel_ja": "私のパスポートに関する手がかりを見つけることはできましたか？",
+        "tip": "newsの「trouver」を応用し、「indices（手がかり）」に置き換えることでトラブル時に役立ちます。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "The tech billionaire was accused by lawmakers of lying, corruption, and _____ national security.",
+        "options": [
+          "endangering",
+          "improving",
+          "securing",
+          "protecting"
+        ],
+        "answer": 0,
+        "explanation": "本文の \"endangering national security（国家安全保障を危うくする）\" からの出題です。文脈上、否定的な行為を指す 'endangering' が適切です。"
+      },
+      "q2": {
+        "question": "フランス語の動詞「déclarer」の意味として正しいものはどれですか？",
+        "options": [
+          "隠す",
+          "宣言する・述べる",
+          "破壊する",
+          "購入する"
+        ],
+        "answer": 1,
+        "explanation": "déclarer は英語の declare に相当し、「宣言する、述べる」という意味を持つ重要な動詞です。"
+      },
+      "q3": {
+        "prompt": "AIチップの不正輸出や企業の責任について、ご自身の意見を英語で1文で書いてみてください。",
+        "model_answer": "Although advanced semiconductor manufacturers implement strict compliance checks, illicit diversion through third-party intermediaries remains a formidable global challenge.",
+        "notes": "英検準1級以上のレベル感を示すため、complex sentence（複文）を用い、formal な語彙（illicit diversion, intermediaries, formidable challenge）を組み込んでいます。"
+      }
+    }
+  }
+}
