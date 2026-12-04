@@ -1,0 +1,401 @@
+{
+  "date": "2026-12-05",
+  "category": "Economy",
+  "source": "BBC Business",
+  "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+  "lesson": {
+    "title_en": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+    "title_fr": "Les actions Nvidia chutent et les marchés américains reculent face aux inquiétudes persistantes sur l'IA",
+    "vocab": {
+      "w1": {
+        "en": "tumbled",
+        "fr": "dévissé",
+        "pos": "動詞 (過去形)",
+        "lemma": "dévisser",
+        "cognate": "英語の tumble は「転ぶ・暴落する」の意。フランス語の dévisser は「ネジが外れて落ちる」転じて急落するの意。",
+        "ja": "急落した、暴落した",
+        "note": "株価などの急激な下落を表す定番表現です。フランス語の dévisser や chuter がよく対応します。"
+      },
+      "w2": {
+        "en": "lost ground",
+        "fr": "perdu du terrain",
+        "pos": "動詞句",
+        "lemma": "perdre du terrain",
+        "cognate": "英語「lose ground」と仏語「perdre du terrain」は「地盤を失う」という同じ構造を持つ同形表現",
+        "ja": "後退した、値を下げた",
+        "note": "市場や勢力関係で「地歩を失う、劣勢になる」ことを表す慣用表現です。"
+      },
+      "w3": {
+        "en": "sustainability",
+        "fr": "viabilité",
+        "pos": "名詞",
+        "lemma": "viabilité",
+        "cognate": "英語 sustain / 仏語 soutenir（支える・維持する）はラテン語 sustinere 起源",
+        "ja": "持続可能性、継続可能性",
+        "note": "環境問題だけでなく、経済的ブームやビジネスモデルが「今後も維持できるか」という意味でもよく用いられます。"
+      },
+      "w4": {
+        "en": "weighed on",
+        "fr": "pesé sur",
+        "pos": "動詞句",
+        "lemma": "peser sur",
+        "cognate": "英語 weigh / 仏語 peser（重さを量る・重荷となる）",
+        "ja": "（～の）心理的負担となった、～を圧迫した",
+        "note": "市場心理や投資家マインドを冷やす・圧迫する場面で頻出する経済ニュースの決まり文句です。"
+      },
+      "w5": {
+        "en": "bruising grilling",
+        "fr": "audition éprouvante",
+        "pos": "名詞句",
+        "lemma": "audition",
+        "cognate": "grilling（直訳：焼き焼き→厳しい追及）/ audition（公聴会・聴取）",
+        "ja": "手厳しい質問責め、痛烈な追及",
+        "note": "bruising（打撃を与えるような）と grilling（厳しい詰問）を合わせた口語・報道表現です。"
+      },
+      "w6": {
+        "en": "filing",
+        "fr": "dépôt",
+        "pos": "名詞",
+        "lemma": "dépôt",
+        "cognate": "英語 file（ファイルを綴じる・提出する）/ 仏語 déposer（提出する・預ける）",
+        "ja": "（公式文書の）提出、届出",
+        "note": "証券取引委員会（SEC）などの公的機関に quarterly financial report（四半期財務報告書）などの法定書類を提出する行為を指します。"
+      },
+      "w7": {
+        "en": "plunged",
+        "fr": "dévissé",
+        "pos": "動詞 (過去形)",
+        "lemma": "dévisser",
+        "cognate": "英語 plunge / 仏語 plonger（飛び込む・沈む）は同語源（俗ラテン語 *plumbicare）",
+        "ja": "急落した、激減した",
+        "note": "株価や数値が垂直に下落する様子を表します。"
+      },
+      "w8": {
+        "en": "lease",
+        "fr": "louent",
+        "pos": "動詞",
+        "lemma": "louer",
+        "cognate": "英語 lease は古フランス語 laissier（委ねる・貸す）に由来",
+        "ja": "賃貸する、リースする",
+        "note": "高額な機材や不動産を長期で有償貸与することを意味します。仏語の louer は「貸す」「借りる」の双方に使える点に注意しましょう。"
+      },
+      "w30": {
+        "en": "circumstances",
+        "fr": "circonstances",
+        "pos": "名詞 (複数形)",
+        "lemma": "circonstance",
+        "cognate": "英語の circumstance と語源を同じくする同根語（ラテン語 circum- + stare）",
+        "ja": "状況、事情",
+        "note": "「In current circumstances」はフランス語で「Dans les circonstances actuelles」と表現します。"
+      },
+      "w31": {
+        "en": "generate returns",
+        "fr": "générer des rendements",
+        "pos": "動詞句",
+        "lemma": "générer",
+        "cognate": "générer (generate) + rendement (return)",
+        "ja": "収益（リターン）を生み出す",
+        "note": "投資に対して利益を生み出すことを意味する金融・ビジネス用語です。"
+      },
+      "w32": {
+        "en": "pullback",
+        "fr": "repli",
+        "pos": "名詞",
+        "lemma": "repli",
+        "cognate": "なし",
+        "ja": "（投資・経済活動の）引き揚げ、後退、縮小",
+        "note": "市場用語で「一時的な下落」や「投資の縮小」を指します。"
+      },
+      "w33": {
+        "en": "at stake",
+        "fr": "en jeu",
+        "pos": "形容詞句",
+        "lemma": "jeu",
+        "cognate": "なし",
+        "ja": "懸かっている、危機に瀕して",
+        "note": "「There is a lot at stake」は「Il y a beaucoup en jeu（多くのものが懸かっている）」となります。"
+      },
+      "w34": {
+        "en": "on edge",
+        "fr": "tendus",
+        "pos": "形容詞句",
+        "lemma": "tendu",
+        "cognate": "なし",
+        "ja": "神経質になって、イライラして、かたずをのんで",
+        "note": "フランス語では「être sur les nerfs」や形容詞「tendu(s)」で緊張状態を表します。"
+      },
+      "w35": {
+        "en": "revenue targets",
+        "fr": "objectifs de chiffre d'affaires",
+        "pos": "名詞句",
+        "lemma": "objectif",
+        "cognate": "objectif (objective / target)",
+        "ja": "売上目標",
+        "note": "「chiffre d'affaires」はビジネスで頻出する「売上高」を意味するフランス語表現です。"
+      },
+      "w36": {
+        "en": "pay off",
+        "fr": "porter ses fruits",
+        "pos": "動詞句",
+        "lemma": "porter",
+        "cognate": "fruit (fruit)",
+        "ja": "（努力・投資が）報われる、成果を上げる",
+        "note": "英語の pay off（成果を産む）はフランス語の「porter ses fruits（実を結ぶ）」が直訳的かつ自然な対応表現です。"
+      },
+      "w37": {
+        "en": "waking up to",
+        "fr": "prendre conscience de",
+        "pos": "動詞句",
+        "lemma": "prendre",
+        "cognate": "conscience (conscience / awareness)",
+        "ja": "〜に気づき始める、〜を自覚する",
+        "note": "wake up to は単なる物理的な目覚めではなく「事実を認識・痛感し始める」ニュアンスを持ちます。"
+      },
+      "w38": {
+        "en": "get-rich-quick scheme",
+        "fr": "moyen de s'enrichir rapidement",
+        "pos": "名詞句",
+        "lemma": "moyen",
+        "cognate": "rapidement (rapidly)",
+        "ja": "一獲千金の企み、簡単に金儲けする話",
+        "note": "短期間で手軽に大儲けしようとする手口や計画を指す決まり文句です。"
+      },
+      "w39": {
+        "en": "grilling",
+        "fr": "audition tendue",
+        "pos": "名詞",
+        "lemma": "audition",
+        "cognate": "audition (聴取・公聴会)",
+        "ja": "厳しい追及、集中砲火の尋問",
+        "note": "比喩的に「焼きつけるような厳しい質問攻め」を意味し、議会での審問等によく用いられます。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "Nvidia shares have <w id='w1'>tumbled</w> and the broader US market <w id='w2'>lost ground</w> as fears intensify around the <w id='w3'>sustainability</w> of the artificial intelligence (AI) boom.",
+        "fr_b2_tagged": "Les actions de Nvidia ont <w id='w1'>dévissé</w> et le marché américain dans son ensemble a <w id='w2'>perdu du terrain</w>, alors que les craintes s'intensifient quant à la <w id='w3'>viabilité</w> du boom de l'intelligence artificielle (IA).",
+        "fr_a2_tagged": "Les actions de Nvidia ont <w id='w1'>chuté</w> et le marché américain a <w id='w2'>perdu du terrain</w> car on s'inquiète de la <w id='w3'>durabilité</w> du boom de l'intelligence artificielle (IA)."
+      },
+      {
+        "en_tagged": "The tech-heavy Nasdaq Composite Index closed down 2.4% and the S&P 500 ended the day down about 1.5%. Nvidia shares were nearly 9% down at one point in morning trading, before closing nearly 8% down.",
+        "fr_b2_tagged": "L'indice Nasdaq Composite, à forte dominante technologique, a clôturé en baisse de 2,4 % et le S&P 500 a terminé la journée en repli d'environ 1,5 %. L'action Nvidia a chuté de près de 9 % à un moment donné au cours de la matinée, avant de clôturer en baisse de près de 8 %.",
+        "fr_a2_tagged": "L'indice Nasdaq a baissé de 2,4 % et le S&P 500 a fini la journée avec une baisse de 1,5 %. L'action Nvidia a perdu presque 9 % le matin, puis a fini la journée en baisse de 8 %."
+      },
+      {
+        "en_tagged": "Several key issues in the tech and AI sector <w id='w4'>weighed on</w> investors' minds, including a report in the Wall Street Journal, not confirmed by the BBC, that OpenAI had missed an internal revenue target.",
+        "fr_b2_tagged": "Plusieurs problèmes clés dans le secteur de la tech et de l'IA ont <w id='w4'>pesé sur</w> le moral des investisseurs, notamment un article du Wall Street Journal, non confirmé par la BBC, selon lequel OpenAI aurait manqué un objectif interne de chiffre d'affaires.",
+        "fr_a2_tagged": "Plusieurs problèmes importants dans le secteur de la technologie et de l'IA ont <w id='w4'>pesé sur</w> les investisseurs, comme un article du Wall Street Journal qui dit qu'OpenAI n'a pas atteint son objectif de revenus."
+      },
+      {
+        "en_tagged": "Nvidia's fall comes after the company's chief executive Jensen Huang faced a <w id='w5'>bruising grilling</w> by a senate committee on Capitol Hill on Thursday.",
+        "fr_b2_tagged": "La chute de Nvidia intervient après que le directeur général de l'entreprise, Jensen Huang, a subi une <w id='w5'>audition éprouvante</w> devant une commission sénatoriale au Capitole jeudi.",
+        "fr_a2_tagged": "La baisse de Nvidia arrive après que le directeur Jensen Huang a vécu un <w id='w5'>interrogatoire très difficile</w> devant les sénateurs jeudi."
+      },
+      {
+        "en_tagged": "Nvidia's shares have also been hit by reports from online news site Semafor, also unconfirmed by the BBC, that the chip giant could be delaying the <w id='w6'>filing</w> of its 10-Q quarterly financial report with the Securities and Exchange Commission, which was due on Friday.",
+        "fr_b2_tagged": "Les actions de Nvidia ont également été affectées par des informations du site d'information en ligne Semafor, non confirmées par la BBC, indiquant que le géant des puces pourrait retarder le <w id='w6'>dépôt</w> de son rapport financier trimestriel 10-Q auprès de la SEC, attendu vendredi.",
+        "fr_a2_tagged": "Les actions de Nvidia ont aussi baissé à cause d'articles du site Semafor disant que l'entreprise pourrait retarder le <w id='w6'>dépôt</w> de son rapport financier trimestriel prévu pour vendredi."
+      },
+      {
+        "en_tagged": "Other chipmakers also experienced large falls on Friday, with AMD down 8% and Intel down more than 7% by the end of Friday trading.",
+        "fr_b2_tagged": "D'autres fabricants de puces ont également subi de fortes baisses vendredi, AMD chutant de 8 % et Intel de plus de 7 % à la fin de la séance.",
+        "fr_a2_tagged": "D'autres entreprises de puces ont aussi beaucoup baissé vendredi : AMD a perdu 8 % et Intel plus de 7 % à la fin de la journée."
+      },
+      {
+        "en_tagged": "A category of data centre companies, known as neocloud firms, saw heavy falls as well. Coreweave <w id='w7'>plunged</w> more than 12%, while Nebius fell about 11.5%.",
+        "fr_b2_tagged": "Une catégorie d'entreprises de centres de données, appelées sociétés « néonuage », a également connu une forte baisse. Coreweave a <w id='w7'>dévissé</w> de plus de 12 %, tandis que Nebius a reculé d'environ 11,5 %.",
+        "fr_a2_tagged": "Une catégorie d'entreprises de centres de données a aussi beaucoup baissé. Coreweave a <w id='w7'>chuté</w> de plus de 12 %, et Nebius a baissé d'environ 11,5 %."
+      },
+      {
+        "en_tagged": "These companies run large warehouses containing expensive computers, which they <w id='w8'>lease</w> to major AI developers like Anthropic, OpenAI and Meta.",
+        "fr_b2_tagged": "Ces entreprises exploitent d'immenses entrepôts contenant des ordinateurs coûteux, qu'elles <w id='w8'>louent</w> à de grands développeurs d'IA comme Anthropic, OpenAI et Meta.",
+        "fr_a2_tagged": "Ces entreprises ont de grands entrepôts avec des ordinateurs chers, qu'elles <w id='w8'>louent</w> à de grands développeurs d'IA comme Anthropic, OpenAI et Meta."
+      },
+      {
+        "en_tagged": "Kit Rees, investment strategist at Quilter, said there had been plenty of nerves around the tech sector following the Democrats' midterms win last month. In current circumstances, it didn't take much to knock the sector, which then impacted broader US markets, she said.",
+        "fr_b2_tagged": "Kit Rees, stratégiste en investissement chez Quilter, a déclaré qu'il y avait eu beaucoup de nervosité autour du secteur technologique après la victoire des démocrates aux mi-mandats le mois dernier. Dans les <w id='w30'>circonstances</w> actuelles, il ne fallait pas grand-chose pour ébranler le secteur, ce qui a ensuite affecté l'ensemble des marchés américains, a-t-elle expliqué.",
+        "fr_a2_tagged": "Kit Rees travaille chez Quilter. Elle a dit que le secteur de la technologie était très nerveux après les élections. Dans ces <w id='w30'>circonstances</w>, un petit problème peut toucher ce secteur, puis toucher tous les marchés américains."
+      },
+      {
+        "en_tagged": "\"The future of AI depends on whether these companies can <w id='w31'>generate returns</w> from the amounts they're investing in its development,\" she said.",
+        "fr_b2_tagged": "« L'avenir de l'IA dépend de la capacité de ces entreprises à <w id='w31'>générer des rendements</w> à partir des sommes qu'elles investissent dans son développement », a-t-elle déclaré.",
+        "fr_a2_tagged": "« L'avenir de l'IA dépend de la possibilité pour ces entreprises de <w id='w31'>générer des rendements</w> avec l'argent qu'elles investissent », dit-elle."
+      },
+      {
+        "en_tagged": "\"If the sales aren't coming through as projected, investors will get understandably nervous about whether this will lead to a <w id='w32'>pullback</w> in investment.",
+        "fr_b2_tagged": "« Si les ventes ne sont pas à la hauteur des prévisions, les investisseurs s'inquiéteront légitimement de savoir si cela entraînera un <w id='w32'>repli</w> des investissements.",
+        "fr_a2_tagged": "« Si les ventes ne sont pas bonnes, les investisseurs ont peur qu'il y ait un <w id='w32'>recul</w> des investissements."
+      },
+      {
+        "en_tagged": "\"There's a lot still <w id='w33'>at stake</w> when it comes to AI and today's moves show that investors are still very much <w id='w34'>on edge</w>,\" she said.",
+        "fr_b2_tagged": "« Il y a encore beaucoup <w id='w33'>en jeu</w> en ce qui concerne l'IA, et les mouvements d'aujourd'hui montrent que les investisseurs sont encore très <w id='w34'>tendus</w> », a-t-elle ajouté.",
+        "fr_a2_tagged": "« Il y a beaucoup <w id='w33'>en jeu</w> avec l'IA, et aujourd'hui les investisseurs sont très <w id='w34'>tendus</w> », dit-elle."
+      },
+      {
+        "en_tagged": "Kathleen Brooks, research director at XTB, said the reports that OpenAI was not reaching <w id='w35'>revenue targets</w> was a key issue for investors and highlighted the tension between AI's potential and the current negative cashflow.",
+        "fr_b2_tagged": "Kathleen Brooks, directrice de la recherche chez XTB, a déclaré que les informations selon lesquelles OpenAI n'atteignait pas ses <w id='w35'>objectifs de chiffre d'affaires</w> constituaient un problème majeur pour les investisseurs et soulignaient la tension entre le potentiel de l'IA et le flux de trésorerie négatif actuel.",
+        "fr_a2_tagged": "Kathleen Brooks explique que OpenAI n'a pas atteint ses <w id='w35'>objectifs de chiffre d'affaires</w>. C'est un problème pour les investisseurs et cela montre la tension entre le potentiel de l'IA et l'argent perdu."
+      },
+      {
+        "en_tagged": "\"Of course, AI won't <w id='w36'>pay off</w> next quarter, or the quarter after that. It will take years, the same way Rome wasn't built in a day. Investors are <w id='w37'>waking up to</w> the fact that AI is a long-term investment, and isn't a <w id='w38'>get-rich-quick scheme</w>,\" she said.",
+        "fr_b2_tagged": "« Bien sûr, l'IA ne va pas <w id='w36'>porter ses fruits</w> au prochain trimestre, ni au suivant. Cela prendra des années, tout comme Rome ne s'est pas faite en un jour. Les investisseurs commencent à <w id='w37'>prendre conscience du</w> fait que l'IA est un investissement à long terme, et non un <w id='w38'>moyen de s'enrichir rapidement</w> », a-t-elle précisé.",
+        "fr_a2_tagged": "« L'IA ne va pas <w id='w36'>porter ses fruits</w> tout de suite. Il faut des années. Les investisseurs commencent à <w id='w37'>prendre conscience du</w> fait que l'IA est un projet à long terme, et pas un <w id='w38'>moyen de s'enrichir rapidement</w> », dit-elle."
+      },
+      {
+        "en_tagged": "Trump defends Jensen Huang day after Nvidia CEO's <w id='w39'>grilling</w> in Congress",
+        "fr_b2_tagged": "Trump défend Jensen Huang au lendemain de l'<w id='w39'>audition tendue</w> du PDG de Nvidia devant le Congrès",
+        "fr_a2_tagged": "Trump défend Jensen Huang le lendemain de l'<w id='w39'>audition tendue</w> du directeur de Nvidia au Congrès"
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "lose ground",
+        "academic_alt": "experience a decline in market position",
+        "fr_phrase": "perdre du terrain",
+        "cognate_hint": "perdre（失う）+ du terrain（地盤を）という日仏英共通の直訳表現です。",
+        "ja_explanation": "「後退する」「形勢が不利になる」「市場でのシェアや価格を減らす」を意味します。経済・学術論文で競合や市場動向における劣勢を説明する際によく使われます。"
+      },
+      {
+        "en_phrase": "on edge",
+        "academic_alt": "apprehensive / exhibiting heightened anxiety",
+        "fr_phrase": "nerveux / sur le qui-vive",
+        "cognate_hint": "edge（刃・縁）に立たされてピリピリしている状態を示します。",
+        "ja_explanation": "「イライラして」「神経質になって」「不安を抱えて」という意味の慣用句です。市場の過敏な反応や投資家の心理状態を描写する際に多用されます。"
+      },
+      {
+        "en_phrase": "pullback in investment",
+        "academic_alt": "reduction or retraction of capital outlay",
+        "fr_phrase": "recul des investissements",
+        "cognate_hint": "pullback は recul（後退）、investment は investissement と同根語（語源を共にする語）です。",
+        "ja_explanation": "「投資の縮小・回収・控えて引き揚げること」。収益性の不透明さから資金投入を低減させる動きを指す経済用語です。"
+      },
+      {
+        "en_phrase": "Rome wasn't built in a day",
+        "academic_alt": "substantial achievements require prolonged effort and time",
+        "fr_phrase": "Rome ne s'est pas faite en un jour",
+        "cognate_hint": "英語の「Rome wasn't built in a day」とほぼ同じ文構造（Rome + faire + en un jour）でフランス語でも用いられます。",
+        "ja_explanation": "「ローマは一日にして成らず」。大規模な事業や技術革新（AI開発など）の結実には長い時間が必要であることを示唆する格言です。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "Les actions de Nvidia ont chuté en raison des craintes sur l'avenir de l'intelligence artificielle.",
+        "en_meaning": "Nvidia's shares fell due to fears about the future of artificial intelligence.",
+        "ja_meaning": "Nvidiaの株価は、人工知能の未来に関する懸念により下落した。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Les actions de Nvidia",
+            "note": "主語：「Nvidiaの株式」"
+          },
+          {
+            "role": "V",
+            "text": "ont chuté",
+            "note": "動詞：「下落した」（chuterの複合過去）"
+          },
+          {
+            "role": "M",
+            "text": "en raison des craintes",
+            "note": "修飾語：「懸念の理由で / 懸念のために」"
+          },
+          {
+            "role": "M",
+            "text": "sur l'avenir de l'intelligence artificielle",
+            "note": "修飾語：「人工知能の未来に関する」"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "ont chuté",
+            "lemma": "chuter",
+            "tense": "複合過去（過去の完了・出来事）",
+            "meaning": "下落した・落ちた"
+          }
+        ]
+      },
+      {
+        "fr_original": "Les investisseurs réalisent que l'IA est un investissement à long terme.",
+        "en_meaning": "Investors realize that AI is a long-term investment.",
+        "ja_meaning": "投資家たちは、AIが長期的な投資であることに気づいている。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Les investisseurs",
+            "note": "主語：「投資家たち」"
+          },
+          {
+            "role": "V",
+            "text": "réalisent",
+            "note": "動詞：「～に気づいている」（réaliserの現在形）"
+          },
+          {
+            "role": "O",
+            "text": "que l'IA est un investissement à long terme",
+            "note": "目的語節：「AIが長期的な投資であるということ」"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "réalisent",
+            "lemma": "réaliser",
+            "tense": "現在形",
+            "meaning": "気づく・認識する"
+          },
+          {
+            "word": "est",
+            "lemma": "être",
+            "tense": "現在形",
+            "meaning": "～である"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "en raison de",
+        "from_news_ja": "～の理由で、～のために",
+        "situation": "パリの駅や空港で遅延・変更の理由を聞く／確認するとき",
+        "travel_fr": "Le train a du retard en raison des travaux.",
+        "travel_ja": "工事のため電車が遅れています。",
+        "tip": "駅のアナウンスや案内掲示板で「en raison de ~」は頻出表現です。英語の「due to / because of」と同じ働きをします。"
+      },
+      {
+        "from_news_fr": "retard",
+        "from_news_ja": "遅れ、遅延",
+        "situation": "ホテルへの到着が遅れる連絡や、交通機関の不具合を伝えるとき",
+        "travel_fr": "Désolé pour le retard, mon vol avait du retard.",
+        "travel_ja": "遅れてすみません、私のフライトが遅れていました。",
+        "tip": "「avoir du retard」（遅れている）という熟語パターンで覚えておくと便利です（例：Le bus a du retard.）。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "With market volatility increasing, tech investors remain very much _____ about future corporate earnings.",
+        "options": [
+          "on edge",
+          "on target",
+          "on demand",
+          "on schedule"
+        ],
+        "answer": 0,
+        "explanation": "「on edge」は「緊張して」「ピリピリして」を意味するイディオムで、文脈「市場の変動が高まる中、投資家は収益に対して非常に過敏な状態が続いている」に適合します。"
+      },
+      "q2": {
+        "question": "フランス語の「en raison de」の意味として最も適切なものはどれですか？",
+        "options": [
+          "～の代わりに",
+          "～の理由で（～のために）",
+          "～の直前に",
+          "～にもかかわらず"
+        ],
+        "answer": 1,
+        "explanation": "「en raison de」は理由を表す前置詞句で、英語の「due to」や「because of」に相当します。"
+      },
+      "q3": {
+        "prompt": "AI分野への過剰投資とリターン（収益化）の遅れに対する市場の懸念について、学術的・フォーマルな英語で1文作成してください。",
+        "model_answer": "Despite the revolutionary potential of artificial intelligence, growing market apprehension regarding deferred financial returns has prompted a temporary pullback in capital expenditure.",
+        "notes": "「revolutionary potential」（革命的な潜在能力）、「deferred financial returns」（延期された・後回しになった財務的返還／リターン）、「pullback in capital expenditure」（設備投資・資本支出の縮小）といった単語を選択することで、英検準1級〜1級レベルの高度な経済・学術英語が構成できます。"
+      }
+    }
+  }
+}
