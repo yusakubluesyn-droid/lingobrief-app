@@ -1,400 +1,399 @@
 {
-  "date": "2026-12-05",
-  "category": "Economy",
-  "source": "BBC Business",
-  "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-06",
+  "category": "Environment",
+  "source": "BBC Science & Environment",
+  "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
   "lesson": {
-    "title_en": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-    "title_fr": "Les actions Nvidia chutent et les marchés américains reculent face aux inquiétudes persistantes sur l'IA",
+    "title_en": "From floods to wildfires, how El Niño is driving severe weather around the world",
+    "title_fr": "Des inondations aux feux de forêt, comment El Niño provoque des conditions météorologiques extrêmes dans le monde",
     "vocab": {
       "w1": {
-        "en": "tumbled",
-        "fr": "dévissé",
-        "pos": "動詞 (過去形)",
-        "lemma": "dévisser",
-        "cognate": "英語の tumble は「転ぶ・暴落する」の意。フランス語の dévisser は「ネジが外れて落ちる」転じて急落するの意。",
-        "ja": "急落した、暴落した",
-        "note": "株価などの急激な下落を表す定番表現です。フランス語の dévisser や chuter がよく対応します。"
+        "en": "gather strength",
+        "fr": "gagner en intensité",
+        "pos": "動詞句",
+        "lemma": "gagner",
+        "cognate": "英語の force と関連",
+        "ja": "勢力を増す、強まる",
+        "note": "台風やエルニーニョなどの気象現象が力を増す際によく使われる表現です。"
       },
       "w2": {
-        "en": "lost ground",
-        "fr": "perdu du terrain",
-        "pos": "動詞句",
-        "lemma": "perdre du terrain",
-        "cognate": "英語「lose ground」と仏語「perdre du terrain」は「地盤を失う」という同じ構造を持つ同形表現",
-        "ja": "後退した、値を下げた",
-        "note": "市場や勢力関係で「地歩を失う、劣勢になる」ことを表す慣用表現です。"
+        "en": "peak",
+        "fr": "atteindre son apogée",
+        "pos": "動詞",
+        "lemma": "atteindre",
+        "cognate": "英語 peak（頂点）と同意",
+        "ja": "ピークに達する、極点に達する",
+        "note": "フランス語では atteindre son apogée や atteindre un pic と表現します。"
       },
       "w3": {
-        "en": "sustainability",
-        "fr": "viabilité",
-        "pos": "名詞",
-        "lemma": "viabilité",
-        "cognate": "英語 sustain / 仏語 soutenir（支える・維持する）はラテン語 sustinere 起源",
-        "ja": "持続可能性、継続可能性",
-        "note": "環境問題だけでなく、経済的ブームやビジネスモデルが「今後も維持できるか」という意味でもよく用いられます。"
+        "en": "batter",
+        "fr": "frapper",
+        "pos": "動詞",
+        "lemma": "frapper",
+        "cognate": "英語 batter はフランス語 battre（打つ）と同源",
+        "ja": "（打ち）のめす、直撃する",
+        "note": "暴風雨や高波が沿岸地域を「激しく打ちのめす」ニュアンスを持ちます。"
       },
       "w4": {
-        "en": "weighed on",
-        "fr": "pesé sur",
-        "pos": "動詞句",
-        "lemma": "peser sur",
-        "cognate": "英語 weigh / 仏語 peser（重さを量る・重荷となる）",
-        "ja": "（～の）心理的負担となった、～を圧迫した",
-        "note": "市場心理や投資家マインドを冷やす・圧迫する場面で頻出する経済ニュースの決まり文句です。"
+        "en": "wildfire",
+        "fr": "feu de forêt",
+        "pos": "名詞",
+        "lemma": "feu",
+        "cognate": "英語 fire / フランス語 feu",
+        "ja": "山火事、森林火災",
+        "note": "フランス語では複数形で les feux de forêt や les incendies de forêt と言います。"
       },
       "w5": {
-        "en": "bruising grilling",
-        "fr": "audition éprouvante",
-        "pos": "名詞句",
-        "lemma": "audition",
-        "cognate": "grilling（直訳：焼き焼き→厳しい追及）/ audition（公聴会・聴取）",
-        "ja": "手厳しい質問責め、痛烈な追及",
-        "note": "bruising（打撃を与えるような）と grilling（厳しい詰問）を合わせた口語・報道表現です。"
+        "en": "provisional",
+        "fr": "provisoire",
+        "pos": "形容詞",
+        "lemma": "provisoire",
+        "cognate": "英語 provisional とラテン語語源が同源",
+        "ja": "暫定的な、仮の",
+        "note": "確定前の数値やデータについて「暫定値である」と言う際に用います。"
       },
       "w6": {
-        "en": "filing",
-        "fr": "dépôt",
+        "en": "threshold",
+        "fr": "seuil",
         "pos": "名詞",
-        "lemma": "dépôt",
-        "cognate": "英語 file（ファイルを綴じる・提出する）/ 仏語 déposer（提出する・預ける）",
-        "ja": "（公式文書の）提出、届出",
-        "note": "証券取引委員会（SEC）などの公的機関に quarterly financial report（四半期財務報告書）などの法定書類を提出する行為を指します。"
+        "lemma": "seuil",
+        "cognate": "なし",
+        "ja": "しきい値、境界線、限界点",
+        "note": "気温上昇などの制限値・基準値を超過する場面で頻出する重要語彙です。"
       },
       "w7": {
-        "en": "plunged",
-        "fr": "dévissé",
-        "pos": "動詞 (過去形)",
-        "lemma": "dévisser",
-        "cognate": "英語 plunge / 仏語 plonger（飛び込む・沈む）は同語源（俗ラテン語 *plumbicare）",
-        "ja": "急落した、激減した",
-        "note": "株価や数値が垂直に下落する様子を表します。"
+        "en": "trade wind",
+        "fr": "alizé",
+        "pos": "名詞",
+        "lemma": "alizé",
+        "cognate": "なし",
+        "ja": "貿易風",
+        "note": "熱帯域で恒常的に吹く東風のこと。フランス語では男性名詞 un alizé (複数形 des alizés) です。"
       },
       "w8": {
-        "en": "lease",
-        "fr": "louent",
-        "pos": "動詞",
-        "lemma": "louer",
-        "cognate": "英語 lease は古フランス語 laissier（委ねる・貸す）に由来",
-        "ja": "賃貸する、リースする",
-        "note": "高額な機材や不動産を長期で有償貸与することを意味します。仏語の louer は「貸す」「借りる」の双方に使える点に注意しましょう。"
+        "en": "downpour",
+        "fr": "averse",
+        "pos": "名詞",
+        "lemma": "averse",
+        "cognate": "なし",
+        "ja": "土砂降り、豪雨",
+        "note": "短時間に激しく降る雨を指します。B2レベルでは averses torrentielles などの形容詞を伴うことも多いです。"
       },
       "w30": {
-        "en": "circumstances",
-        "fr": "circonstances",
-        "pos": "名詞 (複数形)",
-        "lemma": "circonstance",
-        "cognate": "英語の circumstance と語源を同じくする同根語（ラテン語 circum- + stare）",
-        "ja": "状況、事情",
-        "note": "「In current circumstances」はフランス語で「Dans les circonstances actuelles」と表現します。"
+        "en": "widespread",
+        "fr": "généralisé / étendu",
+        "pos": "形容詞",
+        "lemma": "étendu",
+        "cognate": "なし",
+        "ja": "広範囲にわたる、普及した",
+        "note": "英語の wide + spread に対応。フランス語では étendu や généralisé が用いられます。"
       },
       "w31": {
-        "en": "generate returns",
-        "fr": "générer des rendements",
-        "pos": "動詞句",
-        "lemma": "générer",
-        "cognate": "générer (generate) + rendement (return)",
-        "ja": "収益（リターン）を生み出す",
-        "note": "投資に対して利益を生み出すことを意味する金融・ビジネス用語です。"
+        "en": "disruption",
+        "fr": "perturbation",
+        "pos": "名詞",
+        "lemma": "perturbation",
+        "cognate": "英語 disruption / 仏語 perturbation (語源的関連)",
+        "ja": "混乱、交通麻痺、中断",
+        "note": "交通や日常の機能を乱すこと。フランス語 perturbation は気象の乱れやダイヤの乱れ双方に使えます。"
       },
       "w32": {
-        "en": "pullback",
-        "fr": "repli",
-        "pos": "名詞",
-        "lemma": "repli",
-        "cognate": "なし",
-        "ja": "（投資・経済活動の）引き揚げ、後退、縮小",
-        "note": "市場用語で「一時的な下落」や「投資の縮小」を指します。"
+        "en": "annual",
+        "fr": "annuel",
+        "pos": "形容詞",
+        "lemma": "annuel",
+        "cognate": "annual (英) - annuel (仏) < ラテン語 annus（年）",
+        "ja": "年間の、年に一度の",
+        "note": "英仏共通の同源語（cognate）。語幹 ann- は「年」を意味します。"
       },
       "w33": {
-        "en": "at stake",
-        "fr": "en jeu",
-        "pos": "形容詞句",
-        "lemma": "jeu",
-        "cognate": "なし",
-        "ja": "懸かっている、危機に瀕して",
-        "note": "「There is a lot at stake」は「Il y a beaucoup en jeu（多くのものが懸かっている）」となります。"
+        "en": "extended across",
+        "fr": "s'étendait sur",
+        "pos": "動詞句",
+        "lemma": "s'étendre",
+        "cognate": "extend (英) - étendre (仏) < ラテン語 extendere",
+        "ja": "〜にわたって広がった",
+        "note": "空間的・時間的な広がりを示す表現。再帰動詞 s'étendre + sur の形で用います。"
       },
       "w34": {
-        "en": "on edge",
-        "fr": "tendus",
-        "pos": "形容詞句",
-        "lemma": "tendu",
-        "cognate": "なし",
-        "ja": "神経質になって、イライラして、かたずをのんで",
-        "note": "フランス語では「être sur les nerfs」や形容詞「tendu(s)」で緊張状態を表します。"
+        "en": "moisture",
+        "fr": "humidité",
+        "pos": "名詞",
+        "lemma": "humidité",
+        "cognate": "moisture (古仏語 moite 由来)",
+        "ja": "湿気、水分",
+        "note": "気象文脈での水蒸気や湿気。フランス語では humidité が一般的です。"
       },
       "w35": {
-        "en": "revenue targets",
-        "fr": "objectifs de chiffre d'affaires",
-        "pos": "名詞句",
-        "lemma": "objectif",
-        "cognate": "objectif (objective / target)",
-        "ja": "売上目標",
-        "note": "「chiffre d'affaires」はビジネスで頻出する「売上高」を意味するフランス語表現です。"
+        "en": "strengthen",
+        "fr": "renforcer",
+        "pos": "動詞",
+        "lemma": "renforcer",
+        "cognate": "なし",
+        "ja": "強める、強化する",
+        "note": "英語は strong + -en。フランス語 renforcer は en- + force（力）からなる派生語です。"
       },
       "w36": {
-        "en": "pay off",
-        "fr": "porter ses fruits",
-        "pos": "動詞句",
-        "lemma": "porter",
-        "cognate": "fruit (fruit)",
-        "ja": "（努力・投資が）報われる、成果を上げる",
-        "note": "英語の pay off（成果を産む）はフランス語の「porter ses fruits（実を結ぶ）」が直訳的かつ自然な対応表現です。"
+        "en": "shift",
+        "fr": "déplacer",
+        "pos": "動詞",
+        "lemma": "déplacer",
+        "cognate": "なし",
+        "ja": "〜を移動させる、ずらす",
+        "note": "位置や方向を移動させること。フランス語では déplacer や décaler などが使われます。"
       },
       "w37": {
-        "en": "waking up to",
-        "fr": "prendre conscience de",
-        "pos": "動詞句",
-        "lemma": "prendre",
-        "cognate": "conscience (conscience / awareness)",
-        "ja": "〜に気づき始める、〜を自覚する",
-        "note": "wake up to は単なる物理的な目覚めではなく「事実を認識・痛感し始める」ニュアンスを持ちます。"
+        "en": "tides",
+        "fr": "marées",
+        "pos": "名詞",
+        "lemma": "marée",
+        "cognate": "tide (ゲルマン系) - marée (ラテン語 mare「海」由来)",
+        "ja": "潮、潮汐",
+        "note": "フランス語 marée は海（mer/mare）に直接由来します。"
       },
       "w38": {
-        "en": "get-rich-quick scheme",
-        "fr": "moyen de s'enrichir rapidement",
-        "pos": "名詞句",
-        "lemma": "moyen",
-        "cognate": "rapidement (rapidly)",
-        "ja": "一獲千金の企み、簡単に金儲けする話",
-        "note": "短期間で手軽に大儲けしようとする手口や計画を指す決まり文句です。"
+        "en": "enhanced",
+        "fr": "amplifié / accentué",
+        "pos": "動詞（過去分詞）",
+        "lemma": "amplifier",
+        "cognate": "enhance は古フランス語 enhauncer 由来",
+        "ja": "強められた、増強された",
+        "note": "英語 enhance はフランス語由来の借用語。現代フランス語では amplifier や accentuer で訳されます。"
       },
       "w39": {
-        "en": "grilling",
-        "fr": "audition tendue",
-        "pos": "名詞",
-        "lemma": "audition",
-        "cognate": "audition (聴取・公聴会)",
-        "ja": "厳しい追及、集中砲火の尋問",
-        "note": "比喩的に「焼きつけるような厳しい質問攻め」を意味し、議会での審問等によく用いられます。"
+        "en": "occurs",
+        "fr": "se produit",
+        "pos": "動詞",
+        "lemma": "se produire",
+        "cognate": "occur (ラテン語 occurrere) - se produire (仏)",
+        "ja": "起こる、発生する",
+        "note": "現象や出来事が生じること。フランス語では se produire や avoir lieu が代表的です。"
       }
     },
     "paragraphs": [
       {
-        "en_tagged": "Nvidia shares have <w id='w1'>tumbled</w> and the broader US market <w id='w2'>lost ground</w> as fears intensify around the <w id='w3'>sustainability</w> of the artificial intelligence (AI) boom.",
-        "fr_b2_tagged": "Les actions de Nvidia ont <w id='w1'>dévissé</w> et le marché américain dans son ensemble a <w id='w2'>perdu du terrain</w>, alors que les craintes s'intensifient quant à la <w id='w3'>viabilité</w> du boom de l'intelligence artificielle (IA).",
-        "fr_a2_tagged": "Les actions de Nvidia ont <w id='w1'>chuté</w> et le marché américain a <w id='w2'>perdu du terrain</w> car on s'inquiète de la <w id='w3'>durabilité</w> du boom de l'intelligence artificielle (IA)."
+        "en_tagged": "Ecuador has been hit by flooding rain as El NiÃ±o has <w id='w1'>gathered strength</w> in the Pacific",
+        "fr_b2_tagged": "L'Équateur a été touché par des pluies diluviennes alors qu'El Niño a <w id='w1'>gagné en intensité</w> dans le Pacifique.",
+        "fr_a2_tagged": "L'Équateur a subi de fortes pluies parce qu'El Niño a <w id='w1'>pris de la force</w> dans l'océan Pacifique."
       },
       {
-        "en_tagged": "The tech-heavy Nasdaq Composite Index closed down 2.4% and the S&P 500 ended the day down about 1.5%. Nvidia shares were nearly 9% down at one point in morning trading, before closing nearly 8% down.",
-        "fr_b2_tagged": "L'indice Nasdaq Composite, à forte dominante technologique, a clôturé en baisse de 2,4 % et le S&P 500 a terminé la journée en repli d'environ 1,5 %. L'action Nvidia a chuté de près de 9 % à un moment donné au cours de la matinée, avant de clôturer en baisse de près de 8 %.",
-        "fr_a2_tagged": "L'indice Nasdaq a baissé de 2,4 % et le S&P 500 a fini la journée avec une baisse de 1,5 %. L'action Nvidia a perdu presque 9 % le matin, puis a fini la journée en baisse de 8 %."
+        "en_tagged": "The record-breaking strong El NiÃ±o in the Pacific is expected to <w id='w2'>peak</w> this month or January, but its weather impacts are already being felt around the globe.",
+        "fr_b2_tagged": "Cet épisode d'El Niño d'une intensité record dans le Pacifique devrait <w id='w2'>atteindre son apogée</w> ce mois-ci ou en janvier, mais ses impacts météorologiques se font déjà sentir à travers le globe.",
+        "fr_a2_tagged": "Cet El Niño très fort dans le Pacifique doit <w id='w2'>atteindre son maximum</w> ce mois-ci ou en janvier, mais ses effets sur le temps sont déjà visibles partout."
       },
       {
-        "en_tagged": "Several key issues in the tech and AI sector <w id='w4'>weighed on</w> investors' minds, including a report in the Wall Street Journal, not confirmed by the BBC, that OpenAI had missed an internal revenue target.",
-        "fr_b2_tagged": "Plusieurs problèmes clés dans le secteur de la tech et de l'IA ont <w id='w4'>pesé sur</w> le moral des investisseurs, notamment un article du Wall Street Journal, non confirmé par la BBC, selon lequel OpenAI aurait manqué un objectif interne de chiffre d'affaires.",
-        "fr_a2_tagged": "Plusieurs problèmes importants dans le secteur de la technologie et de l'IA ont <w id='w4'>pesé sur</w> les investisseurs, comme un article du Wall Street Journal qui dit qu'OpenAI n'a pas atteint son objectif de revenus."
+        "en_tagged": "Flooding rains have <w id='w3'>battered</w> the Pacific coasts of South and North America, while drought and <w id='w4'>wildfires</w> have gripped parts of Indonesia.",
+        "fr_b2_tagged": "Des pluies torrentielles ont <w id='w3'>frappé</w> les côtes pacifiques de l'Amérique du Sud et du Nord, tandis que la sécheresse et les <w id='w4'>feux de forêt</w> ont frappé certaines régions d'Indonésie.",
+        "fr_a2_tagged": "De fortes pluies ont <w id='w3'>touché</w> les côtes du Pacifique en Amérique, alors que la sécheresse et les <w id='w4'>incendies</w> touchent des zones de l'Indonésie."
       },
       {
-        "en_tagged": "Nvidia's fall comes after the company's chief executive Jensen Huang faced a <w id='w5'>bruising grilling</w> by a senate committee on Capitol Hill on Thursday.",
-        "fr_b2_tagged": "La chute de Nvidia intervient après que le directeur général de l'entreprise, Jensen Huang, a subi une <w id='w5'>audition éprouvante</w> devant une commission sénatoriale au Capitole jeudi.",
-        "fr_a2_tagged": "La baisse de Nvidia arrive après que le directeur Jensen Huang a vécu un <w id='w5'>interrogatoire très difficile</w> devant les sénateurs jeudi."
+        "en_tagged": "However, Australia - which might have expected hot and dry weather - experienced its wettest El NiÃ±o spring on record.",
+        "fr_b2_tagged": "Cependant, l'Australie — qui aurait pu s'attendre à un temps chaud et sec — a connu son printemps d'El Niño le plus humide jamais enregistré.",
+        "fr_a2_tagged": "Pourtant, l'Australie, qui attendait un temps chaud et sec, a eu son printemps d'El Niño le plus humide de l'histoire."
       },
       {
-        "en_tagged": "Nvidia's shares have also been hit by reports from online news site Semafor, also unconfirmed by the BBC, that the chip giant could be delaying the <w id='w6'>filing</w> of its 10-Q quarterly financial report with the Securities and Exchange Commission, which was due on Friday.",
-        "fr_b2_tagged": "Les actions de Nvidia ont également été affectées par des informations du site d'information en ligne Semafor, non confirmées par la BBC, indiquant que le géant des puces pourrait retarder le <w id='w6'>dépôt</w> de son rapport financier trimestriel 10-Q auprès de la SEC, attendu vendredi.",
-        "fr_a2_tagged": "Les actions de Nvidia ont aussi baissé à cause d'articles du site Semafor disant que l'entreprise pourrait retarder le <w id='w6'>dépôt</w> de son rapport financier trimestriel prévu pour vendredi."
+        "en_tagged": "Global average temperatures reached more than 2C above pre-industrial levels during November, according to <w id='w5'>provisional</w> data.",
+        "fr_b2_tagged": "Les températures moyennes mondiales ont dépassé de plus de 2 °C les niveaux préindustriels au cours du mois de novembre, selon des données <w id='w5'>provisoires</w>.",
+        "fr_a2_tagged": "La température moyenne de la Terre a dépassé de 2 °C le niveau d'avant l'industrie en novembre, d'après des données <w id='w5'>provisoires</w>."
       },
       {
-        "en_tagged": "Other chipmakers also experienced large falls on Friday, with AMD down 8% and Intel down more than 7% by the end of Friday trading.",
-        "fr_b2_tagged": "D'autres fabricants de puces ont également subi de fortes baisses vendredi, AMD chutant de 8 % et Intel de plus de 7 % à la fin de la séance.",
-        "fr_a2_tagged": "D'autres entreprises de puces ont aussi beaucoup baissé vendredi : AMD a perdu 8 % et Intel plus de 7 % à la fin de la journée."
+        "en_tagged": "It is the first time a month has reached this <w id='w6'>threshold</w>, as El NiÃ±o's natural warming acts on top of human-induced climate change .",
+        "fr_b2_tagged": "C'est la première fois qu'un mois atteint ce <w id='w6'>seuil</w>, alors que le réchauffement naturel lié à El Niño s'ajoute au changement climatique d'origine humaine.",
+        "fr_a2_tagged": "C'est la première fois qu'un mois arrive à ce <w id='w6'>seuil</w>, car le réchauffement naturel d'El Niño s'ajoute au changement climatique causé par l'homme."
       },
       {
-        "en_tagged": "A category of data centre companies, known as neocloud firms, saw heavy falls as well. Coreweave <w id='w7'>plunged</w> more than 12%, while Nebius fell about 11.5%.",
-        "fr_b2_tagged": "Une catégorie d'entreprises de centres de données, appelées sociétés « néonuage », a également connu une forte baisse. Coreweave a <w id='w7'>dévissé</w> de plus de 12 %, tandis que Nebius a reculé d'environ 11,5 %.",
-        "fr_a2_tagged": "Une catégorie d'entreprises de centres de données a aussi beaucoup baissé. Coreweave a <w id='w7'>chuté</w> de plus de 12 %, et Nebius a baissé d'environ 11,5 %."
+        "en_tagged": "El NiÃ±o occurs in the tropical Pacific as easterly <w id='w7'>trade winds</w> weaken or reverse and warm water spreads eastwards across the ocean.",
+        "fr_b2_tagged": "El Niño se produit dans le Pacifique tropical lorsque les <w id='w7'>alizés</w> d'est faiblissent ou s'inversent, et que l'eau chaude se propage vers l'est à travers l'océan.",
+        "fr_a2_tagged": "El Niño arrive dans le Pacifique tropical quand les <w id='w7'>alizés</w> s'affaiblissent ou changent de sens et que l'eau chaude va vers l'est."
       },
       {
-        "en_tagged": "These companies run large warehouses containing expensive computers, which they <w id='w8'>lease</w> to major AI developers like Anthropic, OpenAI and Meta.",
-        "fr_b2_tagged": "Ces entreprises exploitent d'immenses entrepôts contenant des ordinateurs coûteux, qu'elles <w id='w8'>louent</w> à de grands développeurs d'IA comme Anthropic, OpenAI et Meta.",
-        "fr_a2_tagged": "Ces entreprises ont de grands entrepôts avec des ordinateurs chers, qu'elles <w id='w8'>louent</w> à de grands développeurs d'IA comme Anthropic, OpenAI et Meta."
+        "en_tagged": "The heat released from the warm ocean into the atmosphere provides energy that can drive heavy <w id='w8'>downpours</w> in the south and west of the US.",
+        "fr_b2_tagged": "La chaleur libérée par l'océan chaud dans l'atmosphère fournit l'énergie capable d'entraîner de fortes <w id='w8'>averses</w> dans le sud et l'ouest des États-Unis.",
+        "fr_a2_tagged": "La chaleur qui vient de l'océan donne de l'énergie et peut provoquer de grosses <w id='w8'>pluies</w> dans le sud et l'ouest des États-Unis."
       },
       {
-        "en_tagged": "Kit Rees, investment strategist at Quilter, said there had been plenty of nerves around the tech sector following the Democrats' midterms win last month. In current circumstances, it didn't take much to knock the sector, which then impacted broader US markets, she said.",
-        "fr_b2_tagged": "Kit Rees, stratégiste en investissement chez Quilter, a déclaré qu'il y avait eu beaucoup de nervosité autour du secteur technologique après la victoire des démocrates aux mi-mandats le mois dernier. Dans les <w id='w30'>circonstances</w> actuelles, il ne fallait pas grand-chose pour ébranler le secteur, ce qui a ensuite affecté l'ensemble des marchés américains, a-t-elle expliqué.",
-        "fr_a2_tagged": "Kit Rees travaille chez Quilter. Elle a dit que le secteur de la technologie était très nerveux après les élections. Dans ces <w id='w30'>circonstances</w>, un petit problème peut toucher ce secteur, puis toucher tous les marchés américains."
+        "en_tagged": "A slow-moving winter storm brought parts of California over a month's worth of rain in 24 hours, with <w id='w30'>widespread</w> flooding that left one person dead and caused extensive <w id='w31'>disruption</w> to road and air transport.",
+        "fr_b2_tagged": "Une tempête hivernale à déplacement lent a apporté dans certaines régions de Californie l'équivalent de plus d'un mois de pluie en 24 heures, entraînant des inondations <w id='w30'>généralisées</w> qui ont fait un mort et provoqué une importante <w id='w31'>perturbation</w> des transports routiers et aériens.",
+        "fr_a2_tagged": "Une tempête d'hiver s'est déplacée lentement et a apporté beaucoup de pluie en Californie. Il y a eu des inondations <w id='w30'>très étendues</w>. Une personne est morte et il y a eu une grande <w id='w31'>perturbation</w> des transports."
       },
       {
-        "en_tagged": "\"The future of AI depends on whether these companies can <w id='w31'>generate returns</w> from the amounts they're investing in its development,\" she said.",
-        "fr_b2_tagged": "« L'avenir de l'IA dépend de la capacité de ces entreprises à <w id='w31'>générer des rendements</w> à partir des sommes qu'elles investissent dans son développement », a-t-elle déclaré.",
-        "fr_a2_tagged": "« L'avenir de l'IA dépend de la possibilité pour ces entreprises de <w id='w31'>générer des rendements</w> avec l'argent qu'elles investissent », dit-elle."
+        "en_tagged": "The US National Weather Service said Furnace Creek in Death Valley had its wettest December day on record. Nearly 80% of its average <w id='w32'>annual</w> rainfall fell during the storm.",
+        "fr_b2_tagged": "Le Service météorologique national américain a déclaré que Furnace Creek, dans la vallée de la Mort, a connu sa journée de décembre la plus humide jamais enregistrée. Près de 80 % de ses précipitations moyennes <w id='w32'>annuelles</w> sont tombées pendant la tempête.",
+        "fr_a2_tagged": "Le service météo américain a dit que Furnace Creek a eu son jour de décembre le plus pluvieux. Près de 80 % de sa pluie <w id='w32'>annuelle</w> est tombée pendant cette tempête."
       },
       {
-        "en_tagged": "\"If the sales aren't coming through as projected, investors will get understandably nervous about whether this will lead to a <w id='w32'>pullback</w> in investment.",
-        "fr_b2_tagged": "« Si les ventes ne sont pas à la hauteur des prévisions, les investisseurs s'inquiéteront légitimement de savoir si cela entraînera un <w id='w32'>repli</w> des investissements.",
-        "fr_a2_tagged": "« Si les ventes ne sont pas bonnes, les investisseurs ont peur qu'il y ait un <w id='w32'>recul</w> des investissements."
+        "en_tagged": "The storm system <w id='w33'>extended across</w> hundreds of miles, with heavy rain and flooding also affecting parts of north-western Mexico.",
+        "fr_b2_tagged": "Le système dépressionnaire <w id='w33'>s'étendait sur</w> des centaines de kilomètres, de fortes pluies et des inondations touchant également certaines régions du nord-ouest du Mexique.",
+        "fr_a2_tagged": "La tempête <w id='w33'>s'étendait sur</w> des centaines de kilomètres. Les fortes pluies ont aussi touché le nord-ouest du Mexique."
       },
       {
-        "en_tagged": "\"There's a lot still <w id='w33'>at stake</w> when it comes to AI and today's moves show that investors are still very much <w id='w34'>on edge</w>,\" she said.",
-        "fr_b2_tagged": "« Il y a encore beaucoup <w id='w33'>en jeu</w> en ce qui concerne l'IA, et les mouvements d'aujourd'hui montrent que les investisseurs sont encore très <w id='w34'>tendus</w> », a-t-elle ajouté.",
-        "fr_a2_tagged": "« Il y a beaucoup <w id='w33'>en jeu</w> avec l'IA, et aujourd'hui les investisseurs sont très <w id='w34'>tendus</w> », dit-elle."
+        "en_tagged": "The heavy rainfall was delivered by an atmospheric river , a pipeline of <w id='w34'>moisture</w> ploughing into the west coast, and not directly by El NiÃ±o.",
+        "fr_b2_tagged": "Ces fortes précipitations ont été apportées par une rivière atmosphérique, un corridor d'<w id='w34'>humidité</w> venant s'écraser sur la côte ouest, et non directement par El Niño.",
+        "fr_a2_tagged": "Cette forte pluie venait d'une rivière atmosphérique, un passage plein d'<w id='w34'>humidité</w> vers la côte ouest, et pas directement d'El Niño."
       },
       {
-        "en_tagged": "Kathleen Brooks, research director at XTB, said the reports that OpenAI was not reaching <w id='w35'>revenue targets</w> was a key issue for investors and highlighted the tension between AI's potential and the current negative cashflow.",
-        "fr_b2_tagged": "Kathleen Brooks, directrice de la recherche chez XTB, a déclaré que les informations selon lesquelles OpenAI n'atteignait pas ses <w id='w35'>objectifs de chiffre d'affaires</w> constituaient un problème majeur pour les investisseurs et soulignaient la tension entre le potentiel de l'IA et le flux de trésorerie négatif actuel.",
-        "fr_a2_tagged": "Kathleen Brooks explique que OpenAI n'a pas atteint ses <w id='w35'>objectifs de chiffre d'affaires</w>. C'est un problème pour les investisseurs et cela montre la tension entre le potentiel de l'IA et l'argent perdu."
+        "en_tagged": "However, El NiÃ±o does tend to <w id='w35'>strengthen</w> the jet stream and <w id='w36'>shift</w> it southwards, increasing the chance of storms like this one affecting California.",
+        "fr_b2_tagged": "Cependant, El Niño a tendance à <w id='w35'>renforcer</w> le courant-jet et à le <w id='w36'>déplacer</w> vers le sud, augmentant ainsi le risque que des tempêtes comme celle-ci frappent la Californie.",
+        "fr_a2_tagged": "Mais El Niño va souvent <w id='w35'>renforcer</w> le courant-jet et le <w id='w36'>déplacer</w> vers le sud. Cela augmente la chance d'avoir des tempêtes en Californie."
       },
       {
-        "en_tagged": "\"Of course, AI won't <w id='w36'>pay off</w> next quarter, or the quarter after that. It will take years, the same way Rome wasn't built in a day. Investors are <w id='w37'>waking up to</w> the fact that AI is a long-term investment, and isn't a <w id='w38'>get-rich-quick scheme</w>,\" she said.",
-        "fr_b2_tagged": "« Bien sûr, l'IA ne va pas <w id='w36'>porter ses fruits</w> au prochain trimestre, ni au suivant. Cela prendra des années, tout comme Rome ne s'est pas faite en un jour. Les investisseurs commencent à <w id='w37'>prendre conscience du</w> fait que l'IA est un investissement à long terme, et non un <w id='w38'>moyen de s'enrichir rapidement</w> », a-t-elle précisé.",
-        "fr_a2_tagged": "« L'IA ne va pas <w id='w36'>porter ses fruits</w> tout de suite. Il faut des années. Les investisseurs commencent à <w id='w37'>prendre conscience du</w> fait que l'IA est un projet à long terme, et pas un <w id='w38'>moyen de s'enrichir rapidement</w> », dit-elle."
+        "en_tagged": "Exceptionally high <w id='w37'>tides</w> which hit the west coast in Thanksgiving week were also <w id='w38'>enhanced</w> by El NiÃ±o through something called a Kelvin wave.",
+        "fr_b2_tagged": "Des <w id='w37'>marées</w> exceptionnellement hautes qui ont frappé la côte ouest durant la semaine de Thanksgiving ont également été <w id='w38'>amplifiées</w> par El Niño via ce que l'on appelle une onde de Kelvin.",
+        "fr_a2_tagged": "Des <w id='w37'>marées</w> très hautes sur la côte ouest ont aussi été <w id='w38'>renforcées</w> par El Niño à cause d'une onde de Kelvin."
       },
       {
-        "en_tagged": "Trump defends Jensen Huang day after Nvidia CEO's <w id='w39'>grilling</w> in Congress",
-        "fr_b2_tagged": "Trump défend Jensen Huang au lendemain de l'<w id='w39'>audition tendue</w> du PDG de Nvidia devant le Congrès",
-        "fr_a2_tagged": "Trump défend Jensen Huang le lendemain de l'<w id='w39'>audition tendue</w> du directeur de Nvidia au Congrès"
+        "en_tagged": "This is a large-scale rise in sea level that <w id='w39'>occurs</w> when sea water pushing eastwards across the Pacific reaches the west coast of the Americas and has nowhere else to go.",
+        "fr_b2_tagged": "Il s'agit d'une élévation à grande échelle du niveau de la mer qui <w id='w39'>se produit</w> lorsque l'eau de mer poussée vers l'est à travers le Pacifique atteint la côte ouest des Amériques et ne peut aller nulle part ailleurs.",
+        "fr_a2_tagged": "C'est une hausse du niveau de la mer qui <w id='w39'>se produit</w> quand l'eau va vers l'est et touche la côte américaine."
       }
     ],
     "expressions": [
       {
-        "en_phrase": "lose ground",
-        "academic_alt": "experience a decline in market position",
-        "fr_phrase": "perdre du terrain",
-        "cognate_hint": "perdre（失う）+ du terrain（地盤を）という日仏英共通の直訳表現です。",
-        "ja_explanation": "「後退する」「形勢が不利になる」「市場でのシェアや価格を減らす」を意味します。経済・学術論文で競合や市場動向における劣勢を説明する際によく使われます。"
+        "en_phrase": "gather strength",
+        "academic_alt": "intensify / gain momentum",
+        "fr_phrase": "gagner en intensité",
+        "cognate_hint": "intensité = intensity（英語の intensity と同語源）",
+        "ja_explanation": "「勢力を増す」「強まる」という意味の表現です。気象現象や運動の拡大、影響力の増加を述べる際によく用いられます。"
       },
       {
-        "en_phrase": "on edge",
-        "academic_alt": "apprehensive / exhibiting heightened anxiety",
-        "fr_phrase": "nerveux / sur le qui-vive",
-        "cognate_hint": "edge（刃・縁）に立たされてピリピリしている状態を示します。",
-        "ja_explanation": "「イライラして」「神経質になって」「不安を抱えて」という意味の慣用句です。市場の過敏な反応や投資家の心理状態を描写する際に多用されます。"
+        "en_phrase": "drive heavy downpours",
+        "academic_alt": "precipitate torrential rainfall",
+        "fr_phrase": "entraîner des pluies diluviennes",
+        "cognate_hint": "entraîner = bring on / cause（引き起こす）",
+        "ja_explanation": "「大雨・集中豪雨を引き起こす」という意味です。drive は単に運転するだけでなく「〜を発生させる・急増させる」という因果関係を示す学術的な動詞として活躍します。"
       },
       {
-        "en_phrase": "pullback in investment",
-        "academic_alt": "reduction or retraction of capital outlay",
-        "fr_phrase": "recul des investissements",
-        "cognate_hint": "pullback は recul（後退）、investment は investissement と同根語（語源を共にする語）です。",
-        "ja_explanation": "「投資の縮小・回収・控えて引き揚げること」。収益性の不透明さから資金投入を低減させる動きを指す経済用語です。"
+        "en_phrase": "cause extensive disruption",
+        "academic_alt": "induce widespread disarray",
+        "fr_phrase": "causer des perturbations majeures",
+        "cognate_hint": "perturbation = perturbation（英語の極小変化・擾乱と同語源）",
+        "ja_explanation": "「大規模な混乱・障害をもたらす」という意味です。disruption は交通網、社会インフラ、経済活動の寸断を述べるニュースや論文での重要語彙です。"
       },
       {
-        "en_phrase": "Rome wasn't built in a day",
-        "academic_alt": "substantial achievements require prolonged effort and time",
-        "fr_phrase": "Rome ne s'est pas faite en un jour",
-        "cognate_hint": "英語の「Rome wasn't built in a day」とほぼ同じ文構造（Rome + faire + en un jour）でフランス語でも用いられます。",
-        "ja_explanation": "「ローマは一日にして成らず」。大規模な事業や技術革新（AI開発など）の結実には長い時間が必要であることを示唆する格言です。"
+        "en_phrase": "act on top of",
+        "academic_alt": "exacerbate / compound",
+        "fr_phrase": "s'ajouter à / se superposer à",
+        "cognate_hint": "superposer = superimpose（重ね合わせる）",
+        "ja_explanation": "「〜の上に重なる」「〜に拍車をかける」という意味の複合表現です。既存の地球温暖化（human-induced climate change）に自然現象が相乗効果をもたらす文脈で使用されています。"
       }
     ],
     "slash_reading": [
       {
-        "fr_original": "Les actions de Nvidia ont chuté en raison des craintes sur l'avenir de l'intelligence artificielle.",
-        "en_meaning": "Nvidia's shares fell due to fears about the future of artificial intelligence.",
-        "ja_meaning": "Nvidiaの株価は、人工知能の未来に関する懸念により下落した。",
+        "fr_original": "Le phénomène El Niño / entraîne / des pluies diluviennes / sur la côte pacifique.",
+        "en_meaning": "The El Niño phenomenon causes torrential rains on the Pacific coast.",
+        "ja_meaning": "エルニーニョ現象は、太平洋沿岸に土砂降りの雨を引き起こします。",
         "chunks": [
           {
             "role": "S",
-            "text": "Les actions de Nvidia",
-            "note": "主語：「Nvidiaの株式」"
+            "text": "Le phénomène El Niño",
+            "note": "主語：「エルニーニョ現象」（phénomène は男性名詞）"
           },
           {
             "role": "V",
-            "text": "ont chuté",
-            "note": "動詞：「下落した」（chuterの複合過去）"
+            "text": "entraîner",
+            "note": "動詞： entraîner（引き起こす）の3人称単数現在形"
+          },
+          {
+            "role": "O",
+            "text": "des pluies diluviennes",
+            "note": "目的語：「激しい雨、土砂降りの雨」（diluviennes は pluie に呼応した女性複数形）"
           },
           {
             "role": "M",
-            "text": "en raison des craintes",
-            "note": "修飾語：「懸念の理由で / 懸念のために」"
-          },
-          {
-            "role": "M",
-            "text": "sur l'avenir de l'intelligence artificielle",
-            "note": "修飾語：「人工知能の未来に関する」"
+            "text": "sur la côte pacifique",
+            "note": "場所の修飾語：「太平洋沿岸で」"
           }
         ],
         "verbs": [
           {
-            "word": "ont chuté",
-            "lemma": "chuter",
-            "tense": "複合過去（過去の完了・出来事）",
-            "meaning": "下落した・落ちた"
+            "word": "entraîne",
+            "lemma": "entraîner",
+            "tense": "現在形",
+            "meaning": "引き起こす、もたらす"
           }
         ]
       },
       {
-        "fr_original": "Les investisseurs réalisent que l'IA est un investissement à long terme.",
-        "en_meaning": "Investors realize that AI is a long-term investment.",
-        "ja_meaning": "投資家たちは、AIが長期的な投資であることに気づいている。",
+        "fr_original": "Cette tempête hivernale / a causé / des inondations majeures / en Californie.",
+        "en_meaning": "This winter storm caused major flooding in California.",
+        "ja_meaning": "この冬の嵐は、カリフォルニアに大規模な洪水をもたらしました。",
         "chunks": [
           {
             "role": "S",
-            "text": "Les investisseurs",
-            "note": "主語：「投資家たち」"
+            "text": "Cette tempête hivernale",
+            "note": "主語：「この冬の嵐」（tempête は女性名詞）"
           },
           {
             "role": "V",
-            "text": "réalisent",
-            "note": "動詞：「～に気づいている」（réaliserの現在形）"
+            "text": "a causé",
+            "note": "動詞：causer（引き起こす）の複合過去形（助動詞 avoir + 過去分詞 causé）"
           },
           {
             "role": "O",
-            "text": "que l'IA est un investissement à long terme",
-            "note": "目的語節：「AIが長期的な投資であるということ」"
+            "text": "des inondations majeures",
+            "note": "目的語：「大規模な洪水」（inondation は女性名詞）"
+          },
+          {
+            "role": "M",
+            "text": "en Californie",
+            "note": "場所の修飾語：「カリフォルニアで」（州・国名などの前置詞 en）"
           }
         ],
         "verbs": [
           {
-            "word": "réalisent",
-            "lemma": "réaliser",
-            "tense": "現在形",
-            "meaning": "気づく・認識する"
-          },
-          {
-            "word": "est",
-            "lemma": "être",
-            "tense": "現在形",
-            "meaning": "～である"
+            "word": "a causé",
+            "lemma": "causer",
+            "tense": "複合過去形",
+            "meaning": "引き起こした"
           }
         ]
       }
     ],
     "travel_apps": [
       {
-        "from_news_fr": "en raison de",
-        "from_news_ja": "～の理由で、～のために",
-        "situation": "パリの駅や空港で遅延・変更の理由を聞く／確認するとき",
-        "travel_fr": "Le train a du retard en raison des travaux.",
-        "travel_ja": "工事のため電車が遅れています。",
-        "tip": "駅のアナウンスや案内掲示板で「en raison de ~」は頻出表現です。英語の「due to / because of」と同じ働きをします。"
+        "from_news_fr": "la pluie",
+        "from_news_ja": "雨",
+        "situation": "パリのホテルや観光案内所で今日の天気を尋ねる時",
+        "travel_fr": "Est-ce qu'il y aura de la pluie aujourd'hui ?",
+        "travel_ja": "今日は雨が降りますか？",
+        "tip": "フランス語で天気を聞くときは「Il fait quel temps ?（どんな天気ですか？）」や「Il y a de la pluie ?（雨は降りますか？）」がよく使われます。"
       },
       {
-        "from_news_fr": "retard",
-        "from_news_ja": "遅れ、遅延",
-        "situation": "ホテルへの到着が遅れる連絡や、交通機関の不具合を伝えるとき",
-        "travel_fr": "Désolé pour le retard, mon vol avait du retard.",
-        "travel_ja": "遅れてすみません、私のフライトが遅れていました。",
-        "tip": "「avoir du retard」（遅れている）という熟語パターンで覚えておくと便利です（例：Le bus a du retard.）。"
+        "from_news_fr": "le transport / la perturbation",
+        "from_news_ja": "交通機関 / 乱れ・運行障害",
+        "situation": "駅やバス停で運休や遅延がないか確認する時",
+        "travel_fr": "Y a-t-il des perturbations dans les transports ?",
+        "travel_ja": "公共交通機関に遅れや乱れはありますか？",
+        "tip": "フランスの旅行中はストライキや悪天候で列車が止まることがあるため、 perturbations（障害・混乱）という言葉を覚えておくと駅のアナウンスが理解しやすくなります。"
       }
     ],
     "quiz": {
       "q1": {
-        "question": "With market volatility increasing, tech investors remain very much _____ about future corporate earnings.",
+        "question": "The winter storm brought severe weather to the region, causing _____ disruption to road and air transport.",
         "options": [
-          "on edge",
-          "on target",
-          "on demand",
-          "on schedule"
+          "extensive",
+          "provisional",
+          "easterly",
+          "pre-industrial"
         ],
         "answer": 0,
-        "explanation": "「on edge」は「緊張して」「ピリピリして」を意味するイディオムで、文脈「市場の変動が高まる中、投資家は収益に対して非常に過敏な状態が続いている」に適合します。"
+        "explanation": "文脈上、「交通網に大規模な混乱をもたらした」となるため、「大規模な・広範囲に及ぶ」を意味する extensive が正解です。provisional は「仮の」、easterly は「東寄りの」、pre-industrial は「産業革命前の」という意味です。"
       },
       "q2": {
-        "question": "フランス語の「en raison de」の意味として最も適切なものはどれですか？",
+        "question": "フランス語ニュースでよく見られる「perturbation」の意味として最も適切なものはどれですか？",
         "options": [
-          "～の代わりに",
-          "～の理由で（～のために）",
-          "～の直前に",
-          "～にもかかわらず"
+          "乾燥・絶え間ない日照",
+          "ダイヤの乱れ・悪天候による障害",
+          "高気圧による快晴",
+          "海面の急速な低下"
         ],
         "answer": 1,
-        "explanation": "「en raison de」は理由を表す前置詞句で、英語の「due to」や「because of」に相当します。"
+        "explanation": "フランス語の perturbation は、気象の「荒れ・擾乱」や交通機関の「ダイヤの乱れ・運行障害」を意味します。"
       },
       "q3": {
-        "prompt": "AI分野への過剰投資とリターン（収益化）の遅れに対する市場の懸念について、学術的・フォーマルな英語で1文作成してください。",
-        "model_answer": "Despite the revolutionary potential of artificial intelligence, growing market apprehension regarding deferred financial returns has prompted a temporary pullback in capital expenditure.",
-        "notes": "「revolutionary potential」（革命的な潜在能力）、「deferred financial returns」（延期された・後回しになった財務的返還／リターン）、「pullback in capital expenditure」（設備投資・資本支出の縮小）といった単語を選択することで、英検準1級〜1級レベルの高度な経済・学術英語が構成できます。"
+        "prompt": "エルニーニョ現象が気候変動の影響を増幅させ、世界的な異常気象を引き起こしている点について、学術的な英作文を1文作成してください。",
+        "model_answer": "El Niño acts as a major catalyst that amplifies extreme weather events, compounding the impact of human-induced climate change globally.",
+        "notes": "「catalyst（触媒・誘因）」「amplify（増幅させる）」「compound / act on top of（重なる・悪化させる）」「human-induced climate change（人為起源の気候変動）」などの重要表現を使用すると、英検1級・Pre-1級レベルの学術的な文体になります。"
       }
     }
   }

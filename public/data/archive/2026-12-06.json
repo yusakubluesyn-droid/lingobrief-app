@@ -1,0 +1,400 @@
+{
+  "date": "2026-12-06",
+  "category": "Environment",
+  "source": "BBC Science & Environment",
+  "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+  "lesson": {
+    "title_en": "From floods to wildfires, how El Niño is driving severe weather around the world",
+    "title_fr": "Des inondations aux feux de forêt, comment El Niño provoque des conditions météorologiques extrêmes dans le monde",
+    "vocab": {
+      "w1": {
+        "en": "gather strength",
+        "fr": "gagner en intensité",
+        "pos": "動詞句",
+        "lemma": "gagner",
+        "cognate": "英語の force と関連",
+        "ja": "勢力を増す、強まる",
+        "note": "台風やエルニーニョなどの気象現象が力を増す際によく使われる表現です。"
+      },
+      "w2": {
+        "en": "peak",
+        "fr": "atteindre son apogée",
+        "pos": "動詞",
+        "lemma": "atteindre",
+        "cognate": "英語 peak（頂点）と同意",
+        "ja": "ピークに達する、極点に達する",
+        "note": "フランス語では atteindre son apogée や atteindre un pic と表現します。"
+      },
+      "w3": {
+        "en": "batter",
+        "fr": "frapper",
+        "pos": "動詞",
+        "lemma": "frapper",
+        "cognate": "英語 batter はフランス語 battre（打つ）と同源",
+        "ja": "（打ち）のめす、直撃する",
+        "note": "暴風雨や高波が沿岸地域を「激しく打ちのめす」ニュアンスを持ちます。"
+      },
+      "w4": {
+        "en": "wildfire",
+        "fr": "feu de forêt",
+        "pos": "名詞",
+        "lemma": "feu",
+        "cognate": "英語 fire / フランス語 feu",
+        "ja": "山火事、森林火災",
+        "note": "フランス語では複数形で les feux de forêt や les incendies de forêt と言います。"
+      },
+      "w5": {
+        "en": "provisional",
+        "fr": "provisoire",
+        "pos": "形容詞",
+        "lemma": "provisoire",
+        "cognate": "英語 provisional とラテン語語源が同源",
+        "ja": "暫定的な、仮の",
+        "note": "確定前の数値やデータについて「暫定値である」と言う際に用います。"
+      },
+      "w6": {
+        "en": "threshold",
+        "fr": "seuil",
+        "pos": "名詞",
+        "lemma": "seuil",
+        "cognate": "なし",
+        "ja": "しきい値、境界線、限界点",
+        "note": "気温上昇などの制限値・基準値を超過する場面で頻出する重要語彙です。"
+      },
+      "w7": {
+        "en": "trade wind",
+        "fr": "alizé",
+        "pos": "名詞",
+        "lemma": "alizé",
+        "cognate": "なし",
+        "ja": "貿易風",
+        "note": "熱帯域で恒常的に吹く東風のこと。フランス語では男性名詞 un alizé (複数形 des alizés) です。"
+      },
+      "w8": {
+        "en": "downpour",
+        "fr": "averse",
+        "pos": "名詞",
+        "lemma": "averse",
+        "cognate": "なし",
+        "ja": "土砂降り、豪雨",
+        "note": "短時間に激しく降る雨を指します。B2レベルでは averses torrentielles などの形容詞を伴うことも多いです。"
+      },
+      "w30": {
+        "en": "widespread",
+        "fr": "généralisé / étendu",
+        "pos": "形容詞",
+        "lemma": "étendu",
+        "cognate": "なし",
+        "ja": "広範囲にわたる、普及した",
+        "note": "英語の wide + spread に対応。フランス語では étendu や généralisé が用いられます。"
+      },
+      "w31": {
+        "en": "disruption",
+        "fr": "perturbation",
+        "pos": "名詞",
+        "lemma": "perturbation",
+        "cognate": "英語 disruption / 仏語 perturbation (語源的関連)",
+        "ja": "混乱、交通麻痺、中断",
+        "note": "交通や日常の機能を乱すこと。フランス語 perturbation は気象の乱れやダイヤの乱れ双方に使えます。"
+      },
+      "w32": {
+        "en": "annual",
+        "fr": "annuel",
+        "pos": "形容詞",
+        "lemma": "annuel",
+        "cognate": "annual (英) - annuel (仏) < ラテン語 annus（年）",
+        "ja": "年間の、年に一度の",
+        "note": "英仏共通の同源語（cognate）。語幹 ann- は「年」を意味します。"
+      },
+      "w33": {
+        "en": "extended across",
+        "fr": "s'étendait sur",
+        "pos": "動詞句",
+        "lemma": "s'étendre",
+        "cognate": "extend (英) - étendre (仏) < ラテン語 extendere",
+        "ja": "〜にわたって広がった",
+        "note": "空間的・時間的な広がりを示す表現。再帰動詞 s'étendre + sur の形で用います。"
+      },
+      "w34": {
+        "en": "moisture",
+        "fr": "humidité",
+        "pos": "名詞",
+        "lemma": "humidité",
+        "cognate": "moisture (古仏語 moite 由来)",
+        "ja": "湿気、水分",
+        "note": "気象文脈での水蒸気や湿気。フランス語では humidité が一般的です。"
+      },
+      "w35": {
+        "en": "strengthen",
+        "fr": "renforcer",
+        "pos": "動詞",
+        "lemma": "renforcer",
+        "cognate": "なし",
+        "ja": "強める、強化する",
+        "note": "英語は strong + -en。フランス語 renforcer は en- + force（力）からなる派生語です。"
+      },
+      "w36": {
+        "en": "shift",
+        "fr": "déplacer",
+        "pos": "動詞",
+        "lemma": "déplacer",
+        "cognate": "なし",
+        "ja": "〜を移動させる、ずらす",
+        "note": "位置や方向を移動させること。フランス語では déplacer や décaler などが使われます。"
+      },
+      "w37": {
+        "en": "tides",
+        "fr": "marées",
+        "pos": "名詞",
+        "lemma": "marée",
+        "cognate": "tide (ゲルマン系) - marée (ラテン語 mare「海」由来)",
+        "ja": "潮、潮汐",
+        "note": "フランス語 marée は海（mer/mare）に直接由来します。"
+      },
+      "w38": {
+        "en": "enhanced",
+        "fr": "amplifié / accentué",
+        "pos": "動詞（過去分詞）",
+        "lemma": "amplifier",
+        "cognate": "enhance は古フランス語 enhauncer 由来",
+        "ja": "強められた、増強された",
+        "note": "英語 enhance はフランス語由来の借用語。現代フランス語では amplifier や accentuer で訳されます。"
+      },
+      "w39": {
+        "en": "occurs",
+        "fr": "se produit",
+        "pos": "動詞",
+        "lemma": "se produire",
+        "cognate": "occur (ラテン語 occurrere) - se produire (仏)",
+        "ja": "起こる、発生する",
+        "note": "現象や出来事が生じること。フランス語では se produire や avoir lieu が代表的です。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "Ecuador has been hit by flooding rain as El NiÃ±o has <w id='w1'>gathered strength</w> in the Pacific",
+        "fr_b2_tagged": "L'Équateur a été touché par des pluies diluviennes alors qu'El Niño a <w id='w1'>gagné en intensité</w> dans le Pacifique.",
+        "fr_a2_tagged": "L'Équateur a subi de fortes pluies parce qu'El Niño a <w id='w1'>pris de la force</w> dans l'océan Pacifique."
+      },
+      {
+        "en_tagged": "The record-breaking strong El NiÃ±o in the Pacific is expected to <w id='w2'>peak</w> this month or January, but its weather impacts are already being felt around the globe.",
+        "fr_b2_tagged": "Cet épisode d'El Niño d'une intensité record dans le Pacifique devrait <w id='w2'>atteindre son apogée</w> ce mois-ci ou en janvier, mais ses impacts météorologiques se font déjà sentir à travers le globe.",
+        "fr_a2_tagged": "Cet El Niño très fort dans le Pacifique doit <w id='w2'>atteindre son maximum</w> ce mois-ci ou en janvier, mais ses effets sur le temps sont déjà visibles partout."
+      },
+      {
+        "en_tagged": "Flooding rains have <w id='w3'>battered</w> the Pacific coasts of South and North America, while drought and <w id='w4'>wildfires</w> have gripped parts of Indonesia.",
+        "fr_b2_tagged": "Des pluies torrentielles ont <w id='w3'>frappé</w> les côtes pacifiques de l'Amérique du Sud et du Nord, tandis que la sécheresse et les <w id='w4'>feux de forêt</w> ont frappé certaines régions d'Indonésie.",
+        "fr_a2_tagged": "De fortes pluies ont <w id='w3'>touché</w> les côtes du Pacifique en Amérique, alors que la sécheresse et les <w id='w4'>incendies</w> touchent des zones de l'Indonésie."
+      },
+      {
+        "en_tagged": "However, Australia - which might have expected hot and dry weather - experienced its wettest El NiÃ±o spring on record.",
+        "fr_b2_tagged": "Cependant, l'Australie — qui aurait pu s'attendre à un temps chaud et sec — a connu son printemps d'El Niño le plus humide jamais enregistré.",
+        "fr_a2_tagged": "Pourtant, l'Australie, qui attendait un temps chaud et sec, a eu son printemps d'El Niño le plus humide de l'histoire."
+      },
+      {
+        "en_tagged": "Global average temperatures reached more than 2C above pre-industrial levels during November, according to <w id='w5'>provisional</w> data.",
+        "fr_b2_tagged": "Les températures moyennes mondiales ont dépassé de plus de 2 °C les niveaux préindustriels au cours du mois de novembre, selon des données <w id='w5'>provisoires</w>.",
+        "fr_a2_tagged": "La température moyenne de la Terre a dépassé de 2 °C le niveau d'avant l'industrie en novembre, d'après des données <w id='w5'>provisoires</w>."
+      },
+      {
+        "en_tagged": "It is the first time a month has reached this <w id='w6'>threshold</w>, as El NiÃ±o's natural warming acts on top of human-induced climate change .",
+        "fr_b2_tagged": "C'est la première fois qu'un mois atteint ce <w id='w6'>seuil</w>, alors que le réchauffement naturel lié à El Niño s'ajoute au changement climatique d'origine humaine.",
+        "fr_a2_tagged": "C'est la première fois qu'un mois arrive à ce <w id='w6'>seuil</w>, car le réchauffement naturel d'El Niño s'ajoute au changement climatique causé par l'homme."
+      },
+      {
+        "en_tagged": "El NiÃ±o occurs in the tropical Pacific as easterly <w id='w7'>trade winds</w> weaken or reverse and warm water spreads eastwards across the ocean.",
+        "fr_b2_tagged": "El Niño se produit dans le Pacifique tropical lorsque les <w id='w7'>alizés</w> d'est faiblissent ou s'inversent, et que l'eau chaude se propage vers l'est à travers l'océan.",
+        "fr_a2_tagged": "El Niño arrive dans le Pacifique tropical quand les <w id='w7'>alizés</w> s'affaiblissent ou changent de sens et que l'eau chaude va vers l'est."
+      },
+      {
+        "en_tagged": "The heat released from the warm ocean into the atmosphere provides energy that can drive heavy <w id='w8'>downpours</w> in the south and west of the US.",
+        "fr_b2_tagged": "La chaleur libérée par l'océan chaud dans l'atmosphère fournit l'énergie capable d'entraîner de fortes <w id='w8'>averses</w> dans le sud et l'ouest des États-Unis.",
+        "fr_a2_tagged": "La chaleur qui vient de l'océan donne de l'énergie et peut provoquer de grosses <w id='w8'>pluies</w> dans le sud et l'ouest des États-Unis."
+      },
+      {
+        "en_tagged": "A slow-moving winter storm brought parts of California over a month's worth of rain in 24 hours, with <w id='w30'>widespread</w> flooding that left one person dead and caused extensive <w id='w31'>disruption</w> to road and air transport.",
+        "fr_b2_tagged": "Une tempête hivernale à déplacement lent a apporté dans certaines régions de Californie l'équivalent de plus d'un mois de pluie en 24 heures, entraînant des inondations <w id='w30'>généralisées</w> qui ont fait un mort et provoqué une importante <w id='w31'>perturbation</w> des transports routiers et aériens.",
+        "fr_a2_tagged": "Une tempête d'hiver s'est déplacée lentement et a apporté beaucoup de pluie en Californie. Il y a eu des inondations <w id='w30'>très étendues</w>. Une personne est morte et il y a eu une grande <w id='w31'>perturbation</w> des transports."
+      },
+      {
+        "en_tagged": "The US National Weather Service said Furnace Creek in Death Valley had its wettest December day on record. Nearly 80% of its average <w id='w32'>annual</w> rainfall fell during the storm.",
+        "fr_b2_tagged": "Le Service météorologique national américain a déclaré que Furnace Creek, dans la vallée de la Mort, a connu sa journée de décembre la plus humide jamais enregistrée. Près de 80 % de ses précipitations moyennes <w id='w32'>annuelles</w> sont tombées pendant la tempête.",
+        "fr_a2_tagged": "Le service météo américain a dit que Furnace Creek a eu son jour de décembre le plus pluvieux. Près de 80 % de sa pluie <w id='w32'>annuelle</w> est tombée pendant cette tempête."
+      },
+      {
+        "en_tagged": "The storm system <w id='w33'>extended across</w> hundreds of miles, with heavy rain and flooding also affecting parts of north-western Mexico.",
+        "fr_b2_tagged": "Le système dépressionnaire <w id='w33'>s'étendait sur</w> des centaines de kilomètres, de fortes pluies et des inondations touchant également certaines régions du nord-ouest du Mexique.",
+        "fr_a2_tagged": "La tempête <w id='w33'>s'étendait sur</w> des centaines de kilomètres. Les fortes pluies ont aussi touché le nord-ouest du Mexique."
+      },
+      {
+        "en_tagged": "The heavy rainfall was delivered by an atmospheric river , a pipeline of <w id='w34'>moisture</w> ploughing into the west coast, and not directly by El NiÃ±o.",
+        "fr_b2_tagged": "Ces fortes précipitations ont été apportées par une rivière atmosphérique, un corridor d'<w id='w34'>humidité</w> venant s'écraser sur la côte ouest, et non directement par El Niño.",
+        "fr_a2_tagged": "Cette forte pluie venait d'une rivière atmosphérique, un passage plein d'<w id='w34'>humidité</w> vers la côte ouest, et pas directement d'El Niño."
+      },
+      {
+        "en_tagged": "However, El NiÃ±o does tend to <w id='w35'>strengthen</w> the jet stream and <w id='w36'>shift</w> it southwards, increasing the chance of storms like this one affecting California.",
+        "fr_b2_tagged": "Cependant, El Niño a tendance à <w id='w35'>renforcer</w> le courant-jet et à le <w id='w36'>déplacer</w> vers le sud, augmentant ainsi le risque que des tempêtes comme celle-ci frappent la Californie.",
+        "fr_a2_tagged": "Mais El Niño va souvent <w id='w35'>renforcer</w> le courant-jet et le <w id='w36'>déplacer</w> vers le sud. Cela augmente la chance d'avoir des tempêtes en Californie."
+      },
+      {
+        "en_tagged": "Exceptionally high <w id='w37'>tides</w> which hit the west coast in Thanksgiving week were also <w id='w38'>enhanced</w> by El NiÃ±o through something called a Kelvin wave.",
+        "fr_b2_tagged": "Des <w id='w37'>marées</w> exceptionnellement hautes qui ont frappé la côte ouest durant la semaine de Thanksgiving ont également été <w id='w38'>amplifiées</w> par El Niño via ce que l'on appelle une onde de Kelvin.",
+        "fr_a2_tagged": "Des <w id='w37'>marées</w> très hautes sur la côte ouest ont aussi été <w id='w38'>renforcées</w> par El Niño à cause d'une onde de Kelvin."
+      },
+      {
+        "en_tagged": "This is a large-scale rise in sea level that <w id='w39'>occurs</w> when sea water pushing eastwards across the Pacific reaches the west coast of the Americas and has nowhere else to go.",
+        "fr_b2_tagged": "Il s'agit d'une élévation à grande échelle du niveau de la mer qui <w id='w39'>se produit</w> lorsque l'eau de mer poussée vers l'est à travers le Pacifique atteint la côte ouest des Amériques et ne peut aller nulle part ailleurs.",
+        "fr_a2_tagged": "C'est une hausse du niveau de la mer qui <w id='w39'>se produit</w> quand l'eau va vers l'est et touche la côte américaine."
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "gather strength",
+        "academic_alt": "intensify / gain momentum",
+        "fr_phrase": "gagner en intensité",
+        "cognate_hint": "intensité = intensity（英語の intensity と同語源）",
+        "ja_explanation": "「勢力を増す」「強まる」という意味の表現です。気象現象や運動の拡大、影響力の増加を述べる際によく用いられます。"
+      },
+      {
+        "en_phrase": "drive heavy downpours",
+        "academic_alt": "precipitate torrential rainfall",
+        "fr_phrase": "entraîner des pluies diluviennes",
+        "cognate_hint": "entraîner = bring on / cause（引き起こす）",
+        "ja_explanation": "「大雨・集中豪雨を引き起こす」という意味です。drive は単に運転するだけでなく「〜を発生させる・急増させる」という因果関係を示す学術的な動詞として活躍します。"
+      },
+      {
+        "en_phrase": "cause extensive disruption",
+        "academic_alt": "induce widespread disarray",
+        "fr_phrase": "causer des perturbations majeures",
+        "cognate_hint": "perturbation = perturbation（英語の極小変化・擾乱と同語源）",
+        "ja_explanation": "「大規模な混乱・障害をもたらす」という意味です。disruption は交通網、社会インフラ、経済活動の寸断を述べるニュースや論文での重要語彙です。"
+      },
+      {
+        "en_phrase": "act on top of",
+        "academic_alt": "exacerbate / compound",
+        "fr_phrase": "s'ajouter à / se superposer à",
+        "cognate_hint": "superposer = superimpose（重ね合わせる）",
+        "ja_explanation": "「〜の上に重なる」「〜に拍車をかける」という意味の複合表現です。既存の地球温暖化（human-induced climate change）に自然現象が相乗効果をもたらす文脈で使用されています。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "Le phénomène El Niño / entraîne / des pluies diluviennes / sur la côte pacifique.",
+        "en_meaning": "The El Niño phenomenon causes torrential rains on the Pacific coast.",
+        "ja_meaning": "エルニーニョ現象は、太平洋沿岸に土砂降りの雨を引き起こします。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Le phénomène El Niño",
+            "note": "主語：「エルニーニョ現象」（phénomène は男性名詞）"
+          },
+          {
+            "role": "V",
+            "text": "entraîner",
+            "note": "動詞： entraîner（引き起こす）の3人称単数現在形"
+          },
+          {
+            "role": "O",
+            "text": "des pluies diluviennes",
+            "note": "目的語：「激しい雨、土砂降りの雨」（diluviennes は pluie に呼応した女性複数形）"
+          },
+          {
+            "role": "M",
+            "text": "sur la côte pacifique",
+            "note": "場所の修飾語：「太平洋沿岸で」"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "entraîne",
+            "lemma": "entraîner",
+            "tense": "現在形",
+            "meaning": "引き起こす、もたらす"
+          }
+        ]
+      },
+      {
+        "fr_original": "Cette tempête hivernale / a causé / des inondations majeures / en Californie.",
+        "en_meaning": "This winter storm caused major flooding in California.",
+        "ja_meaning": "この冬の嵐は、カリフォルニアに大規模な洪水をもたらしました。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Cette tempête hivernale",
+            "note": "主語：「この冬の嵐」（tempête は女性名詞）"
+          },
+          {
+            "role": "V",
+            "text": "a causé",
+            "note": "動詞：causer（引き起こす）の複合過去形（助動詞 avoir + 過去分詞 causé）"
+          },
+          {
+            "role": "O",
+            "text": "des inondations majeures",
+            "note": "目的語：「大規模な洪水」（inondation は女性名詞）"
+          },
+          {
+            "role": "M",
+            "text": "en Californie",
+            "note": "場所の修飾語：「カリフォルニアで」（州・国名などの前置詞 en）"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "a causé",
+            "lemma": "causer",
+            "tense": "複合過去形",
+            "meaning": "引き起こした"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "la pluie",
+        "from_news_ja": "雨",
+        "situation": "パリのホテルや観光案内所で今日の天気を尋ねる時",
+        "travel_fr": "Est-ce qu'il y aura de la pluie aujourd'hui ?",
+        "travel_ja": "今日は雨が降りますか？",
+        "tip": "フランス語で天気を聞くときは「Il fait quel temps ?（どんな天気ですか？）」や「Il y a de la pluie ?（雨は降りますか？）」がよく使われます。"
+      },
+      {
+        "from_news_fr": "le transport / la perturbation",
+        "from_news_ja": "交通機関 / 乱れ・運行障害",
+        "situation": "駅やバス停で運休や遅延がないか確認する時",
+        "travel_fr": "Y a-t-il des perturbations dans les transports ?",
+        "travel_ja": "公共交通機関に遅れや乱れはありますか？",
+        "tip": "フランスの旅行中はストライキや悪天候で列車が止まることがあるため、 perturbations（障害・混乱）という言葉を覚えておくと駅のアナウンスが理解しやすくなります。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "The winter storm brought severe weather to the region, causing _____ disruption to road and air transport.",
+        "options": [
+          "extensive",
+          "provisional",
+          "easterly",
+          "pre-industrial"
+        ],
+        "answer": 0,
+        "explanation": "文脈上、「交通網に大規模な混乱をもたらした」となるため、「大規模な・広範囲に及ぶ」を意味する extensive が正解です。provisional は「仮の」、easterly は「東寄りの」、pre-industrial は「産業革命前の」という意味です。"
+      },
+      "q2": {
+        "question": "フランス語ニュースでよく見られる「perturbation」の意味として最も適切なものはどれですか？",
+        "options": [
+          "乾燥・絶え間ない日照",
+          "ダイヤの乱れ・悪天候による障害",
+          "高気圧による快晴",
+          "海面の急速な低下"
+        ],
+        "answer": 1,
+        "explanation": "フランス語の perturbation は、気象の「荒れ・擾乱」や交通機関の「ダイヤの乱れ・運行障害」を意味します。"
+      },
+      "q3": {
+        "prompt": "エルニーニョ現象が気候変動の影響を増幅させ、世界的な異常気象を引き起こしている点について、学術的な英作文を1文作成してください。",
+        "model_answer": "El Niño acts as a major catalyst that amplifies extreme weather events, compounding the impact of human-induced climate change globally.",
+        "notes": "「catalyst（触媒・誘因）」「amplify（増幅させる）」「compound / act on top of（重なる・悪化させる）」「human-induced climate change（人為起源の気候変動）」などの重要表現を使用すると、英検1級・Pre-1級レベルの学術的な文体になります。"
+      }
+    }
+  }
+}
