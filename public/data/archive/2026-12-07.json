@@ -1,0 +1,401 @@
+{
+  "date": "2026-12-07",
+  "category": "Economy",
+  "source": "BBC Business",
+  "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+  "lesson": {
+    "title_en": "Business secretary warns against laws to slow AI development",
+    "title_fr": "Le ministre des Entreprises met en garde contre les lois visant à ralentir le développement de l'IA",
+    "vocab": {
+      "w1": {
+        "en": "counterproductive",
+        "fr": "contre-productif",
+        "pos": "形容詞",
+        "lemma": "contre-productif",
+        "cognate": "英語 counterproductive と同語源（contre- + productif）",
+        "ja": "逆効果の、本末転倒な",
+        "note": "英語の counter- / 仏語の contre-（〜に反して）+ productive / productif（生産的な）という対応関係を持つ語。"
+      },
+      "w2": {
+        "en": "prior to",
+        "fr": "avant",
+        "pos": "前置詞句",
+        "lemma": "avant",
+        "cognate": "英語 prior はラテン語 prior（より前の）由来",
+        "ja": "〜の前に、〜に先立って",
+        "note": "「〜より前に」を意味するやや硬い表現。フランス語では avant や préalable à などが対応する。"
+      },
+      "w3": {
+        "en": "moratorium",
+        "fr": "moratoire",
+        "pos": "名詞",
+        "lemma": "moratoire",
+        "cognate": "ラテン語 moratorius 由来で英仏同源（英 moratorium / 仏 moratoire）",
+        "ja": "一時停止、モラトリアム、猶予",
+        "note": "活動や開発などを一時的に停止・凍結することを指す専門的・報道的な単語。"
+      },
+      "w4": {
+        "en": "capabilities",
+        "fr": "capacités",
+        "pos": "名詞（複数形）",
+        "lemma": "capacité",
+        "cognate": "英 capability / 仏 capacité（同語源）",
+        "ja": "能力、潜在能力",
+        "note": "AIモデルなどの「性能・実行能力」を指す際によく用いられる。"
+      },
+      "w5": {
+        "en": "legislation",
+        "fr": "législation",
+        "pos": "名詞",
+        "lemma": "législation",
+        "cognate": "英 legislation / 仏 législation（完全同源語）",
+        "ja": "法律、立法",
+        "note": "法案の制定プロセスや制定された法律群全体を指す概念。"
+      },
+      "w6": {
+        "en": "in that regard",
+        "fr": "à cet égard",
+        "pos": "熟語・前置詞句",
+        "lemma": "à cet égard",
+        "cognate": "英 regard / 仏 égard（同源）",
+        "ja": "その点において、その点に関して",
+        "note": "前述の話題を受けて「その関連において」と文脈をつなぐ文語的表現。"
+      },
+      "w7": {
+        "en": "frontier models",
+        "fr": "modèles de pointe",
+        "pos": "名詞句",
+        "lemma": "modèle de pointe",
+        "cognate": "frontier は仏語 frontière に由来",
+        "ja": "最先端モデル（フロンティアモデル）",
+        "note": "AI分野において最高峰の能力を持つ最先端大規模モデルを指す最新の用語。"
+      },
+      "w8": {
+        "en": "Given",
+        "fr": "Étant donné",
+        "pos": "前置詞・接続詞",
+        "lemma": "étant donné",
+        "cognate": "英 give / 仏 donner の過去分詞形に由来",
+        "ja": "〜を考慮すると、〜を踏まえると",
+        "note": "前提条件や理由を提示する際に使われる文頭・文中の表現。"
+      },
+      "w30": {
+        "en": "law",
+        "fr": "loi",
+        "pos": "名詞",
+        "lemma": "loi",
+        "cognate": "英語の law とは語源が異なりますが、法律を意味する基本的な語です。",
+        "ja": "法律",
+        "note": "国家が制定する法制度全般を指します。"
+      },
+      "w31": {
+        "en": "Tech giants",
+        "fr": "géants de la tech",
+        "pos": "名詞",
+        "lemma": "géant de la tech",
+        "cognate": "géant は giant（巨人）と同語源です。",
+        "ja": "巨大テクノロジー企業",
+        "note": "GAFAMなどの巨大IT企業を指す現代的な表現です。"
+      },
+      "w32": {
+        "en": "development",
+        "fr": "développement",
+        "pos": "名詞",
+        "lemma": "développement",
+        "cognate": "英語の development とスペルがほぼ同じです。",
+        "ja": "開発",
+        "note": "技術や製品を作り出すプロセスを指します。"
+      },
+      "w33": {
+        "en": "tipping point",
+        "fr": "point de bascule",
+        "pos": "名詞",
+        "lemma": "point de bascule",
+        "cognate": "特になし",
+        "ja": "転換点",
+        "note": "物事が大きく変化する限界点や分岐点を意味します。"
+      },
+      "w34": {
+        "en": "safeguards",
+        "fr": "mesures de protection",
+        "pos": "名詞",
+        "lemma": "mesure de protection",
+        "cognate": "特になし",
+        "ja": "セーフガード、安全対策",
+        "note": "損害を防ぐための保護措置を指します。"
+      },
+      "w35": {
+        "en": "sabotage",
+        "fr": "sabotage",
+        "pos": "名詞",
+        "lemma": "sabotage",
+        "cognate": "英語の sabotage と完全に一致する同根語です。",
+        "ja": "サボタージュ、妨害行為",
+        "note": "意図的な破壊活動を意味します。"
+      },
+      "w36": {
+        "en": "assassinations",
+        "fr": "assassinats",
+        "pos": "名詞",
+        "lemma": "assassinat",
+        "cognate": "英語の assassination と同根です。",
+        "ja": "暗殺",
+        "note": "政治的な理由などで行われる殺人です。"
+      },
+      "w37": {
+        "en": "transformative",
+        "fr": "révolutionnaire",
+        "pos": "形容詞",
+        "lemma": "révolutionnaire",
+        "cognate": "英語の revolutionary と同様の意味で使われます。",
+        "ja": "変革をもたらす",
+        "note": "状況を劇的に変える力を持つさまを指します。"
+      },
+      "w38": {
+        "en": "controlled",
+        "fr": "contrôlé",
+        "pos": "形容詞",
+        "lemma": "contrôler",
+        "cognate": "英語の controlled と対応します。",
+        "ja": "管理された",
+        "note": "適切に統制されている状態を示します。"
+      },
+      "w39": {
+        "en": "pace",
+        "fr": "rythme",
+        "pos": "名詞",
+        "lemma": "rythme",
+        "cognate": "英語のリズム（rhythm）に近い概念です。",
+        "ja": "ペース、速度",
+        "note": "物事が進行するスピードを指します。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "Jonathan Reynolds said there were risks to \"shutting yourself off\" from artificial intelligence (AI)",
+        "fr_b2_tagged": "Jonathan Reynolds a déclaré qu'il y avait des risques à « se couper » de l'intelligence artificielle (IA).",
+        "fr_a2_tagged": "Jonathan Reynolds a dit qu'il y a des risques si on se coupe de l'intelligence artificielle (IA)."
+      },
+      {
+        "en_tagged": "A law to slow AI development would be <w id='w1'>counterproductive</w> and would see the UK lose access to the newest technology, Business Secretary Jonathan Reynolds has said.",
+        "fr_b2_tagged": "Une loi visant à ralentir le développement de l'IA serait <w id='w1'>contre-productive</w> et priverait le Royaume-Uni d'accès aux technologies les plus récentes, a affirmé le ministre du Commerce, Jonathan Reynolds.",
+        "fr_a2_tagged": "Une loi pour ralentir l'IA serait <w id='w1'>contre-productive</w> et le Royaume-Uni perdrait l'accès aux nouvelles technologies, selon le ministre Jonathan Reynolds."
+      },
+      {
+        "en_tagged": "Speaking to Sunday with Laura Kuenssberg, he said: \"Countries proposing systems of regulation when they have no one to regulate â well that's just as bad as having all the players but no one to regulate them.\"",
+        "fr_b2_tagged": "S'exprimant dans l'émission Sunday with Laura Kuenssberg, il a déclaré : « Proposer des systèmes de régulation quand on n'a personne à réguler, c'est tout aussi mauvais que d'avoir tous les acteurs mais personne pour les réguler. »",
+        "fr_a2_tagged": "Il a dit à la télévision : « Proposer des règles quand on n'a personne à contrôler, c'est aussi mauvais que d'avoir des entreprises mais aucune règle. »"
+      },
+      {
+        "en_tagged": "It follows a week of warnings about AI, with the boss of MI6 calling for more to be spent on testing the safety of models <w id='w2'>prior to</w> release.",
+        "fr_b2_tagged": "Cela fait suite à une semaine d'avertissements sur l'IA, le chef du MI6 ayant appelé à consacrer davantage de moyens aux tests de sécurité des modèles <w id='w2'>avant</w> leur mise sur le marché.",
+        "fr_a2_tagged": "Cela arrive après une semaine de mises en garde. Le chef du MI6 veut plus de tests de sécurité sur les modèles <w id='w2'>avant</w> leur sortie."
+      },
+      {
+        "en_tagged": "Skype co-founder Jaan Tallinn told the BBC there should be a <w id='w3'>moratorium</w> on further training of AI models, arguing they could be able to expand their <w id='w4'>capabilities</w> beyond human control.",
+        "fr_b2_tagged": "Le cofondateur de Skype, Jaan Tallinn, a déclaré à la BBC qu'il devrait y avoir un <w id='w3'>moratoire</w> sur la poursuite de l'entraînement des modèles d'IA, affirmant qu'ils pourraient étendre leurs <w id='w4'>capacités</w> au-delà du contrôle humain.",
+        "fr_a2_tagged": "Le cofondateur de Skype, Jaan Tallinn, a dit qu'il faut un <w id='w3'>moratoire</w> sur l'entraînement de l'IA, car ces modèles pourraient développer des <w id='w4'>capacités</w> incontrôlables par les humains."
+      },
+      {
+        "en_tagged": "\"I don't think any government on this planet has now realised what is actually going to happen in the next few years unless they do something about it,\" he said.",
+        "fr_b2_tagged": "« Je ne pense pas qu'aucun gouvernement sur cette planète ait réalisé ce qui va réellement se passer dans les prochaines années s'ils ne font rien », a-t-il déclaré.",
+        "fr_a2_tagged": "« Je pense qu'aucun gouvernement n'a compris ce qui va se passer dans les prochaines années s'ils ne font rien », a-t-il dit."
+      },
+      {
+        "en_tagged": "Asked about the possibility of passing <w id='w5'>legislation</w> to slow down AI, Reynolds said: \"The challenge would be if you were to take a regulatory, a legal step <w id='w6'>in that regard</w>, and as a result of that, lost access to the <w id='w7'>frontier models</w>.",
+        "fr_b2_tagged": "Interrogé sur la possibilité de voter une <w id='w5'>législation</w> pour ralentir l'IA, M. Reynolds a déclaré : « Le défi serait que si vous preniez une mesure réglementaire ou légale <w id='w6'>à cet égard</w>, vous perdriez l'accès aux <w id='w7'>modèles de pointe</w>.",
+        "fr_a2_tagged": "Quand on lui a demandé si on devait voter une <w id='w5'>législation</w> pour ralentir l'IA, Reynolds a répondu : « Le problème est que si on prend une décision <w id='w6'>à cet égard</w>, on va perdre l'accès aux <w id='w7'>modèles de pointe</w>."
+      },
+      {
+        "en_tagged": "\"Given a lot of thisâ¦ is about great power competition between the US and China, that would be counterproductive.\"",
+        "fr_b2_tagged": "« <w id='w8'>Étant donné</w> qu'une grande partie de tout ceci concerne la compétition entre grandes puissances comme les États-Unis et la Chine, ce serait contre-productif. »",
+        "fr_a2_tagged": "« <w id='w8'>Étant donné</w> que c'est une compétition entre les États-Unis et la Chine, ce serait une mauvaise idée. »"
+      },
+      {
+        "en_tagged": "He said such a <w id='w30'>law</w> was \"not something any one country could pass in its own regard\".",
+        "fr_b2_tagged": "Il a déclaré qu'une telle <w id='w30'>loi</w> n'était \"pas quelque chose qu'un seul pays pouvait adopter de son propre chef\".",
+        "fr_a2_tagged": "Il a dit qu'une telle <w id='w30'>loi</w> n'était pas facile à faire pour un seul pays."
+      },
+      {
+        "en_tagged": "<w id='w31'>Tech giants</w> agree to 10 rules for AI <w id='w32'>development</w> after meeting with the King",
+        "fr_b2_tagged": "Les <w id='w31'>géants de la tech</w> acceptent 10 règles pour le <w id='w32'>développement</w> de l'IA après une rencontre avec le Roi",
+        "fr_a2_tagged": "Les <w id='w31'>géants de la tech</w> acceptent 10 règles pour le <w id='w32'>développement</w> de l'IA après avoir vu le Roi"
+      },
+      {
+        "en_tagged": "Burnham warns AI reaching a '<w id='w33'>tipping point</w>' as he calls for new <w id='w34'>safeguards</w>",
+        "fr_b2_tagged": "Burnham prévient que l'IA atteint un \"<w id='w33'>point de bascule</w>\" alors qu'il appelle à de nouvelles <w id='w34'>mesures de protection</w>",
+        "fr_a2_tagged": "Burnham dit que l'IA arrive à un <w id='w33'>point de bascule</w> et demande de nouvelles <w id='w34'>mesures de protection</w>"
+      },
+      {
+        "en_tagged": "MI6 chief accuses Russia of <w id='w35'>sabotage</w>, <w id='w36'>assassinations</w> and cyber attacks",
+        "fr_b2_tagged": "Le chef du MI6 accuse la Russie de <w id='w35'>sabotage</w>, d'<w id='w36'>assassinats</w> et de cyberattaques",
+        "fr_a2_tagged": "Le chef du MI6 accuse la Russie de <w id='w35'>sabotage</w>, d'<w id='w36'>assassinats</w> et d'attaques informatiques"
+      },
+      {
+        "en_tagged": "He acknowledged calls to halt AI innovation, adding: \"Whenever there is new technology, something that is <w id='w37'>transformative</w>, people will get worried.",
+        "fr_b2_tagged": "Il a reconnu les appels à suspendre l'innovation en IA, ajoutant : \" chaque fois qu'il y a une nouvelle technologie, quelque chose de <w id='w37'>révolutionnaire</w>, les gens s'inquiètent.",
+        "fr_a2_tagged": "Il a dit qu'on lui demande d'arrêter l'IA, en ajoutant : \" quand il y a une nouvelle technologie <w id='w37'>révolutionnaire</w>, les gens ont peur."
+      },
+      {
+        "en_tagged": "\"The test is surely how to make sure this is properly <w id='w38'>controlled</w> and regulated, rather than necessarily the <w id='w39'>pace</w> of it.",
+        "fr_b2_tagged": "\"Le test est certainement de s'assurer que cela est correctement <w id='w38'>contrôlé</w> et réglementé, plutôt que nécessairement son <w id='w39'>rythme</w>.",
+        "fr_a2_tagged": "\"Le plus important est de voir si c'est bien <w id='w38'>contrôlé</w>, plus que le <w id='w39'>rythme</w> lui-même."
+      },
+      {
+        "en_tagged": "\"A slow <w id='w39'>pace</w> where you haven't got the environment right is not going to solve problems.\"",
+        "fr_b2_tagged": "\"Un <w id='w39'>rythme</w> lent où l'on n'a pas mis en place le bon environnement ne va pas résoudre les problèmes.\"",
+        "fr_a2_tagged": "\"Un <w id='w39'>rythme</w> lent sans le bon environnement ne va pas régler les problèmes.\""
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "warns against",
+        "academic_alt": "cautions against / expresses apprehension regarding",
+        "fr_phrase": "met en garde contre",
+        "cognate_hint": "warning から派生する表現。フランス語の 'garde' (注意、見張り) と関連します。",
+        "ja_explanation": "英検準1級の長文や英作文で頻出の表現。「〜に対して警告を発する」という意味で、後ろには動名詞や名詞が続きます。"
+      },
+      {
+        "en_phrase": "counterproductive",
+        "academic_alt": "deleterious / having the opposite of the desired effect",
+        "fr_phrase": "contre-productif",
+        "cognate_hint": "counter- (反対の) + productive (生産的な) の完全な同系語です。",
+        "ja_explanation": "「逆効果の」という意味のアカデミックな単語。政策やアプローチの是非を論じる論説文で好んで使われます。"
+      },
+      {
+        "en_phrase": "moratorium",
+        "academic_alt": "temporary suspension / official halt",
+        "fr_phrase": "un moratoire",
+        "cognate_hint": "ラテン語源の国際共通語（カタカナ語「モラトリアム」としても定着）。",
+        "ja_explanation": "「（活動などの）一時停止、支払猶予」。AI開発の規制論議などでニュースによく登場する高度な語彙です。"
+      },
+      {
+        "en_phrase": "tipping point",
+        "academic_alt": "critical juncture / watershed moment",
+        "fr_phrase": "un point de bascule",
+        "cognate_hint": "tip (傾ける、先端) + point (点)。形勢が急変する分岐点を指します。",
+        "ja_explanation": "「 tipping point (ティッピング・ポイント / 決定的な転換期)」は、状況が不可逆的に変化する境界を意味します。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "Le ministre a déclaré que la loi serait contre-productive.",
+        "en_meaning": "The minister stated that the law would be counterproductive.",
+        "ja_meaning": "大臣は、その法律は逆効果になるだろうと述べた。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Le ministre",
+            "note": "主語 (定冠詞 masculine singular)"
+          },
+          {
+            "role": "V",
+            "text": "a déclaré",
+            "note": "複合過去形 (déclarer)"
+          },
+          {
+            "role": "O",
+            "text": "que la loi serait contre-productive",
+            "note": "que節による目的語"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "a déclaré",
+            "lemma": "déclarer",
+            "tense": "複合過去",
+            "meaning": "宣言した、述べた"
+          },
+          {
+            "word": "serait",
+            "lemma": "être",
+            "tense": "現在条件法",
+            "meaning": "(〜である) だろう"
+          }
+        ]
+      },
+      {
+        "fr_original": "Il y a des risques de se couper de l'intelligence artificielle.",
+        "en_meaning": "There are risks of cutting oneself off from artificial intelligence.",
+        "ja_meaning": "人工知能から自分を切り離すリスクがある。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Il",
+            "note": "非人称主語 (There)"
+          },
+          {
+            "role": "V",
+            "text": "y a",
+            "note": "avoir の非人称表現 (存在)"
+          },
+          {
+            "role": "O",
+            "text": "des risques",
+            "note": "直接目的語 (いくつかのリスク)"
+          },
+          {
+            "role": "M",
+            "text": "de se couper de l'intelligence artificielle",
+            "note": "risques を修飾する前置詞句"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "a",
+            "lemma": "avoir",
+            "tense": "現在",
+            "meaning": "〜がある (il y a で「存在する」)"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "risques",
+        "from_news_ja": "リスク",
+        "situation": "ホテルや観光地で安全確認をする時",
+        "travel_fr": "Y a-t-il des risques dans ce quartier la nuit ?",
+        "travel_ja": "夜、この地区に危険はありますか？",
+        "tip": "「Y a-t-il ...?」は「〜はありますか？」と尋ねる旅行会話の超定番フレーズです。"
+      },
+      {
+        "from_news_fr": "technologie",
+        "from_news_ja": "テクノロジー",
+        "situation": "現地の美術館やデジタル展示で質問する時",
+        "travel_fr": "Cette technologie est vraiment impressionnante.",
+        "travel_ja": "この技術は本当に印象的ですね。",
+        "tip": "impressive に相当する impressionnante は、感銘を受けた際に幅広く使えます。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "Implementing a blanket ban on new technologies would prove _____ to economic growth.",
+        "options": [
+          "counterproductive",
+          "beneficial",
+          "harmonious",
+          "lucrative"
+        ],
+        "answer": 0,
+        "explanation": "文脈上、「一律の禁止令は経済成長に対して『逆効果 (counterproductive)』になるだろう」という論理展開が適切です。"
+      },
+      "q2": {
+        "question": "フランス語の「 un moratoire 」の意味として正しいものはどれか？",
+        "options": [
+          "近代化",
+          "一時停止・支払猶予",
+          "国際競争",
+          "事故防止"
+        ],
+        "answer": 1,
+        "explanation": "moratoire は、計画や活動、支払などを一時的に停止・猶予することを意味します。"
+      },
+      "q3": {
+        "prompt": "AIの急激な発展と規制の必要性について、あなたの意見を1文の英語で書いてみてください。",
+        "model_answer": "While rapid advancements in artificial intelligence offer unprecedented benefits, governments must establish robust regulatory frameworks to prevent potential misuse.",
+        "notes": "While〜（〜の一方で）、unprecedented benefits（前例のない恩恵）、robust regulatory frameworks（強固な規制の枠組み）など、英検準1級以上のライティングで高得点を狙える語彙・構文が含まれています。"
+      }
+    }
+  }
+}

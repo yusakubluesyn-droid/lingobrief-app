@@ -1,399 +1,400 @@
 {
-  "date": "2026-12-06",
-  "category": "Environment",
-  "source": "BBC Science & Environment",
-  "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-07",
+  "category": "Economy",
+  "source": "BBC Business",
+  "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
   "lesson": {
-    "title_en": "From floods to wildfires, how El Niño is driving severe weather around the world",
-    "title_fr": "Des inondations aux feux de forêt, comment El Niño provoque des conditions météorologiques extrêmes dans le monde",
+    "title_en": "Business secretary warns against laws to slow AI development",
+    "title_fr": "Le ministre des Entreprises met en garde contre les lois visant à ralentir le développement de l'IA",
     "vocab": {
       "w1": {
-        "en": "gather strength",
-        "fr": "gagner en intensité",
-        "pos": "動詞句",
-        "lemma": "gagner",
-        "cognate": "英語の force と関連",
-        "ja": "勢力を増す、強まる",
-        "note": "台風やエルニーニョなどの気象現象が力を増す際によく使われる表現です。"
+        "en": "counterproductive",
+        "fr": "contre-productif",
+        "pos": "形容詞",
+        "lemma": "contre-productif",
+        "cognate": "英語 counterproductive と同語源（contre- + productif）",
+        "ja": "逆効果の、本末転倒な",
+        "note": "英語の counter- / 仏語の contre-（〜に反して）+ productive / productif（生産的な）という対応関係を持つ語。"
       },
       "w2": {
-        "en": "peak",
-        "fr": "atteindre son apogée",
-        "pos": "動詞",
-        "lemma": "atteindre",
-        "cognate": "英語 peak（頂点）と同意",
-        "ja": "ピークに達する、極点に達する",
-        "note": "フランス語では atteindre son apogée や atteindre un pic と表現します。"
+        "en": "prior to",
+        "fr": "avant",
+        "pos": "前置詞句",
+        "lemma": "avant",
+        "cognate": "英語 prior はラテン語 prior（より前の）由来",
+        "ja": "〜の前に、〜に先立って",
+        "note": "「〜より前に」を意味するやや硬い表現。フランス語では avant や préalable à などが対応する。"
       },
       "w3": {
-        "en": "batter",
-        "fr": "frapper",
-        "pos": "動詞",
-        "lemma": "frapper",
-        "cognate": "英語 batter はフランス語 battre（打つ）と同源",
-        "ja": "（打ち）のめす、直撃する",
-        "note": "暴風雨や高波が沿岸地域を「激しく打ちのめす」ニュアンスを持ちます。"
+        "en": "moratorium",
+        "fr": "moratoire",
+        "pos": "名詞",
+        "lemma": "moratoire",
+        "cognate": "ラテン語 moratorius 由来で英仏同源（英 moratorium / 仏 moratoire）",
+        "ja": "一時停止、モラトリアム、猶予",
+        "note": "活動や開発などを一時的に停止・凍結することを指す専門的・報道的な単語。"
       },
       "w4": {
-        "en": "wildfire",
-        "fr": "feu de forêt",
-        "pos": "名詞",
-        "lemma": "feu",
-        "cognate": "英語 fire / フランス語 feu",
-        "ja": "山火事、森林火災",
-        "note": "フランス語では複数形で les feux de forêt や les incendies de forêt と言います。"
+        "en": "capabilities",
+        "fr": "capacités",
+        "pos": "名詞（複数形）",
+        "lemma": "capacité",
+        "cognate": "英 capability / 仏 capacité（同語源）",
+        "ja": "能力、潜在能力",
+        "note": "AIモデルなどの「性能・実行能力」を指す際によく用いられる。"
       },
       "w5": {
-        "en": "provisional",
-        "fr": "provisoire",
-        "pos": "形容詞",
-        "lemma": "provisoire",
-        "cognate": "英語 provisional とラテン語語源が同源",
-        "ja": "暫定的な、仮の",
-        "note": "確定前の数値やデータについて「暫定値である」と言う際に用います。"
+        "en": "legislation",
+        "fr": "législation",
+        "pos": "名詞",
+        "lemma": "législation",
+        "cognate": "英 legislation / 仏 législation（完全同源語）",
+        "ja": "法律、立法",
+        "note": "法案の制定プロセスや制定された法律群全体を指す概念。"
       },
       "w6": {
-        "en": "threshold",
-        "fr": "seuil",
-        "pos": "名詞",
-        "lemma": "seuil",
-        "cognate": "なし",
-        "ja": "しきい値、境界線、限界点",
-        "note": "気温上昇などの制限値・基準値を超過する場面で頻出する重要語彙です。"
+        "en": "in that regard",
+        "fr": "à cet égard",
+        "pos": "熟語・前置詞句",
+        "lemma": "à cet égard",
+        "cognate": "英 regard / 仏 égard（同源）",
+        "ja": "その点において、その点に関して",
+        "note": "前述の話題を受けて「その関連において」と文脈をつなぐ文語的表現。"
       },
       "w7": {
-        "en": "trade wind",
-        "fr": "alizé",
-        "pos": "名詞",
-        "lemma": "alizé",
-        "cognate": "なし",
-        "ja": "貿易風",
-        "note": "熱帯域で恒常的に吹く東風のこと。フランス語では男性名詞 un alizé (複数形 des alizés) です。"
+        "en": "frontier models",
+        "fr": "modèles de pointe",
+        "pos": "名詞句",
+        "lemma": "modèle de pointe",
+        "cognate": "frontier は仏語 frontière に由来",
+        "ja": "最先端モデル（フロンティアモデル）",
+        "note": "AI分野において最高峰の能力を持つ最先端大規模モデルを指す最新の用語。"
       },
       "w8": {
-        "en": "downpour",
-        "fr": "averse",
-        "pos": "名詞",
-        "lemma": "averse",
-        "cognate": "なし",
-        "ja": "土砂降り、豪雨",
-        "note": "短時間に激しく降る雨を指します。B2レベルでは averses torrentielles などの形容詞を伴うことも多いです。"
+        "en": "Given",
+        "fr": "Étant donné",
+        "pos": "前置詞・接続詞",
+        "lemma": "étant donné",
+        "cognate": "英 give / 仏 donner の過去分詞形に由来",
+        "ja": "〜を考慮すると、〜を踏まえると",
+        "note": "前提条件や理由を提示する際に使われる文頭・文中の表現。"
       },
       "w30": {
-        "en": "widespread",
-        "fr": "généralisé / étendu",
-        "pos": "形容詞",
-        "lemma": "étendu",
-        "cognate": "なし",
-        "ja": "広範囲にわたる、普及した",
-        "note": "英語の wide + spread に対応。フランス語では étendu や généralisé が用いられます。"
+        "en": "law",
+        "fr": "loi",
+        "pos": "名詞",
+        "lemma": "loi",
+        "cognate": "英語の law とは語源が異なりますが、法律を意味する基本的な語です。",
+        "ja": "法律",
+        "note": "国家が制定する法制度全般を指します。"
       },
       "w31": {
-        "en": "disruption",
-        "fr": "perturbation",
+        "en": "Tech giants",
+        "fr": "géants de la tech",
         "pos": "名詞",
-        "lemma": "perturbation",
-        "cognate": "英語 disruption / 仏語 perturbation (語源的関連)",
-        "ja": "混乱、交通麻痺、中断",
-        "note": "交通や日常の機能を乱すこと。フランス語 perturbation は気象の乱れやダイヤの乱れ双方に使えます。"
+        "lemma": "géant de la tech",
+        "cognate": "géant は giant（巨人）と同語源です。",
+        "ja": "巨大テクノロジー企業",
+        "note": "GAFAMなどの巨大IT企業を指す現代的な表現です。"
       },
       "w32": {
-        "en": "annual",
-        "fr": "annuel",
-        "pos": "形容詞",
-        "lemma": "annuel",
-        "cognate": "annual (英) - annuel (仏) < ラテン語 annus（年）",
-        "ja": "年間の、年に一度の",
-        "note": "英仏共通の同源語（cognate）。語幹 ann- は「年」を意味します。"
+        "en": "development",
+        "fr": "développement",
+        "pos": "名詞",
+        "lemma": "développement",
+        "cognate": "英語の development とスペルがほぼ同じです。",
+        "ja": "開発",
+        "note": "技術や製品を作り出すプロセスを指します。"
       },
       "w33": {
-        "en": "extended across",
-        "fr": "s'étendait sur",
-        "pos": "動詞句",
-        "lemma": "s'étendre",
-        "cognate": "extend (英) - étendre (仏) < ラテン語 extendere",
-        "ja": "〜にわたって広がった",
-        "note": "空間的・時間的な広がりを示す表現。再帰動詞 s'étendre + sur の形で用います。"
+        "en": "tipping point",
+        "fr": "point de bascule",
+        "pos": "名詞",
+        "lemma": "point de bascule",
+        "cognate": "特になし",
+        "ja": "転換点",
+        "note": "物事が大きく変化する限界点や分岐点を意味します。"
       },
       "w34": {
-        "en": "moisture",
-        "fr": "humidité",
+        "en": "safeguards",
+        "fr": "mesures de protection",
         "pos": "名詞",
-        "lemma": "humidité",
-        "cognate": "moisture (古仏語 moite 由来)",
-        "ja": "湿気、水分",
-        "note": "気象文脈での水蒸気や湿気。フランス語では humidité が一般的です。"
+        "lemma": "mesure de protection",
+        "cognate": "特になし",
+        "ja": "セーフガード、安全対策",
+        "note": "損害を防ぐための保護措置を指します。"
       },
       "w35": {
-        "en": "strengthen",
-        "fr": "renforcer",
-        "pos": "動詞",
-        "lemma": "renforcer",
-        "cognate": "なし",
-        "ja": "強める、強化する",
-        "note": "英語は strong + -en。フランス語 renforcer は en- + force（力）からなる派生語です。"
+        "en": "sabotage",
+        "fr": "sabotage",
+        "pos": "名詞",
+        "lemma": "sabotage",
+        "cognate": "英語の sabotage と完全に一致する同根語です。",
+        "ja": "サボタージュ、妨害行為",
+        "note": "意図的な破壊活動を意味します。"
       },
       "w36": {
-        "en": "shift",
-        "fr": "déplacer",
-        "pos": "動詞",
-        "lemma": "déplacer",
-        "cognate": "なし",
-        "ja": "〜を移動させる、ずらす",
-        "note": "位置や方向を移動させること。フランス語では déplacer や décaler などが使われます。"
+        "en": "assassinations",
+        "fr": "assassinats",
+        "pos": "名詞",
+        "lemma": "assassinat",
+        "cognate": "英語の assassination と同根です。",
+        "ja": "暗殺",
+        "note": "政治的な理由などで行われる殺人です。"
       },
       "w37": {
-        "en": "tides",
-        "fr": "marées",
-        "pos": "名詞",
-        "lemma": "marée",
-        "cognate": "tide (ゲルマン系) - marée (ラテン語 mare「海」由来)",
-        "ja": "潮、潮汐",
-        "note": "フランス語 marée は海（mer/mare）に直接由来します。"
+        "en": "transformative",
+        "fr": "révolutionnaire",
+        "pos": "形容詞",
+        "lemma": "révolutionnaire",
+        "cognate": "英語の revolutionary と同様の意味で使われます。",
+        "ja": "変革をもたらす",
+        "note": "状況を劇的に変える力を持つさまを指します。"
       },
       "w38": {
-        "en": "enhanced",
-        "fr": "amplifié / accentué",
-        "pos": "動詞（過去分詞）",
-        "lemma": "amplifier",
-        "cognate": "enhance は古フランス語 enhauncer 由来",
-        "ja": "強められた、増強された",
-        "note": "英語 enhance はフランス語由来の借用語。現代フランス語では amplifier や accentuer で訳されます。"
+        "en": "controlled",
+        "fr": "contrôlé",
+        "pos": "形容詞",
+        "lemma": "contrôler",
+        "cognate": "英語の controlled と対応します。",
+        "ja": "管理された",
+        "note": "適切に統制されている状態を示します。"
       },
       "w39": {
-        "en": "occurs",
-        "fr": "se produit",
-        "pos": "動詞",
-        "lemma": "se produire",
-        "cognate": "occur (ラテン語 occurrere) - se produire (仏)",
-        "ja": "起こる、発生する",
-        "note": "現象や出来事が生じること。フランス語では se produire や avoir lieu が代表的です。"
+        "en": "pace",
+        "fr": "rythme",
+        "pos": "名詞",
+        "lemma": "rythme",
+        "cognate": "英語のリズム（rhythm）に近い概念です。",
+        "ja": "ペース、速度",
+        "note": "物事が進行するスピードを指します。"
       }
     },
     "paragraphs": [
       {
-        "en_tagged": "Ecuador has been hit by flooding rain as El NiÃ±o has <w id='w1'>gathered strength</w> in the Pacific",
-        "fr_b2_tagged": "L'Équateur a été touché par des pluies diluviennes alors qu'El Niño a <w id='w1'>gagné en intensité</w> dans le Pacifique.",
-        "fr_a2_tagged": "L'Équateur a subi de fortes pluies parce qu'El Niño a <w id='w1'>pris de la force</w> dans l'océan Pacifique."
+        "en_tagged": "Jonathan Reynolds said there were risks to \"shutting yourself off\" from artificial intelligence (AI)",
+        "fr_b2_tagged": "Jonathan Reynolds a déclaré qu'il y avait des risques à « se couper » de l'intelligence artificielle (IA).",
+        "fr_a2_tagged": "Jonathan Reynolds a dit qu'il y a des risques si on se coupe de l'intelligence artificielle (IA)."
       },
       {
-        "en_tagged": "The record-breaking strong El NiÃ±o in the Pacific is expected to <w id='w2'>peak</w> this month or January, but its weather impacts are already being felt around the globe.",
-        "fr_b2_tagged": "Cet épisode d'El Niño d'une intensité record dans le Pacifique devrait <w id='w2'>atteindre son apogée</w> ce mois-ci ou en janvier, mais ses impacts météorologiques se font déjà sentir à travers le globe.",
-        "fr_a2_tagged": "Cet El Niño très fort dans le Pacifique doit <w id='w2'>atteindre son maximum</w> ce mois-ci ou en janvier, mais ses effets sur le temps sont déjà visibles partout."
+        "en_tagged": "A law to slow AI development would be <w id='w1'>counterproductive</w> and would see the UK lose access to the newest technology, Business Secretary Jonathan Reynolds has said.",
+        "fr_b2_tagged": "Une loi visant à ralentir le développement de l'IA serait <w id='w1'>contre-productive</w> et priverait le Royaume-Uni d'accès aux technologies les plus récentes, a affirmé le ministre du Commerce, Jonathan Reynolds.",
+        "fr_a2_tagged": "Une loi pour ralentir l'IA serait <w id='w1'>contre-productive</w> et le Royaume-Uni perdrait l'accès aux nouvelles technologies, selon le ministre Jonathan Reynolds."
       },
       {
-        "en_tagged": "Flooding rains have <w id='w3'>battered</w> the Pacific coasts of South and North America, while drought and <w id='w4'>wildfires</w> have gripped parts of Indonesia.",
-        "fr_b2_tagged": "Des pluies torrentielles ont <w id='w3'>frappé</w> les côtes pacifiques de l'Amérique du Sud et du Nord, tandis que la sécheresse et les <w id='w4'>feux de forêt</w> ont frappé certaines régions d'Indonésie.",
-        "fr_a2_tagged": "De fortes pluies ont <w id='w3'>touché</w> les côtes du Pacifique en Amérique, alors que la sécheresse et les <w id='w4'>incendies</w> touchent des zones de l'Indonésie."
+        "en_tagged": "Speaking to Sunday with Laura Kuenssberg, he said: \"Countries proposing systems of regulation when they have no one to regulate â well that's just as bad as having all the players but no one to regulate them.\"",
+        "fr_b2_tagged": "S'exprimant dans l'émission Sunday with Laura Kuenssberg, il a déclaré : « Proposer des systèmes de régulation quand on n'a personne à réguler, c'est tout aussi mauvais que d'avoir tous les acteurs mais personne pour les réguler. »",
+        "fr_a2_tagged": "Il a dit à la télévision : « Proposer des règles quand on n'a personne à contrôler, c'est aussi mauvais que d'avoir des entreprises mais aucune règle. »"
       },
       {
-        "en_tagged": "However, Australia - which might have expected hot and dry weather - experienced its wettest El NiÃ±o spring on record.",
-        "fr_b2_tagged": "Cependant, l'Australie — qui aurait pu s'attendre à un temps chaud et sec — a connu son printemps d'El Niño le plus humide jamais enregistré.",
-        "fr_a2_tagged": "Pourtant, l'Australie, qui attendait un temps chaud et sec, a eu son printemps d'El Niño le plus humide de l'histoire."
+        "en_tagged": "It follows a week of warnings about AI, with the boss of MI6 calling for more to be spent on testing the safety of models <w id='w2'>prior to</w> release.",
+        "fr_b2_tagged": "Cela fait suite à une semaine d'avertissements sur l'IA, le chef du MI6 ayant appelé à consacrer davantage de moyens aux tests de sécurité des modèles <w id='w2'>avant</w> leur mise sur le marché.",
+        "fr_a2_tagged": "Cela arrive après une semaine de mises en garde. Le chef du MI6 veut plus de tests de sécurité sur les modèles <w id='w2'>avant</w> leur sortie."
       },
       {
-        "en_tagged": "Global average temperatures reached more than 2C above pre-industrial levels during November, according to <w id='w5'>provisional</w> data.",
-        "fr_b2_tagged": "Les températures moyennes mondiales ont dépassé de plus de 2 °C les niveaux préindustriels au cours du mois de novembre, selon des données <w id='w5'>provisoires</w>.",
-        "fr_a2_tagged": "La température moyenne de la Terre a dépassé de 2 °C le niveau d'avant l'industrie en novembre, d'après des données <w id='w5'>provisoires</w>."
+        "en_tagged": "Skype co-founder Jaan Tallinn told the BBC there should be a <w id='w3'>moratorium</w> on further training of AI models, arguing they could be able to expand their <w id='w4'>capabilities</w> beyond human control.",
+        "fr_b2_tagged": "Le cofondateur de Skype, Jaan Tallinn, a déclaré à la BBC qu'il devrait y avoir un <w id='w3'>moratoire</w> sur la poursuite de l'entraînement des modèles d'IA, affirmant qu'ils pourraient étendre leurs <w id='w4'>capacités</w> au-delà du contrôle humain.",
+        "fr_a2_tagged": "Le cofondateur de Skype, Jaan Tallinn, a dit qu'il faut un <w id='w3'>moratoire</w> sur l'entraînement de l'IA, car ces modèles pourraient développer des <w id='w4'>capacités</w> incontrôlables par les humains."
       },
       {
-        "en_tagged": "It is the first time a month has reached this <w id='w6'>threshold</w>, as El NiÃ±o's natural warming acts on top of human-induced climate change .",
-        "fr_b2_tagged": "C'est la première fois qu'un mois atteint ce <w id='w6'>seuil</w>, alors que le réchauffement naturel lié à El Niño s'ajoute au changement climatique d'origine humaine.",
-        "fr_a2_tagged": "C'est la première fois qu'un mois arrive à ce <w id='w6'>seuil</w>, car le réchauffement naturel d'El Niño s'ajoute au changement climatique causé par l'homme."
+        "en_tagged": "\"I don't think any government on this planet has now realised what is actually going to happen in the next few years unless they do something about it,\" he said.",
+        "fr_b2_tagged": "« Je ne pense pas qu'aucun gouvernement sur cette planète ait réalisé ce qui va réellement se passer dans les prochaines années s'ils ne font rien », a-t-il déclaré.",
+        "fr_a2_tagged": "« Je pense qu'aucun gouvernement n'a compris ce qui va se passer dans les prochaines années s'ils ne font rien », a-t-il dit."
       },
       {
-        "en_tagged": "El NiÃ±o occurs in the tropical Pacific as easterly <w id='w7'>trade winds</w> weaken or reverse and warm water spreads eastwards across the ocean.",
-        "fr_b2_tagged": "El Niño se produit dans le Pacifique tropical lorsque les <w id='w7'>alizés</w> d'est faiblissent ou s'inversent, et que l'eau chaude se propage vers l'est à travers l'océan.",
-        "fr_a2_tagged": "El Niño arrive dans le Pacifique tropical quand les <w id='w7'>alizés</w> s'affaiblissent ou changent de sens et que l'eau chaude va vers l'est."
+        "en_tagged": "Asked about the possibility of passing <w id='w5'>legislation</w> to slow down AI, Reynolds said: \"The challenge would be if you were to take a regulatory, a legal step <w id='w6'>in that regard</w>, and as a result of that, lost access to the <w id='w7'>frontier models</w>.",
+        "fr_b2_tagged": "Interrogé sur la possibilité de voter une <w id='w5'>législation</w> pour ralentir l'IA, M. Reynolds a déclaré : « Le défi serait que si vous preniez une mesure réglementaire ou légale <w id='w6'>à cet égard</w>, vous perdriez l'accès aux <w id='w7'>modèles de pointe</w>.",
+        "fr_a2_tagged": "Quand on lui a demandé si on devait voter une <w id='w5'>législation</w> pour ralentir l'IA, Reynolds a répondu : « Le problème est que si on prend une décision <w id='w6'>à cet égard</w>, on va perdre l'accès aux <w id='w7'>modèles de pointe</w>."
       },
       {
-        "en_tagged": "The heat released from the warm ocean into the atmosphere provides energy that can drive heavy <w id='w8'>downpours</w> in the south and west of the US.",
-        "fr_b2_tagged": "La chaleur libérée par l'océan chaud dans l'atmosphère fournit l'énergie capable d'entraîner de fortes <w id='w8'>averses</w> dans le sud et l'ouest des États-Unis.",
-        "fr_a2_tagged": "La chaleur qui vient de l'océan donne de l'énergie et peut provoquer de grosses <w id='w8'>pluies</w> dans le sud et l'ouest des États-Unis."
+        "en_tagged": "\"Given a lot of thisâ¦ is about great power competition between the US and China, that would be counterproductive.\"",
+        "fr_b2_tagged": "« <w id='w8'>Étant donné</w> qu'une grande partie de tout ceci concerne la compétition entre grandes puissances comme les États-Unis et la Chine, ce serait contre-productif. »",
+        "fr_a2_tagged": "« <w id='w8'>Étant donné</w> que c'est une compétition entre les États-Unis et la Chine, ce serait une mauvaise idée. »"
       },
       {
-        "en_tagged": "A slow-moving winter storm brought parts of California over a month's worth of rain in 24 hours, with <w id='w30'>widespread</w> flooding that left one person dead and caused extensive <w id='w31'>disruption</w> to road and air transport.",
-        "fr_b2_tagged": "Une tempête hivernale à déplacement lent a apporté dans certaines régions de Californie l'équivalent de plus d'un mois de pluie en 24 heures, entraînant des inondations <w id='w30'>généralisées</w> qui ont fait un mort et provoqué une importante <w id='w31'>perturbation</w> des transports routiers et aériens.",
-        "fr_a2_tagged": "Une tempête d'hiver s'est déplacée lentement et a apporté beaucoup de pluie en Californie. Il y a eu des inondations <w id='w30'>très étendues</w>. Une personne est morte et il y a eu une grande <w id='w31'>perturbation</w> des transports."
+        "en_tagged": "He said such a <w id='w30'>law</w> was \"not something any one country could pass in its own regard\".",
+        "fr_b2_tagged": "Il a déclaré qu'une telle <w id='w30'>loi</w> n'était \"pas quelque chose qu'un seul pays pouvait adopter de son propre chef\".",
+        "fr_a2_tagged": "Il a dit qu'une telle <w id='w30'>loi</w> n'était pas facile à faire pour un seul pays."
       },
       {
-        "en_tagged": "The US National Weather Service said Furnace Creek in Death Valley had its wettest December day on record. Nearly 80% of its average <w id='w32'>annual</w> rainfall fell during the storm.",
-        "fr_b2_tagged": "Le Service météorologique national américain a déclaré que Furnace Creek, dans la vallée de la Mort, a connu sa journée de décembre la plus humide jamais enregistrée. Près de 80 % de ses précipitations moyennes <w id='w32'>annuelles</w> sont tombées pendant la tempête.",
-        "fr_a2_tagged": "Le service météo américain a dit que Furnace Creek a eu son jour de décembre le plus pluvieux. Près de 80 % de sa pluie <w id='w32'>annuelle</w> est tombée pendant cette tempête."
+        "en_tagged": "<w id='w31'>Tech giants</w> agree to 10 rules for AI <w id='w32'>development</w> after meeting with the King",
+        "fr_b2_tagged": "Les <w id='w31'>géants de la tech</w> acceptent 10 règles pour le <w id='w32'>développement</w> de l'IA après une rencontre avec le Roi",
+        "fr_a2_tagged": "Les <w id='w31'>géants de la tech</w> acceptent 10 règles pour le <w id='w32'>développement</w> de l'IA après avoir vu le Roi"
       },
       {
-        "en_tagged": "The storm system <w id='w33'>extended across</w> hundreds of miles, with heavy rain and flooding also affecting parts of north-western Mexico.",
-        "fr_b2_tagged": "Le système dépressionnaire <w id='w33'>s'étendait sur</w> des centaines de kilomètres, de fortes pluies et des inondations touchant également certaines régions du nord-ouest du Mexique.",
-        "fr_a2_tagged": "La tempête <w id='w33'>s'étendait sur</w> des centaines de kilomètres. Les fortes pluies ont aussi touché le nord-ouest du Mexique."
+        "en_tagged": "Burnham warns AI reaching a '<w id='w33'>tipping point</w>' as he calls for new <w id='w34'>safeguards</w>",
+        "fr_b2_tagged": "Burnham prévient que l'IA atteint un \"<w id='w33'>point de bascule</w>\" alors qu'il appelle à de nouvelles <w id='w34'>mesures de protection</w>",
+        "fr_a2_tagged": "Burnham dit que l'IA arrive à un <w id='w33'>point de bascule</w> et demande de nouvelles <w id='w34'>mesures de protection</w>"
       },
       {
-        "en_tagged": "The heavy rainfall was delivered by an atmospheric river , a pipeline of <w id='w34'>moisture</w> ploughing into the west coast, and not directly by El NiÃ±o.",
-        "fr_b2_tagged": "Ces fortes précipitations ont été apportées par une rivière atmosphérique, un corridor d'<w id='w34'>humidité</w> venant s'écraser sur la côte ouest, et non directement par El Niño.",
-        "fr_a2_tagged": "Cette forte pluie venait d'une rivière atmosphérique, un passage plein d'<w id='w34'>humidité</w> vers la côte ouest, et pas directement d'El Niño."
+        "en_tagged": "MI6 chief accuses Russia of <w id='w35'>sabotage</w>, <w id='w36'>assassinations</w> and cyber attacks",
+        "fr_b2_tagged": "Le chef du MI6 accuse la Russie de <w id='w35'>sabotage</w>, d'<w id='w36'>assassinats</w> et de cyberattaques",
+        "fr_a2_tagged": "Le chef du MI6 accuse la Russie de <w id='w35'>sabotage</w>, d'<w id='w36'>assassinats</w> et d'attaques informatiques"
       },
       {
-        "en_tagged": "However, El NiÃ±o does tend to <w id='w35'>strengthen</w> the jet stream and <w id='w36'>shift</w> it southwards, increasing the chance of storms like this one affecting California.",
-        "fr_b2_tagged": "Cependant, El Niño a tendance à <w id='w35'>renforcer</w> le courant-jet et à le <w id='w36'>déplacer</w> vers le sud, augmentant ainsi le risque que des tempêtes comme celle-ci frappent la Californie.",
-        "fr_a2_tagged": "Mais El Niño va souvent <w id='w35'>renforcer</w> le courant-jet et le <w id='w36'>déplacer</w> vers le sud. Cela augmente la chance d'avoir des tempêtes en Californie."
+        "en_tagged": "He acknowledged calls to halt AI innovation, adding: \"Whenever there is new technology, something that is <w id='w37'>transformative</w>, people will get worried.",
+        "fr_b2_tagged": "Il a reconnu les appels à suspendre l'innovation en IA, ajoutant : \" chaque fois qu'il y a une nouvelle technologie, quelque chose de <w id='w37'>révolutionnaire</w>, les gens s'inquiètent.",
+        "fr_a2_tagged": "Il a dit qu'on lui demande d'arrêter l'IA, en ajoutant : \" quand il y a une nouvelle technologie <w id='w37'>révolutionnaire</w>, les gens ont peur."
       },
       {
-        "en_tagged": "Exceptionally high <w id='w37'>tides</w> which hit the west coast in Thanksgiving week were also <w id='w38'>enhanced</w> by El NiÃ±o through something called a Kelvin wave.",
-        "fr_b2_tagged": "Des <w id='w37'>marées</w> exceptionnellement hautes qui ont frappé la côte ouest durant la semaine de Thanksgiving ont également été <w id='w38'>amplifiées</w> par El Niño via ce que l'on appelle une onde de Kelvin.",
-        "fr_a2_tagged": "Des <w id='w37'>marées</w> très hautes sur la côte ouest ont aussi été <w id='w38'>renforcées</w> par El Niño à cause d'une onde de Kelvin."
+        "en_tagged": "\"The test is surely how to make sure this is properly <w id='w38'>controlled</w> and regulated, rather than necessarily the <w id='w39'>pace</w> of it.",
+        "fr_b2_tagged": "\"Le test est certainement de s'assurer que cela est correctement <w id='w38'>contrôlé</w> et réglementé, plutôt que nécessairement son <w id='w39'>rythme</w>.",
+        "fr_a2_tagged": "\"Le plus important est de voir si c'est bien <w id='w38'>contrôlé</w>, plus que le <w id='w39'>rythme</w> lui-même."
       },
       {
-        "en_tagged": "This is a large-scale rise in sea level that <w id='w39'>occurs</w> when sea water pushing eastwards across the Pacific reaches the west coast of the Americas and has nowhere else to go.",
-        "fr_b2_tagged": "Il s'agit d'une élévation à grande échelle du niveau de la mer qui <w id='w39'>se produit</w> lorsque l'eau de mer poussée vers l'est à travers le Pacifique atteint la côte ouest des Amériques et ne peut aller nulle part ailleurs.",
-        "fr_a2_tagged": "C'est une hausse du niveau de la mer qui <w id='w39'>se produit</w> quand l'eau va vers l'est et touche la côte américaine."
+        "en_tagged": "\"A slow <w id='w39'>pace</w> where you haven't got the environment right is not going to solve problems.\"",
+        "fr_b2_tagged": "\"Un <w id='w39'>rythme</w> lent où l'on n'a pas mis en place le bon environnement ne va pas résoudre les problèmes.\"",
+        "fr_a2_tagged": "\"Un <w id='w39'>rythme</w> lent sans le bon environnement ne va pas régler les problèmes.\""
       }
     ],
     "expressions": [
       {
-        "en_phrase": "gather strength",
-        "academic_alt": "intensify / gain momentum",
-        "fr_phrase": "gagner en intensité",
-        "cognate_hint": "intensité = intensity（英語の intensity と同語源）",
-        "ja_explanation": "「勢力を増す」「強まる」という意味の表現です。気象現象や運動の拡大、影響力の増加を述べる際によく用いられます。"
+        "en_phrase": "warns against",
+        "academic_alt": "cautions against / expresses apprehension regarding",
+        "fr_phrase": "met en garde contre",
+        "cognate_hint": "warning から派生する表現。フランス語の 'garde' (注意、見張り) と関連します。",
+        "ja_explanation": "英検準1級の長文や英作文で頻出の表現。「〜に対して警告を発する」という意味で、後ろには動名詞や名詞が続きます。"
       },
       {
-        "en_phrase": "drive heavy downpours",
-        "academic_alt": "precipitate torrential rainfall",
-        "fr_phrase": "entraîner des pluies diluviennes",
-        "cognate_hint": "entraîner = bring on / cause（引き起こす）",
-        "ja_explanation": "「大雨・集中豪雨を引き起こす」という意味です。drive は単に運転するだけでなく「〜を発生させる・急増させる」という因果関係を示す学術的な動詞として活躍します。"
+        "en_phrase": "counterproductive",
+        "academic_alt": "deleterious / having the opposite of the desired effect",
+        "fr_phrase": "contre-productif",
+        "cognate_hint": "counter- (反対の) + productive (生産的な) の完全な同系語です。",
+        "ja_explanation": "「逆効果の」という意味のアカデミックな単語。政策やアプローチの是非を論じる論説文で好んで使われます。"
       },
       {
-        "en_phrase": "cause extensive disruption",
-        "academic_alt": "induce widespread disarray",
-        "fr_phrase": "causer des perturbations majeures",
-        "cognate_hint": "perturbation = perturbation（英語の極小変化・擾乱と同語源）",
-        "ja_explanation": "「大規模な混乱・障害をもたらす」という意味です。disruption は交通網、社会インフラ、経済活動の寸断を述べるニュースや論文での重要語彙です。"
+        "en_phrase": "moratorium",
+        "academic_alt": "temporary suspension / official halt",
+        "fr_phrase": "un moratoire",
+        "cognate_hint": "ラテン語源の国際共通語（カタカナ語「モラトリアム」としても定着）。",
+        "ja_explanation": "「（活動などの）一時停止、支払猶予」。AI開発の規制論議などでニュースによく登場する高度な語彙です。"
       },
       {
-        "en_phrase": "act on top of",
-        "academic_alt": "exacerbate / compound",
-        "fr_phrase": "s'ajouter à / se superposer à",
-        "cognate_hint": "superposer = superimpose（重ね合わせる）",
-        "ja_explanation": "「〜の上に重なる」「〜に拍車をかける」という意味の複合表現です。既存の地球温暖化（human-induced climate change）に自然現象が相乗効果をもたらす文脈で使用されています。"
+        "en_phrase": "tipping point",
+        "academic_alt": "critical juncture / watershed moment",
+        "fr_phrase": "un point de bascule",
+        "cognate_hint": "tip (傾ける、先端) + point (点)。形勢が急変する分岐点を指します。",
+        "ja_explanation": "「 tipping point (ティッピング・ポイント / 決定的な転換期)」は、状況が不可逆的に変化する境界を意味します。"
       }
     ],
     "slash_reading": [
       {
-        "fr_original": "Le phénomène El Niño / entraîne / des pluies diluviennes / sur la côte pacifique.",
-        "en_meaning": "The El Niño phenomenon causes torrential rains on the Pacific coast.",
-        "ja_meaning": "エルニーニョ現象は、太平洋沿岸に土砂降りの雨を引き起こします。",
+        "fr_original": "Le ministre a déclaré que la loi serait contre-productive.",
+        "en_meaning": "The minister stated that the law would be counterproductive.",
+        "ja_meaning": "大臣は、その法律は逆効果になるだろうと述べた。",
         "chunks": [
           {
             "role": "S",
-            "text": "Le phénomène El Niño",
-            "note": "主語：「エルニーニョ現象」（phénomène は男性名詞）"
+            "text": "Le ministre",
+            "note": "主語 (定冠詞 masculine singular)"
           },
           {
             "role": "V",
-            "text": "entraîner",
-            "note": "動詞： entraîner（引き起こす）の3人称単数現在形"
+            "text": "a déclaré",
+            "note": "複合過去形 (déclarer)"
           },
           {
             "role": "O",
-            "text": "des pluies diluviennes",
-            "note": "目的語：「激しい雨、土砂降りの雨」（diluviennes は pluie に呼応した女性複数形）"
-          },
-          {
-            "role": "M",
-            "text": "sur la côte pacifique",
-            "note": "場所の修飾語：「太平洋沿岸で」"
+            "text": "que la loi serait contre-productive",
+            "note": "que節による目的語"
           }
         ],
         "verbs": [
           {
-            "word": "entraîne",
-            "lemma": "entraîner",
-            "tense": "現在形",
-            "meaning": "引き起こす、もたらす"
+            "word": "a déclaré",
+            "lemma": "déclarer",
+            "tense": "複合過去",
+            "meaning": "宣言した、述べた"
+          },
+          {
+            "word": "serait",
+            "lemma": "être",
+            "tense": "現在条件法",
+            "meaning": "(〜である) だろう"
           }
         ]
       },
       {
-        "fr_original": "Cette tempête hivernale / a causé / des inondations majeures / en Californie.",
-        "en_meaning": "This winter storm caused major flooding in California.",
-        "ja_meaning": "この冬の嵐は、カリフォルニアに大規模な洪水をもたらしました。",
+        "fr_original": "Il y a des risques de se couper de l'intelligence artificielle.",
+        "en_meaning": "There are risks of cutting oneself off from artificial intelligence.",
+        "ja_meaning": "人工知能から自分を切り離すリスクがある。",
         "chunks": [
           {
             "role": "S",
-            "text": "Cette tempête hivernale",
-            "note": "主語：「この冬の嵐」（tempête は女性名詞）"
+            "text": "Il",
+            "note": "非人称主語 (There)"
           },
           {
             "role": "V",
-            "text": "a causé",
-            "note": "動詞：causer（引き起こす）の複合過去形（助動詞 avoir + 過去分詞 causé）"
+            "text": "y a",
+            "note": "avoir の非人称表現 (存在)"
           },
           {
             "role": "O",
-            "text": "des inondations majeures",
-            "note": "目的語：「大規模な洪水」（inondation は女性名詞）"
+            "text": "des risques",
+            "note": "直接目的語 (いくつかのリスク)"
           },
           {
             "role": "M",
-            "text": "en Californie",
-            "note": "場所の修飾語：「カリフォルニアで」（州・国名などの前置詞 en）"
+            "text": "de se couper de l'intelligence artificielle",
+            "note": "risques を修飾する前置詞句"
           }
         ],
         "verbs": [
           {
-            "word": "a causé",
-            "lemma": "causer",
-            "tense": "複合過去形",
-            "meaning": "引き起こした"
+            "word": "a",
+            "lemma": "avoir",
+            "tense": "現在",
+            "meaning": "〜がある (il y a で「存在する」)"
           }
         ]
       }
     ],
     "travel_apps": [
       {
-        "from_news_fr": "la pluie",
-        "from_news_ja": "雨",
-        "situation": "パリのホテルや観光案内所で今日の天気を尋ねる時",
-        "travel_fr": "Est-ce qu'il y aura de la pluie aujourd'hui ?",
-        "travel_ja": "今日は雨が降りますか？",
-        "tip": "フランス語で天気を聞くときは「Il fait quel temps ?（どんな天気ですか？）」や「Il y a de la pluie ?（雨は降りますか？）」がよく使われます。"
+        "from_news_fr": "risques",
+        "from_news_ja": "リスク",
+        "situation": "ホテルや観光地で安全確認をする時",
+        "travel_fr": "Y a-t-il des risques dans ce quartier la nuit ?",
+        "travel_ja": "夜、この地区に危険はありますか？",
+        "tip": "「Y a-t-il ...?」は「〜はありますか？」と尋ねる旅行会話の超定番フレーズです。"
       },
       {
-        "from_news_fr": "le transport / la perturbation",
-        "from_news_ja": "交通機関 / 乱れ・運行障害",
-        "situation": "駅やバス停で運休や遅延がないか確認する時",
-        "travel_fr": "Y a-t-il des perturbations dans les transports ?",
-        "travel_ja": "公共交通機関に遅れや乱れはありますか？",
-        "tip": "フランスの旅行中はストライキや悪天候で列車が止まることがあるため、 perturbations（障害・混乱）という言葉を覚えておくと駅のアナウンスが理解しやすくなります。"
+        "from_news_fr": "technologie",
+        "from_news_ja": "テクノロジー",
+        "situation": "現地の美術館やデジタル展示で質問する時",
+        "travel_fr": "Cette technologie est vraiment impressionnante.",
+        "travel_ja": "この技術は本当に印象的ですね。",
+        "tip": "impressive に相当する impressionnante は、感銘を受けた際に幅広く使えます。"
       }
     ],
     "quiz": {
       "q1": {
-        "question": "The winter storm brought severe weather to the region, causing _____ disruption to road and air transport.",
+        "question": "Implementing a blanket ban on new technologies would prove _____ to economic growth.",
         "options": [
-          "extensive",
-          "provisional",
-          "easterly",
-          "pre-industrial"
+          "counterproductive",
+          "beneficial",
+          "harmonious",
+          "lucrative"
         ],
         "answer": 0,
-        "explanation": "文脈上、「交通網に大規模な混乱をもたらした」となるため、「大規模な・広範囲に及ぶ」を意味する extensive が正解です。provisional は「仮の」、easterly は「東寄りの」、pre-industrial は「産業革命前の」という意味です。"
+        "explanation": "文脈上、「一律の禁止令は経済成長に対して『逆効果 (counterproductive)』になるだろう」という論理展開が適切です。"
       },
       "q2": {
-        "question": "フランス語ニュースでよく見られる「perturbation」の意味として最も適切なものはどれですか？",
+        "question": "フランス語の「 un moratoire 」の意味として正しいものはどれか？",
         "options": [
-          "乾燥・絶え間ない日照",
-          "ダイヤの乱れ・悪天候による障害",
-          "高気圧による快晴",
-          "海面の急速な低下"
+          "近代化",
+          "一時停止・支払猶予",
+          "国際競争",
+          "事故防止"
         ],
         "answer": 1,
-        "explanation": "フランス語の perturbation は、気象の「荒れ・擾乱」や交通機関の「ダイヤの乱れ・運行障害」を意味します。"
+        "explanation": "moratoire は、計画や活動、支払などを一時的に停止・猶予することを意味します。"
       },
       "q3": {
-        "prompt": "エルニーニョ現象が気候変動の影響を増幅させ、世界的な異常気象を引き起こしている点について、学術的な英作文を1文作成してください。",
-        "model_answer": "El Niño acts as a major catalyst that amplifies extreme weather events, compounding the impact of human-induced climate change globally.",
-        "notes": "「catalyst（触媒・誘因）」「amplify（増幅させる）」「compound / act on top of（重なる・悪化させる）」「human-induced climate change（人為起源の気候変動）」などの重要表現を使用すると、英検1級・Pre-1級レベルの学術的な文体になります。"
+        "prompt": "AIの急激な発展と規制の必要性について、あなたの意見を1文の英語で書いてみてください。",
+        "model_answer": "While rapid advancements in artificial intelligence offer unprecedented benefits, governments must establish robust regulatory frameworks to prevent potential misuse.",
+        "notes": "While〜（〜の一方で）、unprecedented benefits（前例のない恩恵）、robust regulatory frameworks（強固な規制の枠組み）など、英検準1級以上のライティングで高得点を狙える語彙・構文が含まれています。"
       }
     }
   }
