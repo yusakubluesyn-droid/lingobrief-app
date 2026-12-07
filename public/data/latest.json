@@ -1,400 +1,423 @@
 {
-  "date": "2026-12-07",
-  "category": "Economy",
-  "source": "BBC Business",
-  "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-08",
+  "category": "Technology",
+  "source": "BBC Technology",
+  "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
   "lesson": {
-    "title_en": "Business secretary warns against laws to slow AI development",
-    "title_fr": "Le ministre des Entreprises met en garde contre les lois visant à ralentir le développement de l'IA",
+    "title_en": "Nvidia shares fall further as Huang's affair delays financial filing",
+    "title_fr": "Les actions de Nvidia chutent à nouveau alors que la liaison de Huang retarde le dépôt financier",
     "vocab": {
       "w1": {
-        "en": "counterproductive",
-        "fr": "contre-productif",
-        "pos": "形容詞",
-        "lemma": "contre-productif",
-        "cognate": "英語 counterproductive と同語源（contre- + productif）",
-        "ja": "逆効果の、本末転倒な",
-        "note": "英語の counter- / 仏語の contre-（〜に反して）+ productive / productif（生産的な）という対応関係を持つ語。"
+        "en": "plunged",
+        "fr": "dévissé",
+        "pos": "動詞（過去形）",
+        "lemma": "dévisser",
+        "cognate": "なし",
+        "ja": "急落した、暴落した",
+        "note": "株価や数値が急激に下落する場面で金融ニュースで多用される表現。"
       },
       "w2": {
-        "en": "prior to",
-        "fr": "avant",
-        "pos": "前置詞句",
-        "lemma": "avant",
-        "cognate": "英語 prior はラテン語 prior（より前の）由来",
-        "ja": "〜の前に、〜に先立って",
-        "note": "「〜より前に」を意味するやや硬い表現。フランス語では avant や préalable à などが対応する。"
+        "en": "scandal",
+        "fr": "scandale",
+        "pos": "名詞（男性）",
+        "lemma": "scandale",
+        "cognate": "英語の scandal と同語源（ラテン語 scandalum 由来）",
+        "ja": "スキャンダル、不祥事",
+        "note": "社会的な物議を醸す出来事や不祥事を指す。"
       },
       "w3": {
-        "en": "moratorium",
-        "fr": "moratoire",
-        "pos": "名詞",
-        "lemma": "moratoire",
-        "cognate": "ラテン語 moratorius 由来で英仏同源（英 moratorium / 仏 moratoire）",
-        "ja": "一時停止、モラトリアム、猶予",
-        "note": "活動や開発などを一時的に停止・凍結することを指す専門的・報道的な単語。"
+        "en": "material weaknesses",
+        "fr": "faiblesses significatives",
+        "pos": "名詞句（女性複数）",
+        "lemma": "faiblesse significative",
+        "cognate": "英語の material（重大な）+ weakness（弱点）に対応",
+        "ja": "重大な不備、重大な脆弱性",
+        "note": "会計監査用語で、財務報告の信頼性を損なう重大な内部統制上の欠陥を意味する。"
       },
       "w4": {
-        "en": "capabilities",
-        "fr": "capacités",
-        "pos": "名詞（複数形）",
-        "lemma": "capacité",
-        "cognate": "英 capability / 仏 capacité（同語源）",
-        "ja": "能力、潜在能力",
-        "note": "AIモデルなどの「性能・実行能力」を指す際によく用いられる。"
+        "en": "internal controls",
+        "fr": "contrôles internes",
+        "pos": "名詞句（男性複数）",
+        "lemma": "contrôle interne",
+        "cognate": "英語の internal + control と同語源",
+        "ja": "内部統制",
+        "note": "企業の財務報告や法令順守を適正に行うための社内チェック体制。"
       },
       "w5": {
-        "en": "legislation",
-        "fr": "législation",
-        "pos": "名詞",
-        "lemma": "législation",
-        "cognate": "英 legislation / 仏 législation（完全同源語）",
-        "ja": "法律、立法",
-        "note": "法案の制定プロセスや制定された法律群全体を指す概念。"
+        "en": "policy violations",
+        "fr": "violations des règles internes",
+        "pos": "名詞句（女性複数）",
+        "lemma": "violation des règles",
+        "cognate": "英語の violation + policy に対応",
+        "ja": "社内規定違反、方針違反",
+        "note": "企業の行動規範や内部規約に反する行為。"
       },
       "w6": {
-        "en": "in that regard",
-        "fr": "à cet égard",
-        "pos": "熟語・前置詞句",
-        "lemma": "à cet égard",
-        "cognate": "英 regard / 仏 égard（同源）",
-        "ja": "その点において、その点に関して",
-        "note": "前述の話題を受けて「その関連において」と文脈をつなぐ文語的表現。"
+        "en": "compliance",
+        "fr": "conformité",
+        "pos": "名詞（女性）",
+        "lemma": "conformité",
+        "cognate": "英語の conform / compliance と同語根",
+        "ja": "コンプライアンス、法令順守",
+        "note": "「conformité aux lois / réglementations」（法令への適合性）の形でよく使われる。"
       },
       "w7": {
-        "en": "frontier models",
-        "fr": "modèles de pointe",
-        "pos": "名詞句",
-        "lemma": "modèle de pointe",
-        "cognate": "frontier は仏語 frontière に由来",
-        "ja": "最先端モデル（フロンティアモデル）",
-        "note": "AI分野において最高峰の能力を持つ最先端大規模モデルを指す最新の用語。"
+        "en": "bruising",
+        "fr": "éprouvants",
+        "pos": "形容詞",
+        "lemma": "éprouvant",
+        "cognate": "なし",
+        "ja": "苛烈な、非常に厳しい",
+        "note": "英語の bruising は精神的・政治的に痛烈な打撃を与える厳しさを表す。仏語では éprouvant（苦痛を伴う）などが近い。"
       },
       "w8": {
-        "en": "Given",
-        "fr": "Étant donné",
-        "pos": "前置詞・接続詞",
-        "lemma": "étant donné",
-        "cognate": "英 give / 仏 donner の過去分詞形に由来",
-        "ja": "〜を考慮すると、〜を踏まえると",
-        "note": "前提条件や理由を提示する際に使われる文頭・文中の表現。"
+        "en": "alleged",
+        "fr": "présumés",
+        "pos": "形容詞",
+        "lemma": "présumé",
+        "cognate": "英語の presume / presumption と同語源",
+        "ja": "疑惑のある、〜とされる、推定上の",
+        "note": "法的な確定前の疑惑や主張を表すジャーナリズム・法的な形容詞。"
+      },
+      "w9": {
+        "en": "smuggled",
+        "fr": "contrebande",
+        "pos": "名詞／関連表現",
+        "lemma": "contrebande",
+        "cognate": "英語の contraband（密輸品）と同語源",
+        "ja": "密輸された",
+        "note": "英語の be smuggled into はフランス語で passé en contrebande や introduit en contrebande と表現される。"
+      },
+      "w10": {
+        "en": "testimony",
+        "fr": "témoignage",
+        "pos": "名詞（男性）",
+        "lemma": "témoignage",
+        "cognate": "英語の testify / testament と同語源（ラテン語 testis「証人」由来）",
+        "ja": "証言、答弁",
+        "note": "公聴会や法廷などの公的機関で行われる言明・回答を指す。"
       },
       "w30": {
-        "en": "law",
-        "fr": "loi",
-        "pos": "名詞",
-        "lemma": "loi",
-        "cognate": "英語の law とは語源が異なりますが、法律を意味する基本的な語です。",
-        "ja": "法律",
-        "note": "国家が制定する法制度全般を指します。"
+        "en": "closed-door hearing",
+        "fr": "audience à huis clos",
+        "pos": "名詞句",
+        "lemma": "audience à huis clos",
+        "cognate": "audience（審問）+ huis clos（密室）",
+        "ja": "非公開公聴会、密室審問",
+        "note": "フランス語の「huis clos」は「非公開の、密室の」を意味する法律・政治用語です。"
       },
       "w31": {
-        "en": "Tech giants",
-        "fr": "géants de la tech",
+        "en": "grilling",
+        "fr": "interrogatoire serré",
         "pos": "名詞",
-        "lemma": "géant de la tech",
-        "cognate": "géant は giant（巨人）と同語源です。",
-        "ja": "巨大テクノロジー企業",
-        "note": "GAFAMなどの巨大IT企業を指す現代的な表現です。"
+        "lemma": "interrogatoire serré",
+        "cognate": "interrogatoire（尋問・追及）",
+        "ja": "厳しい追及、詰問",
+        "note": "比喩的に政治家や委員会からの「激しい質問責め・追及」を指します。"
       },
       "w32": {
-        "en": "development",
-        "fr": "développement",
-        "pos": "名詞",
-        "lemma": "développement",
-        "cognate": "英語の development とスペルがほぼ同じです。",
-        "ja": "開発",
-        "note": "技術や製品を作り出すプロセスを指します。"
+        "en": "uncovered",
+        "fr": "mis au jour",
+        "pos": "動詞（過去分詞）",
+        "lemma": "mettre au jour",
+        "cognate": "mettre（置く）+ jour（光・日）",
+        "ja": "露呈させた、発覚させた",
+        "note": "「mettre au jour」は隠されていた事実を「明るみに出す」という意味の定型表現です。"
       },
       "w33": {
-        "en": "tipping point",
-        "fr": "point de bascule",
-        "pos": "名詞",
-        "lemma": "point de bascule",
-        "cognate": "特になし",
-        "ja": "転換点",
-        "note": "物事が大きく変化する限界点や分岐点を意味します。"
+        "en": "tone at the top",
+        "fr": "ton donné par la direction",
+        "pos": "名詞句",
+        "lemma": "ton donné par la direction",
+        "cognate": "direction（経営陣・指導部）",
+        "ja": "経営陣の倫理的姿勢、トップの意向",
+        "note": "ガバナンス用語で、経営トップが示す企業倫理やコンプライアンスの姿勢を指します。"
       },
       "w34": {
-        "en": "safeguards",
-        "fr": "mesures de protection",
-        "pos": "名詞",
-        "lemma": "mesure de protection",
-        "cognate": "特になし",
-        "ja": "セーフガード、安全対策",
-        "note": "損害を防ぐための保護措置を指します。"
+        "en": "code of conduct",
+        "fr": "code de conduite",
+        "pos": "名詞句",
+        "lemma": "code de conduite",
+        "cognate": "code（規範）+ conduite（行動）",
+        "ja": "行動規範",
+        "note": "英語の code of conduct と直接対応する定型ビジネス用語です。"
       },
       "w35": {
-        "en": "sabotage",
-        "fr": "sabotage",
-        "pos": "名詞",
-        "lemma": "sabotage",
-        "cognate": "英語の sabotage と完全に一致する同根語です。",
-        "ja": "サボタージュ、妨害行為",
-        "note": "意図的な破壊活動を意味します。"
+        "en": "disclose",
+        "fr": "divulguer",
+        "pos": "動詞",
+        "lemma": "divulguer",
+        "cognate": "divulguer（公表する）",
+        "ja": "開示する、公表する",
+        "note": "情報や人間関係などを「公に明らかにする」際に広く用いられます。"
       },
       "w36": {
-        "en": "assassinations",
-        "fr": "assassinats",
-        "pos": "名詞",
-        "lemma": "assassinat",
-        "cognate": "英語の assassination と同根です。",
-        "ja": "暗殺",
-        "note": "政治的な理由などで行われる殺人です。"
+        "en": "give rise to",
+        "fr": "donner lieu à",
+        "pos": "動詞句",
+        "lemma": "donner lieu à",
+        "cognate": "lieu（場所・機会）",
+        "ja": "〜を引き起こす、〜の要因となる",
+        "note": "事態や懸念を生じさせるという意味のフォーマルな表現です。"
       },
       "w37": {
-        "en": "transformative",
-        "fr": "révolutionnaire",
-        "pos": "形容詞",
-        "lemma": "révolutionnaire",
-        "cognate": "英語の revolutionary と同様の意味で使われます。",
-        "ja": "変革をもたらす",
-        "note": "状況を劇的に変える力を持つさまを指します。"
+        "en": "conflict of interest",
+        "fr": "conflit d'intérêts",
+        "pos": "名詞句",
+        "lemma": "conflit d'intérêts",
+        "cognate": "conflit（対立）+ intérêt（利益）",
+        "ja": "利益相反",
+        "note": "職務上の義務と私的な利益が衝突する状態を意味します。"
       },
       "w38": {
-        "en": "controlled",
-        "fr": "contrôlé",
-        "pos": "形容詞",
-        "lemma": "contrôler",
-        "cognate": "英語の controlled と対応します。",
-        "ja": "管理された",
-        "note": "適切に統制されている状態を示します。"
+        "en": "on a timely basis",
+        "fr": "en temps opportun",
+        "pos": "副詞句",
+        "lemma": "en temps opportun",
+        "cognate": "opportun（適切な・タイムリーな）",
+        "ja": "適時に、遅滞なく",
+        "note": "法務やビジネスで「しかるべきタイミングで適切に」行うことを指します。"
       },
       "w39": {
-        "en": "pace",
-        "fr": "rythme",
-        "pos": "名詞",
-        "lemma": "rythme",
-        "cognate": "英語のリズム（rhythm）に近い概念です。",
-        "ja": "ペース、速度",
-        "note": "物事が進行するスピードを指します。"
+        "en": "investigating",
+        "fr": "enquêter sur",
+        "pos": "動詞",
+        "lemma": "enquêter sur",
+        "cognate": "enquête（調査）",
+        "ja": "調査している",
+        "note": "不正や疑惑について「調査・調査を進める」ことを意味します。"
       }
     },
     "paragraphs": [
       {
-        "en_tagged": "Jonathan Reynolds said there were risks to \"shutting yourself off\" from artificial intelligence (AI)",
-        "fr_b2_tagged": "Jonathan Reynolds a déclaré qu'il y avait des risques à « se couper » de l'intelligence artificielle (IA).",
-        "fr_a2_tagged": "Jonathan Reynolds a dit qu'il y a des risques si on se coupe de l'intelligence artificielle (IA)."
+        "en_tagged": "Nvidia shares <w id='w1'>plunged</w> after the chipmaker delayed its quarterly financial filing following the <w id='w2'>scandal</w> surrounding chief executive Jensen Huang.",
+        "fr_b2_tagged": "Les actions de Nvidia ont <w id='w1'>dévissé</w> après que le fabricant de puces a retardé son dépôt financier trimestriel suite au <w id='w2'>scandale</w> entourant son directeur général Jensen Huang.",
+        "fr_a2_tagged": "Les actions de Nvidia ont <w id='w1'>chuté</w> parce que l'entreprise de puces a retardé son rapport financier après le <w id='w2'>scandale</w> du directeur général Jensen Huang."
       },
       {
-        "en_tagged": "A law to slow AI development would be <w id='w1'>counterproductive</w> and would see the UK lose access to the newest technology, Business Secretary Jonathan Reynolds has said.",
-        "fr_b2_tagged": "Une loi visant à ralentir le développement de l'IA serait <w id='w1'>contre-productive</w> et priverait le Royaume-Uni d'accès aux technologies les plus récentes, a affirmé le ministre du Commerce, Jonathan Reynolds.",
-        "fr_a2_tagged": "Une loi pour ralentir l'IA serait <w id='w1'>contre-productive</w> et le Royaume-Uni perdrait l'accès aux nouvelles technologies, selon le ministre Jonathan Reynolds."
+        "en_tagged": "Nvidia shares fell Monday by nearly 6% after falling Friday by nearly 8% on expectations that the key filing with the Securities and Exchange Commission would be delayed.",
+        "fr_b2_tagged": "Les actions de Nvidia ont chuté lundi de près de 6 %, après avoir baissé vendredi de près de 8 %, en raison des attentes selon lesquelles le dépôt clé auprès de la Securities and Exchange Commission serait retardé.",
+        "fr_a2_tagged": "Les actions de Nvidia ont baissé lundi de presque 6 %, après une baisse vendredi de presque 8 %, car le rapport officiel pour la SEC allait être en retard."
       },
       {
-        "en_tagged": "Speaking to Sunday with Laura Kuenssberg, he said: \"Countries proposing systems of regulation when they have no one to regulate â well that's just as bad as having all the players but no one to regulate them.\"",
-        "fr_b2_tagged": "S'exprimant dans l'émission Sunday with Laura Kuenssberg, il a déclaré : « Proposer des systèmes de régulation quand on n'a personne à réguler, c'est tout aussi mauvais que d'avoir tous les acteurs mais personne pour les réguler. »",
-        "fr_a2_tagged": "Il a dit à la télévision : « Proposer des règles quand on n'a personne à contrôler, c'est aussi mauvais que d'avoir des entreprises mais aucune règle. »"
+        "en_tagged": "In an SEC notice late on Friday, Nvidia said its quarterly 10-Q report could not be filed due to \"<w id='w3'>material weaknesses</w>\" found in its <w id='w4'>internal controls</w> over financial reporting.",
+        "fr_b2_tagged": "Dans une notification à la SEC tard vendredi, Nvidia a déclaré que son rapport trimestriel 10-Q ne pouvait pas être déposé en raison de « <w id='w3'>faiblesses significatives</w> » décelées dans ses <w id='w4'>contrôles internes</w> sur le reporting financier.",
+        "fr_a2_tagged": "Vendredi soir, Nvidia a dit à la SEC que son rapport du trimestre ne pouvait pas être envoyé à cause de « <w id='w3'>faiblesses importantes</w> » dans ses <w id='w4'>contrôles internes</w> financiers."
       },
       {
-        "en_tagged": "It follows a week of warnings about AI, with the boss of MI6 calling for more to be spent on testing the safety of models <w id='w2'>prior to</w> release.",
-        "fr_b2_tagged": "Cela fait suite à une semaine d'avertissements sur l'IA, le chef du MI6 ayant appelé à consacrer davantage de moyens aux tests de sécurité des modèles <w id='w2'>avant</w> leur mise sur le marché.",
-        "fr_a2_tagged": "Cela arrive après une semaine de mises en garde. Le chef du MI6 veut plus de tests de sécurité sur les modèles <w id='w2'>avant</w> leur sortie."
+        "en_tagged": "The chipmaker said those weaknesses related to Huang's affair and other <w id='w5'>policy violations</w>.",
+        "fr_b2_tagged": "Le fabricant de puces a précisé que ces faiblesses étaient liées à la liaison de Huang et à d'autres <w id='w5'>violations des règles internes</w>.",
+        "fr_a2_tagged": "L'entreprise a expliqué que ces faiblesses étaient liées à la relation amoureuse de Huang et à d'autres <w id='w5'>violations du règlement</w>."
       },
       {
-        "en_tagged": "Skype co-founder Jaan Tallinn told the BBC there should be a <w id='w3'>moratorium</w> on further training of AI models, arguing they could be able to expand their <w id='w4'>capabilities</w> beyond human control.",
-        "fr_b2_tagged": "Le cofondateur de Skype, Jaan Tallinn, a déclaré à la BBC qu'il devrait y avoir un <w id='w3'>moratoire</w> sur la poursuite de l'entraînement des modèles d'IA, affirmant qu'ils pourraient étendre leurs <w id='w4'>capacités</w> au-delà du contrôle humain.",
-        "fr_a2_tagged": "Le cofondateur de Skype, Jaan Tallinn, a dit qu'il faut un <w id='w3'>moratoire</w> sur l'entraînement de l'IA, car ces modèles pourraient développer des <w id='w4'>capacités</w> incontrôlables par les humains."
+        "en_tagged": "Nvidia said it was also re-evaluating \"certain shipments of controlled products\" in Taiwan for <w id='w6'>compliance</w> with US regulations and laws.",
+        "fr_b2_tagged": "Nvidia a déclaré réévaluer également « certains envois de produits contrôlés » à Taïwan afin de garantir la <w id='w6'>conformité</w> aux réglementations et lois américaines.",
+        "fr_a2_tagged": "Nvidia a dit qu'elle vérifiait aussi certains produits envoyés à Taïwan pour être en <w id='w6'>conformité</w> avec les lois américaines."
       },
       {
-        "en_tagged": "\"I don't think any government on this planet has now realised what is actually going to happen in the next few years unless they do something about it,\" he said.",
-        "fr_b2_tagged": "« Je ne pense pas qu'aucun gouvernement sur cette planète ait réalisé ce qui va réellement se passer dans les prochaines années s'ils ne font rien », a-t-il déclaré.",
-        "fr_a2_tagged": "« Je pense qu'aucun gouvernement n'a compris ce qui va se passer dans les prochaines années s'ils ne font rien », a-t-il dit."
+        "en_tagged": "Huang faced hours of <w id='w7'>bruising</w> questions from congressional committees last week over his affair with a woman with <w id='w8'>alleged</w> connections to Chinese intelligence, and what he knew about Nvidia chips being <w id='w9'>smuggled</w> into China.",
+        "fr_b2_tagged": "Huang a fait face la semaine dernière à des heures d'interrogatoires <w id='w7'>éprouvants</w> menés par des commissions parlementaires concernant sa liaison avec une femme ayant des liens <w id='w8'>présumés</w> avec les renseignements chinois, et ce qu'il savait des puces Nvidia introduites en <w id='w9'>contrebande</w> en Chine.",
+        "fr_a2_tagged": "La semaine dernière, Huang a dû répondre à des questions <w id='w7'>difficiles</w> pendant des heures devant des commissions du Congrès sur sa relation avec une femme aux liens <w id='w8'>supposés</w> avec les services secrets chinois, et sur les puces Nvidia envoyées en <w id='w9'>contrebande</w> en Chine."
       },
       {
-        "en_tagged": "Asked about the possibility of passing <w id='w5'>legislation</w> to slow down AI, Reynolds said: \"The challenge would be if you were to take a regulatory, a legal step <w id='w6'>in that regard</w>, and as a result of that, lost access to the <w id='w7'>frontier models</w>.",
-        "fr_b2_tagged": "Interrogé sur la possibilité de voter une <w id='w5'>législation</w> pour ralentir l'IA, M. Reynolds a déclaré : « Le défi serait que si vous preniez une mesure réglementaire ou légale <w id='w6'>à cet égard</w>, vous perdriez l'accès aux <w id='w7'>modèles de pointe</w>.",
-        "fr_a2_tagged": "Quand on lui a demandé si on devait voter une <w id='w5'>législation</w> pour ralentir l'IA, Reynolds a répondu : « Le problème est que si on prend une décision <w id='w6'>à cet égard</w>, on va perdre l'accès aux <w id='w7'>modèles de pointe</w>."
+        "en_tagged": "During his <w id='w10'>testimony</w>, he confirmed his affair with Alice Huang, a former executive at Singaporean data centre firm Megaspeed, and an affair with a senior member of Nvidia's team.",
+        "fr_b2_tagged": "Lors de son <w id='w10'>témoignage</w>, il a confirmé sa liaison avec Alice Huang, ancienne dirigeante de l'entreprise de centres de données singapourienne Megaspeed, ainsi qu'une liaison avec un membre senior de l'équipe de Nvidia.",
+        "fr_a2_tagged": "Pendant son <w id='w10'>témoignage</w>, il a confirmé sa liaison avec Alice Huang, ancienne cadre de la société de données Megaspeed, et une autre liaison avec une responsable chez Nvidia."
       },
       {
-        "en_tagged": "\"Given a lot of thisâ¦ is about great power competition between the US and China, that would be counterproductive.\"",
-        "fr_b2_tagged": "« <w id='w8'>Étant donné</w> qu'une grande partie de tout ceci concerne la compétition entre grandes puissances comme les États-Unis et la Chine, ce serait contre-productif. »",
-        "fr_a2_tagged": "« <w id='w8'>Étant donné</w> que c'est une compétition entre les États-Unis et la Chine, ce serait une mauvaise idée. »"
+        "en_tagged": "Under questioning from the house committees on Tuesday, Huang said \"it never crossed my mind\" that Alice Huang (to whom he is not related) could be a Chinese spy.",
+        "fr_b2_tagged": "Interrogé par les commissions de la Chambre des représentants mardi, Huang a affirmé qu'il « ne lui était jamais venu à l'esprit » qu'Alice Huang (avec laquelle il n'a aucun lien de parenté) puisse être une espionne chinoise.",
+        "fr_a2_tagged": "Mardi, quand les députés lui ont posé des questions, Huang a dit qu'il n'avait jamais imaginé qu'Alice Huang (qui n'est pas de sa famille) pouvait être une espionne chinoise."
       },
       {
-        "en_tagged": "He said such a <w id='w30'>law</w> was \"not something any one country could pass in its own regard\".",
-        "fr_b2_tagged": "Il a déclaré qu'une telle <w id='w30'>loi</w> n'était \"pas quelque chose qu'un seul pays pouvait adopter de son propre chef\".",
-        "fr_a2_tagged": "Il a dit qu'une telle <w id='w30'>loi</w> n'était pas facile à faire pour un seul pays."
+        "en_tagged": "The Nvidia chief executive will return to Capitol Hill on Thursday for a <w id='w30'>closed-door hearing</w> with the House Intelligence Committee.",
+        "fr_b2_tagged": "Le directeur général de Nvidia se rendra à nouveau au Capitole jeudi pour une <w id='w30'>audience à huis clos</w> devant la commission du renseignement de la Chambre des représentants.",
+        "fr_a2_tagged": "Le chef de Nvidia va retourner au Capitole jeudi pour une <w id='w30'>réunion privée</w> avec le comité du renseignement."
       },
       {
-        "en_tagged": "<w id='w31'>Tech giants</w> agree to 10 rules for AI <w id='w32'>development</w> after meeting with the King",
-        "fr_b2_tagged": "Les <w id='w31'>géants de la tech</w> acceptent 10 règles pour le <w id='w32'>développement</w> de l'IA après une rencontre avec le Roi",
-        "fr_a2_tagged": "Les <w id='w31'>géants de la tech</w> acceptent 10 règles pour le <w id='w32'>développement</w> de l'IA après avoir vu le Roi"
+        "en_tagged": "Jensen Huang's Senate <w id='w31'>grilling</w> may be just a preview for what big tech has coming",
+        "fr_b2_tagged": "L'<w id='w31'>interrogatoire serré</w> de Jensen Huang au Sénat ne pourrait être qu'un aperçu de ce qui attend les géants de la technologie.",
+        "fr_a2_tagged": "Les <w id='w31'>questions difficiles</w> posées à Jensen Huang au Sénat sont peut-être juste un début pour les grandes entreprises de tech."
       },
       {
-        "en_tagged": "Burnham warns AI reaching a '<w id='w33'>tipping point</w>' as he calls for new <w id='w34'>safeguards</w>",
-        "fr_b2_tagged": "Burnham prévient que l'IA atteint un \"<w id='w33'>point de bascule</w>\" alors qu'il appelle à de nouvelles <w id='w34'>mesures de protection</w>",
-        "fr_a2_tagged": "Burnham dit que l'IA arrive à un <w id='w33'>point de bascule</w> et demande de nouvelles <w id='w34'>mesures de protection</w>"
+        "en_tagged": "In its SEC notice , external , Nvidia said it had <w id='w32'>uncovered</w> that the firm \"did not design and maintain an effective control environment as senior management failed to set an appropriate <w id='w33'>tone at the top</w>\".",
+        "fr_b2_tagged": "Dans sa notification à la SEC, Nvidia a déclaré avoir <w id='w32'>mis au jour</w> que l'entreprise « n'avait pas conçu ni maintenu un environnement de contrôle efficace, la direction n'ayant pas su donner un <w id='w33'>ton approprié au sommet</w> ».",
+        "fr_a2_tagged": "Dans son document officiel, Nvidia a dit avoir <w id='w32'>découvert</w> un problème : les chefs n'ont pas donné un <w id='w33'>bon exemple de la direction</w>."
       },
       {
-        "en_tagged": "MI6 chief accuses Russia of <w id='w35'>sabotage</w>, <w id='w36'>assassinations</w> and cyber attacks",
-        "fr_b2_tagged": "Le chef du MI6 accuse la Russie de <w id='w35'>sabotage</w>, d'<w id='w36'>assassinats</w> et de cyberattaques",
-        "fr_a2_tagged": "Le chef du MI6 accuse la Russie de <w id='w35'>sabotage</w>, d'<w id='w36'>assassinats</w> et d'attaques informatiques"
+        "en_tagged": "It also noted Huang's failure to report his affairs as required by the firm's <w id='w34'>code of conduct</w>.",
+        "fr_b2_tagged": "Elle a également souligné que M. Huang n'avait pas signalé ses relations comme l'exigeait le <w id='w34'>code de conduite</w> de l'entreprise.",
+        "fr_a2_tagged": "Le document dit aussi que M. Huang n'a pas déclaré ses relations personnelles selon le <w id='w34'>code de conduite</w> de la société."
       },
       {
-        "en_tagged": "He acknowledged calls to halt AI innovation, adding: \"Whenever there is new technology, something that is <w id='w37'>transformative</w>, people will get worried.",
-        "fr_b2_tagged": "Il a reconnu les appels à suspendre l'innovation en IA, ajoutant : \" chaque fois qu'il y a une nouvelle technologie, quelque chose de <w id='w37'>révolutionnaire</w>, les gens s'inquiètent.",
-        "fr_a2_tagged": "Il a dit qu'on lui demande d'arrêter l'IA, en ajoutant : \" quand il y a une nouvelle technologie <w id='w37'>révolutionnaire</w>, les gens ont peur."
+        "en_tagged": "\"These policies require individuals to self-report and <w id='w35'>disclose</w> relationships that could <w id='w36'>give rise to</w> the appearance of, or an actual, <w id='w37'>conflict of interest</w>,\" Nvidia said.",
+        "fr_b2_tagged": "« Ces règles obligent les individus à déclarer et <w id='w35'>divulguer</w> les relations susceptibles de <w id='w36'>donner lieu à</w> l'apparence ou à l'existence d'un <w id='w37'>conflit d'intérêts</w> », a indiqué Nvidia.",
+        "fr_a2_tagged": "« Ces règles demandent aux personnes de <w id='w35'>révéler</w> les relations qui peuvent <w id='w36'>créer</w> un <w id='w37'>conflit d'intérêts</w> », a dit Nvidia."
       },
       {
-        "en_tagged": "\"The test is surely how to make sure this is properly <w id='w38'>controlled</w> and regulated, rather than necessarily the <w id='w39'>pace</w> of it.",
-        "fr_b2_tagged": "\"Le test est certainement de s'assurer que cela est correctement <w id='w38'>contrôlé</w> et réglementé, plutôt que nécessairement son <w id='w39'>rythme</w>.",
-        "fr_a2_tagged": "\"Le plus important est de voir si c'est bien <w id='w38'>contrôlé</w>, plus que le <w id='w39'>rythme</w> lui-même."
+        "en_tagged": "The chipmaker said as a result of these issues, Nvidia had failed to design and maintain effective controls, including controls that ensure senior staff members disclose certain relationships \"<w id='w38'>on a timely basis</w>\" to allow members of the Disclosure Committee to decide whether that relationship needed to be disclosed elsewhere.",
+        "fr_b2_tagged": "Le fabricant de puces a déclaré qu'à la suite de ces problèmes, Nvidia n'avait pas pu maintenir des contrôles efficaces, notamment ceux garantissant que les cadres dirigeants révèlent certaines relations « <w id='w38'>en temps opportun</w> » afin de permettre au comité de divulgation de décider si cette relation devait être rendue publique ailleurs.",
+        "fr_a2_tagged": "Le fabricant de puces a expliqué qu me cause de cela, Nvidia n'a pas pu vérifier les informations <w id='w38'>à temps</w> pour décider si ces informations devaient être partagées."
       },
       {
-        "en_tagged": "\"A slow <w id='w39'>pace</w> where you haven't got the environment right is not going to solve problems.\"",
-        "fr_b2_tagged": "\"Un <w id='w39'>rythme</w> lent où l'on n'a pas mis en place le bon environnement ne va pas résoudre les problèmes.\"",
-        "fr_a2_tagged": "\"Un <w id='w39'>rythme</w> lent sans le bon environnement ne va pas régler les problèmes.\""
+        "en_tagged": "Nvidia is also <w id='w39'>investigating</w> a former executive vice president, Ajay K Puri, over a relationship with a former sales leader from Super Micro Computer.",
+        "fr_b2_tagged": "Nvidia <w id='w39'>enquête</w> également sur un ancien vice-président exécutif, Ajay K Puri, en raison d'une relation avec une ancienne responsable des ventes de Super Micro Computer.",
+        "fr_a2_tagged": "Nvidia <w id='w39'>fait aussi une enquête sur</w> un ancien grand directeur, Ajay K Puri, à cause d'une relation avec une responsable d'une autre entreprise."
       }
     ],
     "expressions": [
       {
-        "en_phrase": "warns against",
-        "academic_alt": "cautions against / expresses apprehension regarding",
-        "fr_phrase": "met en garde contre",
-        "cognate_hint": "warning から派生する表現。フランス語の 'garde' (注意、見張り) と関連します。",
-        "ja_explanation": "英検準1級の長文や英作文で頻出の表現。「〜に対して警告を発する」という意味で、後ろには動名詞や名詞が続きます。"
+        "en_phrase": "material weaknesses",
+        "academic_alt": "significant deficiencies / substantial flaws",
+        "fr_phrase": "faiblesses significatives",
+        "cognate_hint": "material (英語) ↔ matériel/élémentaire (仏語)",
+        "ja_explanation": "「重大な欠陥」「重要な脆弱性」を意味する会計・法務用語。企業統制（内部統制）の不備を指摘する際に頻出します。"
       },
       {
-        "en_phrase": "counterproductive",
-        "academic_alt": "deleterious / having the opposite of the desired effect",
-        "fr_phrase": "contre-productif",
-        "cognate_hint": "counter- (反対の) + productive (生産的な) の完全な同系語です。",
-        "ja_explanation": "「逆効果の」という意味のアカデミックな単語。政策やアプローチの是非を論じる論説文で好んで使われます。"
+        "en_phrase": "set an appropriate tone at the top",
+        "academic_alt": "establish exemplary leadership standards",
+        "fr_phrase": "donner l'exemple au plus haut niveau",
+        "cognate_hint": "tone (英語) ↔ ton (仏語)",
+        "ja_explanation": "「経営陣が適切な手本・倫理観を示す」という意味のコーポレートガバナンス用語。組織トップの姿勢の重要性を指します。"
       },
       {
-        "en_phrase": "moratorium",
-        "academic_alt": "temporary suspension / official halt",
-        "fr_phrase": "un moratoire",
-        "cognate_hint": "ラテン語源の国際共通語（カタカナ語「モラトリアム」としても定着）。",
-        "ja_explanation": "「（活動などの）一時停止、支払猶予」。AI開発の規制論議などでニュースによく登場する高度な語彙です。"
+        "en_phrase": "give rise to",
+        "academic_alt": "precipitate / induce / engender",
+        "fr_phrase": "donner lieu à / susciter",
+        "cognate_hint": "cause (英語・仏語共通) と同義語として置換可能",
+        "ja_explanation": "「（問題や懸念など）を引き起こす、生じさせる」という意味の表現。摩擦や誤解の発生を述べる際によく使われます。"
       },
       {
-        "en_phrase": "tipping point",
-        "academic_alt": "critical juncture / watershed moment",
-        "fr_phrase": "un point de bascule",
-        "cognate_hint": "tip (傾ける、先端) + point (点)。形勢が急変する分岐点を指します。",
-        "ja_explanation": "「 tipping point (ティッピング・ポイント / 決定的な転換期)」は、状況が不可逆的に変化する境界を意味します。"
+        "en_phrase": "conflict of interest",
+        "academic_alt": "incompatibility of duties",
+        "fr_phrase": "conflit d'intérêts",
+        "cognate_hint": "conflict (英語) ↔ conflit (仏語) / interest (英語) ↔ intérêt (仏語)",
+        "ja_explanation": "「利益相反」。公的な立場や業務上の責任と、個人の私的利益が対立・相反する状況を意味します。"
       }
     ],
     "slash_reading": [
       {
-        "fr_original": "Le ministre a déclaré que la loi serait contre-productive.",
-        "en_meaning": "The minister stated that the law would be counterproductive.",
-        "ja_meaning": "大臣は、その法律は逆効果になるだろうと述べた。",
+        "fr_original": "Nvidia a retardé son rapport financier en raison de faiblesses internes.",
+        "en_meaning": "Nvidia delayed its financial report due to internal weaknesses.",
+        "ja_meaning": "Nvidiaは内部の不備のために財務報告書を延期しました。",
         "chunks": [
           {
             "role": "S",
-            "text": "Le ministre",
-            "note": "主語 (定冠詞 masculine singular)"
+            "text": "Nvidia",
+            "note": "主語（固有名詞）"
           },
           {
             "role": "V",
-            "text": "a déclaré",
-            "note": "複合過去形 (déclarer)"
+            "text": "a retardé",
+            "note": "動詞句（retarderの複合過去形）"
           },
           {
             "role": "O",
-            "text": "que la loi serait contre-productive",
-            "note": "que節による目的語"
+            "text": "son rapport financier",
+            "note": "直接目的語「自社の財務報告書」"
+          },
+          {
+            "role": "M",
+            "text": "en raison de faiblesses internes",
+            "note": "理由を表す前置詞句「内部の不備のために」"
           }
         ],
         "verbs": [
           {
-            "word": "a déclaré",
-            "lemma": "déclarer",
-            "tense": "複合過去",
-            "meaning": "宣言した、述べた"
-          },
-          {
-            "word": "serait",
-            "lemma": "être",
-            "tense": "現在条件法",
-            "meaning": "(〜である) だろう"
+            "word": "a retardé",
+            "lemma": "retarder",
+            "tense": "複合過去 (passé composé)",
+            "meaning": "遅らせた、延期した"
           }
         ]
       },
       {
-        "fr_original": "Il y a des risques de se couper de l'intelligence artificielle.",
-        "en_meaning": "There are risks of cutting oneself off from artificial intelligence.",
-        "ja_meaning": "人工知能から自分を切り離すリスクがある。",
+        "fr_original": "Les cadres supérieurs doivent signaler tout conflit d'intérêts à temps.",
+        "en_meaning": "Senior executives must report any conflict of interest on time.",
+        "ja_meaning": "幹部職員はあらゆる利益相反を遅滞なく報告しなければなりません。",
         "chunks": [
           {
             "role": "S",
-            "text": "Il",
-            "note": "非人称主語 (There)"
+            "text": "Les cadres supérieurs",
+            "note": "主語「幹部職員」"
           },
           {
             "role": "V",
-            "text": "y a",
-            "note": "avoir の非人称表現 (存在)"
+            "text": "doivent signaler",
+            "note": "動詞句（devoir 現在形 + 不定詞 signaler）"
           },
           {
             "role": "O",
-            "text": "des risques",
-            "note": "直接目的語 (いくつかのリスク)"
+            "text": "tout conflit d'intérêts",
+            "note": "目的語「あらゆる利益相反」"
           },
           {
             "role": "M",
-            "text": "de se couper de l'intelligence artificielle",
-            "note": "risques を修飾する前置詞句"
+            "text": "à temps",
+            "note": "態様・修飾語「時間通りに／遅滞なく」"
           }
         ],
         "verbs": [
           {
-            "word": "a",
-            "lemma": "avoir",
-            "tense": "現在",
-            "meaning": "〜がある (il y a で「存在する」)"
+            "word": "doivent",
+            "lemma": "devoir",
+            "tense": "直説法現在 (présent)",
+            "meaning": "〜しなければならない"
+          },
+          {
+            "word": "signaler",
+            "lemma": "signaler",
+            "tense": "不定詞 (infinitif)",
+            "meaning": "報告する、通知する"
           }
         ]
       }
     ],
     "travel_apps": [
       {
-        "from_news_fr": "risques",
-        "from_news_ja": "リスク",
-        "situation": "ホテルや観光地で安全確認をする時",
-        "travel_fr": "Y a-t-il des risques dans ce quartier la nuit ?",
-        "travel_ja": "夜、この地区に危険はありますか？",
-        "tip": "「Y a-t-il ...?」は「〜はありますか？」と尋ねる旅行会話の超定番フレーズです。"
+        "from_news_fr": "retarder (retardé)",
+        "from_news_ja": "遅らせる・延期する",
+        "situation": "パリの駅や空港で列車の遅延状況を確認する際",
+        "travel_fr": "Le train pour Lyon est-il retardé ?",
+        "travel_ja": "リヨン行きの列車は遅れていますか？",
+        "tip": "駅の電光掲示板で「Retardé」と表示されていれば「遅延」を意味します。窓口で尋ねる際にも役立つ表現です。"
       },
       {
-        "from_news_fr": "technologie",
-        "from_news_ja": "テクノロジー",
-        "situation": "現地の美術館やデジタル展示で質問する時",
-        "travel_fr": "Cette technologie est vraiment impressionnante.",
-        "travel_ja": "この技術は本当に印象的ですね。",
-        "tip": "impressive に相当する impressionnante は、感銘を受けた際に幅広く使えます。"
+        "from_news_fr": "à temps",
+        "from_news_ja": "時間通りに、間に合って",
+        "situation": "ホテルの朝食時間やツアーの受付時間に間に合っているか確認する際",
+        "travel_fr": "Est-ce que je suis à temps pour le petit-déjeuner ?",
+        "travel_ja": "朝食の時間に間に合っていますか？",
+        "tip": "「à temps」は「間に合って」という意味で日常会話でよく使われます。「à l'heure（定刻通りに）」とセットで覚えておくと旅行中に便利です。"
       }
     ],
     "quiz": {
       "q1": {
-        "question": "Implementing a blanket ban on new technologies would prove _____ to economic growth.",
+        "question": "Failure to disclose relevant personal relationships can _____ a serious conflict of interest.",
         "options": [
-          "counterproductive",
-          "beneficial",
-          "harmonious",
-          "lucrative"
+          "give rise to",
+          "set tone at",
+          "fall further to",
+          "re-evaluate with"
         ],
         "answer": 0,
-        "explanation": "文脈上、「一律の禁止令は経済成長に対して『逆効果 (counterproductive)』になるだろう」という論理展開が適切です。"
+        "explanation": "「give rise to」は「〜を引き起こす、生じさせる」を意味するイディオムです。"
       },
       "q2": {
-        "question": "フランス語の「 un moratoire 」の意味として正しいものはどれか？",
+        "question": "ニュース本文に関連するフランス語「retarder」の意味として最も適切なものはどれですか？",
         "options": [
-          "近代化",
-          "一時停止・支払猶予",
-          "国際競争",
-          "事故防止"
+          "前進させる",
+          "遅らせる・延期する",
+          "開示する",
+          "調査する"
         ],
         "answer": 1,
-        "explanation": "moratoire は、計画や活動、支払などを一時的に停止・猶予することを意味します。"
+        "explanation": "「retarder」は「遅らせる、延期する」を意味する動詞です（英語の retard と同語源）。"
       },
       "q3": {
-        "prompt": "AIの急激な発展と規制の必要性について、あなたの意見を1文の英語で書いてみてください。",
-        "model_answer": "While rapid advancements in artificial intelligence offer unprecedented benefits, governments must establish robust regulatory frameworks to prevent potential misuse.",
-        "notes": "While〜（〜の一方で）、unprecedented benefits（前例のない恩恵）、robust regulatory frameworks（強固な規制の枠組み）など、英検準1級以上のライティングで高得点を狙える語彙・構文が含まれています。"
+        "prompt": "経営陣の倫理的不祥事が財務報告の信頼性や株価に与える影響について、1文の英文（英検準1級〜1級レベルのアカデミックな表現）で述べてください。",
+        "model_answer": "Ethical misconduct among executive leadership can precipitate severe market volatility and jeopardize the integrity of financial disclosures.",
+        "notes": "「precipitate（〜を急激に引き起こす）」や「jeopardize the integrity of...（〜の信頼性を損なう）」などのフォーマルな動詞を活用すると、学術的・英検上位級にふさわしい洗練された文になります。"
       }
     }
   }

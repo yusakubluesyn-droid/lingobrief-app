@@ -1,0 +1,424 @@
+{
+  "date": "2026-12-08",
+  "category": "Technology",
+  "source": "BBC Technology",
+  "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+  "lesson": {
+    "title_en": "Nvidia shares fall further as Huang's affair delays financial filing",
+    "title_fr": "Les actions de Nvidia chutent à nouveau alors que la liaison de Huang retarde le dépôt financier",
+    "vocab": {
+      "w1": {
+        "en": "plunged",
+        "fr": "dévissé",
+        "pos": "動詞（過去形）",
+        "lemma": "dévisser",
+        "cognate": "なし",
+        "ja": "急落した、暴落した",
+        "note": "株価や数値が急激に下落する場面で金融ニュースで多用される表現。"
+      },
+      "w2": {
+        "en": "scandal",
+        "fr": "scandale",
+        "pos": "名詞（男性）",
+        "lemma": "scandale",
+        "cognate": "英語の scandal と同語源（ラテン語 scandalum 由来）",
+        "ja": "スキャンダル、不祥事",
+        "note": "社会的な物議を醸す出来事や不祥事を指す。"
+      },
+      "w3": {
+        "en": "material weaknesses",
+        "fr": "faiblesses significatives",
+        "pos": "名詞句（女性複数）",
+        "lemma": "faiblesse significative",
+        "cognate": "英語の material（重大な）+ weakness（弱点）に対応",
+        "ja": "重大な不備、重大な脆弱性",
+        "note": "会計監査用語で、財務報告の信頼性を損なう重大な内部統制上の欠陥を意味する。"
+      },
+      "w4": {
+        "en": "internal controls",
+        "fr": "contrôles internes",
+        "pos": "名詞句（男性複数）",
+        "lemma": "contrôle interne",
+        "cognate": "英語の internal + control と同語源",
+        "ja": "内部統制",
+        "note": "企業の財務報告や法令順守を適正に行うための社内チェック体制。"
+      },
+      "w5": {
+        "en": "policy violations",
+        "fr": "violations des règles internes",
+        "pos": "名詞句（女性複数）",
+        "lemma": "violation des règles",
+        "cognate": "英語の violation + policy に対応",
+        "ja": "社内規定違反、方針違反",
+        "note": "企業の行動規範や内部規約に反する行為。"
+      },
+      "w6": {
+        "en": "compliance",
+        "fr": "conformité",
+        "pos": "名詞（女性）",
+        "lemma": "conformité",
+        "cognate": "英語の conform / compliance と同語根",
+        "ja": "コンプライアンス、法令順守",
+        "note": "「conformité aux lois / réglementations」（法令への適合性）の形でよく使われる。"
+      },
+      "w7": {
+        "en": "bruising",
+        "fr": "éprouvants",
+        "pos": "形容詞",
+        "lemma": "éprouvant",
+        "cognate": "なし",
+        "ja": "苛烈な、非常に厳しい",
+        "note": "英語の bruising は精神的・政治的に痛烈な打撃を与える厳しさを表す。仏語では éprouvant（苦痛を伴う）などが近い。"
+      },
+      "w8": {
+        "en": "alleged",
+        "fr": "présumés",
+        "pos": "形容詞",
+        "lemma": "présumé",
+        "cognate": "英語の presume / presumption と同語源",
+        "ja": "疑惑のある、〜とされる、推定上の",
+        "note": "法的な確定前の疑惑や主張を表すジャーナリズム・法的な形容詞。"
+      },
+      "w9": {
+        "en": "smuggled",
+        "fr": "contrebande",
+        "pos": "名詞／関連表現",
+        "lemma": "contrebande",
+        "cognate": "英語の contraband（密輸品）と同語源",
+        "ja": "密輸された",
+        "note": "英語の be smuggled into はフランス語で passé en contrebande や introduit en contrebande と表現される。"
+      },
+      "w10": {
+        "en": "testimony",
+        "fr": "témoignage",
+        "pos": "名詞（男性）",
+        "lemma": "témoignage",
+        "cognate": "英語の testify / testament と同語源（ラテン語 testis「証人」由来）",
+        "ja": "証言、答弁",
+        "note": "公聴会や法廷などの公的機関で行われる言明・回答を指す。"
+      },
+      "w30": {
+        "en": "closed-door hearing",
+        "fr": "audience à huis clos",
+        "pos": "名詞句",
+        "lemma": "audience à huis clos",
+        "cognate": "audience（審問）+ huis clos（密室）",
+        "ja": "非公開公聴会、密室審問",
+        "note": "フランス語の「huis clos」は「非公開の、密室の」を意味する法律・政治用語です。"
+      },
+      "w31": {
+        "en": "grilling",
+        "fr": "interrogatoire serré",
+        "pos": "名詞",
+        "lemma": "interrogatoire serré",
+        "cognate": "interrogatoire（尋問・追及）",
+        "ja": "厳しい追及、詰問",
+        "note": "比喩的に政治家や委員会からの「激しい質問責め・追及」を指します。"
+      },
+      "w32": {
+        "en": "uncovered",
+        "fr": "mis au jour",
+        "pos": "動詞（過去分詞）",
+        "lemma": "mettre au jour",
+        "cognate": "mettre（置く）+ jour（光・日）",
+        "ja": "露呈させた、発覚させた",
+        "note": "「mettre au jour」は隠されていた事実を「明るみに出す」という意味の定型表現です。"
+      },
+      "w33": {
+        "en": "tone at the top",
+        "fr": "ton donné par la direction",
+        "pos": "名詞句",
+        "lemma": "ton donné par la direction",
+        "cognate": "direction（経営陣・指導部）",
+        "ja": "経営陣の倫理的姿勢、トップの意向",
+        "note": "ガバナンス用語で、経営トップが示す企業倫理やコンプライアンスの姿勢を指します。"
+      },
+      "w34": {
+        "en": "code of conduct",
+        "fr": "code de conduite",
+        "pos": "名詞句",
+        "lemma": "code de conduite",
+        "cognate": "code（規範）+ conduite（行動）",
+        "ja": "行動規範",
+        "note": "英語の code of conduct と直接対応する定型ビジネス用語です。"
+      },
+      "w35": {
+        "en": "disclose",
+        "fr": "divulguer",
+        "pos": "動詞",
+        "lemma": "divulguer",
+        "cognate": "divulguer（公表する）",
+        "ja": "開示する、公表する",
+        "note": "情報や人間関係などを「公に明らかにする」際に広く用いられます。"
+      },
+      "w36": {
+        "en": "give rise to",
+        "fr": "donner lieu à",
+        "pos": "動詞句",
+        "lemma": "donner lieu à",
+        "cognate": "lieu（場所・機会）",
+        "ja": "〜を引き起こす、〜の要因となる",
+        "note": "事態や懸念を生じさせるという意味のフォーマルな表現です。"
+      },
+      "w37": {
+        "en": "conflict of interest",
+        "fr": "conflit d'intérêts",
+        "pos": "名詞句",
+        "lemma": "conflit d'intérêts",
+        "cognate": "conflit（対立）+ intérêt（利益）",
+        "ja": "利益相反",
+        "note": "職務上の義務と私的な利益が衝突する状態を意味します。"
+      },
+      "w38": {
+        "en": "on a timely basis",
+        "fr": "en temps opportun",
+        "pos": "副詞句",
+        "lemma": "en temps opportun",
+        "cognate": "opportun（適切な・タイムリーな）",
+        "ja": "適時に、遅滞なく",
+        "note": "法務やビジネスで「しかるべきタイミングで適切に」行うことを指します。"
+      },
+      "w39": {
+        "en": "investigating",
+        "fr": "enquêter sur",
+        "pos": "動詞",
+        "lemma": "enquêter sur",
+        "cognate": "enquête（調査）",
+        "ja": "調査している",
+        "note": "不正や疑惑について「調査・調査を進める」ことを意味します。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "Nvidia shares <w id='w1'>plunged</w> after the chipmaker delayed its quarterly financial filing following the <w id='w2'>scandal</w> surrounding chief executive Jensen Huang.",
+        "fr_b2_tagged": "Les actions de Nvidia ont <w id='w1'>dévissé</w> après que le fabricant de puces a retardé son dépôt financier trimestriel suite au <w id='w2'>scandale</w> entourant son directeur général Jensen Huang.",
+        "fr_a2_tagged": "Les actions de Nvidia ont <w id='w1'>chuté</w> parce que l'entreprise de puces a retardé son rapport financier après le <w id='w2'>scandale</w> du directeur général Jensen Huang."
+      },
+      {
+        "en_tagged": "Nvidia shares fell Monday by nearly 6% after falling Friday by nearly 8% on expectations that the key filing with the Securities and Exchange Commission would be delayed.",
+        "fr_b2_tagged": "Les actions de Nvidia ont chuté lundi de près de 6 %, après avoir baissé vendredi de près de 8 %, en raison des attentes selon lesquelles le dépôt clé auprès de la Securities and Exchange Commission serait retardé.",
+        "fr_a2_tagged": "Les actions de Nvidia ont baissé lundi de presque 6 %, après une baisse vendredi de presque 8 %, car le rapport officiel pour la SEC allait être en retard."
+      },
+      {
+        "en_tagged": "In an SEC notice late on Friday, Nvidia said its quarterly 10-Q report could not be filed due to \"<w id='w3'>material weaknesses</w>\" found in its <w id='w4'>internal controls</w> over financial reporting.",
+        "fr_b2_tagged": "Dans une notification à la SEC tard vendredi, Nvidia a déclaré que son rapport trimestriel 10-Q ne pouvait pas être déposé en raison de « <w id='w3'>faiblesses significatives</w> » décelées dans ses <w id='w4'>contrôles internes</w> sur le reporting financier.",
+        "fr_a2_tagged": "Vendredi soir, Nvidia a dit à la SEC que son rapport du trimestre ne pouvait pas être envoyé à cause de « <w id='w3'>faiblesses importantes</w> » dans ses <w id='w4'>contrôles internes</w> financiers."
+      },
+      {
+        "en_tagged": "The chipmaker said those weaknesses related to Huang's affair and other <w id='w5'>policy violations</w>.",
+        "fr_b2_tagged": "Le fabricant de puces a précisé que ces faiblesses étaient liées à la liaison de Huang et à d'autres <w id='w5'>violations des règles internes</w>.",
+        "fr_a2_tagged": "L'entreprise a expliqué que ces faiblesses étaient liées à la relation amoureuse de Huang et à d'autres <w id='w5'>violations du règlement</w>."
+      },
+      {
+        "en_tagged": "Nvidia said it was also re-evaluating \"certain shipments of controlled products\" in Taiwan for <w id='w6'>compliance</w> with US regulations and laws.",
+        "fr_b2_tagged": "Nvidia a déclaré réévaluer également « certains envois de produits contrôlés » à Taïwan afin de garantir la <w id='w6'>conformité</w> aux réglementations et lois américaines.",
+        "fr_a2_tagged": "Nvidia a dit qu'elle vérifiait aussi certains produits envoyés à Taïwan pour être en <w id='w6'>conformité</w> avec les lois américaines."
+      },
+      {
+        "en_tagged": "Huang faced hours of <w id='w7'>bruising</w> questions from congressional committees last week over his affair with a woman with <w id='w8'>alleged</w> connections to Chinese intelligence, and what he knew about Nvidia chips being <w id='w9'>smuggled</w> into China.",
+        "fr_b2_tagged": "Huang a fait face la semaine dernière à des heures d'interrogatoires <w id='w7'>éprouvants</w> menés par des commissions parlementaires concernant sa liaison avec une femme ayant des liens <w id='w8'>présumés</w> avec les renseignements chinois, et ce qu'il savait des puces Nvidia introduites en <w id='w9'>contrebande</w> en Chine.",
+        "fr_a2_tagged": "La semaine dernière, Huang a dû répondre à des questions <w id='w7'>difficiles</w> pendant des heures devant des commissions du Congrès sur sa relation avec une femme aux liens <w id='w8'>supposés</w> avec les services secrets chinois, et sur les puces Nvidia envoyées en <w id='w9'>contrebande</w> en Chine."
+      },
+      {
+        "en_tagged": "During his <w id='w10'>testimony</w>, he confirmed his affair with Alice Huang, a former executive at Singaporean data centre firm Megaspeed, and an affair with a senior member of Nvidia's team.",
+        "fr_b2_tagged": "Lors de son <w id='w10'>témoignage</w>, il a confirmé sa liaison avec Alice Huang, ancienne dirigeante de l'entreprise de centres de données singapourienne Megaspeed, ainsi qu'une liaison avec un membre senior de l'équipe de Nvidia.",
+        "fr_a2_tagged": "Pendant son <w id='w10'>témoignage</w>, il a confirmé sa liaison avec Alice Huang, ancienne cadre de la société de données Megaspeed, et une autre liaison avec une responsable chez Nvidia."
+      },
+      {
+        "en_tagged": "Under questioning from the house committees on Tuesday, Huang said \"it never crossed my mind\" that Alice Huang (to whom he is not related) could be a Chinese spy.",
+        "fr_b2_tagged": "Interrogé par les commissions de la Chambre des représentants mardi, Huang a affirmé qu'il « ne lui était jamais venu à l'esprit » qu'Alice Huang (avec laquelle il n'a aucun lien de parenté) puisse être une espionne chinoise.",
+        "fr_a2_tagged": "Mardi, quand les députés lui ont posé des questions, Huang a dit qu'il n'avait jamais imaginé qu'Alice Huang (qui n'est pas de sa famille) pouvait être une espionne chinoise."
+      },
+      {
+        "en_tagged": "The Nvidia chief executive will return to Capitol Hill on Thursday for a <w id='w30'>closed-door hearing</w> with the House Intelligence Committee.",
+        "fr_b2_tagged": "Le directeur général de Nvidia se rendra à nouveau au Capitole jeudi pour une <w id='w30'>audience à huis clos</w> devant la commission du renseignement de la Chambre des représentants.",
+        "fr_a2_tagged": "Le chef de Nvidia va retourner au Capitole jeudi pour une <w id='w30'>réunion privée</w> avec le comité du renseignement."
+      },
+      {
+        "en_tagged": "Jensen Huang's Senate <w id='w31'>grilling</w> may be just a preview for what big tech has coming",
+        "fr_b2_tagged": "L'<w id='w31'>interrogatoire serré</w> de Jensen Huang au Sénat ne pourrait être qu'un aperçu de ce qui attend les géants de la technologie.",
+        "fr_a2_tagged": "Les <w id='w31'>questions difficiles</w> posées à Jensen Huang au Sénat sont peut-être juste un début pour les grandes entreprises de tech."
+      },
+      {
+        "en_tagged": "In its SEC notice , external , Nvidia said it had <w id='w32'>uncovered</w> that the firm \"did not design and maintain an effective control environment as senior management failed to set an appropriate <w id='w33'>tone at the top</w>\".",
+        "fr_b2_tagged": "Dans sa notification à la SEC, Nvidia a déclaré avoir <w id='w32'>mis au jour</w> que l'entreprise « n'avait pas conçu ni maintenu un environnement de contrôle efficace, la direction n'ayant pas su donner un <w id='w33'>ton approprié au sommet</w> ».",
+        "fr_a2_tagged": "Dans son document officiel, Nvidia a dit avoir <w id='w32'>découvert</w> un problème : les chefs n'ont pas donné un <w id='w33'>bon exemple de la direction</w>."
+      },
+      {
+        "en_tagged": "It also noted Huang's failure to report his affairs as required by the firm's <w id='w34'>code of conduct</w>.",
+        "fr_b2_tagged": "Elle a également souligné que M. Huang n'avait pas signalé ses relations comme l'exigeait le <w id='w34'>code de conduite</w> de l'entreprise.",
+        "fr_a2_tagged": "Le document dit aussi que M. Huang n'a pas déclaré ses relations personnelles selon le <w id='w34'>code de conduite</w> de la société."
+      },
+      {
+        "en_tagged": "\"These policies require individuals to self-report and <w id='w35'>disclose</w> relationships that could <w id='w36'>give rise to</w> the appearance of, or an actual, <w id='w37'>conflict of interest</w>,\" Nvidia said.",
+        "fr_b2_tagged": "« Ces règles obligent les individus à déclarer et <w id='w35'>divulguer</w> les relations susceptibles de <w id='w36'>donner lieu à</w> l'apparence ou à l'existence d'un <w id='w37'>conflit d'intérêts</w> », a indiqué Nvidia.",
+        "fr_a2_tagged": "« Ces règles demandent aux personnes de <w id='w35'>révéler</w> les relations qui peuvent <w id='w36'>créer</w> un <w id='w37'>conflit d'intérêts</w> », a dit Nvidia."
+      },
+      {
+        "en_tagged": "The chipmaker said as a result of these issues, Nvidia had failed to design and maintain effective controls, including controls that ensure senior staff members disclose certain relationships \"<w id='w38'>on a timely basis</w>\" to allow members of the Disclosure Committee to decide whether that relationship needed to be disclosed elsewhere.",
+        "fr_b2_tagged": "Le fabricant de puces a déclaré qu'à la suite de ces problèmes, Nvidia n'avait pas pu maintenir des contrôles efficaces, notamment ceux garantissant que les cadres dirigeants révèlent certaines relations « <w id='w38'>en temps opportun</w> » afin de permettre au comité de divulgation de décider si cette relation devait être rendue publique ailleurs.",
+        "fr_a2_tagged": "Le fabricant de puces a expliqué qu me cause de cela, Nvidia n'a pas pu vérifier les informations <w id='w38'>à temps</w> pour décider si ces informations devaient être partagées."
+      },
+      {
+        "en_tagged": "Nvidia is also <w id='w39'>investigating</w> a former executive vice president, Ajay K Puri, over a relationship with a former sales leader from Super Micro Computer.",
+        "fr_b2_tagged": "Nvidia <w id='w39'>enquête</w> également sur un ancien vice-président exécutif, Ajay K Puri, en raison d'une relation avec une ancienne responsable des ventes de Super Micro Computer.",
+        "fr_a2_tagged": "Nvidia <w id='w39'>fait aussi une enquête sur</w> un ancien grand directeur, Ajay K Puri, à cause d'une relation avec une responsable d'une autre entreprise."
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "material weaknesses",
+        "academic_alt": "significant deficiencies / substantial flaws",
+        "fr_phrase": "faiblesses significatives",
+        "cognate_hint": "material (英語) ↔ matériel/élémentaire (仏語)",
+        "ja_explanation": "「重大な欠陥」「重要な脆弱性」を意味する会計・法務用語。企業統制（内部統制）の不備を指摘する際に頻出します。"
+      },
+      {
+        "en_phrase": "set an appropriate tone at the top",
+        "academic_alt": "establish exemplary leadership standards",
+        "fr_phrase": "donner l'exemple au plus haut niveau",
+        "cognate_hint": "tone (英語) ↔ ton (仏語)",
+        "ja_explanation": "「経営陣が適切な手本・倫理観を示す」という意味のコーポレートガバナンス用語。組織トップの姿勢の重要性を指します。"
+      },
+      {
+        "en_phrase": "give rise to",
+        "academic_alt": "precipitate / induce / engender",
+        "fr_phrase": "donner lieu à / susciter",
+        "cognate_hint": "cause (英語・仏語共通) と同義語として置換可能",
+        "ja_explanation": "「（問題や懸念など）を引き起こす、生じさせる」という意味の表現。摩擦や誤解の発生を述べる際によく使われます。"
+      },
+      {
+        "en_phrase": "conflict of interest",
+        "academic_alt": "incompatibility of duties",
+        "fr_phrase": "conflit d'intérêts",
+        "cognate_hint": "conflict (英語) ↔ conflit (仏語) / interest (英語) ↔ intérêt (仏語)",
+        "ja_explanation": "「利益相反」。公的な立場や業務上の責任と、個人の私的利益が対立・相反する状況を意味します。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "Nvidia a retardé son rapport financier en raison de faiblesses internes.",
+        "en_meaning": "Nvidia delayed its financial report due to internal weaknesses.",
+        "ja_meaning": "Nvidiaは内部の不備のために財務報告書を延期しました。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Nvidia",
+            "note": "主語（固有名詞）"
+          },
+          {
+            "role": "V",
+            "text": "a retardé",
+            "note": "動詞句（retarderの複合過去形）"
+          },
+          {
+            "role": "O",
+            "text": "son rapport financier",
+            "note": "直接目的語「自社の財務報告書」"
+          },
+          {
+            "role": "M",
+            "text": "en raison de faiblesses internes",
+            "note": "理由を表す前置詞句「内部の不備のために」"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "a retardé",
+            "lemma": "retarder",
+            "tense": "複合過去 (passé composé)",
+            "meaning": "遅らせた、延期した"
+          }
+        ]
+      },
+      {
+        "fr_original": "Les cadres supérieurs doivent signaler tout conflit d'intérêts à temps.",
+        "en_meaning": "Senior executives must report any conflict of interest on time.",
+        "ja_meaning": "幹部職員はあらゆる利益相反を遅滞なく報告しなければなりません。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Les cadres supérieurs",
+            "note": "主語「幹部職員」"
+          },
+          {
+            "role": "V",
+            "text": "doivent signaler",
+            "note": "動詞句（devoir 現在形 + 不定詞 signaler）"
+          },
+          {
+            "role": "O",
+            "text": "tout conflit d'intérêts",
+            "note": "目的語「あらゆる利益相反」"
+          },
+          {
+            "role": "M",
+            "text": "à temps",
+            "note": "態様・修飾語「時間通りに／遅滞なく」"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "doivent",
+            "lemma": "devoir",
+            "tense": "直説法現在 (présent)",
+            "meaning": "〜しなければならない"
+          },
+          {
+            "word": "signaler",
+            "lemma": "signaler",
+            "tense": "不定詞 (infinitif)",
+            "meaning": "報告する、通知する"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "retarder (retardé)",
+        "from_news_ja": "遅らせる・延期する",
+        "situation": "パリの駅や空港で列車の遅延状況を確認する際",
+        "travel_fr": "Le train pour Lyon est-il retardé ?",
+        "travel_ja": "リヨン行きの列車は遅れていますか？",
+        "tip": "駅の電光掲示板で「Retardé」と表示されていれば「遅延」を意味します。窓口で尋ねる際にも役立つ表現です。"
+      },
+      {
+        "from_news_fr": "à temps",
+        "from_news_ja": "時間通りに、間に合って",
+        "situation": "ホテルの朝食時間やツアーの受付時間に間に合っているか確認する際",
+        "travel_fr": "Est-ce que je suis à temps pour le petit-déjeuner ?",
+        "travel_ja": "朝食の時間に間に合っていますか？",
+        "tip": "「à temps」は「間に合って」という意味で日常会話でよく使われます。「à l'heure（定刻通りに）」とセットで覚えておくと旅行中に便利です。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "Failure to disclose relevant personal relationships can _____ a serious conflict of interest.",
+        "options": [
+          "give rise to",
+          "set tone at",
+          "fall further to",
+          "re-evaluate with"
+        ],
+        "answer": 0,
+        "explanation": "「give rise to」は「〜を引き起こす、生じさせる」を意味するイディオムです。"
+      },
+      "q2": {
+        "question": "ニュース本文に関連するフランス語「retarder」の意味として最も適切なものはどれですか？",
+        "options": [
+          "前進させる",
+          "遅らせる・延期する",
+          "開示する",
+          "調査する"
+        ],
+        "answer": 1,
+        "explanation": "「retarder」は「遅らせる、延期する」を意味する動詞です（英語の retard と同語源）。"
+      },
+      "q3": {
+        "prompt": "経営陣の倫理的不祥事が財務報告の信頼性や株価に与える影響について、1文の英文（英検準1級〜1級レベルのアカデミックな表現）で述べてください。",
+        "model_answer": "Ethical misconduct among executive leadership can precipitate severe market volatility and jeopardize the integrity of financial disclosures.",
+        "notes": "「precipitate（〜を急激に引き起こす）」や「jeopardize the integrity of...（〜の信頼性を損なう）」などのフォーマルな動詞を活用すると、学術的・英検上位級にふさわしい洗練された文になります。"
+      }
+    }
+  }
+}
