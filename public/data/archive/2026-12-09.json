@@ -1,0 +1,421 @@
+{
+  "date": "2026-12-09",
+  "category": "Economy",
+  "source": "BBC Business",
+  "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+  "lesson": {
+    "title_en": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+    "title_fr": "Un cadre lié à Megaspeed accusé d'avoir détourné des puces Nvidia d'une valeur de plusieurs milliards vers la Chine",
+    "vocab": {
+      "w1": {
+        "en": "indicted",
+        "fr": "inculpés",
+        "pos": "動詞（過去分詞）",
+        "lemma": "inculper",
+        "cognate": "英語 indictment と同語源（ラテン語 indicere / 法廷用語）",
+        "ja": "起訴された",
+        "note": "大陪審（grand jury）などによって正式に起訴・告発された状態を表す法的用語。"
+      },
+      "w2": {
+        "en": "diverting",
+        "fr": "détourner",
+        "pos": "動詞（現在分詞/動名詞）",
+        "lemma": "détourner",
+        "cognate": "detour（回り道）と同語源",
+        "ja": "不正に流用する、迂回輸出する",
+        "note": "本来の目的や意図された目的地・用途から別の場所へ逸らす・転用すること。"
+      },
+      "w3": {
+        "en": "legal filing",
+        "fr": "document judiciaire",
+        "pos": "名詞句",
+        "lemma": "document judiciaire",
+        "cognate": "なし",
+        "ja": "訴訟記録、法的申立書",
+        "note": "裁判所や政府機関に提出される公式な起訴状や陳述書などの法的書類。"
+      },
+      "w4": {
+        "en": "in violation of",
+        "fr": "en violation de",
+        "pos": "前置詞句",
+        "lemma": "en violation de",
+        "cognate": "violation（英語と同形）",
+        "ja": "～に違反して、～を破って",
+        "note": "法律、規制、条約などに違反する行為を記述する際の定型句。"
+      },
+      "w5": {
+        "en": "ongoing",
+        "fr": "en cours",
+        "pos": "形容詞",
+        "lemma": "en cours",
+        "cognate": "なし",
+        "ja": "進行中の、継続している",
+        "note": "現在も事件・調査・問題などが解決せず続いていることを示す。"
+      },
+      "w6": {
+        "en": "intelligence asset",
+        "fr": "agent du renseignement",
+        "pos": "名詞句",
+        "lemma": "agent du renseignement",
+        "cognate": "intelligence（情報・諜報）",
+        "ja": "諜報協力者、情報源（スパイ）",
+        "note": "情報機関（スパイ組織）に協力し、情報提供や工作活動を行う人物。"
+      },
+      "w7": {
+        "en": "cooperating",
+        "fr": "coopérons",
+        "pos": "動詞（現在分詞）",
+        "lemma": "coopérer",
+        "cognate": "cooperate（英語と同語源）",
+        "ja": "協力している",
+        "note": "捜査機関や政府の要請に対して協力的姿勢を示す際に使われる。"
+      },
+      "w8": {
+        "en": "on behalf of",
+        "fr": "pour le compte de",
+        "pos": "前置詞句",
+        "lemma": "pour le compte de",
+        "cognate": "なし",
+        "ja": "～に代わって、～を代表して",
+        "note": "他者や特定の法人の代理として行動することを示す表現。"
+      },
+      "w9": {
+        "en": "affiliated with",
+        "fr": "affiliée à",
+        "pos": "形容詞句",
+        "lemma": "affilier",
+        "cognate": "affiliate（英語と同語源）",
+        "ja": "～と提携している、～の傘下にある",
+        "note": "組織、軍、企業などと関係や結びつきがあることを表す。"
+      },
+      "w30": {
+        "en": "diverted",
+        "fr": "détournée",
+        "pos": "動詞",
+        "lemma": "détourner",
+        "cognate": "英語 divert（逸らす）と同語源",
+        "ja": "迂回（流用）された",
+        "note": "本来の目的地や用途とは異なる方向（不正輸出など）へ流すことを指します。"
+      },
+      "w31": {
+        "en": "broadly",
+        "fr": "largement",
+        "pos": "副詞",
+        "lemma": "largement",
+        "cognate": "英語 large と同根（フランス語 large「幅の広い」）",
+        "ja": "広く、全面的に",
+        "note": "「広く必要とされている」など、範囲の広さや一般的であることを表します。"
+      },
+      "w32": {
+        "en": "attorneys",
+        "fr": "procureurs",
+        "pos": "名詞",
+        "lemma": "procureur",
+        "cognate": "英語 prosecutor / procurator と同系",
+        "ja": "検察官、連邦検事",
+        "note": "米国での US attorneys は連邦検察官を意味します。"
+      },
+      "w33": {
+        "en": "co-founder",
+        "fr": "cofondateur",
+        "pos": "名詞",
+        "lemma": "cofondateur",
+        "cognate": "英語 co-founder と同形構造",
+        "ja": "共同創業者",
+        "note": "接頭辞 co-（共同）＋ fondateur（創業者）から成ります。"
+      },
+      "w34": {
+        "en": "executive",
+        "fr": "cadre",
+        "pos": "名詞",
+        "lemma": "cadre",
+        "cognate": "英語 cadre（幹部要員）と同語源",
+        "ja": "幹部、役員",
+        "note": "フランス語の cadre は企業における管理職・上級社員全般を指す極めて一般的な語です。"
+      },
+      "w35": {
+        "en": "awaiting trial",
+        "fr": "dans l'attente de son procès",
+        "pos": "熟語",
+        "lemma": "dans l'attente de son procès",
+        "cognate": "procès（裁判）は英語 process と同語源",
+        "ja": "裁判（公判）待ちの",
+        "note": "dans l'attente de... で「〜を待って」という意味のフォーマルな表現です。"
+      },
+      "w36": {
+        "en": "fugitives",
+        "fr": "fugitifs",
+        "pos": "名詞",
+        "lemma": "fugitif",
+        "cognate": "英語 fugitive（ラテン語 fugere「逃げる」由来）",
+        "ja": "逃亡者",
+        "note": "法的手続きや拘束から逃げている者を指します。"
+      },
+      "w37": {
+        "en": "purchasing",
+        "fr": "acheter",
+        "pos": "動詞",
+        "lemma": "acheter",
+        "cognate": "なし",
+        "ja": "購入する",
+        "note": "end up purchasing で「最終的に〜を購入することになる」という結末を表します。"
+      },
+      "w38": {
+        "en": "testimony",
+        "fr": "témoignage",
+        "pos": "名詞",
+        "lemma": "témoignage",
+        "cognate": "英語 testament / testify（ラテン語 testis「証人」由来）",
+        "ja": "証言",
+        "note": "公聴会や裁判所など公的場での証言・弁明を意味します。"
+      },
+      "w39": {
+        "en": "entities",
+        "fr": "entités",
+        "pos": "名詞",
+        "lemma": "entité",
+        "cognate": "英語 entity",
+        "ja": "事業主体、法人、組織",
+        "note": "企業や政府機関などの実体・組織を包括的に指すビジネス・法律用語です。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "Two men have been <w id='w1'>indicted</w> by the US DOJ for illegally <w id='w2'>diverting</w> Nvidia computer chips to China.",
+        "fr_b2_tagged": "Deux hommes ont été <w id='w1'>inculpés</w> par le département de la Justice des États-Unis pour avoir <w id='w2'>détourné</w> illégalement des puces informatiques Nvidia vers la Chine.",
+        "fr_a2_tagged": "Deux hommes sont <w id='w1'>inculpés</w> par la justice américaine pour avoir envoyé illégalement des puces Nvidia en Chine."
+      },
+      {
+        "en_tagged": "Nvidia computer chips were illegally sent on to China by an executive working for the Singaporean firm Megaspeed, according to a new <w id='w3'>legal filing</w>.",
+        "fr_b2_tagged": "Des puces informatiques Nvidia ont été envoyées illégalement en Chine par un cadre travaillant pour la société singapourienne Megaspeed, selon un nouveau <w id='w3'>document judiciaire</w>.",
+        "fr_a2_tagged": "Des puces Nvidia ont été envoyées en Chine par un responsable de Megaspeed, selon un <w id='w3'>document judiciaire</w>."
+      },
+      {
+        "en_tagged": "The US Department of Justice on Tuesday said a tech executive from China worked to get computer servers containing some of Nvidia's chips into the country <w id='w4'>in violation of</w> US export restrictions.",
+        "fr_b2_tagged": "Le département de la Justice américain a déclaré mardi qu'un cadre du secteur technologique originaire de Chine avait cherché à faire entrer dans le pays des serveurs contenant des puces Nvidia, <w id='w4'>en violation des</w> restrictions américaines à l'exportation.",
+        "fr_a2_tagged": "Mardi, la justice américaine a dit qu'un responsable chinois a apporté des serveurs avec des puces Nvidia <w id='w4'>en violation des</w> règles d'exportation."
+      },
+      {
+        "en_tagged": "Megaspeed is the firm at the heart of the <w id='w5'>ongoing</w> scandal surrounding Nvidia's chief executive, Jensen Huang, who had an affair with a Megaspeed executive suspected of being a Chinese <w id='w6'>intelligence asset</w>.",
+        "fr_b2_tagged": "Megaspeed est l'entreprise au cœur du scandale <w id='w5'>en cours</w> impliquant le directeur général de Nvidia, Jensen Huang, qui a eu une liaison avec une cadre de Megaspeed soupçonnée d'être un <w id='w6'>agent du renseignement</w> chinois.",
+        "fr_a2_tagged": "Megaspeed est l'entreprise au centre d'un scandale <w id='w5'>en cours</w> avec le patron de Nvidia, qui avait une relation avec une cadre soupçonnée d'être un <w id='w6'>agent du renseignement</w>."
+      },
+      {
+        "en_tagged": "An Nvidia spokesperson said: \"We are <w id='w7'>cooperating</w> with the US government and law enforcement to aid its work on this matter.\"",
+        "fr_b2_tagged": "Un porte-parole de Nvidia a déclaré : « Nous <w id='w7'>coopérons</w> avec le gouvernement américain et les forces de l'ordre pour faciliter leur travail dans cette affaire. »",
+        "fr_a2_tagged": "Un porte-parole de Nvidia a dit : « Nous <w id='w7'>coopérons</w> avec le gouvernement américain pour aider la justice. »"
+      },
+      {
+        "en_tagged": "In an indictment made public on Tuesday, attorneys representing the US said a Chinese national, Shuwei \"Sam\" Shao, worked alongside two other men to successfully divert Nvidia chips into China.",
+        "fr_b2_tagged": "Dans un acte d'accusation rendu public mardi, les procureurs américains ont affirmé qu'un ressortissant chinois, Shuwei « Sam » Shao, a travaillé avec deux autres hommes pour faire parvenir des puces Nvidia en Chine.",
+        "fr_a2_tagged": "Selon un document publié mardi, des avocats américains disent qu'un Chinois, Sam Shao, a travaillé avec deux hommes pour envoyer des puces Nvidia en Chine."
+      },
+      {
+        "en_tagged": "While Shao was running his own electronics company, he also worked <w id='w8'>on behalf of</w> Megaspeed to divert \"massive quantities\" of US technology involving the development of artificial intelligence (AI) to China.",
+        "fr_b2_tagged": "Alors que Shao dirigeait sa propre entreprise d'électronique, il travaillait également <w id='w8'>pour le compte de</w> Megaspeed afin de détourner des « quantités massives » de technologies américaines liées au développement de l'intelligence artificielle (IA) vers la Chine.",
+        "fr_a2_tagged": "Alors qu'il dirigeait sa propre entreprise, Shao travaillait aussi <w id='w8'>pour le compte de</w> Megaspeed pour envoyer beaucoup de technologies d'IA vers la Chine."
+      },
+      {
+        "en_tagged": "Shao's company, referred to as \"Electronic company-1\" is <w id='w9'>affiliated with</w> the Chinese military, US attorneys said. It makes \"components used in Chinese radar and missile systems\" alongside its contracted work for Megaspeed.",
+        "fr_b2_tagged": "L'entreprise de Shao, désignée sous le nom de « Electronic company-1 », est <w id='w9'>affiliée à</w> l'armée chinoise, selon les procureurs américains. Elle fabrique des « composants utilisés dans les systèmes de radars et de missiles chinois » en plus de son travail sous contrat pour Megaspeed.",
+        "fr_a2_tagged": "L'entreprise de Shao est <w id='w9'>affiliée à</w> l'armée chinoise, selon les avocats. Elle fabrique des pièces pour les radars et les missiles chinois."
+      },
+      {
+        "en_tagged": "The US technology <w id='w30'>diverted</w> to China through Shao and Megaspeed included the computer chips manufactured by Nvidia that are <w id='w31'>broadly</w> required for any company doing AI-related work because of their ability to process huge amounts of data.",
+        "fr_b2_tagged": "La technologie américaine <w id='w30'>détournée</w> vers la Chine via Shao et Megaspeed comprenait des puces informatiques fabriquées par Nvidia, qui sont <w id='w31'>largement</w> indispensables à toute entreprise effectuant des travaux liés à l'IA en raison de leur capacité à traiter d'immenses quantités de données.",
+        "fr_a2_tagged": "La technologie américaine <w id='w30'>détournée</w> vers la Chine par Shao et Megaspeed inclut des puces Nvidia. Ces puces sont <w id='w31'>largement</w> utilisées pour l'IA parce qu'elles analysent beaucoup de données."
+      },
+      {
+        "en_tagged": "The two men who Shao worked with, Yih-Shyan \"Wally\" Liaw and Ruei-Tsang \"Steven\" Chang, worked for an American company building computer servers, the US <w id='w32'>attorneys</w> said.",
+        "fr_b2_tagged": "Les deux hommes avec lesquels Shao a travaillé, Yih-Shyan « Wally » Liaw et Ruei-Tsang « Steven » Chang, travaillaient pour une entreprise américaine fabriquant des serveurs informatiques, ont déclaré les <w id='w32'>procureurs</w> américains.",
+        "fr_a2_tagged": "Les deux hommes qui travaillaient avec Shao s'appellent Liaw et Chang. Ils travaillaient pour une entreprise américaine de serveurs, selon les <w id='w32'>procureurs</w>."
+      },
+      {
+        "en_tagged": "The attorneys did not name the company, only referring to it as \"the US Manufacturer\".",
+        "fr_b2_tagged": "Les procureurs n'ont pas nommé l'entreprise, se contentant de la désigner comme « le fabricant américain ».",
+        "fr_a2_tagged": "Les procureurs n'ont pas donné le nom de l'entreprise. Ils ont juste dit « le fabricant américain »."
+      },
+      {
+        "en_tagged": "However, earlier this year Super Micro Computer Inc. said Liaw was a <w id='w33'>co-founder</w> of the company, and had been working as a top business development <w id='w34'>executive</w> while serving on its board of directors. The company also said that Chang was a sales manager based in Taiwan.",
+        "fr_b2_tagged": "Cependant, plus tôt cette année, Super Micro Computer Inc. a déclaré que Liaw était un <w id='w33'>cofondateur</w> de la société et qu'il y avait travaillé en tant que haut <w id='w34'>cadre</w> du développement commercial tout en siégeant à son conseil d'administration. L'entreprise a également indiqué que Chang était responsable des ventes basé à Taïwan.",
+        "fr_a2_tagged": "Mais cette année, Super Micro Computer Inc. a dit que Liaw était un <w id='w33'>cofondateur</w>. Il était un important <w id='w34'>cadre</w> et membre du conseil. L'entreprise a aussi dit que Chang vendait des produits depuis Taïwan."
+      },
+      {
+        "en_tagged": "Liaw, is a US citizen and is currently <w id='w35'>awaiting trial</w> on the government's charges. Meanwhile, Shao and Chang \"remain <w id='w36'>fugitives</w>\", US attorneys said.",
+        "fr_b2_tagged": "Liaw est un citoyen américain et est actuellement <w id='w35'>dans l'attente de son procès</w> concernant les accusations du gouvernement. Pendant ce temps, Shao et Chang « restent des <w id='w36'>fugitifs</w> », ont indiqué les procureurs américains.",
+        "fr_a2_tagged": "Liaw est américain. Il est <w id='w35'>dans l'attente de son procès</w>. Mais Shao et Chang sont toujours des <w id='w36'>fugitifs</w>, disent les procureurs."
+      },
+      {
+        "en_tagged": "Megaspeed became an Nvidia customer in 2023 and ended up <w id='w37'>purchasing</w> billions of dollars worth of Nvidia chips, according to Huang's recent Congressional <w id='w38'>testimony</w>.",
+        "fr_b2_tagged": "Megaspeed est devenue cliente de Nvidia en 2023 et a fini par <w id='w37'>acheter</w> des puces Nvidia pour une valeur de plusieurs milliards de dollars, selon le récent <w id='w38'>témoignage</w> du Congrès livré par Huang.",
+        "fr_a2_tagged": "Megaspeed a commencé à <w id='w37'>acheter</w> des puces Nvidia en 2023. Elle en a acheté pour des milliards de dollars, d'après le <w id='w38'>témoignage</w> de Huang au Congrès."
+      },
+      {
+        "en_tagged": "Huang said last week he did not believe Megaspeed had ever diverted Nvidia chips to <w id='w39'>entities</w> in China.",
+        "fr_b2_tagged": "Huang a déclaré la semaine dernière qu'il ne pensait pas que Megaspeed avait un jour détourné des puces Nvidia vers des <w id='w39'>entités</w> en Chine.",
+        "fr_a2_tagged": "La semaine dernière, Huang a dit qu'il ne pense pas que Megaspeed a envoyé des puces à des <w id='w39'>entités</w> en Chine."
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "charged with diverting",
+        "academic_alt": "accused of misappropriating / rerouting",
+        "fr_phrase": "accusé d'avoir détourné",
+        "cognate_hint": "divert と détourner は語根 (vert/tourn = 向ける) を共有",
+        "ja_explanation": "「〜を流用・迂回させた容疑で告発された」を意味します。学術・法務分野では misappropriate (不正流用する) や reroute (経路変更する) もよく使われます。"
+      },
+      {
+        "en_phrase": "in violation of export restrictions",
+        "academic_alt": "in breach of export control regulations",
+        "fr_phrase": "en violation des restrictions d'exportation",
+        "cognate_hint": "violation と restriction は英仏共通語幹",
+        "ja_explanation": "「輸出規制に違反して」の意味。論文等では in breach of (〜に違反して) や regulatory constraints (規制上の制約) という表現も頻出します。"
+      },
+      {
+        "en_phrase": "worked on behalf of",
+        "academic_alt": "acted as a representative for",
+        "fr_phrase": "travaillé pour le compte de",
+        "cognate_hint": "behalf は英語固有ですが account/compte (口座・勘定) の概念で共通",
+        "ja_explanation": "「〜を代表して / 〜のために働いた」という代理行為を示すフォーマルな表現です。論文では act as a representative for などが同義です。"
+      },
+      {
+        "en_phrase": "remain fugitives",
+        "academic_alt": "elude law enforcement custody",
+        "fr_phrase": "demeurer en fuite",
+        "cognate_hint": "fugitive と fuite (逃亡) はラテン語 fugere (逃げる) に由来",
+        "ja_explanation": "「（指名手配を受け）逃亡中のままである」という意味。警察や司法の文脈で使われ、学術・報道では remain at large や elude custody などの表現に換言できます。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "Deux hommes ont été inculpés par la justice américaine pour avoir détourné des puces.",
+        "en_meaning": "Two men were indicted by US justice for having diverted chips.",
+        "ja_meaning": "2人の男性が、チップを不正流用したとして米司法当局に起訴されました。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Deux hommes",
+            "note": "主語：「2人の男性が」"
+          },
+          {
+            "role": "V",
+            "text": "ont été inculpés",
+            "note": "動詞：inculper（起訴する）の複合過去・受動態（助動詞avoir + êtreの過去分詞 + 主動詞の過去分詞）"
+          },
+          {
+            "role": "M",
+            "text": "par la justice américaine",
+            "note": "修飾語（行為者）：「米司法当局によって」"
+          },
+          {
+            "role": "M",
+            "text": "pour avoir détourné des puces",
+            "note": "修飾語（理由）：「チップを流用したことに対して」（pour + 不定詞過去：〜したことに対して）"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "ont été inculpés",
+            "lemma": "inculper",
+            "tense": "複合過去（受動態）",
+            "meaning": "起訴された"
+          },
+          {
+            "word": "avoir détourné",
+            "lemma": "détourner",
+            "tense": "不定詞過去",
+            "meaning": "流用したこと"
+          }
+        ]
+      },
+      {
+        "fr_original": "L'entreprise est suspectée de transférer des technologies vers la Chine.",
+        "en_meaning": "The company is suspected of transferring technologies to China.",
+        "ja_meaning": "その企業は中国へ技術を転送した疑いが持たれています。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "L'entreprise",
+            "note": "主語：「その企業は」"
+          },
+          {
+            "role": "V",
+            "text": "est suspectée",
+            "note": "動詞：suspecter（〜の疑いをかける）の現在形・受動態"
+          },
+          {
+            "role": "O",
+            "text": "de transférer des technologies",
+            "note": "補語：「技術を転送すること」"
+          },
+          {
+            "role": "M",
+            "text": "vers la Chine",
+            "note": "修飾語（方向）：「中国へ向けて」"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "est suspectée",
+            "lemma": "suspecter",
+            "tense": "現在形（受動態）",
+            "meaning": "疑われている"
+          },
+          {
+            "word": "transférer",
+            "lemma": "transférer",
+            "tense": "原形（不定詞）",
+            "meaning": "転送すること"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "client",
+        "from_news_ja": "顧客、お客様",
+        "situation": "ホテルやレストランの受付で自分の立場を伝える時",
+        "travel_fr": "Bonjour, j'ai une réservation au nom de Suzuki. Je suis client chez vous.",
+        "travel_ja": "こんにちは、スズキの名前で予約があります。こちらの宿泊客です。",
+        "tip": "client はビジネスだけでなく「ホテルの宿泊客」「店の利用客」として旅行中にも自然に使える単語です。"
+      },
+      {
+        "from_news_fr": "responsable",
+        "from_news_ja": "責任者、役員",
+        "situation": "トラブル発生時にホテルや空港で責任者を呼び出したい時",
+        "travel_fr": "Excusez-moi, puis-je parler au responsable, s'il vous plaît ?",
+        "travel_ja": "すみません、責任者の方とお話しすることはできますか？",
+        "tip": "英語の manager に対応するフランス語として responsable が頻繁に使われます。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "The technology firm was accused of operating _____ breach of international trade regulations.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "by"
+        ],
+        "answer": 0,
+        "explanation": "「〜に違反して」は『in breach of』または『in violation of』という熟語で表現します。前置詞は in が正解です。"
+      },
+      "q2": {
+        "question": "記事に登場したフランス語の動詞 'détourner' の日常・旅行における元の意味（物理的な動き）として最も適切なものはどれですか？",
+        "options": [
+          "まっすぐ進む",
+          "（方向を）そらす・迂回させる",
+          "（チケットを）予約する",
+          "（料金を）払い戻す"
+        ],
+        "answer": 1,
+        "explanation": "détourner は tourner（曲がる・回る）に離脱の接頭辞 dé- が付いたもので、「本来のルートから逸らさせる・迂回させる」が原義です。記事中では「不正流用する」という意味で使われています。"
+      },
+      "q3": {
+        "prompt": "「厳格な輸出規制にもかかわらず、最先端技術が第三国へ不正に流用されるリスクが残っている。」という内容の学術的で洗練された英文を1文作成してください。",
+        "model_answer": "Despite strict export controls, there remains a persistent risk that cutting-edge technology may be illicitly diverted to third countries.",
+        "notes": "「厳格な輸出規制」は strict export controls、「最先端技術」は cutting-edge technology / advanced technology、「不正に流用される」は be illicitly diverted と表現するとアカデミックなトーンになります。"
+      }
+    }
+  }
+}
