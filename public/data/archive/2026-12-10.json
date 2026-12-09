@@ -1,0 +1,391 @@
+{
+  "date": "2026-12-10",
+  "category": "Economy",
+  "source": "BBC Business",
+  "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+  "lesson": {
+    "title_en": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+    "title_fr": "La Réserve fédérale américaine augmente les taux d'intérêt et signale de nouvelles hausses probables en 2027",
+    "vocab": {
+      "w1": {
+        "en": "central bank",
+        "fr": "banque centrale",
+        "pos": "名詞句",
+        "lemma": "banque centrale",
+        "cognate": "中央銀行 (français: banque centrale)",
+        "ja": "中央銀行",
+        "note": "国家の金融政策を司る機関です。"
+      },
+      "w2": {
+        "en": "raised",
+        "fr": "relevé",
+        "pos": "動詞",
+        "lemma": "relever",
+        "cognate": "なし",
+        "ja": "引き上げた",
+        "note": "金利や価格などを上げる場合によく使われます。"
+      },
+      "w3": {
+        "en": "inflation",
+        "fr": "l'inflation",
+        "pos": "名詞",
+        "lemma": "inflation",
+        "cognate": "インフレ (anglicisme) / inflation",
+        "ja": "インフレ、物価上昇",
+        "note": "物価が継続的に上昇する現象です。"
+      },
+      "w4": {
+        "en": "unanimously",
+        "fr": "à l'unanimité",
+        "pos": "副詞",
+        "lemma": "unanimité",
+        "cognate": "満場一致 (français: unanimité)",
+        "ja": "満場一致で",
+        "note": "全員の意見が一致している様子を表します。"
+      },
+      "w5": {
+        "en": "resilient",
+        "fr": "résiliente",
+        "pos": "形容詞",
+        "lemma": "résilient",
+        "cognate": "レジリエント (français: résilient)",
+        "ja": "回復力のある、強靭な",
+        "note": "ショックや困難から立ち直る能力があることを指します。"
+      },
+      "w6": {
+        "en": "uncertainty",
+        "fr": "l'incertitude",
+        "pos": "名詞",
+        "lemma": "incertitude",
+        "cognate": "不確実性 (français: incertitude)",
+        "ja": "不確実性、先行き不安",
+        "note": "将来の予測が難しい状態を意味します。"
+      },
+      "w7": {
+        "en": "expansion",
+        "fr": "l'expansion",
+        "pos": "名詞",
+        "lemma": "expansion",
+        "cognate": "エキスパンション、拡大 (français: expansion)",
+        "ja": "拡大、景気拡大",
+        "note": "経済や規模が大きくなる期間を指します。"
+      },
+      "w8": {
+        "en": "eroding",
+        "fr": "érode",
+        "pos": "動詞",
+        "lemma": "éroder",
+        "cognate": "浸食する (français: éroder)",
+        "ja": "侵食する、徐々に奪う",
+        "note": "価値や効果が少しずつ失われていく様子です。"
+      },
+      "w30": {
+        "en": "resilience",
+        "fr": "résilience",
+        "pos": "名詞",
+        "lemma": "résilience",
+        "cognate": "英語の resilience と同語源です。",
+        "ja": "回復力、強靭さ",
+        "note": "困難な状況から立ち直る力を表す経済・ビジネス頻出語です。"
+      },
+      "w31": {
+        "en": "beneficiaries",
+        "fr": "bénéficiaires",
+        "pos": "名詞",
+        "lemma": "bénéficiaire",
+        "cognate": "英語の beneficiary に相当します。",
+        "ja": "恩恵を受ける人、受給者",
+        "note": "利益や恩恵をこうむる主体を指します。"
+      },
+      "w32": {
+        "en": "inflation",
+        "fr": "inflation",
+        "pos": "名詞",
+        "lemma": "inflation",
+        "cognate": "英語の inflation とほぼ同じスペル・発音です。",
+        "ja": "インフレ、物価上昇",
+        "note": "経済ニュースで不可欠な基本単語です。"
+      },
+      "w33": {
+        "en": "central bank",
+        "fr": "banque centrale",
+        "pos": "名詞句",
+        "lemma": "banque centrale",
+        "cognate": "英語の central bank の直訳です。",
+        "ja": "中央銀行",
+        "note": "国や地域の中核となる金融機関を指します。"
+      },
+      "w34": {
+        "en": "rate rises",
+        "fr": "hausses de taux",
+        "pos": "名詞句",
+        "lemma": "hausse de taux",
+        "cognate": "なし",
+        "ja": "利上げ",
+        "note": "金利を引き上げることを意味します。"
+      },
+      "w35": {
+        "en": "economic projections",
+        "fr": "prévisions économiques",
+        "pos": "名詞句",
+        "lemma": "prévision économique",
+        "cognate": "projection と prévision は同義語的です。",
+        "ja": "経済見通し",
+        "note": "将来の経済動向の予測を指します。"
+      },
+      "w36": {
+        "en": "uncertainty",
+        "fr": "incertitude",
+        "pos": "名詞",
+        "lemma": "incertitude",
+        "cognate": "英語の uncertainty と同源です。",
+        "ja": "不確実性",
+        "note": "先行きが見えない状態を表します。"
+      },
+      "w37": {
+        "en": "stuck",
+        "fr": "bloquée",
+        "pos": "形容詞",
+        "lemma": "bloqué",
+        "cognate": "なし",
+        "ja": "膠着した、動かない",
+        "note": "数値などが高止まりして動かない状態に使われます。"
+      },
+      "w38": {
+        "en": "underpinning",
+        "fr": "soutenant",
+        "pos": "動詞（分詞）",
+        "lemma": "soutenir",
+        "cognate": "なし",
+        "ja": "支えている",
+        "note": "土台からしっかりサポートしているニュアンスです。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "Watch: Why the US <w id='w1'>central bank</w> has <w id='w2'>raised</w> interest rates despite Trump's call for cuts",
+        "fr_b2_tagged": "Regardez : Pourquoi la <w id='w1'>banque centrale</w> américaine a <w id='w2'>relevé</w> ses taux d'intérêt malgré les appels de Trump en faveur de baisses",
+        "fr_a2_tagged": "Regardez : Pourquoi la <w id='w1'>banque centrale</w> des États-Unis a <w id='w2'>relevé</w> les taux d'intérêt malgré les demandes de Trump pour les baisser"
+      },
+      {
+        "en_tagged": "The US Federal Reserve has hiked interest rates and signalled more increases are likely despite pressure from President Donald Trump to lower them instead.",
+        "fr_b2_tagged": "La Réserve fédérale américaine a augmenté ses taux d'intérêt et a laissé entendre que de nouvelles hausses étaient probables malgré la pression du président Donald Trump pour les baisser à la place.",
+        "fr_a2_tagged": "La Réserve fédérale américaine a augmenté les taux d'intérêt et a indiqué que d'autres hausses sont probables malgré la pression du président Donald Trump pour les baisser."
+      },
+      {
+        "en_tagged": "It raised rates to between 4% and 4.25% as <w id='w3'>inflation</w> remains above its target, with Fed chair Kevin Warsh saying the central bank is serious about reducing inflation.",
+        "fr_b2_tagged": "Elle a porté ses taux entre 4 % et 4,25 % alors que <w id='w3'>l'inflation</w> reste supérieure à sa cible, le président de la Fed, Kevin Warsh, affirmant que la banque centrale est déterminée à réduire l'inflation.",
+        "fr_a2_tagged": "Elle a augmenté les taux entre 4 % et 4,25 % parce que <w id='w3'>l'inflation</w> reste au-dessus de son objectif. Le chef de la Fed, Kevin Warsh, a dit que la banque centrale est sérieuse pour baisser l'inflation."
+      },
+      {
+        "en_tagged": "\"We needed more action. That's why we voted <w id='w4'>unanimously</w> to raise rates,\" Warsh said.",
+        "fr_b2_tagged": "« Nous avions besoin de plus d'action. C'est pourquoi nous avons voté <w id='w4'>à l'unanimité</w> pour augmenter les taux », a déclaré Warsh.",
+        "fr_a2_tagged": "« Nous avions besoin de plus d'action. C'est pourquoi nous avons voté <w id='w4'>à l'unanimité</w> pour augmenter les taux », a dit Warsh."
+      },
+      {
+        "en_tagged": "Reacting to the rate rise, Trump said the Fed was \"doing everything possible to kill the potentially Greatest Economy in the History of America\".",
+        "fr_b2_tagged": "Réagissant à la hausse des taux, Trump a affirmé que la Fed « faisait tout son possible pour tuer la plus grande économie potentielle de l'histoire de l'Amérique ».",
+        "fr_a2_tagged": "En réaction à la hausse des taux, Trump a dit que la Fed « fait tout son possible pour tuer la plus grande économie potentielle de l'histoire de l'Amérique »."
+      },
+      {
+        "en_tagged": "Warsh said the US economy was strong and consumer spending remained <w id='w5'>resilient</w> despite geopolitical <w id='w6'>uncertainty</w>, with the jobs market seeing close to full employment.",
+        "fr_b2_tagged": "Warsh a indiqué que l'économie américaine était forte et que la consommation des ménages restait <w id='w5'>résiliente</w> malgré <w id='w6'>l'incertitude</w> géopolitique, le marché du travail connaissant un quasi-plein emploi.",
+        "fr_a2_tagged": "Warsh a dit que l'économie américaine était forte et que les dépenses des consommateurs restaient <w id='w5'>résilientes</w> malgré <w id='w6>l'incertitude</w> géopolitique. Le marché du travail est proche du plein emploi."
+      },
+      {
+        "en_tagged": "\"In a vigorous, <w id='w5'>resilient</w> economy, quite near full employment, our aim is to make this period of <w id='w7'>expansion</w> longer, more durable, and more far-reaching,\" he said.",
+        "fr_b2_tagged": "« Dans une économie vigoureuse et <w id='w5'>résiliente</w>, tout près du plein emploi, notre objectif est de rendre cette période <w id='w7'>d'expansion</w> plus longue, plus durable et plus vaste », a-t-il affirmé.",
+        "fr_a2_tagged": "« Dans une économie forte et <w id='w5'>résiliente</w>, très proche du plein emploi, notre but est de rendre cette période <w id='w7'>d'expansion</w> plus longue, plus durable et plus large », a-t-il dit."
+      },
+      {
+        "en_tagged": "Higher inflation hurts consumers, <w id='w8'>eroding</w> their sense of wellbeing and \"making it among the most aggressive and unfair burdens for our fellow Americans\".",
+        "fr_b2_tagged": "Une inflation plus élevée nuit aux consommateurs, <w id='w8'>érode</w> leur sentiment de bien-être et « en fait l'un des fardeaux les plus agressifs et injustes pour nos concitoyens américains ».",
+        "fr_a2_tagged": "Une inflation plus haute blesse les consommateurs, <w id='w8'>érode</w> leur sentiment de bien-être et « en fait l'un des fardeaux les plus agressifs et injustes pour nos chers Américains »."
+      },
+      {
+        "en_tagged": "\"Consumers are showing their <w id='w30'>resilience</w>, and they will be the biggest <w id='w31'>beneficiaries</w> of lower <w id='w32'>inflation</w>,\" Warsh said.",
+        "fr_b2_tagged": "« Les consommateurs font preuve de <w id='w30'>résilience</w> et seront les principaux <w id='w31'>bénéficiaires</w> d'une <w id='w32'>inflation</w> plus faible », a déclaré Warsh.",
+        "fr_a2_tagged": "« Les consommateurs montrent leur <w id='w30'>résilience</w> et ils vont profiter de la baisse de l'<w id='w32'>inflation</w> », a dit Warsh."
+      },
+      {
+        "en_tagged": "Prices rose by 3.8% in the year to October - nearly double the Fed's target of 2%.",
+        "fr_b2_tagged": "Les prix ont augmenté de 3,8 % sur un an jusqu'en octobre, soit près du double de l'objectif de 2 % de la Fed.",
+        "fr_a2_tagged": "Les prix ont monté de 3,8 % en un an jusqu'en octobre, c'est presque le double de l'objectif de 2 % de la Fed."
+      },
+      {
+        "en_tagged": "Most members of the <w id='w33'>central bank</w>'s Open Market Committee think two or three more <w id='w34'>rate rises</w> will be needed to bring inflation down.",
+        "fr_b2_tagged": "La plupart des membres du comité de politique monétaire de la <w id='w33'>banque centrale</w> estiment que deux ou trois <w id='w34'>hausses de taux</w> supplémentaires seront nécessaires pour faire baisser l'inflation.",
+        "fr_a2_tagged": "La plupart des membres de la <w id='w33'>banque centrale</w> pensent qu'il faudra encore deux ou trois <w id='w34'>hausses de taux</w> pour baisser l'inflation."
+      },
+      {
+        "en_tagged": "Eight of the committee members think interest rates will need to rise as high as 4.75%-5% to get inflation under control next year, according to its latest <w id='w35'>economic projections</w>, while another nine foresee a peak of 4.5%-4.75%. Just one member has pencilled in cuts.",
+        "fr_b2_tagged": "Huit membres du comité estiment que les taux d'intérêt devront grimper entre 4,75 % et 5 % pour maîtriser l'inflation l'année prochaine, selon ses dernières <w id='w35'>prévisions économiques</w>, tandis que neuf autres prévoient un pic de 4,5 % à 4,75 %. Un seul membre a inscrit des baisses à l'agenda.",
+        "fr_a2_tagged": "Huit membres pensent que les taux d'intérêt doivent monter jusqu'à 4,75 %-5 % pour contrôler l'inflation l'année prochaine, selon les <w id='w35'>prévisions économiques</w>, et neuf autres voient un maximum de 4,5 %-4,75 %. Un seul membre prévoit des baisses."
+      },
+      {
+        "en_tagged": "Michael Pearce, Oxford Economics' chief US economist, said that while today's increase was expected, the projections for next year were a surprise.",
+        "fr_b2_tagged": "Michael Pearce, économiste en chef pour les États-Unis chez Oxford Economics, a indiqué que si la hausse d'aujourd'hui était attendue, les prévisions pour l'année prochaine constituaient une surprise.",
+        "fr_a2_tagged": "Michael Pearce, économiste en chef chez Oxford Economics, a dit que la hausse d'aujourd'hui était prévue, mais que les prévisions pour l'an prochain étaient une surprise."
+      },
+      {
+        "en_tagged": "\"In the near term, the key <w id='w36'>uncertainty</w> is disagreement over how quickly to deliver rate hikes,\" he says.",
+        "fr_b2_tagged": "« À court terme, la principale <w id='w36'>incertitude</w> réside dans le désaccord sur la rapidité avec laquelle il faut appliquer les hausses de taux », affirme-t-il.",
+        "fr_a2_tagged": "« Bientôt, la grande <w id='w36'>incertitude</w> est le désaccord sur la vitesse des hausses de taux », dit-il."
+      },
+      {
+        "en_tagged": "Kit Rees, investment strategist at Quilter, said inflation remains \"<w id='w37'>stuck</w>\". She pointed to the AI boom <w id='w38'>underpinning</w> the strength of the US economy.",
+        "fr_b2_tagged": "Kit Rees, stratégiste en investissement chez Quilter, a souligné que l'inflation reste « <w id='w37'>bloquée</w> ». Elle a mis en avant le boom de l'IA <w id='w38'>soutenant</w> la vigueur de l'économie américaine.",
+        "fr_a2_tagged": "Kit Rees, stratégiste chez Quilter, a dit que l'inflation reste « <w id='w37'>bloquée</w> ». Elle a montré que le boom de l'IA <w id='w38'>soutient</w> la force de l'économie américaine."
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "hike interest rates",
+        "academic_alt": "escalate monetary benchmark rates",
+        "fr_phrase": "augmenter les taux d'intérêt",
+        "cognate_hint": "augmenter は augment、intérêt は interest と同系統のラテン語由来です。",
+        "ja_explanation": "ニュース英語で頻出の「金利を引き上げる」という表現。英検準1級以上のライティングや長文で、hike (名詞・動詞共にインフォーマルだが経済ニュースでは定番) や raise の代わりに escalate, boost などのアカデミックな語彙に言い換えられるようにしておくと得点源になります。"
+      },
+      {
+        "en_phrase": "consumer spending remained resilient",
+        "academic_alt": "household expenditure demonstrated robustness",
+        "fr_phrase": "les dépenses de consommation sont restées résilientes",
+        "cognate_hint": "résilient は resilient と綴り・意味ともにほぼ同一の cognate (同根語) です。",
+        "ja_explanation": "「個人消費が底堅く推移した」という意味の経済描写の決まり文句。resilient (回復力がある、打撃を受けにくい) は英検で極めて重要な形容詞です。フランス語の résilient も同様に使われます。"
+      },
+      {
+        "en_phrase": "unanimously to raise rates",
+        "academic_alt": "by a unanimous consensus to elevate rates",
+        "fr_phrase": "à l'unanimité d'augmenter les taux",
+        "cognate_hint": "unanimously は unanimité (満場一致) と直接対応します。",
+        "ja_explanation": "「異口同音に、満場一致で金利を引き上げるために」。unanimously は副詞として英検のリスニングや長文読述でよく問われます。「全会一致の」という意味の形容詞 unanimous もあわせて覚えましょう。"
+      },
+      {
+        "en_phrase": "bring inflation down",
+        "academic_alt": "curb inflationary pressures",
+        "fr_phrase": "réduire l'inflation",
+        "cognate_hint": "inflation は英語・フランス語でほぼ同一の表記・発音です。",
+        "ja_explanation": "「インフレを抑え込む、低下させる」という意味の句動詞。アカデミックな文脈では curb, mitigate, suppress などの単語に言い換えられますが、日常やニュースのヘッドラインでは bring ... down が多用されます。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "La banque centrale américaine a augmenté les taux d'intérêt malgré l'inflation.",
+        "en_meaning": "The US central bank raised interest rates despite inflation.",
+        "ja_meaning": "米国の中央銀行はインフレにもかかわらず金利を引き上げた。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "La banque centrale américaine",
+            "note": "主語（女性名詞句）"
+          },
+          {
+            "role": "V",
+            "text": "a augmenté",
+            "note": "複合過去の動詞"
+          },
+          {
+            "role": "O",
+            "text": "les taux d'intérêt",
+            "note": "直接目的語（金利）"
+          },
+          {
+            "role": "M",
+            "text": "malgré l'inflation",
+            "note": "譲歩の副詞句（〜にもかかわらず）"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "a augmenté",
+            "lemma": "augmenter",
+            "tense": "複合過去",
+            "note": "助動詞 avoir + 過去分詞"
+          }
+        ]
+      },
+      {
+        "fr_original": "Les consommateurs montrent leur résilience face à l'incertitude.",
+        "en_meaning": "Consumers are showing their resilience in the face of uncertainty.",
+        "ja_meaning": "消費者は不確実性に直面して強さを示している。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Les consommateurs",
+            "note": "主語（複数形）"
+          },
+          {
+            "role": "V",
+            "text": "montrent",
+            "note": "現在形の動詞"
+          },
+          {
+            "role": "O",
+            "text": "leur résilience",
+            "note": "直接目的語（彼らの回復力・強さ）"
+          },
+          {
+            "role": "M",
+            "text": "face à l'incertitude",
+            "note": "前置詞句（〜に直面して）"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "montrent",
+            "lemma": "montrer",
+            "note": "現在形",
+            "tense": "直説法現在"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "l'inflation",
+        "from_news_ja": "インフレ",
+        "situation": "パリのカフェで店員と物価高について軽く話すとき",
+        "travel_fr": "L'inflation est vraiment forte en ce moment, n'est-ce pas ?",
+        "travel_ja": "最近本当にインフレが激しいですよね？",
+        "tip": "旅行中のちょっとした世間話で en ce moment (現在、この頃) と組み合わせると非常に自然なフランス語になります。"
+      },
+      {
+        "from_news_fr": "résilience",
+        "from_news_ja": "回復力、強さ",
+        "situation": "旅のスケジュール変更に直面したとき、柔軟な姿勢を示すとき",
+        "travel_fr": "Il faut garder la résilience face aux imprévus du voyage.",
+        "travel_ja": "旅行の予期せぬトラブルに対しては柔軟な強さを持たなければならない。",
+        "tip": "garde la résilience は少し大げさですが、face aux imprévus (予期せぬ出来事に対して) は旅行会話で非常に役立つ表現です。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "Despite fierce political pressure, the central bank decided to _____ interest rates to curb rising inflation.",
+        "options": [
+          "hike",
+          "lower",
+          "mitigate",
+          "diminish"
+        ],
+        "answer": 0,
+        "explanation": "文脈上、インフレを抑制するために金利を「引き上げる」という意味が必要であり、ニュース英語で金利の引き上げを表す定番の語彙は hike です。"
+      },
+      "q2": {
+        "question": "フランス語の「l'inflation」の意味として正しいものはどれですか。",
+        "options": [
+          "金利",
+          "インフレ（物価上昇）",
+          "失業率",
+          "消費支出"
+        ],
+        "answer": 1,
+        "explanation": "inflation は英語の inflation と同じく、経済用語の「インフレ（インフレーション）」を指します。"
+      },
+      "q3": {
+        "prompt": "中央銀行の金利引き上げとインフレ抑制の関係について、ご自身の意見を英語で1文で書いてみてください。",
+        "model_answer": "Central banks must judiciously hike interest rates to mitigate persistent inflationary pressures, ensuring long-term economic stability.",
+        "notes": "judiciously (分別よく、賢明に) や persistent (持続的な、しつこい) といった英検準1級レベルの高度な副詞・形容詞を活用することで、アカデミックで説得力のある文に仕上がります。"
+      }
+    }
+  }
+}
