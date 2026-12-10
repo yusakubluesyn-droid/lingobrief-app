@@ -1,0 +1,433 @@
+{
+  "date": "2026-12-11",
+  "category": "Military & Geopolitics",
+  "source": "BBC World",
+  "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+  "lesson": {
+    "title_en": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+    "title_fr": "Netanyahu évincé de son poste de Premier ministre d'Israël après la victoire de Gadi Eisenkot au vote de confiance",
+    "vocab": {
+      "w1": {
+        "en": "vowed",
+        "fr": "a promis",
+        "pos": "動詞 (過去形)",
+        "lemma": "vouer / promettre",
+        "cognate": "英語 vow / 仏語 vouer",
+        "ja": "誓った、固く約束した",
+        "note": "強く誓約・決意を表す動詞。フランス語では promettre や jurer などで表現されます。"
+      },
+      "w2": {
+        "en": "confidence vote",
+        "fr": "vote de confiance",
+        "pos": "名詞句",
+        "lemma": "vote de confiance",
+        "cognate": "英語 vote + confidence",
+        "ja": "信任投票",
+        "note": "議会制民主主義において内閣・政府への信任を問う手続きのこと。"
+      },
+      "w3": {
+        "en": "fragile coalition",
+        "fr": "coalition fragile",
+        "pos": "名詞句",
+        "lemma": "coalition fragile",
+        "cognate": "fragile (英/仏同形) + coalition",
+        "ja": "脆弱な連立（政権）",
+        "note": "フランス語では修飾形容詞 fragile が名詞 coalition の後に置かれます。"
+      },
+      "w4": {
+        "en": "inconclusive",
+        "fr": "non concluante",
+        "pos": "形容詞",
+        "lemma": "inconcluant",
+        "cognate": "inconclusive / concluant",
+        "ja": "決着のつかない、結果が明確でない",
+        "note": "選挙等で過半数を得た勝者が定まらず勝敗が確定しない状態を指します。"
+      },
+      "w5": {
+        "en": "fractious",
+        "fr": "agitée",
+        "pos": "形容詞",
+        "lemma": "fractieux / agité",
+        "cognate": "英語 fraction / 仏語 fraction",
+        "ja": "荒れ模様の、いらいらした",
+        "note": "議論や会合がトゲトゲしく荒れている様子を表します。"
+      },
+      "w6": {
+        "en": "combative",
+        "fr": "combative",
+        "pos": "形容詞",
+        "lemma": "combatif",
+        "cognate": "combative (英) / combatif (仏)",
+        "ja": "好戦的な、攻撃的な",
+        "note": "フランス語の女性形 combative は英語の combative と全く同じ綴りになります。"
+      },
+      "w7": {
+        "en": "in league with",
+        "fr": "de connivence avec",
+        "pos": "熟語/前置詞句",
+        "lemma": "être de connivence avec",
+        "cognate": "league (英) / ligue (仏)",
+        "ja": "〜と結託して、グルになって",
+        "note": "不正や悪事などで裏で通じ合っていることを示す熟語表現です。"
+      },
+      "w8": {
+        "en": "heckling",
+        "fr": "huées",
+        "pos": "名詞",
+        "lemma": "huée / chahut",
+        "cognate": "N/A",
+        "ja": "ヤジ、演説妨害",
+        "note": "演説者に対して声を荒らげて妨害すること。仏語では huées（怒号・ヤジ）などが該当します。"
+      },
+      "w9": {
+        "en": "crack down on",
+        "fr": "réprimer",
+        "pos": "句動詞",
+        "lemma": "réprimer / sévir contre",
+        "cognate": "N/A",
+        "ja": "〜を厳しく取り締まる、抑圧する",
+        "note": "違法行為や暴力を法的・警察力で強硬に取り締まることを指します。"
+      },
+      "w10": {
+        "en": "mend",
+        "fr": "réparer",
+        "pos": "動詞",
+        "lemma": "réparer",
+        "cognate": "amend (英) / amender (仏)",
+        "ja": "（崩れた関係などを）修復する",
+        "note": "服のほころびを直すだけでなく、関係や外交を「改善・修復する」意味でよく使われます。"
+      },
+      "w30": {
+        "en": "vowed to",
+        "fr": "s'est engagé à",
+        "pos": "動詞句",
+        "lemma": "s'engager à",
+        "cognate": "",
+        "ja": "〜することを誓った",
+        "note": "vow + to不定詞で「〜することを強く誓う、約束する」を意味します。"
+      },
+      "w31": {
+        "en": "formidable",
+        "fr": "redoutable",
+        "pos": "形容詞",
+        "lemma": "redoutable",
+        "cognate": "英語の formidable と同形",
+        "ja": "手強い、恐ろしい",
+        "note": "英語の formidable は「手強い、圧倒的な」を意味しますが、仏語の formidable は通常「素晴らしい」を意味するため、「手強い」の意味では redoutable が使われます。"
+      },
+      "w32": {
+        "en": "relentless",
+        "fr": "implacable",
+        "pos": "形容詞",
+        "lemma": "implacable",
+        "cognate": "",
+        "ja": "容赦のない、執拗な",
+        "note": "攻撃や追及の手を緩めない徹底的な姿勢を表します。"
+      },
+      "w33": {
+        "en": "pledged to",
+        "fr": "ont promis de",
+        "pos": "動詞句",
+        "lemma": "promettre de",
+        "cognate": "",
+        "ja": "〜することを誓約した・公約した",
+        "note": "pledge to DO で「〜すると誓う、公約する」という意味です。"
+      },
+      "w34": {
+        "en": "outgoing",
+        "fr": "sortant",
+        "pos": "形容詞",
+        "lemma": "sortant",
+        "cognate": "",
+        "ja": "退任する",
+        "note": "政治文脈で outgoing (prime minister) は「退任する（首相）」を意味し、仏語では sortant を用います。"
+      },
+      "w35": {
+        "en": "heckling",
+        "fr": "chahuts",
+        "pos": "名詞",
+        "lemma": "chahut",
+        "cognate": "",
+        "ja": "ヤジ、妨害発言",
+        "note": "演説などを妨害する大声でのヤジや野次馬行為のこと。"
+      },
+      "w36": {
+        "en": "fraud",
+        "fr": "fraude",
+        "pos": "名詞",
+        "lemma": "fraude",
+        "cognate": "fraude",
+        "ja": "詐欺、不正、欺瞞",
+        "note": "英仏共通の語根を持つ単語です。"
+      },
+      "w37": {
+        "en": "spectrum",
+        "fr": "échiquier",
+        "pos": "名詞",
+        "lemma": "échiquier",
+        "cognate": "spectre",
+        "ja": "（政治的）スペクトラム、分布範囲",
+        "note": "political spectrum（政治的立場）について、仏語では l'échiquier politique（政治盤）という表現も一般的です。"
+      },
+      "w38": {
+        "en": "jeers",
+        "fr": "huées",
+        "pos": "名詞（複数形）",
+        "lemma": "huée",
+        "cognate": "",
+        "ja": "あざけり、ブーイング",
+        "note": "cheers（歓声）の対義語として用いられる「嘲笑・ブーイング」です。"
+      },
+      "w39": {
+        "en": "fell short of",
+        "fr": "n'ont pas atteint",
+        "pos": "動詞句",
+        "lemma": "ne pas atteindre",
+        "cognate": "",
+        "ja": "〜に達しなかった、〜に及ばなかった",
+        "note": "fall short of + 数量/目標 で「〜に届かない、不足する」の意味になります。"
+      },
+      "w40": {
+        "en": "abstaining",
+        "fr": "s'abstenant",
+        "pos": "動詞（分詞）",
+        "lemma": "s'abstenir",
+        "cognate": "abstenir",
+        "ja": "棄権する",
+        "note": "議決や投票などで「票を投じず棄権する」ことを指します。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and <w id='w1'>vowed</w> to \"change the course\" of the country, after his new minority government won a <w id='w2'>confidence vote</w> in parliament",
+        "fr_b2_tagged": "L'ancien chef de l'armée israélienne Gadi Eisenkot a remplacé Benyamin Netanyahou au poste de Premier ministre et <w id='w1'>a promis</w> de « changer de cap », après que son nouveau gouvernement minoritaire a remporté un <w id='w2'>vote de confiance</w> au parlement.",
+        "fr_a2_tagged": "L'ancien chef de l'armée d'Israël, Gadi Eisenkot, remplace Benyamin Netanyahou comme Premier ministre. Il <w id='w1'>a promis</w> de changer la direction du pays après un <w id='w2'>vote de confiance</w> gagné au parlement."
+      },
+      {
+        "en_tagged": "Eisenkot and his <w id='w3'>fragile coalition</w> of right-wing, ultra-Orthodox Jewish, centrist and left parties won 58 votes in support, six weeks after Israel's <w id='w4'>inconclusive</w> general election.",
+        "fr_b2_tagged": "Eisenkot et sa <w id='w3'>coalition fragile</w> de partis de droite, ultra-orthodoxes, du centre et de gauche ont obtenu 58 voix, six semaines après des législatives <w id='w4'>non concluantes</w> en Israël.",
+        "fr_a2_tagged": "Eisenkot et sa <w id='w3'>coalition fragile</w> de droite, du centre et de gauche ont eu 58 votes, six semaines après des élections <w id='w4'>non concluantes</w>."
+      },
+      {
+        "en_tagged": "He told a sometimes <w id='w5'>fractious</w> session of the Knesset on Thursday that Netanyahu's government had not delivered and it was time to heal divisions in Israeli society.",
+        "fr_b2_tagged": "Il a déclaré jeudi lors d'une session parfois <w id='w5'>agitée</w> de la Knesset que le gouvernement de Netanyahou n'avait pas tenu ses promesses et qu'il était temps de guérir les divisions.",
+        "fr_a2_tagged": "Jeudi, durant une réunion <w id='w5'>agitée</w> à la Knesset, il a dit que le gouvernement précédent a échoué et qu'il faut réunir les Israéliens."
+      },
+      {
+        "en_tagged": "In a <w id='w6'>combative</w> response, Netanyahu - Israel's longest-serving PM - praised his own record and accused Eisenkot of being dishonest and <w id='w7'>in league with</w> extremists.",
+        "fr_b2_tagged": "Dans une réponse <w id='w6'>combative</w>, Netanyahou — le Premier ministre le plus ancien d'Israël — a vanté son propre bilan et a accusé Eisenkot d'être malhonnête et <w id='w7'>de connivence avec</w> des extrémistes.",
+        "fr_a2_tagged": "Dans une réponse <w id='w6'>combative</w>, Netanyahou a défendu son travail. Il a dit qu'Eisenkot est menteur et <w id='w7'>de connivence avec</w> des extrémistes."
+      },
+      {
+        "en_tagged": "Eisenkot, 66, is the son of working class Moroccan Jewish immigrants, and the country's first Mizrahi prime minister - a Jew with roots elsewhere in the Middle East or in North Africa.",
+        "fr_b2_tagged": "Eisenkot, 66 ans, est le fils d'immigrants juifs marocains de la classe ouvrière et le premier Premier ministre mizrahi du pays — un Juif ayant des racines au Moyen-Orient ou en Afrique du Nord.",
+        "fr_a2_tagged": "Eisenkot a 66 ans. Ses parents sont des immigrants juifs du Maroc. Il est le premier Premier ministre mizrahi d'Israël."
+      },
+      {
+        "en_tagged": "\"Israel needs new leadership that will close the chapter of October 7, of rupture and division, and begin a new chapter in Israel's history,\" Eisenkot said in a speech that saw persistent <w id='w8'>heckling</w> from right-wing lawmakers.",
+        "fr_b2_tagged": "« Israël a besoin d'une nouvelle direction qui fermera le chapitre du 7 octobre, de la rupture et de la division », a déclaré Eisenkot lors d'un discours interrompu par des <w id='w8'>huées</w> de députés de droite.",
+        "fr_a2_tagged": "« Israël a besoin d'un nouveau chef pour oublier le 7 octobre et la division », a dit Eisenkot pendant son discours, malgré les <w id='w8'>huées</w> des députés."
+      },
+      {
+        "en_tagged": "His government is expected to act swiftly to <w id='w9'>crack down on</w> extremist settler violence against Palestinians in the occupied West Bank and show more flexibility on advancing a peace plan for post-war Gaza.",
+        "fr_b2_tagged": "Son gouvernement devrait agir rapidement pour <w id='w9'>réprimer</w> la violence des colons extrémistes contre les Palestiniens en Cisjordanie occupée et faire preuve de plus de flexibilité pour la paix à Gaza.",
+        "fr_a2_tagged": "Son gouvernement veut agir vite pour <w id='w9'>réprimer</w> les violences des colons en Cisjordanie et chercher la paix à Gaza."
+      },
+      {
+        "en_tagged": "On the world stage, Eisenkot says he will try to <w id='w10'>mend</w> frayed ties with Israel's allies.",
+        "fr_b2_tagged": "Sur la scène internationale, Eisenkot dit qu'il cherchera à <w id='w10'>réparer</w> les liens effilochés avec les alliés d'Israël.",
+        "fr_a2_tagged": "Dans le monde, Eisenkot dit qu'il va essayer de <w id='w10'>réparer</w> les relations avec les alliés d'Israël."
+      },
+      {
+        "en_tagged": "The incoming prime minister said he has heard the \"concerns\" of Israel's global allies - particularly from the US - and <w id='w30'>vowed to</w> \"strengthen the special relationship between our two countries, a relationship founded on shared values\".",
+        "fr_b2_tagged": "Le Premier ministre entrant a déclaré avoir entendu les « inquiétudes » des alliés mondiaux d'Israël – en particulier des États-Unis – et <w id='w30'>s'est engagé à</w> « renforcer la relation spéciale entre nos deux pays, une relation fondée sur des valeurs partagées ».",
+        "fr_a2_tagged": "Le nouveau Premier ministre a dit qu'il a entendu les inquiétudes des alliés d'Israël, surtout les États-Unis. Il a <w id='w30'>promis de</w> renforcer la relation spéciale entre les deux pays, une relation basée sur des valeurs communes."
+      },
+      {
+        "en_tagged": "But he will face <w id='w31'>formidable</w> opposition. Netanyahu has already been <w id='w32'>relentless</w> in his attacks on Arab-majority parties, and his far-right partners have <w id='w33'>pledged to</w> bring down the new government with protests.",
+        "fr_b2_tagged": "Mais il fera face à une opposition <w id='w31'>redoutable</w>. Nétanyahou s'est déjà montré <w id='w32'>implacable</w> dans ses attaques contre les partis à majorité arabe, et ses partenaires d'extrême droite ont <w id='w33'>promis de</w> faire tomber le nouveau gouvernement par des manifestations.",
+        "fr_a2_tagged": "Mais il aura une opposition très <w id='w31'>forte</w>. Nétanyahou continue ses attaques <w id='w32'>sans relâche</w> contre les partis arabes, et ses alliés d'extrême droite ont <w id='w33'>promis de</w> faire tomber ce nouveau gouvernement avec des manifestations."
+      },
+      {
+        "en_tagged": "In his <w id='w34'>outgoing</w> statement as prime minister - which was also interrupted several times by <w id='w35'>heckling</w> - Netanyahu attacked Eisenkot's coalition, referring to it as a \"government of <w id='w36'>fraud</w> and lies\".",
+        "fr_b2_tagged": "Dans sa déclaration de Premier ministre <w id='w34'>sortant</w> – qui a également été interrompue à plusieurs reprises par des <w id='w35'>chahuts</w> – Nétanyahou a attaqué la coalition d'Eisenkot, la qualifiant de « gouvernement de <w id='w36'>fraude</w> et de mensonges ».",
+        "fr_a2_tagged": "Dans son dernier discours de Premier ministre <w id='w34'>sortant</w> – aussi interrompu plusieurs fois par des <w id='w35'>cris de protestation</w> – Nétanyahou a attaqué la coalition d'Eisenkot, en disant que c'est un « gouvernement de <w id='w36'>fraude</w> et de mensonges »."
+      },
+      {
+        "en_tagged": "\"I will lead you in a daily struggle against this bad, dangerous left-wing government to bring it down, and with God's help, it will happen much sooner than you think,\" Netanyahu told lawmakers.",
+        "fr_b2_tagged": "« Je vous mènerai dans une lutte quotidienne contre ce mauvais et dangereux gouvernement de gauche pour le faire tomber, et avec l'aide de Dieu, cela arrivera bien plus tôt que vous ne le pensez », a déclaré Nétanyahou aux parlementaires.",
+        "fr_a2_tagged": "« Je vais mener un combat tous les jours contre ce mauvais et dangereux gouvernement de gauche pour le faire tomber. Avec l'aide de Dieu, cela va arriver beaucoup plus vite que vous ne le pensez », a dit Nétanyahou aux députés."
+      },
+      {
+        "en_tagged": "Eisenkot's coalition comprises of support from across Israel's political <w id='w37'>spectrum</w>: the right-wing Yisrael Beiteinu party, the left-wing Democrats, the centrist Yesh Atid and Beyachad parties, and the ultra-Orthodox UTJ.",
+        "fr_b2_tagged": "La coalition d'Eisenkot bénéficie d'un soutien issu de l'ensemble de l'<w id='w37'>échiquier</w> politique israélien : le parti de droite Yisrael Beiteinu, les Démocrates de gauche, les partis centristes Yesh Atid et Beyachad, ainsi que le parti ultra-orthodoxe UTJ.",
+        "fr_a2_tagged": "La coalition d'Eisenkot rassemble des partis de tout le <w id='w37'>spectre</w> politique d'Israël : la droite, la gauche, le centre et les religieux ultra-orthodoxes."
+      },
+      {
+        "en_tagged": "Voting was repeatedly delayed as arguments appeared to break out, while individual votes were frequently greeted with cheers or <w id='w38'>jeers</w>.",
+        "fr_b2_tagged": "Le vote a été retardé à plusieurs reprises en raison de disputes qui ont éclaté, tandis que les votes individuels étaient fréquemment accueillis par des applaudissements ou des <w id='w38'>huées</w>.",
+        "fr_a2_tagged": "Le vote a été retardé plusieurs fois à cause de disputes. Les votes de chaque personne étaient souvent accueillis par des bravos ou des <w id='w38'>moqueries</w>."
+      },
+      {
+        "en_tagged": "Votes <w id='w39'>fell short of</w> the 61 needed out of 120 parliamentary seats to secure an outright majority, with 50 Knesset members voting against Eisenkot's bloc and 11 <w id='w40'>abstaining</w>. This means Eisenkot will lead a minority government.",
+        "fr_b2_tagged": "Les voix <w id='w39'>n'ont pas atteint</w> le seuil des 61 sièges requis sur 120 pour obtenir une majorité absolue, 50 membres de la Knesset ayant voté contre le bloc d'Eisenkot et 11 s'<w id='w40'>abstenant</w>. Cela signifie qu'Eisenkot dirigera un gouvernement minoritaire.",
+        "fr_a2_tagged": "Les votes <w id='w39'>étaient inférieurs aux</w> 61 voix nécessaires sur 120 pour avoir une majorité absolue. 50 députés ont voté contre le bloc d'Eisenkot et 11 se sont <w id='w40'>abstenus</w>. Cela veut dire qu'Eisenkot va diriger un gouvernement minoritaire."
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "ousted as",
+        "academic_alt": "deposed from one's position as",
+        "fr_phrase": "évincé de",
+        "cognate_hint": "英語の oust とフランス語の ôter（取り除く）は語源的な繋がりがあります。",
+        "ja_explanation": "「（職位・地位から）追放される、失脚する」という意味。政治報道や高位職の交代などで頻出する重要動詞です。"
+      },
+      {
+        "en_phrase": "fragile coalition",
+        "academic_alt": "precarious political alliance",
+        "fr_phrase": "coalition fragile",
+        "cognate_hint": "fragile（英/仏で同形、仏語発音は「フラジル」）、coalition（英/仏共通語幹）。",
+        "ja_explanation": "「脆弱な連立政権」。政権基盤が不安定な政治状態を描写する際のアカデミック・ニュース語彙です。"
+      },
+      {
+        "en_phrase": "mend frayed ties",
+        "academic_alt": "reconstitute strained bilateral relations",
+        "fr_phrase": "réparer des liens détériorés",
+        "cognate_hint": "mend は仏語の réparer（英: repair と同源）、tie は仏語の lien（英: link に相当）にあたります。",
+        "ja_explanation": "「悪化した関係を修復する」。frayed（擦り切れた）は人間関係や外交関係の緊張を比喩的に表現するのに好まれます。"
+      },
+      {
+        "en_phrase": "crack down on",
+        "academic_alt": "enforce strict repressive measures against",
+        "fr_phrase": "sévir contre",
+        "cognate_hint": "sévir は英語の severe（厳しい）と同根のフランス語動詞です。",
+        "ja_explanation": "「〜を厳しく取り締まる、断固たる措置をとる」。不法行為や暴力行為に対する政府の強硬姿勢を示す句動詞です。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "Le nouveau gouvernement d'Eisenkot a remporté le vote de confiance au parlement.",
+        "en_meaning": "Eisenkot's new government won the vote of confidence in parliament.",
+        "ja_meaning": "アイゼンコット氏の新しい政府は議会で信任投票に勝利しました。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Le nouveau gouvernement d'Eisenkot",
+            "note": "主語：アイゼンコットの新しい政府"
+          },
+          {
+            "role": "V",
+            "text": "a remporté",
+            "note": "動詞：助動詞 avoir + 過去分詞 remporté（複合過去形「勝ち取った」）"
+          },
+          {
+            "role": "O",
+            "text": "le vote de confiance",
+            "note": "目的語：信任投票"
+          },
+          {
+            "role": "M",
+            "text": "au parlement",
+            "note": "前置詞句（場所）：議会で"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "a remporté",
+            "lemma": "remporter",
+            "tense": "複合過去（passé composé）",
+            "meaning": "勝ち取る、獲得する"
+          }
+        ]
+      },
+      {
+        "fr_original": "Eisenkot veut réparer les relations détériorées avec les alliés d'Israël.",
+        "en_meaning": "Eisenkot wants to repair the strained relations with Israel's allies.",
+        "ja_meaning": "アイゼンコット氏はイスラエルの同盟国との悪化した関係を修復したいと考えています。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Eisenkot",
+            "note": "主語：アイゼンコット氏"
+          },
+          {
+            "role": "V",
+            "text": "veut réparer",
+            "note": "動詞部：助動詞的動詞 vouloir（〜したい） + 原形動詞 réparer（修復する）"
+          },
+          {
+            "role": "O",
+            "text": "les relations détériorées",
+            "note": "目的語：悪化した関係"
+          },
+          {
+            "role": "M",
+            "text": "avec les alliés d'Israël",
+            "note": "前置詞句：イスラエルの同盟国とともに"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "veut",
+            "lemma": "vouloir",
+            "tense": "直説法現在（présent）",
+            "meaning": "〜したい、望む"
+          },
+          {
+            "word": "réparer",
+            "lemma": "réparer",
+            "tense": "不定詞（infinitif）",
+            "meaning": "修復する、直す"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "vote de confiance",
+        "from_news_ja": "信任投票（confiance = 信頼、確信）",
+        "situation": "フランス旅行中、観光案内所やホテルの案内で確認したい時",
+        "travel_fr": "J'ai confiance en votre recommandation pour ce restaurant.",
+        "travel_ja": "このレストランに関するあなたのおすすめを信頼しています。",
+        "tip": "confiance（信頼）は旅行会話でも頻出です。'J'ai confiance en ~' （〜を信頼・信用している）という表現で感謝や納得を伝えられます。"
+      },
+      {
+        "from_news_fr": "réparer",
+        "from_news_ja": "修復する、修理する",
+        "situation": "旅行中にスーツケースや靴、メガネなどが破損した際",
+        "travel_fr": "Est-il possible de réparer ma valise avant ce soir ?",
+        "travel_ja": "今晩までに私のスーツケースを修理することは可能ですか？",
+        "tip": "ホテルのコンシェルジュや街の修理店で 'réparer'（修理する）を使えば、急なトラブルにもスムーズに対応してもらえます。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "The new prime minister promised to _____ unlawful activities in the region to restore stability.",
+        "options": [
+          "crack down on",
+          "mend ties with",
+          "win confidence in",
+          "fall short of"
+        ],
+        "answer": 0,
+        "explanation": "「〜を厳しく取り締まる」を意味する 'crack down on' が文脈上最も適切です。"
+      },
+      "q2": {
+        "question": "フランス語のニュースで使われる 'gouvernement' の意味として適切なものはどれですか？",
+        "options": [
+          "議会",
+          "政府",
+          "裁判所",
+          "選挙"
+        ],
+        "answer": 1,
+        "explanation": "gouvernement は英語の government と同源のフランス語で「政府」を意味します。"
+      },
+      "q3": {
+        "prompt": "記事のテーマ（政権交代や外交関係の修復）に関連して、学術的トーンの英文を1文作成してください。",
+        "model_answer": "The formation of a fragile coalition government necessitates strategic diplomacy to mend frayed ties with key international allies.",
+        "notes": "「fragile coalition government（脆弱な連立政権）」や「mend frayed ties（悪化した関係を修復する）」といった表現を組み込み、学術的・分析的なトーンでまとめています。"
+      }
+    }
+  }
+}
