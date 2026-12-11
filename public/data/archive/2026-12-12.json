@@ -1,0 +1,421 @@
+{
+  "date": "2026-12-12",
+  "category": "Environment",
+  "source": "BBC Science & Environment",
+  "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+  "lesson": {
+    "title_en": "Will there be clear skies for the peak of the Geminid meteor shower?",
+    "title_fr": "Y aura-t-il un ciel dégagé pour le pic de la pluie de météores des Géminides ?",
+    "vocab": {
+      "w1": {
+        "en": "meteor showers",
+        "fr": "pluies de météores",
+        "pos": "名詞句",
+        "lemma": "pluie de météores",
+        "cognate": "英語の meteor shower と同語源（météore）",
+        "ja": "流星群",
+        "note": "英語の meteor shower はフランス語で pluie de météores（文字通り「メテオの雨」）と表現されます。"
+      },
+      "w2": {
+        "en": "naked eye",
+        "fr": "œil nu",
+        "pos": "名詞句",
+        "lemma": "œil nu",
+        "cognate": "ラテン語 oculus（目）+ nudus（裸の）",
+        "ja": "肉眼",
+        "note": "「肉眼で」は前置詞 à を伴って à l'œil nu と言います。"
+      },
+      "w3": {
+        "en": "waxing crescent moon",
+        "fr": "premier croissant de lune",
+        "pos": "名詞句",
+        "lemma": "premier croissant de lune",
+        "cognate": "英語 crescent / 法 croissant（三日月）",
+        "ja": "三日月（新月から上弦に向かう月）",
+        "note": "満ちていく三日月は premier croissant、欠けていく三日月は dernier croissant と呼びます。"
+      },
+      "w4": {
+        "en": "shooting stars",
+        "fr": "étoiles filantes",
+        "pos": "名詞句",
+        "lemma": "étoile filante",
+        "cognate": "英語 star と法 étoile",
+        "ja": "流れ星",
+        "note": "filante は動詞 filer（素早く移動する）の現在分詞由来の形容詞です。"
+      },
+      "w5": {
+        "en": "favourable",
+        "fr": "favorable",
+        "pos": "形容詞",
+        "lemma": "favorable",
+        "cognate": "英語 favourable と同根のコグネイト",
+        "ja": "好都合な、好ましい",
+        "note": "天候や条件が好ましい場合によく用いられる形容詞です。"
+      },
+      "w6": {
+        "en": "Weather fronts",
+        "fr": "fronts météorologiques",
+        "pos": "名詞句",
+        "lemma": "front météorologique",
+        "cognate": "英語 front / 法 front（前線）",
+        "ja": "気象前線",
+        "note": "気象学における前線を指します。日常会話では fronts nuageux（雲の前線）などとも表現されます。"
+      },
+      "w7": {
+        "en": "keep an eye on",
+        "fr": "garder un œil sur",
+        "pos": "動詞句",
+        "lemma": "garder un œil sur",
+        "cognate": "英語 keep / 法 garder, 英語 eye / 法 œil",
+        "ja": "〜を注意して見る、〜から目を離さない",
+        "note": "英語の keep an eye on と全く同じ構成の成句表現です。"
+      },
+      "w8": {
+        "en": "forecast",
+        "fr": "prévisions",
+        "pos": "名詞",
+        "lemma": "prévision",
+        "cognate": "接頭辞 pré-（予め）+ vision（見ること）",
+        "ja": "予報、予測",
+        "note": "天気予報は les prévisions météorologiques や la météo と言います。"
+      },
+      "w9": {
+        "en": "changeable",
+        "fr": "changeantes",
+        "pos": "形容詞",
+        "lemma": "changeant",
+        "cognate": "英語 change / 法 changer（変える）",
+        "ja": "変わりやすい、不安定な",
+        "note": "天候が変わりやすいことを表す際の定番形容詞です。"
+      },
+      "w30": {
+        "en": "streaks",
+        "fr": "traverse à toute vitesse",
+        "pos": "動詞",
+        "lemma": "traverser",
+        "cognate": "なし",
+        "ja": "（光などが）筋を描いて高速で移動する",
+        "note": "動詞 streak は「すばやく筋を残して動く」の意味。フランス語では traverser à toute vitesse や fendre le ciel などで表現します。"
+      },
+      "w31": {
+        "en": "differ in origin",
+        "fr": "diffèrent par leur origine",
+        "pos": "熟語（動詞 + 前置詞 + 名詞）",
+        "lemma": "différer",
+        "cognate": "英語 origin と仏語 origine は同語源",
+        "ja": "起源（由来）が異なる",
+        "note": "英語の differ in... は「〜の点で異なる」を意味し、フランス語では différer par... と表現します。"
+      },
+      "w32": {
+        "en": "particles",
+        "fr": "particules",
+        "pos": "名詞",
+        "lemma": "particule",
+        "cognate": "英語 particle と仏語 particule は完全同語源",
+        "ja": "粒子、微粒子",
+        "note": "大気中に進入する塵やチリなどの微小な物質を指す科学用語です。"
+      },
+      "w33": {
+        "en": "vaporise",
+        "fr": "se vaporisent",
+        "pos": "動詞",
+        "lemma": "se vaporiser",
+        "cognate": "英語 vaporise と仏語 vaporiser は同語源",
+        "ja": "蒸発する、気化する",
+        "note": "超高速摩擦の熱によって物質が「蒸発・消失する」様子を表します。フランス語では代行・再帰動詞 se vaporiser を用います。"
+      },
+      "w34": {
+        "en": "trails",
+        "fr": "traînées",
+        "pos": "名詞",
+        "lemma": "traînée",
+        "cognate": "英語 trail と仏語 traînée は関連語源（ラテン語 trahere 引きずる）",
+        "ja": "光の筋、痕跡",
+        "note": "「traînée de lumière」で流星が夜空に残す「光の尾・引き痕」を表現します。"
+      },
+      "w35": {
+        "en": "unusual",
+        "fr": "inhabituels",
+        "pos": "形容詞",
+        "lemma": "inhabituel",
+        "cognate": "英語 usual と仏語 habituel は同語源",
+        "ja": "珍しい、変わっている",
+        "note": "通常の彗星由来の流星群とは異なる性質を持っていることを示しています。"
+      },
+      "w36": {
+        "en": "traces",
+        "fr": "traces",
+        "pos": "名詞",
+        "lemma": "trace",
+        "cognate": "英語 trace と仏語 trace は同語源",
+        "ja": "微量、形跡",
+        "note": "「contain traces of...」で「〜の微量な成分を含む」。仏語でも contenir des traces de... と同じ構文で使えます。"
+      },
+      "w37": {
+        "en": "fireworks",
+        "fr": "feux d'artifice",
+        "pos": "名詞",
+        "lemma": "feu d'artifice",
+        "cognate": "なし",
+        "ja": "花火",
+        "note": "フランス語では通常 feu d'artifice（直訳：人工の火）の複数形 les feux d'artifice を用います。"
+      },
+      "w38": {
+        "en": "radiate",
+        "fr": "rayonner",
+        "pos": "動詞",
+        "lemma": "rayonner",
+        "cognate": "英語 radiate と仏語 rayonner（rayon「光線」由来）は同系統",
+        "ja": "（放射状に）放たれる、広がる",
+        "note": "天文学において、流星群が夜空の「放射点（radiant）」を中心に放射状に飛び出して見える現像を表します。"
+      },
+      "w39": {
+        "en": "constellation",
+        "fr": "constellation",
+        "pos": "名詞",
+        "lemma": "constellation",
+        "cognate": "英語 constellation と仏語 constellation は完全同語源",
+        "ja": "星座",
+        "note": "ラテン語の con-（共に）+ stella（星）に由来する科学・天文学用語です。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "The Geminids are possibly one of the best <w id='w1'>meteor showers</w> visible under dark skies to the <w id='w2'>naked eye</w>, and peak in the next few days.",
+        "fr_b2_tagged": "Les Géminides sont probablement l'une des meilleures <w id='w1'>pluies de météores</w> visibles à l'<w id='w2'>œil nu</w> sous un ciel sombre, et atteindront leur apogée dans les prochains jours.",
+        "fr_a2_tagged": "Les Géminides sont une très belle <w id='w1'>pluie de météores</w>. On peut les voir à l'<w id='w2'>œil nu</w> dans la nuit. Le maximum sera dans quelques jours."
+      },
+      {
+        "en_tagged": "This year there will be minimal moonlight interference expected during the peak period from 13 - 14 December.",
+        "fr_b2_tagged": "Cette année, peu de perturbations dues à la lumière lunaire sont attendues pendant la période de pic du 13 au 14 décembre.",
+        "fr_a2_tagged": "Cette année, la lumière de la lune ne va pas beaucoup gêner entre le 13 et le 14 décembre."
+      },
+      {
+        "en_tagged": "A <w id='w3'>waxing crescent moon</w> will set around 21:20 GMT in the UK, leaving dark skies for the main hours after midnight when more should be visible.",
+        "fr_b2_tagged": "Un <w id='w3'>premier croissant de lune</w> se couchera vers 21h20 GMT au Royaume-Uni, laissant un ciel sombre pour les heures principales après minuit, moment où davantage d'étoiles devraient être visibles.",
+        "fr_a2_tagged": "Un petit <w id='w3'>croissant de lune</w> va se coucher vers 21h20 GMT au Royaume-Uni. Le ciel sera bien noir après minuit."
+      },
+      {
+        "en_tagged": "They are generally very bright, with up to 120 meteors or <w id='w4'>shooting stars</w> per hour, making them easy to spot if the weather conditions allow.",
+        "fr_b2_tagged": "Elles sont généralement très brillantes, avec jusqu'à 120 météores ou <w id='w4'>étoiles filantes</w> par heure, ce qui les rend faciles à repérer si les conditions météorologiques le permettent.",
+        "fr_a2_tagged": "Elles sont très brillantes. On peut voir jusqu'à 120 météores ou <w id='w4'>étoiles filantes</w> par heure si la météo est bonne."
+      },
+      {
+        "en_tagged": "Unfortunately, however, the weather doesn't look very <w id='w5'>favourable</w> for those wanting to catch the peak this year.",
+        "fr_b2_tagged": "Malheureusement, la météo ne semble pas très <w id='w5'>favorable</w> pour ceux qui souhaitent observer le pic cette année.",
+        "fr_a2_tagged": "Malheureusement, le temps ne sera pas très <w id='w5'>favorable</w> cette année pour tout voir."
+      },
+      {
+        "en_tagged": "<w id='w6'>Weather fronts</w> crossing the UK on Sunday night will bring plenty of cloud and rain to a number of areas. A few early cloud breaks are possible though in the far south, and potentially later in north-west Scotland.",
+        "fr_b2_tagged": "Des <w id='w6'>fronts météorologiques</w> traversant le Royaume-Uni dimanche soir apporteront de nombreux nuages et de la pluie dans plusieurs régions. De rares éclaircies précoces sont toutefois possibles dans l'extrême sud, et potentiellement plus tard dans le nord-ouest de l'Écosse.",
+        "fr_a2_tagged": "Des <w id='w6'>fronts nuageux</w> vont apporter de la pluie dimanche soir au Royaume-Uni. Mais quelques éclaircies sont possibles dans le sud et en Écosse."
+      },
+      {
+        "en_tagged": "The Geminids though are visible until 20 December, so <w id='w7'>keep an eye on</w> the <w id='w8'>forecast</w> for later in the week . With highly <w id='w9'>changeable</w> conditions expected, conditions could improve in some areas.",
+        "fr_b2_tagged": "Les Géminides restent cependant visibles jusqu'au 20 décembre, alors <w id='w7'>gardez un œil sur</w> les <w id='w8'>prévisions</w> pour la fin de la semaine. Avec des conditions très <w id='w9'>changeantes</w> attendues, la situation pourrait s'améliorer dans certaines régions.",
+        "fr_a2_tagged": "Les Géminides sont visibles jusqu'au 20 décembre. Il faut donc <w id='w7'>surveiller</w> la <w id='w8'>météo</w>. Le temps est très <w id='w9'>changeant</w>, il peut s'améliorer par endroits."
+      },
+      {
+        "en_tagged": "Check the latest conditions with The Met Office's UK Cloud Cover Map , external and the BBC Weather app .",
+        "fr_b2_tagged": "Consultez les dernières conditions sur la carte de couverture nuageuse du Met Office du Royaume-Uni (lien externe) et sur l'application BBC Weather.",
+        "fr_a2_tagged": "Regardez les dernières infos sur la carte du Met Office et sur l'application BBC Weather."
+      },
+      {
+        "en_tagged": "A meteor from the Geminid Meteor shower <w id='w30'>streaks</w> across the night sky past the star Sirius",
+        "fr_b2_tagged": "Un météore de la pluie d'étoiles filantes des Géminides <w id='w30'>traverse</w> le ciel nocturne à toute vitesse en passant près de l'étoile Sirius.",
+        "fr_a2_tagged": "Un météore des Géminides <w id='w30'>traverse</w> le ciel de nuit près de l'étoile Sirius."
+      },
+      {
+        "en_tagged": "They <w id='w31'>differ in origin</w> to most meteor showers which are caused by comets. Instead they are created by material from an asteroid known as 3200 Phaethon.",
+        "fr_b2_tagged": "Elles <w id='w31'>diffèrent par leur origine</w> de la plupart des pluies de météores, qui sont causées par des comètes. Au lieu de cela, elles sont créées par des fragments d'un astéroïde connu sous le nom de 3200 Phaéton.",
+        "fr_a2_tagged": "Elles <w id='w31'>ont une origine différente</w> des autres pluies de météores qui viennent de comètes. Elles viennent d'un astéroïde appelé 3200 Phaéton."
+      },
+      {
+        "en_tagged": "As the <w id='w32'>particles</w> enter our atmosphere, at speeds to up to 150,000mph (241,000km/h) they <w id='w33'>vaporise</w>, creating the brief <w id='w34'>trails</w> of light that we see in the night sky.",
+        "fr_b2_tagged": "Lorsque ces <w id='w32'>particules</w> pénètrent dans notre atmosphère à des vitesses atteignant 241 000 km/h, elles <w id='w33'>se vaporisent</w>, créant les brèves <w id='w34'>traînées</w> lumineuses que nous observons dans le ciel nocturne.",
+        "fr_a2_tagged": "Quand les <w id='w32'>particules</w> entrent dans l'atmosphère très vite, elles <w id='w33'>se vaporisent</w> et font de courtes <w id='w34'>traînées</w> de lumière dans le ciel."
+      },
+      {
+        "en_tagged": "The meteors are also <w id='w35'>unusual</w> because they are multi-coloured, although most often appearing as streaks of white light, they can also be yellow and a few will be green, red and blue.",
+        "fr_b2_tagged": "Ces météores sont également <w id='w35'>inhabituels</w> en raison de leurs multiples couleurs ; bien qu'ils apparaissent le plus souvent sous forme de traits de lumière blanche, ils peuvent aussi être jaunes, voire verts, rouges ou bleus.",
+        "fr_a2_tagged": "Ces météores sont aussi <w id='w35'>spéciaux</w> parce qu'ils ont plusieurs couleurs : souvent blancs, ils peuvent aussi être jaunes, verts, rouges ou bleus."
+      },
+      {
+        "en_tagged": "This is because they contain <w id='w36'>traces</w> of metals including sodium and calcium, which are also used to make <w id='w37'>fireworks</w> colourful.",
+        "fr_b2_tagged": "Cela s'explique par le fait qu'ils contiennent des <w id='w36'>traces</w> de métaux comme le sodium et le calcium, également utilisés pour colorer les <w id='w37'>feux d'artifice</w>.",
+        "fr_a2_tagged": "C'est parce qu'ils ont des <w id='w36'>traces</w> de métaux comme le sodium et le calcium, comme dans les <w id='w37'>feux d'artifice</w>."
+      },
+      {
+        "en_tagged": "A Geminid meteor enters the Earth's atmosphere past the two bright stars, known as Castor and Pollux",
+        "fr_b2_tagged": "Un météore des Géminides pénètre dans l'atmosphère terrestre en passant à côté de deux étoiles brillantes, connues sous le nom de Castor et Pollux.",
+        "fr_a2_tagged": "Un météore des Géminides entre dans l'atmosphère près de deux étoiles très brillantes, Castor et Pollux."
+      },
+      {
+        "en_tagged": "The Geminids get their name because they appear to <w id='w38'>radiate</w> from near the bright star Castor in the <w id='w39'>constellation</w> of Gemini.",
+        "fr_b2_tagged": "Les Géminides tirent leur nom du fait qu'elles semblent <w id='w38'>rayonner</w> depuis un point proche de la brillante étoile Castor, située dans la <w id='w39'>constellation</w> des Gémeaux.",
+        "fr_a2_tagged": "Les Géminides s'appellent comme ça parce qu'elles semblent <w id='w38'>partir</w> de l'étoile brillante Castor, dans la <w id='w39'>constellation</w> des Gémeaux."
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "minimal interference",
+        "academic_alt": "negligible disruption",
+        "fr_phrase": "une interférence minimale",
+        "cognate_hint": "interference (英) ＝ interférence (仏)",
+        "ja_explanation": "「最小限の妨害・干渉」。月光などが観測を妨げない状態を表します。学術論文では実験データや自然現象への影響が極めて小さいことを表現する際、negligible disruption などと言い換えることができます。"
+      },
+      {
+        "en_phrase": "keep an eye on",
+        "academic_alt": "closely monitor",
+        "fr_phrase": "garder un œil sur",
+        "cognate_hint": "eye (英) ＝ œil (仏)",
+        "ja_explanation": "「〜を注視する、警戒・確認を続ける」。天気予報などの変動を観察する日常表現ですが、学術的文脈では closely monitor や observe continuously に置き換えられます。"
+      },
+      {
+        "en_phrase": "differ in origin",
+        "academic_alt": "have distinct origins",
+        "fr_phrase": "différer par leur origine",
+        "cognate_hint": "origin (英) ＝ origine (仏) / differ (英) ＝ différer (仏)",
+        "ja_explanation": "「起源が異なる」。天体や物質の分類・比較において極めて重要な定型句です。名詞句として have distinct origins や diverge in provenance と書くとよりアカデミックになります。"
+      },
+      {
+        "en_phrase": "traces of metals",
+        "academic_alt": "trace amounts of metallic elements",
+        "fr_phrase": "des traces de métaux",
+        "cognate_hint": "trace (英) ＝ trace (仏) / metal (英) ＝ métal (仏)",
+        "ja_explanation": "「微量の金属」。化学分析や天体物理学で、主成分以外に微量に含まれる元素（trace elements）を説明する際に多用される必須表現です。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "Le ciel sombre permettra d'observer les météores après minuit.",
+        "en_meaning": "The dark sky will make it possible to observe the meteors after midnight.",
+        "ja_meaning": "暗い空のおかげで、午前0時過ぎに流星を観察できるでしょう。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Le ciel sombre",
+            "note": "主語：暗い空は"
+          },
+          {
+            "role": "V",
+            "text": "permettra",
+            "note": "動詞：〜を可能にするだろう（permettreの単純将来形）"
+          },
+          {
+            "role": "O",
+            "text": "d'observer les météores",
+            "note": "目的語：流星を観察することを"
+          },
+          {
+            "role": "M",
+            "text": "après minuit",
+            "note": "修飾語：午前0時過ぎに"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "permettra",
+            "lemma": "permettre",
+            "tense": "単純将来形",
+            "meaning": "許可する、可能にする"
+          },
+          {
+            "word": "observer",
+            "lemma": "observer",
+            "tense": "不定詞（原形）",
+            "meaning": "観察する"
+          }
+        ]
+      },
+      {
+        "fr_original": "Ces particules émettent des couleurs en traversant l'atmosphère.",
+        "en_meaning": "These particles emit colors as they cross the atmosphere.",
+        "ja_meaning": "これらの粒子は大気を通過する際に色彩を放ちます。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Ces particules",
+            "note": "主語：これらの粒子は"
+          },
+          {
+            "role": "V",
+            "text": "émettent",
+            "note": "動詞：〜を放つ（émettreの現在形）"
+          },
+          {
+            "role": "O",
+            "text": "des couleurs",
+            "note": "目的語：色彩を"
+          },
+          {
+            "role": "M",
+            "text": "en traversant l'atmosphère",
+            "note": "修飾語：大気を通過しながら（ジェロンディフ）"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "émettent",
+            "lemma": "émettre",
+            "tense": "現在形",
+            "meaning": "放つ、排出する"
+          },
+          {
+            "word": "traversant",
+            "lemma": "traverser",
+            "tense": "現在分詞（ジェロンディフ）",
+            "meaning": "横切る、通過する"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "garder un œil sur",
+        "from_news_ja": "〜に気を配る、目を光らせる",
+        "situation": "パリのカフェや駅で隣の人に荷物を少し見ていてほしいとき",
+        "travel_fr": "Pouvez-vous garder un œil sur ma valise, s'il vous plaît ?",
+        "travel_ja": "すみません、私のスーツケースを少し見ていてもらえますか？",
+        "tip": "荷物から一時的に目を離す際、隣の客や店員に頼む時の定番フレーズです。"
+      },
+      {
+        "from_news_fr": "les conditions météo",
+        "from_news_ja": "気象条件、天気",
+        "situation": "屋外ツアーや船の運行状況を確認したいとき",
+        "travel_fr": "Est-ce que la visite est maintenue malgré les conditions météo ?",
+        "travel_ja": "このお天気ですが、ツアーは予定通り開催されますか？",
+        "tip": "météo は météorologique の略語で、日常会話や旅行先で天気の話をする時に最もよく使われます。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "Researchers will closely _____ the weather forecast to determine the best window for observation.",
+        "options": [
+          "keep an eye on",
+          "give a hand to",
+          "turn a blind eye to",
+          "make sense of"
+        ],
+        "answer": 0,
+        "explanation": "「keep an eye on（〜を注視する、見守る）」が正解です。学術文脈の言い換えとしては「closely monitor」が同義となります。"
+      },
+      "q2": {
+        "question": "ニュース本文で言及された天体現象に関連するフランス語の単語 'ciel' の意味として正しいものはどれですか？",
+        "options": [
+          "海",
+          "空",
+          "星",
+          "雲"
+        ],
+        "answer": 1,
+        "explanation": "「ciel（シエル）」はフランス語で「空」を意味します（英語の sky）。"
+      },
+      "q3": {
+        "prompt": "ふたご座流星群の起源（小惑星由来であること）と特徴（金属成分による色彩）について、学術的な英語で1文で説明してください。",
+        "model_answer": "Unlike the majority of meteor showers that originate from comets, the Geminids derive from an asteroid, exhibiting distinctive multi-colored trails caused by trace metallic elements.",
+        "notes": "「originate from（〜から生じる）」「derive from（〜に由来する）」「trace metallic elements（微量の金属元素）」など、英検準1級〜1級で好まれるアカデミックな語彙を用いて因果関係を論理的に表現しています。"
+      }
+    }
+  }
+}

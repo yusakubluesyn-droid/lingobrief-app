@@ -1,432 +1,420 @@
 {
-  "date": "2026-12-11",
-  "category": "Military & Geopolitics",
-  "source": "BBC World",
-  "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-12",
+  "category": "Environment",
+  "source": "BBC Science & Environment",
+  "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
   "lesson": {
-    "title_en": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-    "title_fr": "Netanyahu évincé de son poste de Premier ministre d'Israël après la victoire de Gadi Eisenkot au vote de confiance",
+    "title_en": "Will there be clear skies for the peak of the Geminid meteor shower?",
+    "title_fr": "Y aura-t-il un ciel dégagé pour le pic de la pluie de météores des Géminides ?",
     "vocab": {
       "w1": {
-        "en": "vowed",
-        "fr": "a promis",
-        "pos": "動詞 (過去形)",
-        "lemma": "vouer / promettre",
-        "cognate": "英語 vow / 仏語 vouer",
-        "ja": "誓った、固く約束した",
-        "note": "強く誓約・決意を表す動詞。フランス語では promettre や jurer などで表現されます。"
+        "en": "meteor showers",
+        "fr": "pluies de météores",
+        "pos": "名詞句",
+        "lemma": "pluie de météores",
+        "cognate": "英語の meteor shower と同語源（météore）",
+        "ja": "流星群",
+        "note": "英語の meteor shower はフランス語で pluie de météores（文字通り「メテオの雨」）と表現されます。"
       },
       "w2": {
-        "en": "confidence vote",
-        "fr": "vote de confiance",
+        "en": "naked eye",
+        "fr": "œil nu",
         "pos": "名詞句",
-        "lemma": "vote de confiance",
-        "cognate": "英語 vote + confidence",
-        "ja": "信任投票",
-        "note": "議会制民主主義において内閣・政府への信任を問う手続きのこと。"
+        "lemma": "œil nu",
+        "cognate": "ラテン語 oculus（目）+ nudus（裸の）",
+        "ja": "肉眼",
+        "note": "「肉眼で」は前置詞 à を伴って à l'œil nu と言います。"
       },
       "w3": {
-        "en": "fragile coalition",
-        "fr": "coalition fragile",
+        "en": "waxing crescent moon",
+        "fr": "premier croissant de lune",
         "pos": "名詞句",
-        "lemma": "coalition fragile",
-        "cognate": "fragile (英/仏同形) + coalition",
-        "ja": "脆弱な連立（政権）",
-        "note": "フランス語では修飾形容詞 fragile が名詞 coalition の後に置かれます。"
+        "lemma": "premier croissant de lune",
+        "cognate": "英語 crescent / 法 croissant（三日月）",
+        "ja": "三日月（新月から上弦に向かう月）",
+        "note": "満ちていく三日月は premier croissant、欠けていく三日月は dernier croissant と呼びます。"
       },
       "w4": {
-        "en": "inconclusive",
-        "fr": "non concluante",
-        "pos": "形容詞",
-        "lemma": "inconcluant",
-        "cognate": "inconclusive / concluant",
-        "ja": "決着のつかない、結果が明確でない",
-        "note": "選挙等で過半数を得た勝者が定まらず勝敗が確定しない状態を指します。"
+        "en": "shooting stars",
+        "fr": "étoiles filantes",
+        "pos": "名詞句",
+        "lemma": "étoile filante",
+        "cognate": "英語 star と法 étoile",
+        "ja": "流れ星",
+        "note": "filante は動詞 filer（素早く移動する）の現在分詞由来の形容詞です。"
       },
       "w5": {
-        "en": "fractious",
-        "fr": "agitée",
+        "en": "favourable",
+        "fr": "favorable",
         "pos": "形容詞",
-        "lemma": "fractieux / agité",
-        "cognate": "英語 fraction / 仏語 fraction",
-        "ja": "荒れ模様の、いらいらした",
-        "note": "議論や会合がトゲトゲしく荒れている様子を表します。"
+        "lemma": "favorable",
+        "cognate": "英語 favourable と同根のコグネイト",
+        "ja": "好都合な、好ましい",
+        "note": "天候や条件が好ましい場合によく用いられる形容詞です。"
       },
       "w6": {
-        "en": "combative",
-        "fr": "combative",
-        "pos": "形容詞",
-        "lemma": "combatif",
-        "cognate": "combative (英) / combatif (仏)",
-        "ja": "好戦的な、攻撃的な",
-        "note": "フランス語の女性形 combative は英語の combative と全く同じ綴りになります。"
+        "en": "Weather fronts",
+        "fr": "fronts météorologiques",
+        "pos": "名詞句",
+        "lemma": "front météorologique",
+        "cognate": "英語 front / 法 front（前線）",
+        "ja": "気象前線",
+        "note": "気象学における前線を指します。日常会話では fronts nuageux（雲の前線）などとも表現されます。"
       },
       "w7": {
-        "en": "in league with",
-        "fr": "de connivence avec",
-        "pos": "熟語/前置詞句",
-        "lemma": "être de connivence avec",
-        "cognate": "league (英) / ligue (仏)",
-        "ja": "〜と結託して、グルになって",
-        "note": "不正や悪事などで裏で通じ合っていることを示す熟語表現です。"
+        "en": "keep an eye on",
+        "fr": "garder un œil sur",
+        "pos": "動詞句",
+        "lemma": "garder un œil sur",
+        "cognate": "英語 keep / 法 garder, 英語 eye / 法 œil",
+        "ja": "〜を注意して見る、〜から目を離さない",
+        "note": "英語の keep an eye on と全く同じ構成の成句表現です。"
       },
       "w8": {
-        "en": "heckling",
-        "fr": "huées",
+        "en": "forecast",
+        "fr": "prévisions",
         "pos": "名詞",
-        "lemma": "huée / chahut",
-        "cognate": "N/A",
-        "ja": "ヤジ、演説妨害",
-        "note": "演説者に対して声を荒らげて妨害すること。仏語では huées（怒号・ヤジ）などが該当します。"
+        "lemma": "prévision",
+        "cognate": "接頭辞 pré-（予め）+ vision（見ること）",
+        "ja": "予報、予測",
+        "note": "天気予報は les prévisions météorologiques や la météo と言います。"
       },
       "w9": {
-        "en": "crack down on",
-        "fr": "réprimer",
-        "pos": "句動詞",
-        "lemma": "réprimer / sévir contre",
-        "cognate": "N/A",
-        "ja": "〜を厳しく取り締まる、抑圧する",
-        "note": "違法行為や暴力を法的・警察力で強硬に取り締まることを指します。"
-      },
-      "w10": {
-        "en": "mend",
-        "fr": "réparer",
-        "pos": "動詞",
-        "lemma": "réparer",
-        "cognate": "amend (英) / amender (仏)",
-        "ja": "（崩れた関係などを）修復する",
-        "note": "服のほころびを直すだけでなく、関係や外交を「改善・修復する」意味でよく使われます。"
+        "en": "changeable",
+        "fr": "changeantes",
+        "pos": "形容詞",
+        "lemma": "changeant",
+        "cognate": "英語 change / 法 changer（変える）",
+        "ja": "変わりやすい、不安定な",
+        "note": "天候が変わりやすいことを表す際の定番形容詞です。"
       },
       "w30": {
-        "en": "vowed to",
-        "fr": "s'est engagé à",
-        "pos": "動詞句",
-        "lemma": "s'engager à",
-        "cognate": "",
-        "ja": "〜することを誓った",
-        "note": "vow + to不定詞で「〜することを強く誓う、約束する」を意味します。"
+        "en": "streaks",
+        "fr": "traverse à toute vitesse",
+        "pos": "動詞",
+        "lemma": "traverser",
+        "cognate": "なし",
+        "ja": "（光などが）筋を描いて高速で移動する",
+        "note": "動詞 streak は「すばやく筋を残して動く」の意味。フランス語では traverser à toute vitesse や fendre le ciel などで表現します。"
       },
       "w31": {
-        "en": "formidable",
-        "fr": "redoutable",
-        "pos": "形容詞",
-        "lemma": "redoutable",
-        "cognate": "英語の formidable と同形",
-        "ja": "手強い、恐ろしい",
-        "note": "英語の formidable は「手強い、圧倒的な」を意味しますが、仏語の formidable は通常「素晴らしい」を意味するため、「手強い」の意味では redoutable が使われます。"
+        "en": "differ in origin",
+        "fr": "diffèrent par leur origine",
+        "pos": "熟語（動詞 + 前置詞 + 名詞）",
+        "lemma": "différer",
+        "cognate": "英語 origin と仏語 origine は同語源",
+        "ja": "起源（由来）が異なる",
+        "note": "英語の differ in... は「〜の点で異なる」を意味し、フランス語では différer par... と表現します。"
       },
       "w32": {
-        "en": "relentless",
-        "fr": "implacable",
-        "pos": "形容詞",
-        "lemma": "implacable",
-        "cognate": "",
-        "ja": "容赦のない、執拗な",
-        "note": "攻撃や追及の手を緩めない徹底的な姿勢を表します。"
+        "en": "particles",
+        "fr": "particules",
+        "pos": "名詞",
+        "lemma": "particule",
+        "cognate": "英語 particle と仏語 particule は完全同語源",
+        "ja": "粒子、微粒子",
+        "note": "大気中に進入する塵やチリなどの微小な物質を指す科学用語です。"
       },
       "w33": {
-        "en": "pledged to",
-        "fr": "ont promis de",
-        "pos": "動詞句",
-        "lemma": "promettre de",
-        "cognate": "",
-        "ja": "〜することを誓約した・公約した",
-        "note": "pledge to DO で「〜すると誓う、公約する」という意味です。"
+        "en": "vaporise",
+        "fr": "se vaporisent",
+        "pos": "動詞",
+        "lemma": "se vaporiser",
+        "cognate": "英語 vaporise と仏語 vaporiser は同語源",
+        "ja": "蒸発する、気化する",
+        "note": "超高速摩擦の熱によって物質が「蒸発・消失する」様子を表します。フランス語では代行・再帰動詞 se vaporiser を用います。"
       },
       "w34": {
-        "en": "outgoing",
-        "fr": "sortant",
-        "pos": "形容詞",
-        "lemma": "sortant",
-        "cognate": "",
-        "ja": "退任する",
-        "note": "政治文脈で outgoing (prime minister) は「退任する（首相）」を意味し、仏語では sortant を用います。"
+        "en": "trails",
+        "fr": "traînées",
+        "pos": "名詞",
+        "lemma": "traînée",
+        "cognate": "英語 trail と仏語 traînée は関連語源（ラテン語 trahere 引きずる）",
+        "ja": "光の筋、痕跡",
+        "note": "「traînée de lumière」で流星が夜空に残す「光の尾・引き痕」を表現します。"
       },
       "w35": {
-        "en": "heckling",
-        "fr": "chahuts",
-        "pos": "名詞",
-        "lemma": "chahut",
-        "cognate": "",
-        "ja": "ヤジ、妨害発言",
-        "note": "演説などを妨害する大声でのヤジや野次馬行為のこと。"
+        "en": "unusual",
+        "fr": "inhabituels",
+        "pos": "形容詞",
+        "lemma": "inhabituel",
+        "cognate": "英語 usual と仏語 habituel は同語源",
+        "ja": "珍しい、変わっている",
+        "note": "通常の彗星由来の流星群とは異なる性質を持っていることを示しています。"
       },
       "w36": {
-        "en": "fraud",
-        "fr": "fraude",
+        "en": "traces",
+        "fr": "traces",
         "pos": "名詞",
-        "lemma": "fraude",
-        "cognate": "fraude",
-        "ja": "詐欺、不正、欺瞞",
-        "note": "英仏共通の語根を持つ単語です。"
+        "lemma": "trace",
+        "cognate": "英語 trace と仏語 trace は同語源",
+        "ja": "微量、形跡",
+        "note": "「contain traces of...」で「〜の微量な成分を含む」。仏語でも contenir des traces de... と同じ構文で使えます。"
       },
       "w37": {
-        "en": "spectrum",
-        "fr": "échiquier",
+        "en": "fireworks",
+        "fr": "feux d'artifice",
         "pos": "名詞",
-        "lemma": "échiquier",
-        "cognate": "spectre",
-        "ja": "（政治的）スペクトラム、分布範囲",
-        "note": "political spectrum（政治的立場）について、仏語では l'échiquier politique（政治盤）という表現も一般的です。"
+        "lemma": "feu d'artifice",
+        "cognate": "なし",
+        "ja": "花火",
+        "note": "フランス語では通常 feu d'artifice（直訳：人工の火）の複数形 les feux d'artifice を用います。"
       },
       "w38": {
-        "en": "jeers",
-        "fr": "huées",
-        "pos": "名詞（複数形）",
-        "lemma": "huée",
-        "cognate": "",
-        "ja": "あざけり、ブーイング",
-        "note": "cheers（歓声）の対義語として用いられる「嘲笑・ブーイング」です。"
+        "en": "radiate",
+        "fr": "rayonner",
+        "pos": "動詞",
+        "lemma": "rayonner",
+        "cognate": "英語 radiate と仏語 rayonner（rayon「光線」由来）は同系統",
+        "ja": "（放射状に）放たれる、広がる",
+        "note": "天文学において、流星群が夜空の「放射点（radiant）」を中心に放射状に飛び出して見える現像を表します。"
       },
       "w39": {
-        "en": "fell short of",
-        "fr": "n'ont pas atteint",
-        "pos": "動詞句",
-        "lemma": "ne pas atteindre",
-        "cognate": "",
-        "ja": "〜に達しなかった、〜に及ばなかった",
-        "note": "fall short of + 数量/目標 で「〜に届かない、不足する」の意味になります。"
-      },
-      "w40": {
-        "en": "abstaining",
-        "fr": "s'abstenant",
-        "pos": "動詞（分詞）",
-        "lemma": "s'abstenir",
-        "cognate": "abstenir",
-        "ja": "棄権する",
-        "note": "議決や投票などで「票を投じず棄権する」ことを指します。"
+        "en": "constellation",
+        "fr": "constellation",
+        "pos": "名詞",
+        "lemma": "constellation",
+        "cognate": "英語 constellation と仏語 constellation は完全同語源",
+        "ja": "星座",
+        "note": "ラテン語の con-（共に）+ stella（星）に由来する科学・天文学用語です。"
       }
     },
     "paragraphs": [
       {
-        "en_tagged": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and <w id='w1'>vowed</w> to \"change the course\" of the country, after his new minority government won a <w id='w2'>confidence vote</w> in parliament",
-        "fr_b2_tagged": "L'ancien chef de l'armée israélienne Gadi Eisenkot a remplacé Benyamin Netanyahou au poste de Premier ministre et <w id='w1'>a promis</w> de « changer de cap », après que son nouveau gouvernement minoritaire a remporté un <w id='w2'>vote de confiance</w> au parlement.",
-        "fr_a2_tagged": "L'ancien chef de l'armée d'Israël, Gadi Eisenkot, remplace Benyamin Netanyahou comme Premier ministre. Il <w id='w1'>a promis</w> de changer la direction du pays après un <w id='w2'>vote de confiance</w> gagné au parlement."
+        "en_tagged": "The Geminids are possibly one of the best <w id='w1'>meteor showers</w> visible under dark skies to the <w id='w2'>naked eye</w>, and peak in the next few days.",
+        "fr_b2_tagged": "Les Géminides sont probablement l'une des meilleures <w id='w1'>pluies de météores</w> visibles à l'<w id='w2'>œil nu</w> sous un ciel sombre, et atteindront leur apogée dans les prochains jours.",
+        "fr_a2_tagged": "Les Géminides sont une très belle <w id='w1'>pluie de météores</w>. On peut les voir à l'<w id='w2'>œil nu</w> dans la nuit. Le maximum sera dans quelques jours."
       },
       {
-        "en_tagged": "Eisenkot and his <w id='w3'>fragile coalition</w> of right-wing, ultra-Orthodox Jewish, centrist and left parties won 58 votes in support, six weeks after Israel's <w id='w4'>inconclusive</w> general election.",
-        "fr_b2_tagged": "Eisenkot et sa <w id='w3'>coalition fragile</w> de partis de droite, ultra-orthodoxes, du centre et de gauche ont obtenu 58 voix, six semaines après des législatives <w id='w4'>non concluantes</w> en Israël.",
-        "fr_a2_tagged": "Eisenkot et sa <w id='w3'>coalition fragile</w> de droite, du centre et de gauche ont eu 58 votes, six semaines après des élections <w id='w4'>non concluantes</w>."
+        "en_tagged": "This year there will be minimal moonlight interference expected during the peak period from 13 - 14 December.",
+        "fr_b2_tagged": "Cette année, peu de perturbations dues à la lumière lunaire sont attendues pendant la période de pic du 13 au 14 décembre.",
+        "fr_a2_tagged": "Cette année, la lumière de la lune ne va pas beaucoup gêner entre le 13 et le 14 décembre."
       },
       {
-        "en_tagged": "He told a sometimes <w id='w5'>fractious</w> session of the Knesset on Thursday that Netanyahu's government had not delivered and it was time to heal divisions in Israeli society.",
-        "fr_b2_tagged": "Il a déclaré jeudi lors d'une session parfois <w id='w5'>agitée</w> de la Knesset que le gouvernement de Netanyahou n'avait pas tenu ses promesses et qu'il était temps de guérir les divisions.",
-        "fr_a2_tagged": "Jeudi, durant une réunion <w id='w5'>agitée</w> à la Knesset, il a dit que le gouvernement précédent a échoué et qu'il faut réunir les Israéliens."
+        "en_tagged": "A <w id='w3'>waxing crescent moon</w> will set around 21:20 GMT in the UK, leaving dark skies for the main hours after midnight when more should be visible.",
+        "fr_b2_tagged": "Un <w id='w3'>premier croissant de lune</w> se couchera vers 21h20 GMT au Royaume-Uni, laissant un ciel sombre pour les heures principales après minuit, moment où davantage d'étoiles devraient être visibles.",
+        "fr_a2_tagged": "Un petit <w id='w3'>croissant de lune</w> va se coucher vers 21h20 GMT au Royaume-Uni. Le ciel sera bien noir après minuit."
       },
       {
-        "en_tagged": "In a <w id='w6'>combative</w> response, Netanyahu - Israel's longest-serving PM - praised his own record and accused Eisenkot of being dishonest and <w id='w7'>in league with</w> extremists.",
-        "fr_b2_tagged": "Dans une réponse <w id='w6'>combative</w>, Netanyahou — le Premier ministre le plus ancien d'Israël — a vanté son propre bilan et a accusé Eisenkot d'être malhonnête et <w id='w7'>de connivence avec</w> des extrémistes.",
-        "fr_a2_tagged": "Dans une réponse <w id='w6'>combative</w>, Netanyahou a défendu son travail. Il a dit qu'Eisenkot est menteur et <w id='w7'>de connivence avec</w> des extrémistes."
+        "en_tagged": "They are generally very bright, with up to 120 meteors or <w id='w4'>shooting stars</w> per hour, making them easy to spot if the weather conditions allow.",
+        "fr_b2_tagged": "Elles sont généralement très brillantes, avec jusqu'à 120 météores ou <w id='w4'>étoiles filantes</w> par heure, ce qui les rend faciles à repérer si les conditions météorologiques le permettent.",
+        "fr_a2_tagged": "Elles sont très brillantes. On peut voir jusqu'à 120 météores ou <w id='w4'>étoiles filantes</w> par heure si la météo est bonne."
       },
       {
-        "en_tagged": "Eisenkot, 66, is the son of working class Moroccan Jewish immigrants, and the country's first Mizrahi prime minister - a Jew with roots elsewhere in the Middle East or in North Africa.",
-        "fr_b2_tagged": "Eisenkot, 66 ans, est le fils d'immigrants juifs marocains de la classe ouvrière et le premier Premier ministre mizrahi du pays — un Juif ayant des racines au Moyen-Orient ou en Afrique du Nord.",
-        "fr_a2_tagged": "Eisenkot a 66 ans. Ses parents sont des immigrants juifs du Maroc. Il est le premier Premier ministre mizrahi d'Israël."
+        "en_tagged": "Unfortunately, however, the weather doesn't look very <w id='w5'>favourable</w> for those wanting to catch the peak this year.",
+        "fr_b2_tagged": "Malheureusement, la météo ne semble pas très <w id='w5'>favorable</w> pour ceux qui souhaitent observer le pic cette année.",
+        "fr_a2_tagged": "Malheureusement, le temps ne sera pas très <w id='w5'>favorable</w> cette année pour tout voir."
       },
       {
-        "en_tagged": "\"Israel needs new leadership that will close the chapter of October 7, of rupture and division, and begin a new chapter in Israel's history,\" Eisenkot said in a speech that saw persistent <w id='w8'>heckling</w> from right-wing lawmakers.",
-        "fr_b2_tagged": "« Israël a besoin d'une nouvelle direction qui fermera le chapitre du 7 octobre, de la rupture et de la division », a déclaré Eisenkot lors d'un discours interrompu par des <w id='w8'>huées</w> de députés de droite.",
-        "fr_a2_tagged": "« Israël a besoin d'un nouveau chef pour oublier le 7 octobre et la division », a dit Eisenkot pendant son discours, malgré les <w id='w8'>huées</w> des députés."
+        "en_tagged": "<w id='w6'>Weather fronts</w> crossing the UK on Sunday night will bring plenty of cloud and rain to a number of areas. A few early cloud breaks are possible though in the far south, and potentially later in north-west Scotland.",
+        "fr_b2_tagged": "Des <w id='w6'>fronts météorologiques</w> traversant le Royaume-Uni dimanche soir apporteront de nombreux nuages et de la pluie dans plusieurs régions. De rares éclaircies précoces sont toutefois possibles dans l'extrême sud, et potentiellement plus tard dans le nord-ouest de l'Écosse.",
+        "fr_a2_tagged": "Des <w id='w6'>fronts nuageux</w> vont apporter de la pluie dimanche soir au Royaume-Uni. Mais quelques éclaircies sont possibles dans le sud et en Écosse."
       },
       {
-        "en_tagged": "His government is expected to act swiftly to <w id='w9'>crack down on</w> extremist settler violence against Palestinians in the occupied West Bank and show more flexibility on advancing a peace plan for post-war Gaza.",
-        "fr_b2_tagged": "Son gouvernement devrait agir rapidement pour <w id='w9'>réprimer</w> la violence des colons extrémistes contre les Palestiniens en Cisjordanie occupée et faire preuve de plus de flexibilité pour la paix à Gaza.",
-        "fr_a2_tagged": "Son gouvernement veut agir vite pour <w id='w9'>réprimer</w> les violences des colons en Cisjordanie et chercher la paix à Gaza."
+        "en_tagged": "The Geminids though are visible until 20 December, so <w id='w7'>keep an eye on</w> the <w id='w8'>forecast</w> for later in the week . With highly <w id='w9'>changeable</w> conditions expected, conditions could improve in some areas.",
+        "fr_b2_tagged": "Les Géminides restent cependant visibles jusqu'au 20 décembre, alors <w id='w7'>gardez un œil sur</w> les <w id='w8'>prévisions</w> pour la fin de la semaine. Avec des conditions très <w id='w9'>changeantes</w> attendues, la situation pourrait s'améliorer dans certaines régions.",
+        "fr_a2_tagged": "Les Géminides sont visibles jusqu'au 20 décembre. Il faut donc <w id='w7'>surveiller</w> la <w id='w8'>météo</w>. Le temps est très <w id='w9'>changeant</w>, il peut s'améliorer par endroits."
       },
       {
-        "en_tagged": "On the world stage, Eisenkot says he will try to <w id='w10'>mend</w> frayed ties with Israel's allies.",
-        "fr_b2_tagged": "Sur la scène internationale, Eisenkot dit qu'il cherchera à <w id='w10'>réparer</w> les liens effilochés avec les alliés d'Israël.",
-        "fr_a2_tagged": "Dans le monde, Eisenkot dit qu'il va essayer de <w id='w10'>réparer</w> les relations avec les alliés d'Israël."
+        "en_tagged": "Check the latest conditions with The Met Office's UK Cloud Cover Map , external and the BBC Weather app .",
+        "fr_b2_tagged": "Consultez les dernières conditions sur la carte de couverture nuageuse du Met Office du Royaume-Uni (lien externe) et sur l'application BBC Weather.",
+        "fr_a2_tagged": "Regardez les dernières infos sur la carte du Met Office et sur l'application BBC Weather."
       },
       {
-        "en_tagged": "The incoming prime minister said he has heard the \"concerns\" of Israel's global allies - particularly from the US - and <w id='w30'>vowed to</w> \"strengthen the special relationship between our two countries, a relationship founded on shared values\".",
-        "fr_b2_tagged": "Le Premier ministre entrant a déclaré avoir entendu les « inquiétudes » des alliés mondiaux d'Israël – en particulier des États-Unis – et <w id='w30'>s'est engagé à</w> « renforcer la relation spéciale entre nos deux pays, une relation fondée sur des valeurs partagées ».",
-        "fr_a2_tagged": "Le nouveau Premier ministre a dit qu'il a entendu les inquiétudes des alliés d'Israël, surtout les États-Unis. Il a <w id='w30'>promis de</w> renforcer la relation spéciale entre les deux pays, une relation basée sur des valeurs communes."
+        "en_tagged": "A meteor from the Geminid Meteor shower <w id='w30'>streaks</w> across the night sky past the star Sirius",
+        "fr_b2_tagged": "Un météore de la pluie d'étoiles filantes des Géminides <w id='w30'>traverse</w> le ciel nocturne à toute vitesse en passant près de l'étoile Sirius.",
+        "fr_a2_tagged": "Un météore des Géminides <w id='w30'>traverse</w> le ciel de nuit près de l'étoile Sirius."
       },
       {
-        "en_tagged": "But he will face <w id='w31'>formidable</w> opposition. Netanyahu has already been <w id='w32'>relentless</w> in his attacks on Arab-majority parties, and his far-right partners have <w id='w33'>pledged to</w> bring down the new government with protests.",
-        "fr_b2_tagged": "Mais il fera face à une opposition <w id='w31'>redoutable</w>. Nétanyahou s'est déjà montré <w id='w32'>implacable</w> dans ses attaques contre les partis à majorité arabe, et ses partenaires d'extrême droite ont <w id='w33'>promis de</w> faire tomber le nouveau gouvernement par des manifestations.",
-        "fr_a2_tagged": "Mais il aura une opposition très <w id='w31'>forte</w>. Nétanyahou continue ses attaques <w id='w32'>sans relâche</w> contre les partis arabes, et ses alliés d'extrême droite ont <w id='w33'>promis de</w> faire tomber ce nouveau gouvernement avec des manifestations."
+        "en_tagged": "They <w id='w31'>differ in origin</w> to most meteor showers which are caused by comets. Instead they are created by material from an asteroid known as 3200 Phaethon.",
+        "fr_b2_tagged": "Elles <w id='w31'>diffèrent par leur origine</w> de la plupart des pluies de météores, qui sont causées par des comètes. Au lieu de cela, elles sont créées par des fragments d'un astéroïde connu sous le nom de 3200 Phaéton.",
+        "fr_a2_tagged": "Elles <w id='w31'>ont une origine différente</w> des autres pluies de météores qui viennent de comètes. Elles viennent d'un astéroïde appelé 3200 Phaéton."
       },
       {
-        "en_tagged": "In his <w id='w34'>outgoing</w> statement as prime minister - which was also interrupted several times by <w id='w35'>heckling</w> - Netanyahu attacked Eisenkot's coalition, referring to it as a \"government of <w id='w36'>fraud</w> and lies\".",
-        "fr_b2_tagged": "Dans sa déclaration de Premier ministre <w id='w34'>sortant</w> – qui a également été interrompue à plusieurs reprises par des <w id='w35'>chahuts</w> – Nétanyahou a attaqué la coalition d'Eisenkot, la qualifiant de « gouvernement de <w id='w36'>fraude</w> et de mensonges ».",
-        "fr_a2_tagged": "Dans son dernier discours de Premier ministre <w id='w34'>sortant</w> – aussi interrompu plusieurs fois par des <w id='w35'>cris de protestation</w> – Nétanyahou a attaqué la coalition d'Eisenkot, en disant que c'est un « gouvernement de <w id='w36'>fraude</w> et de mensonges »."
+        "en_tagged": "As the <w id='w32'>particles</w> enter our atmosphere, at speeds to up to 150,000mph (241,000km/h) they <w id='w33'>vaporise</w>, creating the brief <w id='w34'>trails</w> of light that we see in the night sky.",
+        "fr_b2_tagged": "Lorsque ces <w id='w32'>particules</w> pénètrent dans notre atmosphère à des vitesses atteignant 241 000 km/h, elles <w id='w33'>se vaporisent</w>, créant les brèves <w id='w34'>traînées</w> lumineuses que nous observons dans le ciel nocturne.",
+        "fr_a2_tagged": "Quand les <w id='w32'>particules</w> entrent dans l'atmosphère très vite, elles <w id='w33'>se vaporisent</w> et font de courtes <w id='w34'>traînées</w> de lumière dans le ciel."
       },
       {
-        "en_tagged": "\"I will lead you in a daily struggle against this bad, dangerous left-wing government to bring it down, and with God's help, it will happen much sooner than you think,\" Netanyahu told lawmakers.",
-        "fr_b2_tagged": "« Je vous mènerai dans une lutte quotidienne contre ce mauvais et dangereux gouvernement de gauche pour le faire tomber, et avec l'aide de Dieu, cela arrivera bien plus tôt que vous ne le pensez », a déclaré Nétanyahou aux parlementaires.",
-        "fr_a2_tagged": "« Je vais mener un combat tous les jours contre ce mauvais et dangereux gouvernement de gauche pour le faire tomber. Avec l'aide de Dieu, cela va arriver beaucoup plus vite que vous ne le pensez », a dit Nétanyahou aux députés."
+        "en_tagged": "The meteors are also <w id='w35'>unusual</w> because they are multi-coloured, although most often appearing as streaks of white light, they can also be yellow and a few will be green, red and blue.",
+        "fr_b2_tagged": "Ces météores sont également <w id='w35'>inhabituels</w> en raison de leurs multiples couleurs ; bien qu'ils apparaissent le plus souvent sous forme de traits de lumière blanche, ils peuvent aussi être jaunes, voire verts, rouges ou bleus.",
+        "fr_a2_tagged": "Ces météores sont aussi <w id='w35'>spéciaux</w> parce qu'ils ont plusieurs couleurs : souvent blancs, ils peuvent aussi être jaunes, verts, rouges ou bleus."
       },
       {
-        "en_tagged": "Eisenkot's coalition comprises of support from across Israel's political <w id='w37'>spectrum</w>: the right-wing Yisrael Beiteinu party, the left-wing Democrats, the centrist Yesh Atid and Beyachad parties, and the ultra-Orthodox UTJ.",
-        "fr_b2_tagged": "La coalition d'Eisenkot bénéficie d'un soutien issu de l'ensemble de l'<w id='w37'>échiquier</w> politique israélien : le parti de droite Yisrael Beiteinu, les Démocrates de gauche, les partis centristes Yesh Atid et Beyachad, ainsi que le parti ultra-orthodoxe UTJ.",
-        "fr_a2_tagged": "La coalition d'Eisenkot rassemble des partis de tout le <w id='w37'>spectre</w> politique d'Israël : la droite, la gauche, le centre et les religieux ultra-orthodoxes."
+        "en_tagged": "This is because they contain <w id='w36'>traces</w> of metals including sodium and calcium, which are also used to make <w id='w37'>fireworks</w> colourful.",
+        "fr_b2_tagged": "Cela s'explique par le fait qu'ils contiennent des <w id='w36'>traces</w> de métaux comme le sodium et le calcium, également utilisés pour colorer les <w id='w37'>feux d'artifice</w>.",
+        "fr_a2_tagged": "C'est parce qu'ils ont des <w id='w36'>traces</w> de métaux comme le sodium et le calcium, comme dans les <w id='w37'>feux d'artifice</w>."
       },
       {
-        "en_tagged": "Voting was repeatedly delayed as arguments appeared to break out, while individual votes were frequently greeted with cheers or <w id='w38'>jeers</w>.",
-        "fr_b2_tagged": "Le vote a été retardé à plusieurs reprises en raison de disputes qui ont éclaté, tandis que les votes individuels étaient fréquemment accueillis par des applaudissements ou des <w id='w38'>huées</w>.",
-        "fr_a2_tagged": "Le vote a été retardé plusieurs fois à cause de disputes. Les votes de chaque personne étaient souvent accueillis par des bravos ou des <w id='w38'>moqueries</w>."
+        "en_tagged": "A Geminid meteor enters the Earth's atmosphere past the two bright stars, known as Castor and Pollux",
+        "fr_b2_tagged": "Un météore des Géminides pénètre dans l'atmosphère terrestre en passant à côté de deux étoiles brillantes, connues sous le nom de Castor et Pollux.",
+        "fr_a2_tagged": "Un météore des Géminides entre dans l'atmosphère près de deux étoiles très brillantes, Castor et Pollux."
       },
       {
-        "en_tagged": "Votes <w id='w39'>fell short of</w> the 61 needed out of 120 parliamentary seats to secure an outright majority, with 50 Knesset members voting against Eisenkot's bloc and 11 <w id='w40'>abstaining</w>. This means Eisenkot will lead a minority government.",
-        "fr_b2_tagged": "Les voix <w id='w39'>n'ont pas atteint</w> le seuil des 61 sièges requis sur 120 pour obtenir une majorité absolue, 50 membres de la Knesset ayant voté contre le bloc d'Eisenkot et 11 s'<w id='w40'>abstenant</w>. Cela signifie qu'Eisenkot dirigera un gouvernement minoritaire.",
-        "fr_a2_tagged": "Les votes <w id='w39'>étaient inférieurs aux</w> 61 voix nécessaires sur 120 pour avoir une majorité absolue. 50 députés ont voté contre le bloc d'Eisenkot et 11 se sont <w id='w40'>abstenus</w>. Cela veut dire qu'Eisenkot va diriger un gouvernement minoritaire."
+        "en_tagged": "The Geminids get their name because they appear to <w id='w38'>radiate</w> from near the bright star Castor in the <w id='w39'>constellation</w> of Gemini.",
+        "fr_b2_tagged": "Les Géminides tirent leur nom du fait qu'elles semblent <w id='w38'>rayonner</w> depuis un point proche de la brillante étoile Castor, située dans la <w id='w39'>constellation</w> des Gémeaux.",
+        "fr_a2_tagged": "Les Géminides s'appellent comme ça parce qu'elles semblent <w id='w38'>partir</w> de l'étoile brillante Castor, dans la <w id='w39'>constellation</w> des Gémeaux."
       }
     ],
     "expressions": [
       {
-        "en_phrase": "ousted as",
-        "academic_alt": "deposed from one's position as",
-        "fr_phrase": "évincé de",
-        "cognate_hint": "英語の oust とフランス語の ôter（取り除く）は語源的な繋がりがあります。",
-        "ja_explanation": "「（職位・地位から）追放される、失脚する」という意味。政治報道や高位職の交代などで頻出する重要動詞です。"
+        "en_phrase": "minimal interference",
+        "academic_alt": "negligible disruption",
+        "fr_phrase": "une interférence minimale",
+        "cognate_hint": "interference (英) ＝ interférence (仏)",
+        "ja_explanation": "「最小限の妨害・干渉」。月光などが観測を妨げない状態を表します。学術論文では実験データや自然現象への影響が極めて小さいことを表現する際、negligible disruption などと言い換えることができます。"
       },
       {
-        "en_phrase": "fragile coalition",
-        "academic_alt": "precarious political alliance",
-        "fr_phrase": "coalition fragile",
-        "cognate_hint": "fragile（英/仏で同形、仏語発音は「フラジル」）、coalition（英/仏共通語幹）。",
-        "ja_explanation": "「脆弱な連立政権」。政権基盤が不安定な政治状態を描写する際のアカデミック・ニュース語彙です。"
+        "en_phrase": "keep an eye on",
+        "academic_alt": "closely monitor",
+        "fr_phrase": "garder un œil sur",
+        "cognate_hint": "eye (英) ＝ œil (仏)",
+        "ja_explanation": "「〜を注視する、警戒・確認を続ける」。天気予報などの変動を観察する日常表現ですが、学術的文脈では closely monitor や observe continuously に置き換えられます。"
       },
       {
-        "en_phrase": "mend frayed ties",
-        "academic_alt": "reconstitute strained bilateral relations",
-        "fr_phrase": "réparer des liens détériorés",
-        "cognate_hint": "mend は仏語の réparer（英: repair と同源）、tie は仏語の lien（英: link に相当）にあたります。",
-        "ja_explanation": "「悪化した関係を修復する」。frayed（擦り切れた）は人間関係や外交関係の緊張を比喩的に表現するのに好まれます。"
+        "en_phrase": "differ in origin",
+        "academic_alt": "have distinct origins",
+        "fr_phrase": "différer par leur origine",
+        "cognate_hint": "origin (英) ＝ origine (仏) / differ (英) ＝ différer (仏)",
+        "ja_explanation": "「起源が異なる」。天体や物質の分類・比較において極めて重要な定型句です。名詞句として have distinct origins や diverge in provenance と書くとよりアカデミックになります。"
       },
       {
-        "en_phrase": "crack down on",
-        "academic_alt": "enforce strict repressive measures against",
-        "fr_phrase": "sévir contre",
-        "cognate_hint": "sévir は英語の severe（厳しい）と同根のフランス語動詞です。",
-        "ja_explanation": "「〜を厳しく取り締まる、断固たる措置をとる」。不法行為や暴力行為に対する政府の強硬姿勢を示す句動詞です。"
+        "en_phrase": "traces of metals",
+        "academic_alt": "trace amounts of metallic elements",
+        "fr_phrase": "des traces de métaux",
+        "cognate_hint": "trace (英) ＝ trace (仏) / metal (英) ＝ métal (仏)",
+        "ja_explanation": "「微量の金属」。化学分析や天体物理学で、主成分以外に微量に含まれる元素（trace elements）を説明する際に多用される必須表現です。"
       }
     ],
     "slash_reading": [
       {
-        "fr_original": "Le nouveau gouvernement d'Eisenkot a remporté le vote de confiance au parlement.",
-        "en_meaning": "Eisenkot's new government won the vote of confidence in parliament.",
-        "ja_meaning": "アイゼンコット氏の新しい政府は議会で信任投票に勝利しました。",
+        "fr_original": "Le ciel sombre permettra d'observer les météores après minuit.",
+        "en_meaning": "The dark sky will make it possible to observe the meteors after midnight.",
+        "ja_meaning": "暗い空のおかげで、午前0時過ぎに流星を観察できるでしょう。",
         "chunks": [
           {
             "role": "S",
-            "text": "Le nouveau gouvernement d'Eisenkot",
-            "note": "主語：アイゼンコットの新しい政府"
+            "text": "Le ciel sombre",
+            "note": "主語：暗い空は"
           },
           {
             "role": "V",
-            "text": "a remporté",
-            "note": "動詞：助動詞 avoir + 過去分詞 remporté（複合過去形「勝ち取った」）"
+            "text": "permettra",
+            "note": "動詞：〜を可能にするだろう（permettreの単純将来形）"
           },
           {
             "role": "O",
-            "text": "le vote de confiance",
-            "note": "目的語：信任投票"
+            "text": "d'observer les météores",
+            "note": "目的語：流星を観察することを"
           },
           {
             "role": "M",
-            "text": "au parlement",
-            "note": "前置詞句（場所）：議会で"
+            "text": "après minuit",
+            "note": "修飾語：午前0時過ぎに"
           }
         ],
         "verbs": [
           {
-            "word": "a remporté",
-            "lemma": "remporter",
-            "tense": "複合過去（passé composé）",
-            "meaning": "勝ち取る、獲得する"
+            "word": "permettra",
+            "lemma": "permettre",
+            "tense": "単純将来形",
+            "meaning": "許可する、可能にする"
+          },
+          {
+            "word": "observer",
+            "lemma": "observer",
+            "tense": "不定詞（原形）",
+            "meaning": "観察する"
           }
         ]
       },
       {
-        "fr_original": "Eisenkot veut réparer les relations détériorées avec les alliés d'Israël.",
-        "en_meaning": "Eisenkot wants to repair the strained relations with Israel's allies.",
-        "ja_meaning": "アイゼンコット氏はイスラエルの同盟国との悪化した関係を修復したいと考えています。",
+        "fr_original": "Ces particules émettent des couleurs en traversant l'atmosphère.",
+        "en_meaning": "These particles emit colors as they cross the atmosphere.",
+        "ja_meaning": "これらの粒子は大気を通過する際に色彩を放ちます。",
         "chunks": [
           {
             "role": "S",
-            "text": "Eisenkot",
-            "note": "主語：アイゼンコット氏"
+            "text": "Ces particules",
+            "note": "主語：これらの粒子は"
           },
           {
             "role": "V",
-            "text": "veut réparer",
-            "note": "動詞部：助動詞的動詞 vouloir（〜したい） + 原形動詞 réparer（修復する）"
+            "text": "émettent",
+            "note": "動詞：〜を放つ（émettreの現在形）"
           },
           {
             "role": "O",
-            "text": "les relations détériorées",
-            "note": "目的語：悪化した関係"
+            "text": "des couleurs",
+            "note": "目的語：色彩を"
           },
           {
             "role": "M",
-            "text": "avec les alliés d'Israël",
-            "note": "前置詞句：イスラエルの同盟国とともに"
+            "text": "en traversant l'atmosphère",
+            "note": "修飾語：大気を通過しながら（ジェロンディフ）"
           }
         ],
         "verbs": [
           {
-            "word": "veut",
-            "lemma": "vouloir",
-            "tense": "直説法現在（présent）",
-            "meaning": "〜したい、望む"
+            "word": "émettent",
+            "lemma": "émettre",
+            "tense": "現在形",
+            "meaning": "放つ、排出する"
           },
           {
-            "word": "réparer",
-            "lemma": "réparer",
-            "tense": "不定詞（infinitif）",
-            "meaning": "修復する、直す"
+            "word": "traversant",
+            "lemma": "traverser",
+            "tense": "現在分詞（ジェロンディフ）",
+            "meaning": "横切る、通過する"
           }
         ]
       }
     ],
     "travel_apps": [
       {
-        "from_news_fr": "vote de confiance",
-        "from_news_ja": "信任投票（confiance = 信頼、確信）",
-        "situation": "フランス旅行中、観光案内所やホテルの案内で確認したい時",
-        "travel_fr": "J'ai confiance en votre recommandation pour ce restaurant.",
-        "travel_ja": "このレストランに関するあなたのおすすめを信頼しています。",
-        "tip": "confiance（信頼）は旅行会話でも頻出です。'J'ai confiance en ~' （〜を信頼・信用している）という表現で感謝や納得を伝えられます。"
+        "from_news_fr": "garder un œil sur",
+        "from_news_ja": "〜に気を配る、目を光らせる",
+        "situation": "パリのカフェや駅で隣の人に荷物を少し見ていてほしいとき",
+        "travel_fr": "Pouvez-vous garder un œil sur ma valise, s'il vous plaît ?",
+        "travel_ja": "すみません、私のスーツケースを少し見ていてもらえますか？",
+        "tip": "荷物から一時的に目を離す際、隣の客や店員に頼む時の定番フレーズです。"
       },
       {
-        "from_news_fr": "réparer",
-        "from_news_ja": "修復する、修理する",
-        "situation": "旅行中にスーツケースや靴、メガネなどが破損した際",
-        "travel_fr": "Est-il possible de réparer ma valise avant ce soir ?",
-        "travel_ja": "今晩までに私のスーツケースを修理することは可能ですか？",
-        "tip": "ホテルのコンシェルジュや街の修理店で 'réparer'（修理する）を使えば、急なトラブルにもスムーズに対応してもらえます。"
+        "from_news_fr": "les conditions météo",
+        "from_news_ja": "気象条件、天気",
+        "situation": "屋外ツアーや船の運行状況を確認したいとき",
+        "travel_fr": "Est-ce que la visite est maintenue malgré les conditions météo ?",
+        "travel_ja": "このお天気ですが、ツアーは予定通り開催されますか？",
+        "tip": "météo は météorologique の略語で、日常会話や旅行先で天気の話をする時に最もよく使われます。"
       }
     ],
     "quiz": {
       "q1": {
-        "question": "The new prime minister promised to _____ unlawful activities in the region to restore stability.",
+        "question": "Researchers will closely _____ the weather forecast to determine the best window for observation.",
         "options": [
-          "crack down on",
-          "mend ties with",
-          "win confidence in",
-          "fall short of"
+          "keep an eye on",
+          "give a hand to",
+          "turn a blind eye to",
+          "make sense of"
         ],
         "answer": 0,
-        "explanation": "「〜を厳しく取り締まる」を意味する 'crack down on' が文脈上最も適切です。"
+        "explanation": "「keep an eye on（〜を注視する、見守る）」が正解です。学術文脈の言い換えとしては「closely monitor」が同義となります。"
       },
       "q2": {
-        "question": "フランス語のニュースで使われる 'gouvernement' の意味として適切なものはどれですか？",
+        "question": "ニュース本文で言及された天体現象に関連するフランス語の単語 'ciel' の意味として正しいものはどれですか？",
         "options": [
-          "議会",
-          "政府",
-          "裁判所",
-          "選挙"
+          "海",
+          "空",
+          "星",
+          "雲"
         ],
         "answer": 1,
-        "explanation": "gouvernement は英語の government と同源のフランス語で「政府」を意味します。"
+        "explanation": "「ciel（シエル）」はフランス語で「空」を意味します（英語の sky）。"
       },
       "q3": {
-        "prompt": "記事のテーマ（政権交代や外交関係の修復）に関連して、学術的トーンの英文を1文作成してください。",
-        "model_answer": "The formation of a fragile coalition government necessitates strategic diplomacy to mend frayed ties with key international allies.",
-        "notes": "「fragile coalition government（脆弱な連立政権）」や「mend frayed ties（悪化した関係を修復する）」といった表現を組み込み、学術的・分析的なトーンでまとめています。"
+        "prompt": "ふたご座流星群の起源（小惑星由来であること）と特徴（金属成分による色彩）について、学術的な英語で1文で説明してください。",
+        "model_answer": "Unlike the majority of meteor showers that originate from comets, the Geminids derive from an asteroid, exhibiting distinctive multi-colored trails caused by trace metallic elements.",
+        "notes": "「originate from（〜から生じる）」「derive from（〜に由来する）」「trace metallic elements（微量の金属元素）」など、英検準1級〜1級で好まれるアカデミックな語彙を用いて因果関係を論理的に表現しています。"
       }
     }
   }
