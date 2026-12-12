@@ -1,0 +1,400 @@
+{
+  "date": "2026-12-13",
+  "category": "Military & Geopolitics",
+  "source": "BBC World",
+  "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+  "lesson": {
+    "title_en": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+    "title_fr": "Une explosion dans une usine d'explosifs en Serbie fait 11 morts et plus de 1 700 blessés",
+    "vocab": {
+      "w1": {
+        "en": "catastrophe",
+        "fr": "catastrophe",
+        "pos": "名詞",
+        "lemma": "catastrophe",
+        "cognate": "英語 catastrophe と同源",
+        "ja": "大惨事、壊滅的被害",
+        "note": "ギリシャ語の katastrophē（破滅）に由来し、英仏ともに「悲劇的大惨事」を指す同形同義語です。"
+      },
+      "w2": {
+        "en": "blast",
+        "fr": "explosion",
+        "pos": "名詞",
+        "lemma": "explosion",
+        "cognate": "英語 explosion と同源",
+        "ja": "爆発、爆風",
+        "note": "英語 blast は「爆風・突風・爆破」を意味します。仏語では explosion（爆発）や souffle（爆風）が相当します。"
+      },
+      "w3": {
+        "en": "evacuation",
+        "fr": "évacuation",
+        "pos": "名詞",
+        "lemma": "évacuation",
+        "cognate": "英語 evacuation と同源",
+        "ja": "避難、立ち退き",
+        "note": "ラテン語 evacuare（空にする）に由来。危険区域からの人々の移動・避難を表します。"
+      },
+      "w4": {
+        "en": "state of emergency",
+        "fr": "état d'urgence",
+        "pos": "名詞句",
+        "lemma": "état d'urgence",
+        "cognate": "直訳「緊急事態の状態」",
+        "ja": "非常事態宣言、緊急事態",
+        "note": "英語の state of emergency に対応する仏語の定型表現です。"
+      },
+      "w5": {
+        "en": "detonations",
+        "fr": "détonations",
+        "pos": "名詞",
+        "lemma": "détonation",
+        "cognate": "英語 detonation と同源",
+        "ja": "爆発、起爆、大爆音",
+        "note": "化学的・物理的な急激な起爆およびそれに伴う衝撃音を指す名詞です。"
+      },
+      "w6": {
+        "en": "seismic",
+        "fr": "sismique",
+        "pos": "形容詞",
+        "lemma": "sismique",
+        "cognate": "ギリシャ語 seismos（地震）に由来",
+        "ja": "地震の、地震による",
+        "note": "英語 seismic（スペルに e を含む）に対し、仏語は sismique（i で始まる）となる点に注意してください。"
+      },
+      "w7": {
+        "en": "investigated",
+        "fr": "fait l'objet d'une enquête",
+        "pos": "動詞（過去分詞）",
+        "lemma": "enquêter",
+        "cognate": "英語 investigation と同源",
+        "ja": "調査される",
+        "note": "英語 investigate は仏語で「調査対象となる（faire l'objet d'une enquête）」や動詞 enquêter で表現されます。"
+      },
+      "w8": {
+        "en": "ruling out",
+        "fr": "excluant",
+        "pos": "句動詞",
+        "lemma": "exclure",
+        "cognate": "英語 exclude（除外する）と同源",
+        "ja": "〜を否定する、除外する",
+        "note": "rule out は可能性を「除外する」という意味の英句動詞。仏語では exclure を使用します。"
+      },
+      "w9": {
+        "en": "sabotage",
+        "fr": "sabotage",
+        "pos": "名詞",
+        "lemma": "sabotage",
+        "cognate": "仏語 sabotage から英語に借用",
+        "ja": "サボタージュ、破壊工作",
+        "note": "フランス語の sabot（木靴）に由来する語で、意図的な破壊行為・妨害工作を指します。"
+      },
+      "w10": {
+        "en": "death toll",
+        "fr": "bilan des morts",
+        "pos": "名詞句",
+        "lemma": "bilan",
+        "cognate": "なし",
+        "ja": "死亡者数、犠牲者数",
+        "note": "災害や事故における犠牲者数を指します。仏語では bilan des morts や nombre de victimes と言います。"
+      },
+      "w30": {
+        "en": "shattered",
+        "fr": "brisé",
+        "pos": "形容詞",
+        "lemma": "briser",
+        "cognate": "なし",
+        "ja": "粉々に砕けた",
+        "note": "shatterはガラスや陶器などが激しく粉々に割れる状態を表します。"
+      },
+      "w31": {
+        "en": "evacuating",
+        "fr": "évacuaient",
+        "pos": "動詞",
+        "lemma": "évacuer",
+        "cognate": "évacuer（英語のevacuateと同源）",
+        "ja": "避難させていた、避難していた",
+        "note": "災害や危険の際に建物や地域から安全な場所へ退避することを意味します。"
+      },
+      "w32": {
+        "en": "injury",
+        "fr": "blessure",
+        "pos": "名詞",
+        "lemma": "blessure",
+        "cognate": "なし",
+        "ja": "怪我、負傷",
+        "note": "without injury で「怪我なしで、無傷で」という意味になります。"
+      },
+      "w33": {
+        "en": "terrifying",
+        "fr": "terrifiant",
+        "pos": "形容詞",
+        "lemma": "terrifier",
+        "cognate": "terrifiant（英語のterrifyingと同源）",
+        "ja": "恐ろしい、恐怖を感じさせる",
+        "note": "強烈な恐怖を引き起こすような状況や体験に使われます。"
+      },
+      "w34": {
+        "en": "site",
+        "fr": "site",
+        "pos": "名詞",
+        "lemma": "site",
+        "cognate": "site（英語のsiteと同源）",
+        "ja": "現場、敷地",
+        "note": "事故や事件、建設などの特定の「場所・現場」を表します。"
+      },
+      "w35": {
+        "en": "densely populated",
+        "fr": "densément peuplée",
+        "pos": "形容詞句",
+        "lemma": "densément peuplé",
+        "cognate": "populé / populated",
+        "ja": "人口密集した",
+        "note": "densely（高密度に）+ populated（住民がいる）の構成で「人口密度が高い」ことを意味します。"
+      },
+      "w36": {
+        "en": "process",
+        "fr": "assimiler",
+        "pos": "動詞",
+        "lemma": "assimiler",
+        "cognate": "process / processus",
+        "ja": "（ショックや出来事を）受け止める、整理する",
+        "note": "精神的ショックや大きな出来事を時間とともに「理解・消化する」意味で用いられます。"
+      },
+      "w37": {
+        "en": "employees",
+        "fr": "employés",
+        "pos": "名詞",
+        "lemma": "employé",
+        "cognate": "employé（英語のemployeeと同源）",
+        "ja": "従業員、社員",
+        "note": "組織や工場で雇用されて働いている人々を指します。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "'It's a <w id='w1'>catastrophe</w>': Video shows moment of <w id='w2'>blast</w> at Serbia explosives factory",
+        "fr_b2_tagged": "« C'est une <w id='w1'>catastrophe</w> » : une vidéo montre le moment de l'<w id='w2'>explosion</w> dans une usine d'explosifs en Serbie",
+        "fr_a2_tagged": "« C'est une grande <w id='w1'>catastrophe</w> » : une vidéo montre l'<w id='w2'>explosion</w> dans une usine d'explosifs en Serbie"
+      },
+      {
+        "en_tagged": "At least 11 people have been killed and 1,772 injured in a massive overnight blast at a Serbian explosives factory near the capital Belgrade, local officials have said.",
+        "fr_b2_tagged": "Au moins 11 personnes ont été tuées et 1 772 blessées lors d'une puissante explosion survenue pendant la nuit dans une usine d'explosifs serbe près de la capitale Belgrade, ont déclaré les autorités locales.",
+        "fr_a2_tagged": "Au moins 11 personnes sont mortes et 1 772 sont blessées après une explosion pendant la nuit dans une usine en Serbie, près de Belgrade, selon les autorités locales."
+      },
+      {
+        "en_tagged": "The blast at the Prva Iskra factory in the town of BariÄ happened at 03:14 local time (02:14 GMT) on Saturday, forcing mass evacuation over fears of further explosions. A state of emergency has been declared, as a search and rescue operation continues.",
+        "fr_b2_tagged": "L'explosion dans l'usine Prva Iskra, située dans la ville de Barič, s'est produite samedi à 03h14 heure locale (02h14 GMT), entraînant une <w id='w3'>évacuation</w> massive par crainte de nouvelles explosions. L'<w id='w4'>état d'urgence</w> a été déclaré, tandis qu'une opération de recherche et de sauvetage se poursuit.",
+        "fr_a2_tagged": "L'explosion dans l'usine de Barič a eu lieu samedi à 03h14. Beaucoup de gens ont dû partir (<w id='w3'>évacuation</w>) par peur d'autres explosions. L'<w id='w4'>état d'urgence</w> a été déclaré et les secours cherchent encore des survivants."
+      },
+      {
+        "en_tagged": "Scientists recorded more than 10 <w id='w5'>detonations</w> in 15 minutes, causing the ground to shake with <w id='w6'>seismic</w> activity - equivalent to a 2.8 magnitude earthquake.",
+        "fr_b2_tagged": "Les scientifiques ont enregistré plus de 10 <w id='w5'>détonations</w> en 15 minutes, faisant trembler le sol sous l'effet d'une activité <w id='w6'>sismique</w> équivalente à un séisme de magnitude 2,8.",
+        "fr_a2_tagged": "Des scientifiques ont entendu plus de 10 <w id='w5'>détonations</w> en 15 minutes. Le sol a tremblé avec une activité <w id='w6'>sismique</w> comme un petit tremblement de terre de magnitude 2,8."
+      },
+      {
+        "en_tagged": "The cause of the blast is still being investigated, with acting Defence Minister Bratislav GaÅ¡iÄ not ruling out sabotage.",
+        "fr_b2_tagged": "La cause de l'explosion <w id='w7'>fait toujours l'objet d'une enquête</w>, le ministre de la Défense par intérim, Bratislav Gašić, n'<w id='w8'>excluant</w> pas un <w id='w9'>sabotage</w>.",
+        "fr_a2_tagged": "La cause de l'explosion est encore <w id='w7'>étudiée</w>, et le ministre de la Défense n'<w id='w8'>exclut</w> pas un <w id='w9'>sabotage</w>."
+      },
+      {
+        "en_tagged": "Three days of national mourning have been declared starting from 13 December. There are fears that the <w id='w10'>death toll</w> will rise further.",
+        "fr_b2_tagged": "Trois jours de deuil national ont été décrétés à compter du 13 décembre. On craint que le <w id='w10'>bilan des morts</w> ne s'alourdisse encore.",
+        "fr_a2_tagged": "Trois jours de deuil national ont commencé le 13 décembre. On a peur que le <w id='w10'>nombre de morts</w> augmente encore."
+      },
+      {
+        "en_tagged": "VukaÅ¡in DjuroviÄ, who lives near the blast site, told the BBC he had heard his mother and sister screaming after the first explosion.",
+        "fr_b2_tagged": "Vukašin Djurović, qui habite près du site de l'explosion, a déclaré à la BBC qu'il avait entendu sa mère et sa sœur crier après la première explosion.",
+        "fr_a2_tagged": "Vukašin Djurović habite près de l'usine. Il a dit à la BBC qu'il a entendu sa mère et sa sœur crier après la première explosion."
+      },
+      {
+        "en_tagged": "\"I was thinking it was an earthquake. I went to the balcony and there was such a strong blast that I was pushed a metre-and-a-half away.\"",
+        "fr_b2_tagged": "« Je pensais que c'était un tremblement de terre. Je suis allé sur le balcon et l'explosion a été si forte que j'ai été projeté à un mètre et demi. »",
+        "fr_a2_tagged": "« Je pensais que c'était un tremblement de terre. Je suis allé sur le balcon et le souffle était si fort que j'ai été poussé à un mètre et demi. »"
+      },
+      {
+        "en_tagged": "DjuroviÄ then saw shattered glass everywhere, saying he had felt the third blast as he and other residents were evacuating his apartment building.",
+        "fr_b2_tagged": "Djurović a ensuite vu du verre <w id='w30'>brisé</w> partout, expliquant qu'il avait ressenti la troisième explosion alors qu'il <w id='w31'>évacuait</w> son immeuble avec d'autres habitants.",
+        "fr_a2_tagged": "Djurović a vu du verre <w id='w30'>brisé</w> partout. Il a senti la troisième explosion quand il <w id='w31'>évacuait</w> son immeuble."
+      },
+      {
+        "en_tagged": "He had feared his grandmother, who lives in BariÄ, may have been killed by the blasts - but she survived without injury.",
+        "fr_b2_tagged": "Il avait craint pour sa grand-mère, qui vit à Barić et aurait pu être tuée par les explosions, mais elle a survécu sans aucune <w id='w32'>blessure</w>.",
+        "fr_a2_tagged": "Il a eu peur pour sa grand-mère qui habite à Barić, mais elle est vivante et n'a aucune <w id='w32'>blessure</w>."
+      },
+      {
+        "en_tagged": "\"Her house is destroyed and so is every house one to three kilometres away [from the factory],\" he said.",
+        "fr_b2_tagged": "« Sa maison est détruite, tout comme toutes les maisons situées entre un et trois kilomètres [de l'usine] », a-t-il déclaré.",
+        "fr_a2_tagged": "« Sa maison est détruite. Toutes les maisons à 1 ou 3 kilomètres [de l'usine] sont détruites aussi », a-t-il dit."
+      },
+      {
+        "en_tagged": "Marija JankoviÄ, who lives several kilometres from the factory, told BBC Serbian that \"it was horrible, terrifying\".",
+        "fr_b2_tagged": "Marija Janković, qui habite à plusieurs kilomètres de l'usine, a déclaré à la BBC serbe que « c'était horrible, <w id='w33'>terrifiant</w> ».",
+        "fr_a2_tagged": "Marija Janković habite près de l'usine. Elle a dit à la BBC : « C'était horrible et <w id='w33'>terrifiant</w> »."
+      },
+      {
+        "en_tagged": "Gavrilo AndriÄ, a Belgrade-based photographer who drove to the factory site 30 minutes after the blast, told the BBC: \"It was a horrible scene - something that I wasn't prepared to see, to be honest.\"",
+        "fr_b2_tagged": "Gavrilo Andrić, un photographe basé à Belgrade qui s'est rendu sur le <w id='w34'>site</w> de l'usine 30 minutes après l'explosion, a confié à la BBC : « C'était une scène horrible - quelque chose que je n'étais pas prêt à voir, pour être honnête. »",
+        "fr_a2_tagged": "Gavrilo Andrić est photographe. Il est allé sur le <w id='w34'>site</w> de l'usine après l'explosion. Il a dit : « C'était une scène horrible. Je n'étais pas prêt à voir ça. »"
+      },
+      {
+        "en_tagged": "\"Unfortunately, the factory was located very near a very densely populated area â so many people were killed or injured. A lot of houses were destroyed,\" AndriÄ said, adding that he was \"still trying to process\" what he had seen.",
+        "fr_b2_tagged": "« Malheureusement, l'usine était située très près d'une zone très <w id='w35'>densément peuplée</w> – donc beaucoup de gens ont été tués ou blessés. De nombreuses maisons ont été détruites », a déclaré Andrić, ajoutant qu'il essayait « encore d'<w id='w36'>assimiler</w> » ce qu'il avait vu.",
+        "fr_a2_tagged": "« L'usine était près d'une zone très <w id='w35'>densément peuplée</w>. Beaucoup de gens sont morts ou blessés », a dit Andrić. Il a ajouté qu'il essayait encore d'<w id='w36'>assimiler</w> ce qu'il a vu."
+      },
+      {
+        "en_tagged": "Earlier on Saturday, GaÅ¡iÄ told reporters there was \"a small number of employees\" at the factory at the time of the blast.",
+        "fr_b2_tagged": "Plus tôt samedi, M. Gašić a déclaré aux journalistes qu'il y avait « un petit nombre d'<w id='w37'>employés</w> » dans l'usine au moment de l'explosion.",
+        "fr_a2_tagged": "Samedi matin, M. Gašić a dit qu'il y avait « peu d'<w id='w37'>employés</w> » dans l'usine au moment de l'explosion."
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "not ruling out",
+        "academic_alt": "without discounting the possibility of",
+        "fr_phrase": "ne pas exclure",
+        "cognate_hint": "exclure は英語の exclude（除外する）と同語源。",
+        "ja_explanation": "「〜の可能性を排除しない／否定しない」という意味の表現です。ニュース報道や学術的調査において、決定的な証拠が出る前のあらゆる可能性を残す段階で頻繁に使用されます。"
+      },
+      {
+        "en_phrase": "search and rescue operation",
+        "academic_alt": "search and recovery initiative",
+        "fr_phrase": "opération de recherche et de sauvetage",
+        "cognate_hint": "opération (operation), recherche (research/search), sauvetage (save/救助)。",
+        "ja_explanation": "「捜索救助活動」を意味する公式・防災用語です。大規模事故や自然災害の場面で必ず用いられる定型表現です。"
+      },
+      {
+        "en_phrase": "state of emergency",
+        "academic_alt": "emergency protocol / period of crisis",
+        "fr_phrase": "état d'urgence",
+        "cognate_hint": "état (state/状態・国家), urgence (urgency/緊急)。",
+        "ja_explanation": "「非常事態宣言」または「非常事態」を指します。法的・行政的な特別措置が発動されている状態を示します。"
+      },
+      {
+        "en_phrase": "trying to process",
+        "academic_alt": "attempting to mentally assimilate",
+        "fr_phrase": "essayer d'assimiler",
+        "cognate_hint": "process (処理する) はフランス語の traiter や assimiler（吸収・消化する）に相当。",
+        "ja_explanation": "衝撃的な出来事を「心の中で消化しようとする、受け止めようとする」という意味の口語・共感表現です。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "Une explosion massive a détruit une usine en Serbie.",
+        "en_meaning": "A massive explosion destroyed a factory in Serbia.",
+        "ja_meaning": "大規模な爆発がセルビアの工場を破壊した。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Une explosion massive",
+            "note": "主語「大規模な爆発」"
+          },
+          {
+            "role": "V",
+            "text": "a détruit",
+            "note": "動詞（複合過去）「破壊した」"
+          },
+          {
+            "role": "O",
+            "text": "une usine",
+            "note": "目的語「工場を」"
+          },
+          {
+            "role": "M",
+            "text": "en Serbie",
+            "note": "前置詞句（場所）「セルビアで」"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "a détruit",
+            "lemma": "détruire",
+            "tense": "複合過去（直説法）",
+            "meaning": "破壊した"
+          }
+        ]
+      },
+      {
+        "fr_original": "Les secouristes cherchent des survivants après la catastrophe.",
+        "en_meaning": "Rescuers are searching for survivors after the catastrophe.",
+        "ja_meaning": "救助隊員たちは大惨事の後に生存者を捜索している。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Les secouristes",
+            "note": "主語「救助隊員たち」"
+          },
+          {
+            "role": "V",
+            "text": "cherchent",
+            "note": "動詞（直説法現在）「探している」"
+          },
+          {
+            "role": "O",
+            "text": "des survivants",
+            "note": "目的語「生存者たちを」"
+          },
+          {
+            "role": "M",
+            "text": "après la catastrophe",
+            "note": "前置詞句（時間）「大惨事の後に」"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "cherchent",
+            "lemma": "chercher",
+            "tense": "直説法現在",
+            "meaning": "探す・捜索する"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "catastrophe",
+        "from_news_ja": "大惨事、大失敗",
+        "situation": "電車が全線運休するなど旅行中のトラブルに直面したとき",
+        "travel_fr": "C'est une vraie catastrophe avec les transports aujourd'hui !",
+        "travel_ja": "今日の交通機関は本当に災難ですね！",
+        "tip": "「C'est une catastrophe !」は口語で「最悪だ！」「大変なことになった！」という感情表現として日常会話でもよく使われます。"
+      },
+      {
+        "from_news_fr": "évacuation",
+        "from_news_ja": "避難、退避",
+        "situation": "ホテルや施設内で非常口の場所を確認・質問するとき",
+        "travel_fr": "Où se trouve la sortie d'évacuation, s'il vous plaît ?",
+        "travel_ja": "非常口（避難出口）はどこにありますか？",
+        "tip": "ホテルの部屋の扉裏にある「Plan d'évacuation（避難経路図）」や「Sortie de secours / d'évacuation（非常口）」の表示はチェックしておくと安全です。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "Investigators have not _____ out the possibility of a technical malfunction.",
+        "options": [
+          "ruled",
+          "taken",
+          "turned",
+          "called"
+        ],
+        "answer": 0,
+        "explanation": "「rule out 〜」で「〜（可能性など）を排除する・否定する」という意味になります。not ruled out で「可能性を否定していない」となります。"
+      },
+      "q2": {
+        "question": "フランス語の「état d'urgence」の日本語訳として最も適切なものはどれですか？",
+        "options": [
+          "避難準備指示",
+          "非常事態宣言・状態",
+          "捜索救助活動",
+          "安全確認完了"
+        ],
+        "answer": 1,
+        "explanation": "「état（状態）」＋「urgence（緊急）」で「非常事態（状態）」を意味します。"
+      },
+      "q3": {
+        "prompt": "セルビアの工場で発生した爆発事故について、当局が事故原因の捜索・調査を行っていることを説明する学術的で洗練された英文を1文作成してください。",
+        "model_answer": "Authorities are rigorously investigating the root cause of the catastrophic explosion, without discounting the possibility of deliberate sabotage.",
+        "notes": "「rigorously investigating（厳密に調査している）」や「without discounting the possibility of...（〜の可能性を排除せずに）」などの表現を使うと、英検1級・アカデミックライティングに適した格調高い文になります。"
+      }
+    }
+  }
+}
