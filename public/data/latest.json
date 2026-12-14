@@ -1,408 +1,396 @@
 {
-  "date": "2026-12-14",
-  "category": "Environment",
-  "source": "BBC Science & Environment",
-  "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-15",
+  "category": "Military & Geopolitics",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss",
   "lesson": {
-    "title_en": "Geminid meteor shower to peak overnight in one of the most active displays of the year",
-    "title_fr": "La pluie de météores des Géminides atteindra son pic cette nuit dans l'un des spectacles les plus actifs de l'année",
+    "title_en": "US lawmakers, advocates push for reforms to prevent military suicides",
+    "title_fr": "Les législateurs et défenseurs américains réclament des réformes pour prévenir les suicides dans l'armée",
     "vocab": {
       "w1": {
-        "en": "meteor shower",
-        "fr": "pluie de météores",
-        "pos": "名詞句",
-        "lemma": "pluie de météores",
-        "cognate": "英語の meteor とフランス語の météore は同語源",
-        "ja": "流星群",
-        "note": "英語の shower（降り注ぐもの）に対し、フランス語では pluie（雨）を用いて表現します。"
+        "en": "spurring",
+        "fr": "suscitant",
+        "pos": "動詞 (現在分詞)",
+        "lemma": "susciter",
+        "cognate": "英語 spur (拍車をかける) ＝ 仏語 susciter / éperonner",
+        "ja": "（疑問や議論を）引き起こす、拍車をかける",
+        "note": "spur は「拍車をかける」から転じて、議論や質問を誘発する・刺激する意味。フランス語では susciter や stimuler が一般的に用いられます。"
       },
       "w2": {
-        "en": "waxing crescent moon",
-        "fr": "premier croissant de lune",
-        "pos": "名詞句",
-        "lemma": "croissant de lune",
-        "cognate": "crescent と croissant は同語源",
-        "ja": "（満ちていく）三日月",
-        "note": "waxing は「（月が）満ちていく」の意。フランス語では「新月後最初の三日月」を premier croissant と呼びます。"
+        "en": "acknowledged",
+        "fr": "reconnu",
+        "pos": "動詞 (過去形/過去分詞)",
+        "lemma": "reconnaître",
+        "cognate": "英語 acknowledge ＝ 仏語 reconnaître / admettre",
+        "ja": "（事実などを公式に）認めた、承認した",
+        "note": "公的な発表や統計などで事実を認める際に使われる表現です。フランス語の reconnaître も同様の公式な承認を表します。"
       },
       "w3": {
-        "en": "shooting stars",
-        "fr": "étoiles filantes",
-        "pos": "名詞句",
-        "lemma": "étoile filante",
-        "cognate": "なし",
-        "ja": "流れ星",
-        "note": "フランス語の filant(e) は動詞 filer（すばやく移動する、紡ぐ）の現在分詞です。"
+        "en": "inaugural",
+        "fr": "inaugural",
+        "pos": "形容詞",
+        "lemma": "inaugural",
+        "cognate": "英語 inaugural ＝ 仏語 inaugural (同型同義語)",
+        "ja": "最初の、就役の、発足の",
+        "note": "英語とフランス語で全く同じ綴りと意味を持つ形容詞。「初就役」「初回派遣」などの表現で軍事・報道ニュースに頻出します。"
       },
       "w4": {
-        "en": "hues",
-        "fr": "teintes",
+        "en": "deployment",
+        "fr": "déploiement",
         "pos": "名詞",
-        "lemma": "teinte",
-        "cognate": "英語の tint とフランス語の teinte は同語源",
-        "ja": "色合い、色彩",
-        "note": "単なる色（color / couleur）よりも微妙なグラデーションや色調を指します。"
+        "lemma": "déploiement",
+        "cognate": "英語 deploy / deployment ＝ 仏語 déployer / déploiement (語源同一)",
+        "ja": "軍事的展開、部隊派遣、配備",
+        "note": "艦艇や兵力の現場への派遣・運用を指す軍事用語。古フランス語 desployer（展開する）に由来し、両言語で同語源です。"
       },
       "w5": {
-        "en": "setting them apart from",
-        "fr": "les distinguant de",
-        "pos": "動詞句",
-        "lemma": "distinguer",
-        "cognate": "distinguish と distinguer は同語源",
-        "ja": "〜を…から際立たせる、区別する",
-        "note": "set A apart from B で「AをBから際立たせる/違ったものにする」という熟語です。"
+        "en": "stifling",
+        "fr": "étouffantes",
+        "pos": "形容詞",
+        "lemma": "étouffant",
+        "cognate": "英語 stifle ＝ 仏語 étouffer",
+        "ja": "息が詰まるような、息苦しい",
+        "note": "物理的な空気の狭さ・暑さによる息苦しさだけでなく、精神的に抑圧的な環境（stifling conditions / conditions étouffantes）にも使われます。"
       },
       "w6": {
-        "en": "radiate",
-        "fr": "rayonner",
-        "pos": "動詞",
-        "lemma": "rayonner",
-        "cognate": "radiate と rayonner は同語源（ラテン語 radiare 由来）",
-        "ja": "（放射状に）放射する、発する",
-        "note": "天文学では流星群の放射点（radiant）から流星が飛び出すように見える現象を指します。"
+        "en": "vessel",
+        "fr": "navire",
+        "pos": "名詞",
+        "lemma": "navire",
+        "cognate": "英語 vessel ＝ 古仏語 vaissel (現代仏語 vaisseau / navire)",
+        "ja": "（大型の）船舶、艦艇",
+        "note": "vessel は ship よりも硬く公式な語。ラテン語 vascellum（小容器・船）に由来し、現代フランス語では navire や vaisseau に対応します。"
       },
       "w7": {
-        "en": "intensifying",
-        "fr": "s'intensifier",
-        "pos": "動詞",
-        "lemma": "s'intensifier",
-        "cognate": "intensify と intensifier は同語源",
-        "ja": "強まる、増大する",
-        "note": "フランス語では代名動詞（s'intensifier）にすることで「強まる・活発化する」という意味になります。"
+        "en": "kept in contact",
+        "fr": "sont restées en contact",
+        "pos": "熟語 (動詞句)",
+        "lemma": "rester en contact",
+        "cognate": "英語 keep in contact ＝ 仏語 rester en contact / garder le contact",
+        "ja": "連絡を取り合い続けた",
+        "note": "英語の keep in contact / keep in touch は、フランス語では garder en contact や rester en contact と直訳的かつ自然に対応します。"
       },
       "w8": {
-        "en": "differ in origin",
-        "fr": "différer par leur origine",
-        "pos": "動詞句",
-        "lemma": "différer",
-        "cognate": "differ と différer、origin と origine は共に同語源",
-        "ja": "起源が異なる",
-        "note": "differ in ~ で「〜の点で異なる」。フランス語では différer par ~ で表します。"
+        "en": "confided",
+        "fr": "s'est confiée",
+        "pos": "動詞 (過去形)",
+        "lemma": "se confier",
+        "cognate": "英語 confide ＝ 仏語 confier / se confier (語源同一)",
+        "ja": "（秘密や悩みを）打ち明けた",
+        "note": "ラテン語 confidere（信頼を寄せる）に由来。「～に秘密・買いの悩みを打ち明ける」は confide to someone / se confier à quelqu'un と表現します。"
       },
       "w9": {
-        "en": "determine",
-        "fr": "déterminer",
-        "pos": "動詞",
-        "lemma": "déterminer",
-        "cognate": "determine と déterminer は完全な同語源",
-        "ja": "特定する、解明する",
-        "note": "学術・科学の文脈で「事実や原因を明らかにする」際に頻出する動詞です。"
+        "en": "sporadically",
+        "fr": "de manière sporadique",
+        "pos": "副詞",
+        "lemma": "sporadique",
+        "cognate": "英語 sporadically ＝ 仏語 de façon sporadique / sporadiquement",
+        "ja": "散発的に、途切れ途切れに",
+        "note": "ギリシャ語 sporas（散在する）に由来する堅めの語彙。定期的に与えられるべき医療や物資が不定期・散発的である状況を描写します。"
       },
       "w30": {
-        "en": "streaks",
-        "fr": "traverse",
-        "pos": "動詞 (三人称単数現在)",
-        "lemma": "traverser",
-        "cognate": "英語の strike 等とは別語源だが、光が筋を描いて走るイメージ。",
-        "ja": "（光の筋を描いて）かすめ飛ぶ、すばやく横切る",
-        "note": "夜空をすーっと一瞬で横切る星の動きを表す定番動詞。フランス語では traverser や fuser などで表現されます。"
+        "en": "dismissive",
+        "fr": "dédaigneux",
+        "pos": "形容詞",
+        "lemma": "dédaigneux",
+        "cognate": "英語の dismissive に相当する形",
+        "ja": "相手にしない、見下したような",
+        "note": "他人の問題や感情を重要視しない態度を表します。"
       },
       "w31": {
-        "en": "particles",
-        "fr": "particules",
-        "pos": "名詞 (複数形)",
-        "lemma": "particule",
-        "cognate": "英語 particle とフランス語 particule はラテン語 particula より同源。",
-        "ja": "微粒子、粒子",
-        "note": "宇宙の塵や微小物体を指します。英仏で綴り・意味ともにほぼ共通の透明度の高い語彙です。"
+        "en": "suicidal",
+        "fr": "suicidaire",
+        "pos": "形容詞",
+        "lemma": "suicidaire",
+        "cognate": "英語の suicidal とほぼ同じスペル",
+        "ja": "自殺願望のある",
+        "note": "精神的な危機状態にあることを表す重要な医学・心理用語です。"
       },
       "w32": {
-        "en": "vaporise",
-        "fr": "se vaporisent",
-        "pos": "動詞",
-        "lemma": "vaporiser",
-        "cognate": "英語 vapor / 仏語 vapeur (蒸気) 由来。",
-        "ja": "蒸発する、気化する",
-        "note": "摩擦熱によって大気中で高熱になり気化する現象を指します。フランス語では代名動詞 se vaporiser をよく用います。"
+        "en": "sickbay",
+        "fr": "infirmerie",
+        "pos": "名詞",
+        "lemma": "infirmerie",
+        "cognate": "なし",
+        "ja": "（艦船などの）医務室、病室",
+        "note": "特に軍艦や船内の医療施設を指すことが多いです。"
       },
       "w33": {
-        "en": "trails",
-        "fr": "traînées",
-        "pos": "名詞 (複数形)",
-        "lemma": "traînée",
-        "cognate": "英語 trail と同系（ラテン語 trahere「引きずる」より）。",
-        "ja": "（光や煙の）あとしっぽ、引き尾、痕跡",
-        "note": "流星が流れたあとに残る光のラインを指します。英語の trails of light は仏語で traînées lumineuses となります。"
+        "en": "held accountable",
+        "fr": "tenus pour responsables",
+        "pos": "動詞句",
+        "lemma": "tenir pour responsable",
+        "cognate": "なし",
+        "ja": "責任を問われる",
+        "note": "不祥事や過失に対して責任追及される文脈でよく使われます。"
       },
       "w34": {
-        "en": "traces",
-        "fr": "traces",
-        "pos": "名詞 (複数形)",
-        "lemma": "trace",
-        "cognate": "英語・フランス語で完全同型（古フランス語より英語へ借用）。",
-        "ja": "痕跡、ごく微量の成分",
-        "note": "「ほんのわずかに含まれる成分」を意味する表現で、化学や科学記事で頻出します。"
+        "en": "active-duty",
+        "fr": "d'active",
+        "pos": "形容詞",
+        "lemma": "actif",
+        "cognate": "active",
+        "ja": "現役の",
+        "note": "軍隊において現在任務に就いている状態を指します。"
       },
       "w35": {
-        "en": "fireworks",
-        "fr": "feux d'artifice",
-        "pos": "名詞 (複数形)",
-        "lemma": "feu d'artifice",
-        "cognate": "英 fire + work（火の仕掛け）に対し、仏 feu + artifice（火の技術/仕掛け）。",
-        "ja": "花火",
-        "note": "フランス語では feu d'artifice (単数) / feux d'artifice (複数) と表現します。"
+        "en": "deployments",
+        "fr": "déploiements",
+        "pos": "名詞",
+        "lemma": "déploiement",
+        "cognate": "英語の deployment と同源",
+        "ja": "部隊の派遣、展開",
+        "note": "軍事的な任務のための長期派遣を意味します。"
       },
       "w36": {
-        "en": "favourable",
-        "fr": "favorable",
-        "pos": "形容詞",
-        "lemma": "favorable",
-        "cognate": "英語 favourable とフランス語 favorable はラテン語 favorabilis 由来の完全同源語。",
-        "ja": "好都合な、適した",
-        "note": "イギリス英語の綴り(favourable)とフランス語(favorable)の u の有無の違いに留意しましょう。"
+        "en": "acknowledged",
+        "fr": "a reconnu",
+        "pos": "動詞",
+        "lemma": "reconnaître",
+        "cognate": "なし",
+        "ja": "認めた",
+        "note": "事実や要求などを公式に認める際に使われます。"
       },
       "w37": {
-        "en": "spotting",
-        "fr": "observer",
-        "pos": "動名詞 / 動詞",
-        "lemma": "observer",
-        "cognate": "英語 spot (点で見つける) に対し、仏語は observer / repérer を使用。",
-        "ja": "見つけること、観測すること",
-        "note": "spot は「（見つけにくいものを）目ざとく発見する」ニュアンスを持ちます。"
-      },
-      "w38": {
-        "en": "peak",
-        "fr": "pic",
-        "pos": "名詞",
-        "lemma": "pic",
-        "cognate": "英語 peak とフランス語 pic は同源。",
-        "ja": "（出現の）ピーク、極大期",
-        "note": "流星群の活動が最も活発になる時間帯（極大）を指します。"
-      },
-      "w39": {
-        "en": "cloud breaks",
-        "fr": "éclaircies",
-        "pos": "名詞 (複数形)",
-        "lemma": "éclaircie",
-        "cognate": "フランス語 éclaircie は clair (明るい・晴れた) に由来。",
-        "ja": "雲の切れ間、晴れ間",
-        "note": "天気予報でよく使われる気象用語です。雲が途切れて空が見える状態を表します。"
+        "en": "attempted",
+        "fr": "ont tenté",
+        "pos": "動詞",
+        "lemma": "tenter",
+        "cognate": "英語の attempt と関連",
+        "ja": "試みた",
+        "note": "ここでは自殺を図った文脈で使用されています。"
       }
     },
     "paragraphs": [
       {
-        "en_tagged": "The Geminid <w id='w1'>meteor shower</w>, one of the most active showers of the year, is set to peak overnight from 13-14 December.",
-        "fr_b2_tagged": "La <w id='w1'>pluie de météores</w> des Géminides, l'une des plus actives de l'année, devrait atteindre son apogée durant la nuit du 13 au 14 décembre.",
-        "fr_a2_tagged": "La <w id='w1'>pluie de météores</w> des Géminides est très active. Elle sera la plus belle dans la nuit du 13 au 14 décembre."
+        "en_tagged": "The US Navy has <w id='w2'>acknowledged</w> 124 suicide attempts since the Iran war began, <w id='w1'>spurring</w> questions about mental healthcare.",
+        "fr_b2_tagged": "La marine américaine a <w id='w2'>reconnu</w> 124 tentatives de suicide depuis le début de la guerre en Iran, <w id='w1'>suscitant</w> des interrogations sur la prise en charge de la santé mentale.",
+        "fr_a2_tagged": "La marine américaine a <w id='w2'>reconnu</w> 124 tentatives de suicide depuis le début de la guerre en Iran, ce qui a <w id='w1'>suscité</w> des questions sur la santé mentale."
       },
       {
-        "en_tagged": "A <w id='w2'>waxing crescent moon</w> will set around 21:20 GMT in the UK, leaving dark skies for the main hours after midnight when the most meteors should be visible.",
-        "fr_b2_tagged": "Un <w id='w2'>premier croissant de lune</w> se couchera vers 21 h 20 GMT au Royaume-Uni, laissant un ciel sombre durant les heures clés après minuit, moment où un maximum de météores devraient être visibles.",
-        "fr_a2_tagged": "Un <w id='w2'>premier croissant de lune</w> va se coucher vers 21 h 20. Le ciel sera bien noir après minuit pour mieux observer les météores."
+        "en_tagged": "Arianna Calderon last saw her sister about a month before she killed herself on the USS Fort Lauderdale, an amphibious transport ship in the United States Navy.",
+        "fr_b2_tagged": "Arianna Calderon a vu sa sœur pour la dernière fois environ un mois avant que cette dernière ne se donne la mort à bord de l'USS Fort Lauderdale, un navire de transport amphibie de la marine américaine.",
+        "fr_a2_tagged": "Arianna Calderon a vu sa sœur pour la dernière fois un mois avant que sa sœur se tue sur l'USS Fort Lauderdale, un bateau militaire américain."
       },
       {
-        "en_tagged": "The Geminids are generally very bright, with up to 120 <w id='w3'>shooting stars</w> per hour, making them easy to spot if the weather conditions allow.",
-        "fr_b2_tagged": "Les Géminides sont généralement très brillantes, produisant jusqu'à 120 <w id='w3'>étoiles filantes</w> par heure, ce qui les rend faciles à repérer si les conditions météorologiques le permettent.",
-        "fr_a2_tagged": "Les Géminides sont très brillantes. On peut voir jusqu'à 120 <w id='w3'>étoiles filantes</w> par heure si la météo est bonne."
+        "en_tagged": "Jaimie Bethea, 21, had been struggling with depression since the death of their mother in May 2025.",
+        "fr_b2_tagged": "Jaimie Bethea, âgée de 21 ans, luttait contre la dépression depuis le décès de leur mère en mai 2025.",
+        "fr_a2_tagged": "Jaimie Bethea, 21 ans, avait des problèmes de dépression depuis la mort de leur mère en mai 2025."
       },
       {
-        "en_tagged": "They can often appear multi-coloured as well, with yellow, green, red and blue <w id='w4'>hues</w>, <w id='w5'>setting them apart from</w> many other showers.",
-        "fr_b2_tagged": "Elles prennent souvent des <w id='w4'>teintes</w> multicolores — jaunes, vertes, rouges et bleues —, ce qui <w id='w5'>les distingue de</w> nombreuses autres pluies d'étoiles.",
-        "fr_a2_tagged": "Elles ont souvent plusieurs <w id='w4'>teintes</w> (jaune, vert, rouge et bleu), ce qui <w id='w5'>les distingue de</w> beaucoup d'autres pluies."
+        "en_tagged": "But in August of that year, she was sent to the Caribbean Sea on the <w id='w3'>inaugural</w> <w id='w4'>deployment</w> of the USS Fort Lauderdale. It was the start of an 11-month voyage.",
+        "fr_b2_tagged": "Mais en août de cette année-là, elle a été envoyée dans la mer des Caraïbes lors du <w id='w4'>déploiement</w> <w id='w3'>inaugural</w> de l'USS Fort Lauderdale. C'était le début d'un voyage de 11 mois.",
+        "fr_a2_tagged": "Mais en août de cette année-là, elle a été envoyée dans la mer des Caraïbes pour le premier <w id='w4'>déploiement</w> <w id='w3'>inaugural</w> du navire. C'était le début d'un voyage de 11 mois."
       },
       {
-        "en_tagged": "The Geminids get their name because they appear to <w id='w6'>radiate</w> from near the bright star Castor in the constellation of Gemini.",
-        "fr_b2_tagged": "Les Géminides tirent leur nom du fait qu'elles semblent <w id='w6'>rayonner</w> depuis la proximité de la brillante étoile Castor, dans la constellation des Gémeaux.",
-        "fr_a2_tagged": "Les Géminides s'appellent ainsi parce qu'elles semblent <w id='w6'>rayonner</w> près de la brillante étoile Castor, dans la constellation des Gémeaux."
+        "en_tagged": "“She seemed off,” Calderon said of her last encounter with Bethea, during a port call to Florida in May 2026. She recalled Bethea telling her siblings about the <w id='w5'>stifling</w> conditions on board the navy <w id='w6'>vessel</w>.",
+        "fr_b2_tagged": "« Elle semblait bizarre », a raconté Calderon au sujet de sa dernière rencontre avec Bethea, lors d'une escale en Floride en mai 2026. Elle s'est rappelée que Bethea avait parlé à ses frères et sœurs des conditions <w id='w5'>étouffantes</w> à bord du <w id='w6'>navire</w> militaire.",
+        "fr_a2_tagged": "« Elle ne semblait pas bien », a dit Calderon sur sa dernière rencontre avec Bethea en Floride en mai 2026. Elle s'est souvenue que Bethea parlait des conditions <w id='w5'>étouffantes</w> sur le <w id='w6'>navire</w>."
       },
       {
-        "en_tagged": "They were first observed in 1862 and the Royal Observatory in Greenwich says they are thought to be <w id='w7'>intensifying</w> every year , external .",
-        "fr_b2_tagged": "Observées pour la première fois en 1862, l'Observatoire royal de Greenwich indique qu me l'on pense qu'elles vont en <w id='w7'>s'intensifiant</w> d'année en année.",
-        "fr_a2_tagged": "On les a vues pour la première fois en 1862. Selon l'Observatoire royal de Greenwich, elles vont en <w id='w7'>s'intensifiant</w> chaque année."
+        "en_tagged": "“She kind of sat us all down and told us how hard it was,” Calderon said. “She told us, ‘It’s hell, and there’s no space, no air, to be able to take care of yourself.'”",
+        "fr_b2_tagged": "« Elle nous a tous fait asseoir et nous a dit à quel point c'était difficile », a déclaré Calderon. « Elle nous a dit : \"C'est l'enfer, et il n'y a pas d'espace, pas d'air pour pouvoir prendre soin de soi.\" »",
+        "fr_a2_tagged": "« Elle nous a tous fait asseoir et a dit que c'était très dur », a dit Calderon. « Elle a dit : \"C'est l'enfer, il n'y a pas de place, pas d'air pour prendre soin de soi.\" »"
       },
       {
-        "en_tagged": "They <w id='w8'>differ in origin</w> to most meteor showers which are caused by comets. Instead they are created by material from an asteroid known as 3200 Phaethon.",
-        "fr_b2_tagged": "Elles <w id='w8'>diffèrent par leur origine</w> de la plupart des pluies de météores provoquées par des comètes ; elles sont au contraire formées de fragments issus de l'astéroïde 3200 Phaéton.",
-        "fr_a2_tagged": "Elles ont une origine différente des autres pluies causées par des comètes. Elles viennent plutôt de la matière d'un astéroïde appelé 3200 Phaéton."
+        "en_tagged": "The sisters <w id='w7'>kept in contact</w> during the deployment through text messages. Long months at sea were normal for the young communications specialist, but Bethea told her loved ones that her deployment kept getting extended.",
+        "fr_b2_tagged": "Les deux sœurs <w id='w7'>sont restées en contact</w> pendant le déploiement grâce à des messages textuels. De longs mois en mer étaient habituels pour la jeune spécialiste en communications, mais Bethea a dit à ses proches que son déploiement continuait d'être prolongé.",
+        "fr_a2_tagged": "Les sœurs <w id='w7'>sont restées en contact</w> pendant la mission par SMS. Passer de longs mois en mer était normal pour la jeune fille, mais Bethea a dit à sa famille que sa mission était prolongée."
       },
       {
-        "en_tagged": "Currently scientists are still trying to <w id='w9'>determine</w> if Phaethon is actually an asteroid as it doesn't move as they would expect. There is a suggestion it could actually be a new type of object called a rock comet.",
-        "fr_b2_tagged": "Actuellement, les scientifiques cherchent encore à <w id='w9'>déterminer</w> si Phaéton est réellement un astéroïde, car sa trajectoire s'écarte des prédictions. Il s'agirait potentiellement d'un nouveau type d'objet nommé « comète rocheuse ».",
-        "fr_a2_tagged": "Aujourd'hui, les scientifiques veulent <w id='w9'>déterminer</w> si Phaéton est vraiment un astéroïde, car il ne bouge pas comme prévu. Ce serait peut-être une « comète rocheuse »."
+        "en_tagged": "At the same time, her depression worsened. She <w id='w8'>confided</w> to Calderon and her other siblings that she only received the medication she needed <w id='w9'>sporadically</w>.",
+        "fr_b2_tagged": "Dans le même temps, sa dépression s'est aggravée. Elle <w id='w8'>s'est confiée</w> à Calderon et à ses autres frères et sœurs en leur disant qu'elle ne recevait les médicaments dont elle avait besoin que <w id='w9'>de manière sporadique</w>.",
+        "fr_a2_tagged": "En même temps, sa dépression est devenue pire. Elle <w id='w8'>s'est confiée</w> à Calderon et aux autres pour dire qu'elle recevait ses médicaments seulement <w id='w9'>de manière sporadique</w>."
       },
       {
-        "en_tagged": "A meteor from the Geminid Meteor shower <w id='w30'>streaks</w> across the night sky past the star Sirius",
-        "fr_b2_tagged": "Un météore de la pluie d'étoiles filantes des Géminides <w id='w30'>traverse</w> le ciel nocturne en passant près de l'étoile Sirius.",
-        "fr_a2_tagged": "Un météore de la pluie de Géminides <w id='w30'>passe vite dans</w> le ciel nocturne à côté de l'étoile Sirius."
+        "en_tagged": "Bethea also described her commander as <w id='w30'>dismissive</w> when she revealed she was feeling <w id='w31'>suicidal</w>. “So what do you want to do?” the officer asked, according to Bethea’s recollections to Calderon.",
+        "fr_b2_tagged": "Bethea a également décrit son commandant comme <w id='w30'>dédaigneux</w> lorsqu'elle a révélé qu'elle se sentait <w id='w31'>suicidaire</w>. « Alors, qu'est-ce que tu veux faire ? » a demandé l'officier, selon les souvenirs de Bethea rapportés à Calderon.",
+        "fr_a2_tagged": "Bethea a aussi dit que son chef était <w id='w30'>dédaigneux</w> quand elle a dit qu'elle était <w id='w31'>suicidaire</w>. « Alors, qu'est-ce que tu veux faire ? » a demandé l'officier, selon Bethea."
       },
       {
-        "en_tagged": "As the <w id='w31'>particles</w> enter our atmosphere at speeds to up to 150,000mph (241,000km/h), they <w id='w32'>vaporise</w> creating the brief <w id='w33'>trails</w> of light that we see in the night sky.",
-        "fr_b2_tagged": "Lorsque ces <w id='w31'>particules</w> pénètrent dans notre atmosphère à des vitesses allant jusqu'à 241 000 km/h, elles se <w id='w32'>vaporisent</w>, créant les brèves <w id='w33'>traînées</w> lumineuses que nous observons dans le ciel nocturne.",
-        "fr_a2_tagged": "Quand les <w id='w31'>particules</w> entrent dans notre atmosphère très vite (jusqu'à 241 000 km/h), elles se <w id='w32'>vaporisent</w> et font de courtes <w id='w33'>traînées</w> de lumière dans le ciel."
+        "en_tagged": "One night in June, a friend took Bethea to the ship’s <w id='w32'>sickbay</w>. She told medical staff she was <w id='w31'>suicidal</w>, but they let her leave anyway. “Turns out it’s super easy to leave medical even if youre [sic] <w id='w31'>suicidal</w>,” Bethea wrote in a text to her sister.",
+        "fr_b2_tagged": "Un soir de juin, un ami a emmené Bethea à <w id='w32'>l'infirmerie</w> du navire. Elle a dit au personnel médical qu'elle était <w id='w31'>suicidaire</w>, mais ils l'ont laissée partir quand même. « Il s'avère que c'est hyper facile de quitter le service médical même si tu es <w id='w31'>suicidaire</w> », a écrit Bethea dans un SMS à sa sœur.",
+        "fr_a2_tagged": "Un soir de juin, un ami a amené Bethea à <w id='w32'>l'infirmerie</w> du bateau. Elle a dit aux médecins qu'elle était <w id='w31'>suicidaire</w>, mais ils l'ont laissée partir. « C'est très facile de quitter l'infirmerie même si on est <w id='w31'>suicidaire</w> », a écrit Bethea à sa sœur."
       },
       {
-        "en_tagged": "The meteors are also unusual because they are multi-coloured, although most often appearing as streaks of white light, they can also be yellow and a few will be green, red and blue.",
-        "fr_b2_tagged": "Ces météores sont également singuliers par leur caractère multicolore ; bien qu'ils apparaissent le plus souvent sous forme de traits de lumière blanche, certains peuvent être jaunes, et quelques-uns verts, rouges ou bleus.",
-        "fr_a2_tagged": "Ces météores sont aussi spéciaux parce qu'ils ont plusieurs couleurs. Souvent ce sont des traits blancs, mais ils peuvent aussi être jaunes, et parfois verts, rouges ou bleus."
+        "en_tagged": "Sailors later found Bethea dead in a closet in her room. Her family learned it was her second attempt at suicide on board.",
+        "fr_b2_tagged": "Des marins ont plus tard trouvé Bethea morte dans un placard de sa chambre. Sa famille a appris que c'était sa deuxième tentative de suicide à bord.",
+        "fr_a2_tagged": "Des marins ont trouvé Bethea morte dans un placard de sa chambre. Sa famille a appris que c'était sa deuxième tentative de suicide sur le bateau."
       },
       {
-        "en_tagged": "This is because they contain <w id='w34'>traces</w> of metals including sodium and calcium, which are also used to make <w id='w35'>fireworks</w> colourful.",
-        "fr_b2_tagged": "Cela s'explique par le fait qu'ils contiennent des <w id='w34'>traces</w> de métaux comme le sodium et le calcium, également employés pour colorer les <w id='w35'>feux d'artifice</w>.",
-        "fr_a2_tagged": "C'est parce qu'ils ont des <w id='w34'>traces</w> de métaux comme le sodium et le calcium, qu'on utilise aussi pour faire de beaux <w id='w35'>feux d'artifice</w>."
+        "en_tagged": "“I don’t know why she had remained on the ship,” Calderon said. “I don’t think anyone on board is being or will be <w id='w33'>held accountable</w> in any way.”",
+        "fr_b2_tagged": "« Je ne sais pas pourquoi elle était restée sur le navire », a déclaré Calderon. « Je ne pense pas que quiconque à bord soit ou sera <w id='w33'>tenu pour responsable</w> d'une manière ou d'une autre. »",
+        "fr_a2_tagged": "« Je ne sais pas pourquoi elle est restée sur le bateau », a dit Calderon. « Je ne pense pas que quelqu'un va être <w id='w33'>tenu pour responsable</w>. »"
       },
       {
-        "en_tagged": "Unfortunately for skygazers, the weather does not look especially <w id='w36'>favourable</w> for <w id='w37'>spotting</w> the <w id='w38'>peak</w> this year.",
-        "fr_b2_tagged": "Malheureusement pour les passionnés d'astronomie, la météo ne semble pas particulièrement <w id='w36'>favorable</w> pour <w id='w37'>observer</w> le <w id='w38'>pic</w> d'activité cette année.",
-        "fr_a2_tagged": "Malheureusement pour ceux qui regardent le ciel, le temps n'est pas très <w id='w36'>favorable</w> pour <w id='w37'>voir</w> le <w id='w38'>maximum</w> cette année."
+        "en_tagged": "Bethea is one of the <w id='w34'>active-duty</w> military personnel who took their own lives in 2026, amid a series of lengthy <w id='w35'>deployments</w> under US President Donald Trump.",
+        "fr_b2_tagged": "Bethea est l'un des militaires <w id='w34'>d'active</w> qui ont mis fin à leurs jours en 2026, au milieu d'une série de longs <w id='w35'>déploiements</w> sous la présidence du président américain Donald Trump.",
+        "fr_a2_tagged": "Bethea est l'un des militaires <w id='w34'>actifs</w> qui se sont suicidés en 2026, pendant de longs <w id='w35'>déploiements</w> sous Donald Trump."
       },
       {
-        "en_tagged": "Weather fronts crossing the UK on Sunday night will bring plenty of cloud and rain to a number of areas.",
-        "fr_b2_tagged": "Des fronts météorologiques traversant le Royaume-Uni dans la nuit de dimanche apporteront une abondante couverture nuageuse et de la pluie sur plusieurs régions.",
-        "fr_a2_tagged": "Des nuages et de la pluie vont traverser le Royaume-Uni dimanche soir dans plusieurs régions."
+        "en_tagged": "From the start of 2026 through April 15, the US military reported 71 active-duty suicides across the armed services. But the number is believed to be much higher.",
+        "fr_b2_tagged": "Du début de l'année 2026 jusqu'au 15 avril, l'armée américaine a signalé 71 suicides de militaires d'active dans l'ensemble des forces armées. Mais on pense que le chiffre est bien plus élevé.",
+        "fr_a2_tagged": "Du début de 2026 au 15 avril, l'armée américaine a rapporté 71 suicides de militaires. Mais le nombre est probablement plus élevé."
       },
       {
-        "en_tagged": "A few early <w id='w39'>cloud breaks</w> are possible though in the far south, and potentially later in north-west Scotland.",
-        "fr_b2_tagged": "Quelques précoces <w id='w39'>éclaircies</w> restent toutefois possibles dans l'extrême sud, et potentiellement plus tard dans le nord-ouest de l'Écosse.",
-        "fr_a2_tagged": "Quelques <w id='w39'>éclaircies</w> sont quand même possibles au début dans le sud, et peut-être plus tard dans le nord-ouest de l'Écosse."
+        "en_tagged": "This month, in response to a request from Senator Tammy Duckworth, the US Navy <w id='w36'>acknowledged</w> that at least 124 sailors have <w id='w37'>attempted</w> suicide and 14 have died since late February, when the US and Israel launched a joint war against Iran.",
+        "fr_b2_tagged": "Ce mois-ci, en réponse à une demande de la sénatrice Tammy Duckworth, la marine américaine a <w id='w36'>reconnu</w> qu'au moins 124 marins ont <w id='w37'>tenté</w> de se suicider et que 14 sont morts depuis fin février, lorsque les États-Unis et Israël ont lancé une guerre conjointe contre l'Iran.",
+        "fr_a2_tagged": "Ce mois-ci, après une demande de la sénatrice Tammy Duckworth, la marine américaine a <w id='w36'>reconnu</w> qu'au moins 124 marins ont <w id='w37'>tenté</w> de se suicider et 14 sont morts depuis fin février, quand les USA et Israël ont commencé une guerre contre l'Iran."
       }
     ],
     "expressions": [
       {
-        "en_phrase": "is set to peak",
-        "academic_alt": "is projected to reach its maximum intensity",
-        "fr_phrase": "devrait atteindre son apogée",
-        "cognate_hint": "peak（頂点）と French の pic / apogée。reach / attain は fr: atteindre と同根。",
-        "ja_explanation": "「〜する見込みである / ピークを迎える予定である」を意味する報道・科学記事で定番の表現です。論文では project や reach peak intensity などが好まれます。"
+        "en_phrase": "push for reforms",
+        "academic_alt": "advocate systemic policy modifications",
+        "fr_phrase": "exiger des réformes",
+        "cognate_hint": "reform (英) と réforme (仏) は同語源",
+        "ja_explanation": "「push for」は「〜を強く推進する・求める」を意味する重要英熟語。学術論文では advocate などの動詞に置き換えられます。"
       },
       {
-        "en_phrase": "setting them apart from",
-        "academic_alt": "distinguishing them from",
-        "fr_phrase": "les distinguant de",
-        "cognate_hint": "apart と fr: à part。distinguish は fr: distinguer と同語源。",
-        "ja_explanation": "「〜を他と区別する・際立たせる」という意味の重要熟語です。学術文脈では distinguish A from B や differentiate A from B に言い換えられます。"
+        "en_phrase": "take their own lives",
+        "academic_alt": "commit suicide",
+        "fr_phrase": "se donner la mort",
+        "cognate_hint": "suicide (英) と suicide (仏) は共通",
+        "ja_explanation": "「take one's own life」は「自殺する（commit suicide）」の遠回しで丁寧な表現です。"
       },
       {
-        "en_phrase": "thought to be intensifying",
-        "academic_alt": "hypothesized to be increasing in strength",
-        "fr_phrase": "considéré comme s'intensifiant",
-        "cognate_hint": "intensify は fr: intensifier と直接の同系語。",
-        "ja_explanation": "「強まっていると考えられている」という客観的推測を表す受動態構文です。学術表現では hypothesized to be ... や reported to be ... などが選ばれます。"
+        "en_phrase": "hold someone accountable",
+        "academic_alt": "attribute responsibility to",
+        "fr_phrase": "tenir quelqu'un pour responsable",
+        "cognate_hint": "accountable / responsible (英) と responsable (仏) は類似",
+        "ja_explanation": "「〜に責任を問う・説明責任を負わせる」という意味の表現。公的組織の監査や論説文で好まれます。"
       },
       {
-        "en_phrase": "differ in origin to",
-        "academic_alt": "exhibit a distinct provenance from",
-        "fr_phrase": "différer par leur origine de",
-        "cognate_hint": "origin は fr: origine、differ は fr: différer と同語源。",
-        "ja_explanation": "「起源の点で〜と異なる」という意味です。英検準1級以上の論述では differ in terms of origin や possess a distinct provenance と表現すると格調が高まります。"
+        "en_phrase": "in response to a request",
+        "academic_alt": "pursuant to a formal inquiry",
+        "fr_phrase": "en réponse à une demande",
+        "cognate_hint": "response (英) と réponse (仏) は同語源",
+        "ja_explanation": "「〜の要請に応じて」という意味の公式なフレーズ。調査結果や公文書の文脈で頻出します。"
       }
     ],
     "slash_reading": [
       {
-        "fr_original": "La pluie de météores atteindra son pic après minuit.",
-        "en_meaning": "The meteor shower will reach its peak after midnight.",
-        "ja_meaning": "流星群は真夜中過ぎにピークを迎えます。",
+        "fr_original": "La marine américaine reconnaît cent vingt-quatre tentatives de suicide depuis le début de la guerre.",
+        "en_meaning": "The US Navy acknowledges 124 suicide attempts since the start of the war.",
+        "ja_meaning": "米海軍は開戦以来、124件の自殺未遂があったことを認めています。",
         "chunks": [
           {
             "role": "S",
-            "text": "La pluie de météores",
-            "note": "主語：流星群（女性名詞 pluie ＋ de ＋ 複数名詞 météores）"
+            "text": "La marine américaine",
+            "note": "女性名詞 Marine（海軍）＋ 形容詞 américaine"
           },
           {
             "role": "V",
-            "text": "atteindra",
-            "note": "動詞：atteindre（達する）の単純未来形・三人称単数"
+            "text": "reconnaît",
+            "note": "動詞 reconnaître（認める）の3人称単数現在形"
           },
           {
             "role": "O",
-            "text": "son pic",
-            "note": "目的語：そのピーク（男性名詞 pic に所有形容詞 son）"
+            "text": "cent vingt-quatre tentatives de suicide",
+            "note": "124件の自殺未遂（tentative は「試み・未遂」）"
           },
           {
             "role": "M",
-            "text": "après minuit",
-            "note": "修飾語：真夜中の後に（前置詞 après ＋ 名詞 minuit）"
+            "text": "depuis le début de la guerre",
+            "note": "前置詞 depuis（〜以来）＋ 始まり ＋ 前置詞 de ＋ 戦争"
           }
         ],
         "verbs": [
           {
-            "word": "atteindra",
-            "lemma": "atteindre",
-            "tense": "単純未来",
-            "meaning": "達する・到達する"
+            "word": "reconnaît",
+            "lemma": "reconnaître",
+            "tense": "直説法現在",
+            "meaning": "認める"
           }
         ]
       },
       {
-        "fr_original": "Les conditions météo ne sont pas favorables cette année.",
-        "en_meaning": "The weather conditions are not favorable this year.",
-        "ja_meaning": "今年の気象条件は好ましくありません。",
+        "fr_original": "Les familles des militaires demandent des mesures urgentes pour protéger les marins.",
+        "en_meaning": "Military families are demanding urgent measures to protect sailors.",
+        "ja_meaning": "軍人の家族たちは水兵を守るための緊急の対策を求めています。",
         "chunks": [
           {
             "role": "S",
-            "text": "Les conditions météo",
-            "note": "主語：気象条件（女性複数名詞）"
+            "text": "Les familles des militaires",
+            "note": "複数名詞 familles（家族）＋ des（〜の）＋ militaires（軍人）"
           },
           {
             "role": "V",
-            "text": "ne sont pas",
-            "note": "動詞：être（〜である）の否定形・現在形三人称複数"
+            "text": "demandent",
+            "note": "第1グループ動詞 demander（要求する）の3人称複数現在形"
           },
           {
             "role": "O",
-            "text": "favorables",
-            "note": "属詞：好都合な・良好な（形容詞の複数形）"
+            "text": "des mesures urgentes",
+            "note": "不定冠詞 des ＋ 名詞 mesures（対策）＋ 形容詞 urgentes（緊急の）"
           },
           {
             "role": "M",
-            "text": "cette année",
-            "note": "修飾語：今年（指示形容詞 cette ＋ 女性名詞 année）"
+            "text": "pour protéger les marins",
+            "note": "前置詞 pour（〜のために）＋ 原形 protéger（守る）＋ 水兵たち"
           }
         ],
         "verbs": [
           {
-            "word": "sont",
-            "lemma": "être",
-            "tense": "現在形",
-            "meaning": "〜である"
+            "word": "demandent",
+            "lemma": "demander",
+            "tense": "直説法現在",
+            "meaning": "要求する・求める"
+          },
+          {
+            "word": "protéger",
+            "lemma": "protéger",
+            "tense": "不定詞（原形）",
+            "meaning": "保護する・守る"
           }
         ]
       }
     ],
     "travel_apps": [
       {
-        "from_news_fr": "conditions météo",
-        "from_news_ja": "気象条件・天気",
-        "situation": "フランス旅行中、現地ツアーや天候状況を確認する時",
-        "travel_fr": "Quelles sont les conditions météo pour ce soir ?",
-        "travel_ja": "今夜のお天気・気象条件はどうですか？",
-        "tip": "「météo（メテオ）」は日常会話で「天気・天気予報」を指す非常に一般的な略語です。観光案内所やホテルでよく使えます。"
+        "from_news_fr": "demande",
+        "from_news_ja": "要請、リクエスト",
+        "situation": "パリのホテル受付で特別なリクエストをする時",
+        "travel_fr": "J'ai une petite demande pour ma chambre, s'il vous plaît.",
+        "travel_ja": "部屋について少しお願いがあるのですが。",
+        "tip": "demande（要請・依頼）は旅行中のホテルやレストランで「お願い事がある」と切り出す時の丁寧な前置きとして便利です。"
       },
       {
-        "from_news_fr": "après minuit",
-        "from_news_ja": "真夜中過ぎ",
-        "situation": "ホテルのレセプションで深夜チェックインについて尋ねる時",
-        "travel_fr": "Est-ce que la réception est ouverte après minuit ?",
-        "travel_ja": "フロントデスクは真夜中過ぎでも開いていますか？",
-        "tip": "フランスの小規模ホテルやB&B（chambre d'hôtes）では夜間に自動施錠されることがあるため、\"après minuit\" の確認フレーズは重要です。"
+        "from_news_fr": "médicament",
+        "from_news_ja": "薬",
+        "situation": "フランスの薬局（Pharmacie）で船酔いや酔い止め薬を買う時",
+        "travel_fr": "Est-ce que vous avez un médicament contre le mal de mer ?",
+        "travel_ja": "船酔いの薬はありますか？",
+        "tip": "薬局は緑の十字架が標識です。「médicament contre 〜」で「〜に効く薬」を尋ねることができます。"
       }
     ],
     "quiz": {
       "q1": {
-        "question": "The unique chemical composition of the asteroid's debris _____ it apart from typical cometary meteors.",
+        "question": "Advocates continue to _____ systemic reforms to safeguard the mental well-being of military personnel.",
         "options": [
-          "sets",
-          "takes",
-          "holds",
-          "brings"
+          "push for",
+          "take over",
+          "put off",
+          "look down on"
         ],
         "answer": 0,
-        "explanation": "「set A apart from B」で「AをBと区別する、際立たせる」という重要フレーズです。"
+        "explanation": "「push for」は「〜（の改革や策）を強く求める」を意味します。他の選択肢は take over（引き継ぐ）、put off（延期する）、look down on（見下す）です。"
       },
       "q2": {
-        "question": "フランス語の「conditions météo」の日本語の意味として最も適切なものはどれですか？",
+        "question": "ニュース記事に関連するフランス語の単語「réponse」の意味として最も適切なものはどれですか？",
         "options": [
-          "交通状況",
-          "気象条件・お天気",
-          "経済情勢",
-          "宿泊施設の状態"
+          "質問",
+          "回答・対応",
+          "拒絶",
+          "延期"
         ],
         "answer": 1,
-        "explanation": "「météo」は「天気予報・気象」を意味するため、「conditions météo」は「気象条件・お天気の状況」となります。"
+        "explanation": "「réponse」は英語の「response」に対応する名詞で、「回答」「対応」「返答」を意味します。"
       },
       "q3": {
-        "prompt": "ふたご座流星群の起源が彗星ではなく小惑星であるという特徴について、アカデミックな英語で1文で説明しなさい。",
-        "model_answer": "Unlike most meteor showers originating from comets, the Geminids are derived from the debris of an asteroid, exhibiting a unique astronomical origin.",
-        "notes": "「Unlike most...」（〜とは異なり）や「originate from」（〜に起源を持つ）、「be derived from」（〜に由来する）などの学術的表現を用いると高得点に繋がります。"
+        "prompt": "「軍関係者のメンタルヘルス対策や制度改革の必要性」について、学術的でフォーマルな英語表現を用いて1文で述べなさい。",
+        "model_answer": "Implementing robust systemic reforms is paramount to addressing the worsening mental health crisis among active-duty military personnel.",
+        "notes": "「implementing robust systemic reforms（堅固な制度改革の実施）」や「paramount（極めて重要である）」などの語彙を使うことで、英検準1級〜1級レベルのアカデミックな文章になります。"
       }
     }
   }

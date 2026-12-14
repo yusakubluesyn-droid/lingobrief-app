@@ -1,0 +1,397 @@
+{
+  "date": "2026-12-15",
+  "category": "Military & Geopolitics",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss",
+  "lesson": {
+    "title_en": "US lawmakers, advocates push for reforms to prevent military suicides",
+    "title_fr": "Les législateurs et défenseurs américains réclament des réformes pour prévenir les suicides dans l'armée",
+    "vocab": {
+      "w1": {
+        "en": "spurring",
+        "fr": "suscitant",
+        "pos": "動詞 (現在分詞)",
+        "lemma": "susciter",
+        "cognate": "英語 spur (拍車をかける) ＝ 仏語 susciter / éperonner",
+        "ja": "（疑問や議論を）引き起こす、拍車をかける",
+        "note": "spur は「拍車をかける」から転じて、議論や質問を誘発する・刺激する意味。フランス語では susciter や stimuler が一般的に用いられます。"
+      },
+      "w2": {
+        "en": "acknowledged",
+        "fr": "reconnu",
+        "pos": "動詞 (過去形/過去分詞)",
+        "lemma": "reconnaître",
+        "cognate": "英語 acknowledge ＝ 仏語 reconnaître / admettre",
+        "ja": "（事実などを公式に）認めた、承認した",
+        "note": "公的な発表や統計などで事実を認める際に使われる表現です。フランス語の reconnaître も同様の公式な承認を表します。"
+      },
+      "w3": {
+        "en": "inaugural",
+        "fr": "inaugural",
+        "pos": "形容詞",
+        "lemma": "inaugural",
+        "cognate": "英語 inaugural ＝ 仏語 inaugural (同型同義語)",
+        "ja": "最初の、就役の、発足の",
+        "note": "英語とフランス語で全く同じ綴りと意味を持つ形容詞。「初就役」「初回派遣」などの表現で軍事・報道ニュースに頻出します。"
+      },
+      "w4": {
+        "en": "deployment",
+        "fr": "déploiement",
+        "pos": "名詞",
+        "lemma": "déploiement",
+        "cognate": "英語 deploy / deployment ＝ 仏語 déployer / déploiement (語源同一)",
+        "ja": "軍事的展開、部隊派遣、配備",
+        "note": "艦艇や兵力の現場への派遣・運用を指す軍事用語。古フランス語 desployer（展開する）に由来し、両言語で同語源です。"
+      },
+      "w5": {
+        "en": "stifling",
+        "fr": "étouffantes",
+        "pos": "形容詞",
+        "lemma": "étouffant",
+        "cognate": "英語 stifle ＝ 仏語 étouffer",
+        "ja": "息が詰まるような、息苦しい",
+        "note": "物理的な空気の狭さ・暑さによる息苦しさだけでなく、精神的に抑圧的な環境（stifling conditions / conditions étouffantes）にも使われます。"
+      },
+      "w6": {
+        "en": "vessel",
+        "fr": "navire",
+        "pos": "名詞",
+        "lemma": "navire",
+        "cognate": "英語 vessel ＝ 古仏語 vaissel (現代仏語 vaisseau / navire)",
+        "ja": "（大型の）船舶、艦艇",
+        "note": "vessel は ship よりも硬く公式な語。ラテン語 vascellum（小容器・船）に由来し、現代フランス語では navire や vaisseau に対応します。"
+      },
+      "w7": {
+        "en": "kept in contact",
+        "fr": "sont restées en contact",
+        "pos": "熟語 (動詞句)",
+        "lemma": "rester en contact",
+        "cognate": "英語 keep in contact ＝ 仏語 rester en contact / garder le contact",
+        "ja": "連絡を取り合い続けた",
+        "note": "英語の keep in contact / keep in touch は、フランス語では garder en contact や rester en contact と直訳的かつ自然に対応します。"
+      },
+      "w8": {
+        "en": "confided",
+        "fr": "s'est confiée",
+        "pos": "動詞 (過去形)",
+        "lemma": "se confier",
+        "cognate": "英語 confide ＝ 仏語 confier / se confier (語源同一)",
+        "ja": "（秘密や悩みを）打ち明けた",
+        "note": "ラテン語 confidere（信頼を寄せる）に由来。「～に秘密・買いの悩みを打ち明ける」は confide to someone / se confier à quelqu'un と表現します。"
+      },
+      "w9": {
+        "en": "sporadically",
+        "fr": "de manière sporadique",
+        "pos": "副詞",
+        "lemma": "sporadique",
+        "cognate": "英語 sporadically ＝ 仏語 de façon sporadique / sporadiquement",
+        "ja": "散発的に、途切れ途切れに",
+        "note": "ギリシャ語 sporas（散在する）に由来する堅めの語彙。定期的に与えられるべき医療や物資が不定期・散発的である状況を描写します。"
+      },
+      "w30": {
+        "en": "dismissive",
+        "fr": "dédaigneux",
+        "pos": "形容詞",
+        "lemma": "dédaigneux",
+        "cognate": "英語の dismissive に相当する形",
+        "ja": "相手にしない、見下したような",
+        "note": "他人の問題や感情を重要視しない態度を表します。"
+      },
+      "w31": {
+        "en": "suicidal",
+        "fr": "suicidaire",
+        "pos": "形容詞",
+        "lemma": "suicidaire",
+        "cognate": "英語の suicidal とほぼ同じスペル",
+        "ja": "自殺願望のある",
+        "note": "精神的な危機状態にあることを表す重要な医学・心理用語です。"
+      },
+      "w32": {
+        "en": "sickbay",
+        "fr": "infirmerie",
+        "pos": "名詞",
+        "lemma": "infirmerie",
+        "cognate": "なし",
+        "ja": "（艦船などの）医務室、病室",
+        "note": "特に軍艦や船内の医療施設を指すことが多いです。"
+      },
+      "w33": {
+        "en": "held accountable",
+        "fr": "tenus pour responsables",
+        "pos": "動詞句",
+        "lemma": "tenir pour responsable",
+        "cognate": "なし",
+        "ja": "責任を問われる",
+        "note": "不祥事や過失に対して責任追及される文脈でよく使われます。"
+      },
+      "w34": {
+        "en": "active-duty",
+        "fr": "d'active",
+        "pos": "形容詞",
+        "lemma": "actif",
+        "cognate": "active",
+        "ja": "現役の",
+        "note": "軍隊において現在任務に就いている状態を指します。"
+      },
+      "w35": {
+        "en": "deployments",
+        "fr": "déploiements",
+        "pos": "名詞",
+        "lemma": "déploiement",
+        "cognate": "英語の deployment と同源",
+        "ja": "部隊の派遣、展開",
+        "note": "軍事的な任務のための長期派遣を意味します。"
+      },
+      "w36": {
+        "en": "acknowledged",
+        "fr": "a reconnu",
+        "pos": "動詞",
+        "lemma": "reconnaître",
+        "cognate": "なし",
+        "ja": "認めた",
+        "note": "事実や要求などを公式に認める際に使われます。"
+      },
+      "w37": {
+        "en": "attempted",
+        "fr": "ont tenté",
+        "pos": "動詞",
+        "lemma": "tenter",
+        "cognate": "英語の attempt と関連",
+        "ja": "試みた",
+        "note": "ここでは自殺を図った文脈で使用されています。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "The US Navy has <w id='w2'>acknowledged</w> 124 suicide attempts since the Iran war began, <w id='w1'>spurring</w> questions about mental healthcare.",
+        "fr_b2_tagged": "La marine américaine a <w id='w2'>reconnu</w> 124 tentatives de suicide depuis le début de la guerre en Iran, <w id='w1'>suscitant</w> des interrogations sur la prise en charge de la santé mentale.",
+        "fr_a2_tagged": "La marine américaine a <w id='w2'>reconnu</w> 124 tentatives de suicide depuis le début de la guerre en Iran, ce qui a <w id='w1'>suscité</w> des questions sur la santé mentale."
+      },
+      {
+        "en_tagged": "Arianna Calderon last saw her sister about a month before she killed herself on the USS Fort Lauderdale, an amphibious transport ship in the United States Navy.",
+        "fr_b2_tagged": "Arianna Calderon a vu sa sœur pour la dernière fois environ un mois avant que cette dernière ne se donne la mort à bord de l'USS Fort Lauderdale, un navire de transport amphibie de la marine américaine.",
+        "fr_a2_tagged": "Arianna Calderon a vu sa sœur pour la dernière fois un mois avant que sa sœur se tue sur l'USS Fort Lauderdale, un bateau militaire américain."
+      },
+      {
+        "en_tagged": "Jaimie Bethea, 21, had been struggling with depression since the death of their mother in May 2025.",
+        "fr_b2_tagged": "Jaimie Bethea, âgée de 21 ans, luttait contre la dépression depuis le décès de leur mère en mai 2025.",
+        "fr_a2_tagged": "Jaimie Bethea, 21 ans, avait des problèmes de dépression depuis la mort de leur mère en mai 2025."
+      },
+      {
+        "en_tagged": "But in August of that year, she was sent to the Caribbean Sea on the <w id='w3'>inaugural</w> <w id='w4'>deployment</w> of the USS Fort Lauderdale. It was the start of an 11-month voyage.",
+        "fr_b2_tagged": "Mais en août de cette année-là, elle a été envoyée dans la mer des Caraïbes lors du <w id='w4'>déploiement</w> <w id='w3'>inaugural</w> de l'USS Fort Lauderdale. C'était le début d'un voyage de 11 mois.",
+        "fr_a2_tagged": "Mais en août de cette année-là, elle a été envoyée dans la mer des Caraïbes pour le premier <w id='w4'>déploiement</w> <w id='w3'>inaugural</w> du navire. C'était le début d'un voyage de 11 mois."
+      },
+      {
+        "en_tagged": "“She seemed off,” Calderon said of her last encounter with Bethea, during a port call to Florida in May 2026. She recalled Bethea telling her siblings about the <w id='w5'>stifling</w> conditions on board the navy <w id='w6'>vessel</w>.",
+        "fr_b2_tagged": "« Elle semblait bizarre », a raconté Calderon au sujet de sa dernière rencontre avec Bethea, lors d'une escale en Floride en mai 2026. Elle s'est rappelée que Bethea avait parlé à ses frères et sœurs des conditions <w id='w5'>étouffantes</w> à bord du <w id='w6'>navire</w> militaire.",
+        "fr_a2_tagged": "« Elle ne semblait pas bien », a dit Calderon sur sa dernière rencontre avec Bethea en Floride en mai 2026. Elle s'est souvenue que Bethea parlait des conditions <w id='w5'>étouffantes</w> sur le <w id='w6'>navire</w>."
+      },
+      {
+        "en_tagged": "“She kind of sat us all down and told us how hard it was,” Calderon said. “She told us, ‘It’s hell, and there’s no space, no air, to be able to take care of yourself.'”",
+        "fr_b2_tagged": "« Elle nous a tous fait asseoir et nous a dit à quel point c'était difficile », a déclaré Calderon. « Elle nous a dit : \"C'est l'enfer, et il n'y a pas d'espace, pas d'air pour pouvoir prendre soin de soi.\" »",
+        "fr_a2_tagged": "« Elle nous a tous fait asseoir et a dit que c'était très dur », a dit Calderon. « Elle a dit : \"C'est l'enfer, il n'y a pas de place, pas d'air pour prendre soin de soi.\" »"
+      },
+      {
+        "en_tagged": "The sisters <w id='w7'>kept in contact</w> during the deployment through text messages. Long months at sea were normal for the young communications specialist, but Bethea told her loved ones that her deployment kept getting extended.",
+        "fr_b2_tagged": "Les deux sœurs <w id='w7'>sont restées en contact</w> pendant le déploiement grâce à des messages textuels. De longs mois en mer étaient habituels pour la jeune spécialiste en communications, mais Bethea a dit à ses proches que son déploiement continuait d'être prolongé.",
+        "fr_a2_tagged": "Les sœurs <w id='w7'>sont restées en contact</w> pendant la mission par SMS. Passer de longs mois en mer était normal pour la jeune fille, mais Bethea a dit à sa famille que sa mission était prolongée."
+      },
+      {
+        "en_tagged": "At the same time, her depression worsened. She <w id='w8'>confided</w> to Calderon and her other siblings that she only received the medication she needed <w id='w9'>sporadically</w>.",
+        "fr_b2_tagged": "Dans le même temps, sa dépression s'est aggravée. Elle <w id='w8'>s'est confiée</w> à Calderon et à ses autres frères et sœurs en leur disant qu'elle ne recevait les médicaments dont elle avait besoin que <w id='w9'>de manière sporadique</w>.",
+        "fr_a2_tagged": "En même temps, sa dépression est devenue pire. Elle <w id='w8'>s'est confiée</w> à Calderon et aux autres pour dire qu'elle recevait ses médicaments seulement <w id='w9'>de manière sporadique</w>."
+      },
+      {
+        "en_tagged": "Bethea also described her commander as <w id='w30'>dismissive</w> when she revealed she was feeling <w id='w31'>suicidal</w>. “So what do you want to do?” the officer asked, according to Bethea’s recollections to Calderon.",
+        "fr_b2_tagged": "Bethea a également décrit son commandant comme <w id='w30'>dédaigneux</w> lorsqu'elle a révélé qu'elle se sentait <w id='w31'>suicidaire</w>. « Alors, qu'est-ce que tu veux faire ? » a demandé l'officier, selon les souvenirs de Bethea rapportés à Calderon.",
+        "fr_a2_tagged": "Bethea a aussi dit que son chef était <w id='w30'>dédaigneux</w> quand elle a dit qu'elle était <w id='w31'>suicidaire</w>. « Alors, qu'est-ce que tu veux faire ? » a demandé l'officier, selon Bethea."
+      },
+      {
+        "en_tagged": "One night in June, a friend took Bethea to the ship’s <w id='w32'>sickbay</w>. She told medical staff she was <w id='w31'>suicidal</w>, but they let her leave anyway. “Turns out it’s super easy to leave medical even if youre [sic] <w id='w31'>suicidal</w>,” Bethea wrote in a text to her sister.",
+        "fr_b2_tagged": "Un soir de juin, un ami a emmené Bethea à <w id='w32'>l'infirmerie</w> du navire. Elle a dit au personnel médical qu'elle était <w id='w31'>suicidaire</w>, mais ils l'ont laissée partir quand même. « Il s'avère que c'est hyper facile de quitter le service médical même si tu es <w id='w31'>suicidaire</w> », a écrit Bethea dans un SMS à sa sœur.",
+        "fr_a2_tagged": "Un soir de juin, un ami a amené Bethea à <w id='w32'>l'infirmerie</w> du bateau. Elle a dit aux médecins qu'elle était <w id='w31'>suicidaire</w>, mais ils l'ont laissée partir. « C'est très facile de quitter l'infirmerie même si on est <w id='w31'>suicidaire</w> », a écrit Bethea à sa sœur."
+      },
+      {
+        "en_tagged": "Sailors later found Bethea dead in a closet in her room. Her family learned it was her second attempt at suicide on board.",
+        "fr_b2_tagged": "Des marins ont plus tard trouvé Bethea morte dans un placard de sa chambre. Sa famille a appris que c'était sa deuxième tentative de suicide à bord.",
+        "fr_a2_tagged": "Des marins ont trouvé Bethea morte dans un placard de sa chambre. Sa famille a appris que c'était sa deuxième tentative de suicide sur le bateau."
+      },
+      {
+        "en_tagged": "“I don’t know why she had remained on the ship,” Calderon said. “I don’t think anyone on board is being or will be <w id='w33'>held accountable</w> in any way.”",
+        "fr_b2_tagged": "« Je ne sais pas pourquoi elle était restée sur le navire », a déclaré Calderon. « Je ne pense pas que quiconque à bord soit ou sera <w id='w33'>tenu pour responsable</w> d'une manière ou d'une autre. »",
+        "fr_a2_tagged": "« Je ne sais pas pourquoi elle est restée sur le bateau », a dit Calderon. « Je ne pense pas que quelqu'un va être <w id='w33'>tenu pour responsable</w>. »"
+      },
+      {
+        "en_tagged": "Bethea is one of the <w id='w34'>active-duty</w> military personnel who took their own lives in 2026, amid a series of lengthy <w id='w35'>deployments</w> under US President Donald Trump.",
+        "fr_b2_tagged": "Bethea est l'un des militaires <w id='w34'>d'active</w> qui ont mis fin à leurs jours en 2026, au milieu d'une série de longs <w id='w35'>déploiements</w> sous la présidence du président américain Donald Trump.",
+        "fr_a2_tagged": "Bethea est l'un des militaires <w id='w34'>actifs</w> qui se sont suicidés en 2026, pendant de longs <w id='w35'>déploiements</w> sous Donald Trump."
+      },
+      {
+        "en_tagged": "From the start of 2026 through April 15, the US military reported 71 active-duty suicides across the armed services. But the number is believed to be much higher.",
+        "fr_b2_tagged": "Du début de l'année 2026 jusqu'au 15 avril, l'armée américaine a signalé 71 suicides de militaires d'active dans l'ensemble des forces armées. Mais on pense que le chiffre est bien plus élevé.",
+        "fr_a2_tagged": "Du début de 2026 au 15 avril, l'armée américaine a rapporté 71 suicides de militaires. Mais le nombre est probablement plus élevé."
+      },
+      {
+        "en_tagged": "This month, in response to a request from Senator Tammy Duckworth, the US Navy <w id='w36'>acknowledged</w> that at least 124 sailors have <w id='w37'>attempted</w> suicide and 14 have died since late February, when the US and Israel launched a joint war against Iran.",
+        "fr_b2_tagged": "Ce mois-ci, en réponse à une demande de la sénatrice Tammy Duckworth, la marine américaine a <w id='w36'>reconnu</w> qu'au moins 124 marins ont <w id='w37'>tenté</w> de se suicider et que 14 sont morts depuis fin février, lorsque les États-Unis et Israël ont lancé une guerre conjointe contre l'Iran.",
+        "fr_a2_tagged": "Ce mois-ci, après une demande de la sénatrice Tammy Duckworth, la marine américaine a <w id='w36'>reconnu</w> qu'au moins 124 marins ont <w id='w37'>tenté</w> de se suicider et 14 sont morts depuis fin février, quand les USA et Israël ont commencé une guerre contre l'Iran."
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "push for reforms",
+        "academic_alt": "advocate systemic policy modifications",
+        "fr_phrase": "exiger des réformes",
+        "cognate_hint": "reform (英) と réforme (仏) は同語源",
+        "ja_explanation": "「push for」は「〜を強く推進する・求める」を意味する重要英熟語。学術論文では advocate などの動詞に置き換えられます。"
+      },
+      {
+        "en_phrase": "take their own lives",
+        "academic_alt": "commit suicide",
+        "fr_phrase": "se donner la mort",
+        "cognate_hint": "suicide (英) と suicide (仏) は共通",
+        "ja_explanation": "「take one's own life」は「自殺する（commit suicide）」の遠回しで丁寧な表現です。"
+      },
+      {
+        "en_phrase": "hold someone accountable",
+        "academic_alt": "attribute responsibility to",
+        "fr_phrase": "tenir quelqu'un pour responsable",
+        "cognate_hint": "accountable / responsible (英) と responsable (仏) は類似",
+        "ja_explanation": "「〜に責任を問う・説明責任を負わせる」という意味の表現。公的組織の監査や論説文で好まれます。"
+      },
+      {
+        "en_phrase": "in response to a request",
+        "academic_alt": "pursuant to a formal inquiry",
+        "fr_phrase": "en réponse à une demande",
+        "cognate_hint": "response (英) と réponse (仏) は同語源",
+        "ja_explanation": "「〜の要請に応じて」という意味の公式なフレーズ。調査結果や公文書の文脈で頻出します。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "La marine américaine reconnaît cent vingt-quatre tentatives de suicide depuis le début de la guerre.",
+        "en_meaning": "The US Navy acknowledges 124 suicide attempts since the start of the war.",
+        "ja_meaning": "米海軍は開戦以来、124件の自殺未遂があったことを認めています。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "La marine américaine",
+            "note": "女性名詞 Marine（海軍）＋ 形容詞 américaine"
+          },
+          {
+            "role": "V",
+            "text": "reconnaît",
+            "note": "動詞 reconnaître（認める）の3人称単数現在形"
+          },
+          {
+            "role": "O",
+            "text": "cent vingt-quatre tentatives de suicide",
+            "note": "124件の自殺未遂（tentative は「試み・未遂」）"
+          },
+          {
+            "role": "M",
+            "text": "depuis le début de la guerre",
+            "note": "前置詞 depuis（〜以来）＋ 始まり ＋ 前置詞 de ＋ 戦争"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "reconnaît",
+            "lemma": "reconnaître",
+            "tense": "直説法現在",
+            "meaning": "認める"
+          }
+        ]
+      },
+      {
+        "fr_original": "Les familles des militaires demandent des mesures urgentes pour protéger les marins.",
+        "en_meaning": "Military families are demanding urgent measures to protect sailors.",
+        "ja_meaning": "軍人の家族たちは水兵を守るための緊急の対策を求めています。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Les familles des militaires",
+            "note": "複数名詞 familles（家族）＋ des（〜の）＋ militaires（軍人）"
+          },
+          {
+            "role": "V",
+            "text": "demandent",
+            "note": "第1グループ動詞 demander（要求する）の3人称複数現在形"
+          },
+          {
+            "role": "O",
+            "text": "des mesures urgentes",
+            "note": "不定冠詞 des ＋ 名詞 mesures（対策）＋ 形容詞 urgentes（緊急の）"
+          },
+          {
+            "role": "M",
+            "text": "pour protéger les marins",
+            "note": "前置詞 pour（〜のために）＋ 原形 protéger（守る）＋ 水兵たち"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "demandent",
+            "lemma": "demander",
+            "tense": "直説法現在",
+            "meaning": "要求する・求める"
+          },
+          {
+            "word": "protéger",
+            "lemma": "protéger",
+            "tense": "不定詞（原形）",
+            "meaning": "保護する・守る"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "demande",
+        "from_news_ja": "要請、リクエスト",
+        "situation": "パリのホテル受付で特別なリクエストをする時",
+        "travel_fr": "J'ai une petite demande pour ma chambre, s'il vous plaît.",
+        "travel_ja": "部屋について少しお願いがあるのですが。",
+        "tip": "demande（要請・依頼）は旅行中のホテルやレストランで「お願い事がある」と切り出す時の丁寧な前置きとして便利です。"
+      },
+      {
+        "from_news_fr": "médicament",
+        "from_news_ja": "薬",
+        "situation": "フランスの薬局（Pharmacie）で船酔いや酔い止め薬を買う時",
+        "travel_fr": "Est-ce que vous avez un médicament contre le mal de mer ?",
+        "travel_ja": "船酔いの薬はありますか？",
+        "tip": "薬局は緑の十字架が標識です。「médicament contre 〜」で「〜に効く薬」を尋ねることができます。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "Advocates continue to _____ systemic reforms to safeguard the mental well-being of military personnel.",
+        "options": [
+          "push for",
+          "take over",
+          "put off",
+          "look down on"
+        ],
+        "answer": 0,
+        "explanation": "「push for」は「〜（の改革や策）を強く求める」を意味します。他の選択肢は take over（引き継ぐ）、put off（延期する）、look down on（見下す）です。"
+      },
+      "q2": {
+        "question": "ニュース記事に関連するフランス語の単語「réponse」の意味として最も適切なものはどれですか？",
+        "options": [
+          "質問",
+          "回答・対応",
+          "拒絶",
+          "延期"
+        ],
+        "answer": 1,
+        "explanation": "「réponse」は英語の「response」に対応する名詞で、「回答」「対応」「返答」を意味します。"
+      },
+      "q3": {
+        "prompt": "「軍関係者のメンタルヘルス対策や制度改革の必要性」について、学術的でフォーマルな英語表現を用いて1文で述べなさい。",
+        "model_answer": "Implementing robust systemic reforms is paramount to addressing the worsening mental health crisis among active-duty military personnel.",
+        "notes": "「implementing robust systemic reforms（堅固な制度改革の実施）」や「paramount（極めて重要である）」などの語彙を使うことで、英検準1級〜1級レベルのアカデミックな文章になります。"
+      }
+    }
+  }
+}
