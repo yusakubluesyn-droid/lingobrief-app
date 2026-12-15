@@ -1,0 +1,431 @@
+{
+  "date": "2026-12-16",
+  "category": "Military & Geopolitics",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss",
+  "lesson": {
+    "title_en": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
+    "title_fr": "Trump déclare que la Turquie d'Erdogan va enfin recevoir des F-35. Qu'est-ce qui a changé au G20 ?",
+    "vocab": {
+      "w1": {
+        "en": "pledge",
+        "fr": "promesse",
+        "pos": "名詞",
+        "lemma": "promesse",
+        "cognate": "英語のpledgeは「誓約・公約」",
+        "ja": "公約、誓約",
+        "note": "政治や外交の文脈で「公式な約束・公約」を指します。"
+      },
+      "w2": {
+        "en": "coveted",
+        "fr": "convoité",
+        "pos": "形容詞",
+        "lemma": "convoité",
+        "cognate": "英語のcovetと同源（誰もが欲しがる）",
+        "ja": "切望されている、誰もが欲しがる",
+        "note": "動詞 convoiter（切望する）の過去分詞から派生した形容詞です。"
+      },
+      "w3": {
+        "en": "relinquish",
+        "fr": "renoncer à",
+        "pos": "動詞",
+        "lemma": "renoncer",
+        "cognate": "ラテン語 relinquere 由来",
+        "ja": "（権利や所有物を）放棄する、手放す",
+        "note": "フランス語では renoncer à + 名詞 の形で使用します。"
+      },
+      "w4": {
+        "en": "expel",
+        "fr": "exclure",
+        "pos": "動詞",
+        "lemma": "exclure",
+        "cognate": "英語のexpel / exclusionと同語根",
+        "ja": "除名する、追放する",
+        "note": "組織やプログラムから「締め出す・除名する」という意味です。"
+      },
+      "w5": {
+        "en": "sanctions",
+        "fr": "sanctions",
+        "pos": "名詞",
+        "lemma": "sanction",
+        "cognate": "英語のsanctionsと同形同義",
+        "ja": "制裁、制裁措置",
+        "note": "国際政治における経済的・政治的制裁を意味します。"
+      },
+      "w6": {
+        "en": "readout",
+        "fr": "compte rendu",
+        "pos": "名詞",
+        "lemma": "compte rendu",
+        "cognate": "英語独自表現（会談などの公式発表・要約）",
+        "ja": "公式発表、会談要約",
+        "note": "政府や機関が外交会談後に発表する公式要約文書のことです。"
+      },
+      "w7": {
+        "en": "fate",
+        "fr": "sort",
+        "pos": "名詞",
+        "lemma": "sort",
+        "cognate": "英語のfate / sort",
+        "ja": "運命、結末、行き着く先",
+        "note": "モノや事態が「最終的にどう扱われるか・どうなるか」を表します。"
+      },
+      "w8": {
+        "en": "prospective",
+        "fr": "potentiel",
+        "pos": "形容詞",
+        "lemma": "potentiel",
+        "cognate": "英語のprospective / potential",
+        "ja": "見込まれる、候補とされる",
+        "note": "将来的にそうなる可能性のある対象を修飾します。"
+      },
+      "w9": {
+        "en": "recipient",
+        "fr": "destinataire",
+        "pos": "名詞",
+        "lemma": "destinataire",
+        "cognate": "英語のrecipient / destination",
+        "ja": "受領者、譲渡先",
+        "note": "物品や支援、装備などを受け取る側の国や人を指します。"
+      },
+      "w10": {
+        "en": "bilateral",
+        "fr": "bilatéral",
+        "pos": "形容詞",
+        "lemma": "bilatéral",
+        "cognate": "英語のbilateralとフランス語のbilatéralは同語根",
+        "ja": "2国間の、双務的な",
+        "note": "外交において「二国間で行われる」会談や協定に使われます。"
+      },
+      "w30": {
+        "en": "promising",
+        "fr": "promettant",
+        "pos": "動詞（現在分詞）",
+        "lemma": "promettre",
+        "cognate": "promise / promettre",
+        "ja": "〜と約束して",
+        "note": "英語の現在分詞構文に対応し、フランス語でも分詞構文 (participe présent) `promettant` でスムーズに接続できます。"
+      },
+      "w31": {
+        "en": "timeline",
+        "fr": "calendrier",
+        "pos": "名詞",
+        "lemma": "calendrier",
+        "cognate": "calendar / calendrier",
+        "ja": "スケジュール、予定表、タイムライン",
+        "note": "英語の timeline は「工程表・時期」を意味し、フランス語では `calendrier` や `échéancier` が用いられます。"
+      },
+      "w32": {
+        "en": "meanwhile",
+        "fr": "quant à lui",
+        "pos": "副詞",
+        "lemma": "quant à",
+        "cognate": null,
+        "ja": "他方で、一方では",
+        "note": "文中で対比を表す表現。フランス語の `quant à lui` や `par ailleurs` は「〜については一方」という意味で好まれます。"
+      },
+      "w33": {
+        "en": "sought",
+        "fr": "cherchait à obtenir",
+        "pos": "動詞（過去形）",
+        "lemma": "chercher",
+        "cognate": "seek / chercher",
+        "ja": "求めた、要請した",
+        "note": "seek の過去形。フランス語では `chercher à obtenir` や `solliciter`（求める）で表現されます。"
+      },
+      "w34": {
+        "en": "reversed",
+        "fr": "est revenue sur",
+        "pos": "動詞（過去形）",
+        "lemma": "revenir sur",
+        "cognate": "reverse / réversibilité",
+        "ja": "（決定などを）撤回した、覆した",
+        "note": "reverse a decision は「決定を翻す」。フランス語では `revenir sur sa décision` や `annuler` が対応します。"
+      },
+      "w35": {
+        "en": "assessing",
+        "fr": "estimant",
+        "pos": "動詞（現在分詞）",
+        "lemma": "estimer",
+        "cognate": "assess / estimer",
+        "ja": "〜と評価して、判断して",
+        "note": "英語の assess は評価・判断する意。フランス語 `estimer que...`（〜と評価・判断する）の現在分詞形が対応します。"
+      },
+      "w36": {
+        "en": "roughly",
+        "fr": "environ",
+        "pos": "副詞",
+        "lemma": "environ",
+        "cognate": null,
+        "ja": "およそ、約",
+        "note": "数値の前について「約〜」を意味します。フランス語では `environ` や `approximativement` が使われます。"
+      },
+      "w37": {
+        "en": "acquire",
+        "fr": "acquérir",
+        "pos": "動詞（原形）",
+        "lemma": "acquérir",
+        "cognate": "acquire / acquérir",
+        "ja": "獲得する、購入する",
+        "note": "ラテン語 *acquirere 由来の同語源（語根）語。外交・軍事ニュースで「調達・取得する」の意味で頻出します。"
+      },
+      "w38": {
+        "en": "declined",
+        "fr": "a refusé",
+        "pos": "動詞（過去形）",
+        "lemma": "refuser",
+        "cognate": "decline / décliner",
+        "ja": "拒否した、辞退した",
+        "note": "decline to specify（明言を避ける）。フランス語では `refuser de préciser` または `décliner` を使います。"
+      },
+      "w39": {
+        "en": "substantial",
+        "fr": "substantiel",
+        "pos": "形容詞",
+        "lemma": "substantiel",
+        "cognate": "substantial / substantiel",
+        "ja": "かなりの、相当な",
+        "note": "英語・フランス語共通の完全同号語（同語源）。「実質的な」「相当な量の」を意味します。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "Trump’s <w id='w1'>pledge</w> to sell F-35s to Turkiye could end a years-long defence dispute, but legal hurdles and regional concerns remain.",
+        "fr_b2_tagged": "La <w id='w1'>promesse</w> de Trump de vendre des F-35 à la Turquie pourrait mettre fin à un différend de défense vieux de plusieurs années, mais des obstacles juridiques et des préoccupations régionales subsistent.",
+        "fr_a2_tagged": "La <w id='w1'>promesse</w> de Trump de vendre des avions F-35 à la Turquie peut terminer un long problème de défense, mais il reste des soucis régionaux et des règles légales."
+      },
+      {
+        "en_tagged": "United States President Donald Trump has told Turkish President Recep Tayyip Erdogan that Ankara can acquire the highly <w id='w2'>coveted</w> F-35 and F-16 fighter jets, signalling a major shift in Washington’s defence policy towards Turkiye after Trump said Ankara had agreed to <w id='w3'>relinquish</w> Russian military equipment.",
+        "fr_b2_tagged": "Le président américain Donald Trump a déclaré au président turc Recep Tayyip Erdogan qu'Ankara pouvait acquérir les avions de chasse F-35 et F-16 très <w id='w2'>convoités</w>, ce qui signale un tournant majeur dans la politique de défense de Washington envers la Turquie après que Trump a affirmé qu'Ankara avait accepté de <w id='w3'>renoncer à</w> son équipement militaire russe.",
+        "fr_a2_tagged": "Le président des États-Unis Donald Trump a dit au président turc Erdogan qu'Ankara peut acheter les avions F-35 et F-16 très <w id='w2'>convoités</w>. Cela montre un grand changement après l'accord de la Turquie pour <w id='w3'>renoncer à</w> son matériel militaire russe."
+      },
+      {
+        "en_tagged": "Trump made the remarks at a signing ceremony on the sidelines of the G20 summit on Tuesday, a day after he said Turkiye had agreed to relinquish its Russian-made S-400 air defence systems. That purchase prompted his first administration to <w id='w4'>expel</w> Ankara from the multinational F-35 programme in 2019 and later impose <w id='w5'>sanctions</w>.",
+        "fr_b2_tagged": "Trump a fait ces remarques lors d'une cérémonie de signature en marge du sommet du G20 mardi, le lendemain du jour où il a affirmé que la Turquie avait accepté de renoncer à ses systèmes de défense aérienne S-400 de fabrication russe. Cet achat avait incité sa première administration à <w id='w4'>exclure</w> Ankara du programme multinational F-35 en 2019, puis à imposer des <w id='w5'>sanctions</w>.",
+        "fr_a2_tagged": "Trump a dit cela mardi pendant le sommet du G20. L'achat des missiles russes S-400 par la Turquie avait poussé son premier gouvernement à <w id='w4'>exclure</w> Ankara du programme F-35 en 2019 et à décider des <w id='w5'>sanctions</w>."
+      },
+      {
+        "en_tagged": "“You fully qualify,” Trump told Erdogan, adding that Ankara was “all set to go”.",
+        "fr_b2_tagged": "« Vous remplissez pleinement les conditions », a déclaré Trump à Erdogan, ajoutant qu'Ankara était « prête à démarrer ».",
+        "fr_a2_tagged": "« Vous avez le droit », a dit Trump à Erdogan, ajoutant que la Turquie était « prête »."
+      },
+      {
+        "en_tagged": "According to a <w id='w6'>readout</w> from the Turkish presidency, Erdogan welcomed the “positive course of the dialogue” concerning Turkiye’s return to the F-35 programme. The statement made no mention of the <w id='w7'>fate</w> of the Russian S-400s.",
+        "fr_b2_tagged": "Selon un <w id='w6'>compte rendu</w> de la présidence turque, Erdogan s'est félicité de l'« évolution positive du dialogue » concernant le retour de la Turquie au programme F-35. Le communiqué n'a pas mentionné le <w id='w7'>sort</w> des S-400 russes.",
+        "fr_a2_tagged": "Selon un <w id='w6'>compte rendu</w> du gouvernement turc, Erdogan aime le « bon dialogue » sur le retour au programme F-35. Le texte n'a pas parlé du <w id='w7'>sort</w> des S-400 russes."
+      },
+      {
+        "en_tagged": "Turkiye has yet to publicly confirm the fate of its S-400s, while Indonesia, reported to be their <w id='w8'>prospective</w> <w id='w9'>recipient</w>, has denied plans to acquire them.",
+        "fr_b2_tagged": "La Turquie n'a pas encore confirmé publiquement le sort de ses S-400, tandis que l'Indonésie, présentée comme leur <w id='w8'>potentiel</w> <w id='w9'>destinataire</w>, a démenti tout projet d'acquisition.",
+        "fr_a2_tagged": "La Turquie n'a pas encore confirmé ce qu'elle va faire des S-400. L'Indonésie, vue comme un <w id='w8'>potentiel</w> <w id='w9'>destinataire</w>, dit qu'elle ne veut pas les acheter."
+      },
+      {
+        "en_tagged": "“President Erdogan took care of that problem,” Trump told reporters on Tuesday when asked about the destination of the Russian systems.",
+        "fr_b2_tagged": "« Le président Erdogan s'est occupé de ce problème », a déclaré Trump aux journalistes mardi, lorsqu'il a été interrogé sur la destination des systèmes russes.",
+        "fr_a2_tagged": "« Le président Erdogan a réglé ce problème », a dit Trump aux journalistes mardi quand on lui a demandé où iraient les systèmes russes."
+      },
+      {
+        "en_tagged": "After a <w id='w10'>bilateral</w> meeting with Erdogan on Monday, reporters asked Trump whether the two leaders had reached an agreement on the sale of F-35s or whether negotiations were continuing. “I think we can say we did,” Trump replied, without providing further details.",
+        "fr_b2_tagged": "Après une réunion <w id='w10'>bilatérale</w> avec Erdogan lundi, les journalistes ont demandé à Trump si les deux dirigeants étaient parvenus à un accord sur la vente des F-35 ou si les négociations se poursuivaient. « Je pense qu'on peut dire que oui », a répondu Trump, sans fournir plus de détails.",
+        "fr_a2_tagged": "Après une réunion <w id='w10'>bilatérale</w> avec Erdogan lundi, des journalistes ont demandé à Trump s'ils avaient trouvé un accord sur la vente des F-35. « Je pense que oui », a répondu Trump sans donner plus de détails."
+      },
+      {
+        "en_tagged": "On Tuesday, Trump went further, <w id='w30'>promising</w> that the aircraft would be delivered quickly following discussions with US Secretary of State Marco Rubio.",
+        "fr_b2_tagged": "Mardi, Donald Trump a été plus loin, <w id='w30'>promettant</w> que les avions seraient livrés rapidement après des discussions avec le secrétaire d'État américain Marco Rubio.",
+        "fr_a2_tagged": "Mardi, Trump a dit plus de choses, en <w id='w30'>promettant</w> que les avions seraient livrés vite après ses discussions avec Marco Rubio."
+      },
+      {
+        "en_tagged": "No price, delivery <w id='w31'>timeline</w> or specific number of F-35 aircraft has been announced.",
+        "fr_b2_tagged": "Aucun prix, aucun <w id='w31'>calendrier</w> de livraison ni aucun nombre précis d'appareils F-35 n'ont été annoncés.",
+        "fr_a2_tagged": "Aucun prix, aucun <w id='w31'>calendrier</w> de livraison et aucun nombre précis d'avions F-35 n'ont été annoncés."
+      },
+      {
+        "en_tagged": "The purchase of F-16s, <w id='w32'>meanwhile</w>, falls under a separate agreement reached with the administration of former US President Joe Biden in 2024, under which Turkiye <w id='w33'>sought</w> 40 new aircraft.",
+        "fr_b2_tagged": "L'achat de F-16 relève <w id='w32'>quant à lui</w> d'un accord distinct conclu avec l'administration de l'ancien président américain Joe Biden en 2024, au terme duquel la Turquie <w id='w33'>cherchait à obtenir</w> 40 nouveaux appareils.",
+        "fr_a2_tagged": "L'achat de F-16 fait <w id='w32'>pendant ce temps</w> partie d'un autre accord signé avec l'administration de Joe Biden en 2024, par lequel la Turquie <w id='w33'>a demandé</w> 40 nouveaux avions."
+      },
+      {
+        "en_tagged": "At the time, Ankara planned to buy 79 modernisation kits from Washington but <w id='w34'>reversed</w> its decision months later, with the defence minister <w id='w35'>assessing</w> that Turkiye’s domestic defence industry could carry out the modernisation efforts “on their own”.",
+        "fr_b2_tagged": "À l'époque, Ankara prévoyait d'acheter 79 kits de modernisation à Washington, mais est <w id='w34'>revenue sur</w> sa décision quelques mois plus tard, le ministre de la Défense <w id='w35'>estimant</w> que l'industrie de défense nationale turque pouvait mener les efforts de modernisation « par elle-même ».",
+        "fr_a2_tagged": "À l'époque, Ankara voulait acheter 79 kits de modernisation à Washington, mais a <w id='w34'>changé</w> d'avis quelques mois plus tard, le ministre de la Défense <w id='w35'>pensant</w> que l'industrie turque pouvait faire ces travaux toute seule."
+      },
+      {
+        "en_tagged": "Turkiye joined the F-35 Joint Strike Fighter programme in 2002 as part of a nine-member consortium that also included the US, the UK, Italy, the Netherlands, Canada, Australia, Denmark and Norway, investing <w id='w36'>roughly</w> $1.4bn before being removed in 2019.",
+        "fr_b2_tagged": "La Turquie a rejoint le programme F-35 Joint Strike Fighter en 2002 au sein d'un consortium de neuf membres comprenant également les États-Unis, le Royaume-Uni, l'Italie, les Pays-Bas, le Canada, l'Australie, le Danemark et la Norvège, investissant <w id='w36'>environ</w> 1,4 milliard de dollars avant d'en être exclue en 2019.",
+        "fr_a2_tagged": "La Turquie est entrée dans le programme F-35 en 2002 avec neuf autres pays comme les États-Unis et le Royaume-Uni, et a investi <w id='w36'>environ</w> 1,4 milliard de dollars avant d'être retirée du projet en 2019."
+      },
+      {
+        "en_tagged": "Ankara had planned to <w id='w37'>acquire</w> more than 100 Lockheed Martin-manufactured aircraft, and Turkish companies manufactured more than 900 components for them, according to Reuters.",
+        "fr_b2_tagged": "Ankara avait prévu d'<w id='w37'>acquérir</w> plus de 100 appareils fabriqués par Lockheed Martin, et des entreprises turques en ont fabriqué plus de 900 composants, selon Reuters.",
+        "fr_a2_tagged": "Ankara avait prévu d'<w id='w37'>acheter</w> plus de 100 avions construits par Lockheed Martin, et des entreprises turques ont produit plus de 900 pièces pour eux, selon Reuters."
+      },
+      {
+        "en_tagged": "When asked whether Ankara was aiming to purchase 100 F-35s, Trump <w id='w38'>declined</w> to specify on Monday, saying only that Turkiye wants “a <w id='w39'>substantial</w> number” of the aircraft and that the two countries are “negotiating” the figure.",
+        "fr_b2_tagged": "Lorsqu'on lui a demandé si Ankara visait l'achat de 100 F-35, Trump a <w id='w38'>refusé</w> de préciser lundi, indiquant seulement que la Turquie souhaitait « un nombre <w id='w39'>substantiel</w> » d'avions et que les deux pays « négociaient » ce chiffre.",
+        "fr_a2_tagged": "Quand on lui a demandé si Ankara voulait acheter 100 avions F-35, Trump a <w id='w38'>refusé</w> de donner des détails lundi, disant seulement que la Turquie veut « un nombre <w id='w39'>important</w> » d'avions et que les deux pays discutent du nombre."
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "relinquish Russian military equipment",
+        "academic_alt": "surrender military hardware",
+        "fr_phrase": "renoncer à des équipements militaires",
+        "cognate_hint": "relinquishは英語固有の語源を持ちますが、フランス語の renoncer à（手放す・あきらめる）と同じ文脈で使われます。",
+        "ja_explanation": "「（権利や所有物を）手放す、放棄する」という意味のフォーマルな動詞。外交交渉や契約などでよく用いられます。"
+      },
+      {
+        "en_phrase": "highly coveted",
+        "academic_alt": "much sought-after",
+        "fr_phrase": "très convoité",
+        "cognate_hint": "coveted と convoité は同語源（古フランス語 convoitier / ラテン語 cupere「切望する」）。",
+        "ja_explanation": "「誰もが欲しがる、羨望の的の」。市場価値や戦略的価値が極めて高い装備・地位を説明する際に多用されます。"
+      },
+      {
+        "en_phrase": "prospective recipient",
+        "academic_alt": "potential beneficiary",
+        "fr_phrase": "destinataire potentiel",
+        "cognate_hint": "recipient と destinataire / récepteur は「受け取る」を意味するラテン語 recipere に由来します。",
+        "ja_explanation": "「受取予定者、候補となっている受け取り側」。学術論文や国際報道で取引の対象者を指す標準的表現です。"
+      },
+      {
+        "en_phrase": "carry out",
+        "academic_alt": "execute / implement",
+        "fr_phrase": "exécuter / mener à bien",
+        "cognate_hint": "academic_alt の execute はフランス語 exécuter と同語源です。",
+        "ja_explanation": "「（計画や作業を）実行する、遂行する」。論文や公式文書では implement や execute に言い換えられます。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "Le président américain a déclaré que la Turquie avait accepté de renoncer à son système de défense aérienne russe.",
+        "en_meaning": "The US president stated that Turkiye had agreed to relinquish its Russian air defence system.",
+        "ja_meaning": "アメリカ大統領は、トルコがロシア製の防空システムを手放すことに同意したと述べた。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Le président américain",
+            "note": "主語「アメリカの大統領は」"
+          },
+          {
+            "role": "V",
+            "text": "a déclaré",
+            "note": "動詞（複合過去）「述べた」"
+          },
+          {
+            "role": "O",
+            "text": "que la Turquie avait accepté de renoncer à son système de défense aérienne russe",
+            "note": "目的語節「トルコがロシアの防空システムを手放すことに同意したこと」"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "a déclaré",
+            "lemma": "déclarer",
+            "tense": "複合過去",
+            "meaning": "述べた"
+          },
+          {
+            "word": "avait accepté",
+            "lemma": "accepter",
+            "tense": "大過去",
+            "meaning": "同意していた"
+          },
+          {
+            "word": "renoncer",
+            "lemma": "renoncer",
+            "tense": "不定詞",
+            "meaning": "手放す、放棄する"
+          }
+        ]
+      },
+      {
+        "fr_original": "Les deux pays négocient actuellement le nombre exact d'avions de chasse à livrer.",
+        "en_meaning": "The two countries are currently negotiating the exact number of fighter jets to be delivered.",
+        "ja_meaning": "両国は現在、引き渡される戦闘機の正確な機数を交渉している。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Les deux pays",
+            "note": "主語「両国は」"
+          },
+          {
+            "role": "V",
+            "text": "négocient",
+            "note": "動詞（現在形）「交渉している」"
+          },
+          {
+            "role": "M",
+            "text": "actuellement",
+            "note": "副詞「現在」"
+          },
+          {
+            "role": "O",
+            "text": "le nombre exact d'avions de chasse à livrer",
+            "note": "目的語「引き渡されるべき戦闘機の正確な数を」"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "négocient",
+            "lemma": "négocier",
+            "tense": "現在形",
+            "meaning": "交渉している"
+          },
+          {
+            "word": "livrer",
+            "lemma": "livrer",
+            "tense": "不定詞",
+            "meaning": "引き渡す、配達する"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "livrer",
+        "from_news_ja": "引き渡す、配達する",
+        "situation": "パリのホテルで朝食のルームサービスを頼みたい時",
+        "travel_fr": "Pouvez-vous livrer mon petit-déjeuner dans ma chambre demain matin ?",
+        "travel_ja": "明日の朝、部屋に朝食を届けていただくことはできますか？",
+        "tip": "動詞 `livrer`（届ける）や名詞 `la livraison`（配達）は、ホテルやデリバリーサービスでよく使われる日常単語です。"
+      },
+      {
+        "from_news_fr": "négocier",
+        "from_news_ja": "交渉する",
+        "situation": "蚤の市（Marché aux puces）でアンティーク雑貨の値段を交渉したい時",
+        "travel_fr": "Est-il possible de négocier un peu le prix de cet objet ?",
+        "travel_ja": "この品物の価格を少し交渉することは可能ですか？",
+        "tip": "一般的なショップでは値切り交渉はしませんが、蚤の市では `négocier` を使って価格交渉を楽しめます。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "The defence ministry confirmed that the domestic industry is capable of _____ the modernisation project independently.",
+        "options": [
+          "carrying out",
+          "taking over",
+          "bringing up",
+          "giving in"
+        ],
+        "answer": 0,
+        "explanation": "「（プロジェクトや作業を）実行する・遂行する」を意味する適切なイディオムは carrying out です。"
+      },
+      "q2": {
+        "question": "記事に関連するフランス語の表現「renoncer à quelque chose」の意味として最も適切なものはどれですか？",
+        "options": [
+          "〜を新しく購入する",
+          "〜を手放す・放棄する",
+          "〜を修理する",
+          "〜を他国に輸出する"
+        ],
+        "answer": 1,
+        "explanation": "「renoncer à 〜」は「〜をあきらめる、手放す、放棄する」という意味です。"
+      },
+      "q3": {
+        "prompt": "安全保障や防衛調達が国際外交交渉に与える影響について、英検1級レベルの英語で1文作成してください。",
+        "model_answer": "Strategic defence acquisitions often serve as powerful bargaining chips in diplomatic negotiations, reshaping regional security alliances and multilateral relations.",
+        "notes": "strategic defence acquisitions（戦略的防衛調達）、bargaining chips（交渉の切り札）、reshaping regional security alliances（地域安全保障同盟の再編）といった高度な学術・ニュース表現を使用しています。"
+      }
+    }
+  }
+}
