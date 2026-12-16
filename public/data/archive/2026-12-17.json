@@ -1,0 +1,400 @@
+{
+  "date": "2026-12-17",
+  "category": "Technology",
+  "source": "BBC Technology",
+  "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+  "lesson": {
+    "title_en": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+    "title_fr": "Le patron de Nvidia, Huang, a reconnu d'autres relations sexuelles avec des étrangères lors d'une audition à huis clos",
+    "vocab": {
+      "w1": {
+        "en": "classified",
+        "fr": "à huis clos / confidentiel",
+        "pos": "形容詞",
+        "lemma": "classifié",
+        "cognate": "英語 classified と同語源",
+        "ja": "機密の、非公開の",
+        "note": "聴聞会などが「非公開」で行われる場合、フランス語では「à huis clos」（密室で）と表現されるのが一般的です。"
+      },
+      "w2": {
+        "en": "foreign nationals",
+        "fr": "ressortissants étrangers",
+        "pos": "名詞（複数形）",
+        "lemma": "ressortissant étranger",
+        "cognate": "英語 national（国民・国籍保有者）と関連",
+        "ja": "外国籍の者、外国人",
+        "note": "「ressortissant」は公的な文脈で「特定の国籍を有する者」を指す表現です。"
+      },
+      "w3": {
+        "en": "acknowledged",
+        "fr": "admis / reconnu",
+        "pos": "動詞（過去形・過去分詞）",
+        "lemma": "admettre",
+        "cognate": "英語 admit と同語源（admettre）",
+        "ja": "（事実と）認めた、承認した",
+        "note": "事実や過ちを「認める」場合、admettre や reconnaître が用いられます。"
+      },
+      "w4": {
+        "en": "intensify",
+        "fr": "intensifier",
+        "pos": "動詞",
+        "lemma": "intensifier",
+        "cognate": "英語 intensify と同語源",
+        "ja": "強める、激化させる",
+        "note": "英語とフランス語で綴り・意味ともにほぼ一致する同語源語です。"
+      },
+      "w5": {
+        "en": "scrutiny",
+        "fr": "examen minutieux",
+        "pos": "名詞",
+        "lemma": "examen",
+        "cognate": "仏語 scrutin（調査・投票）と同語源",
+        "ja": "精密な調査、精査、厳しい監視",
+        "note": "監視や精査の対象になることを「faire l'objet d'un examen minutieux」などの形で表します。"
+      },
+      "w6": {
+        "en": "reinstated",
+        "fr": "réintégré",
+        "pos": "動詞（過去分詞）",
+        "lemma": "réintégrer",
+        "cognate": "英語 reinstate と同語源",
+        "ja": "復職した、元の地位に戻された",
+        "note": "re- (再び) + intégrer (組み入れる) から構成され、役職への復帰を意味します。"
+      },
+      "w7": {
+        "en": "revelations",
+        "fr": "révélations",
+        "pos": "名詞（複数形）",
+        "lemma": "révélation",
+        "cognate": "英語 revelation と同語源",
+        "ja": "発覚、暴露、新事実の公表",
+        "note": "スキャンダルなどが明らかになることを指します。"
+      },
+      "w8": {
+        "en": "testified",
+        "fr": "témoigné",
+        "pos": "動詞（過去形）",
+        "lemma": "témoigner",
+        "cognate": "英語 testimony（証言）と同語源",
+        "ja": "証言した、宣誓供述した",
+        "note": "「〜の前で証言する」は「témoigner devant...」となります。"
+      },
+      "w9": {
+        "en": "proceedings",
+        "fr": "procédure",
+        "pos": "名詞（複数形）",
+        "lemma": "procédure",
+        "cognate": "英語 procedure / proceed と同語源",
+        "ja": "議事、手続き、一連の経過",
+        "note": "聴聞会や裁判などの「法的手続き・議事進行」全般を意味します。"
+      },
+      "w30": {
+        "en": "probed",
+        "fr": "a interrogé",
+        "pos": "動詞（過去形）",
+        "lemma": "interroger",
+        "cognate": "英語 probe / 仏語 sonder, interroger",
+        "ja": "問い詰めた、探った",
+        "note": "真相や詳細を解明するために鋭く追求・質問するニュアンス。"
+      },
+      "w31": {
+        "en": "speculating",
+        "fr": "supposant",
+        "pos": "動詞（現在分詞）",
+        "lemma": "supposer",
+        "cognate": "英語 speculate / 仏語 spéculer",
+        "ja": "推測しながら、勘ぐる",
+        "note": "確たる証拠がないまま状況を推測・憶測する動作を表す。"
+      },
+      "w32": {
+        "en": "testified",
+        "fr": "a témoigné",
+        "pos": "動詞（過去形）",
+        "lemma": "témoigner",
+        "cognate": "英語 testify / 仏語 témoigner",
+        "ja": "証言した",
+        "note": "公聴会や法廷などで公的に証言を述べること。"
+      },
+      "w33": {
+        "en": "congressional committees",
+        "fr": "commissions parlementaires",
+        "pos": "名詞句",
+        "lemma": "commission parlementaire",
+        "cognate": "英語 committee / 仏語 commission",
+        "ja": "議会の委員会",
+        "note": "米国議会（Congress）に設置された各種調査・審議委員会。"
+      },
+      "w34": {
+        "en": "ended up in",
+        "fr": "se sont retrouvés en",
+        "pos": "句動詞（過去形）",
+        "lemma": "se retrouver",
+        "cognate": "N/A",
+        "ja": "最終的に〜に行き着いた",
+        "note": "予期せぬ経緯を経て特定の場所や状態にたどり着く表現。"
+      },
+      "w35": {
+        "en": "foreign nationals",
+        "fr": "ressortissants étrangers",
+        "pos": "名詞句",
+        "lemma": "ressortissant étranger",
+        "cognate": "英語 national / 仏語 ressortissant",
+        "ja": "外国籍の人物",
+        "note": "公的・法的な文脈で「外国の市民・国民」を指す表現。"
+      },
+      "w36": {
+        "en": "contradicts",
+        "fr": "contredit",
+        "pos": "動詞（三人称単数現在）",
+        "lemma": "contredire",
+        "cognate": "英語 contradict / 仏語 contredire",
+        "ja": "〜と矛盾する",
+        "note": "ラテン語 contra-（反対）+ dicere（言う）に由来する語。"
+      },
+      "w37": {
+        "en": "hearing",
+        "fr": "audition",
+        "pos": "名詞",
+        "lemma": "audition",
+        "cognate": "英語 hearing / 仏語 audition",
+        "ja": "公聴会、聴取",
+        "note": "議会や法廷で関係者の説明や証言を聴く公的な機会。"
+      },
+      "w38": {
+        "en": "in addition to",
+        "fr": "en plus de",
+        "pos": "前置詞句",
+        "lemma": "en plus de",
+        "cognate": "英語 addition / 仏語 addition",
+        "ja": "〜に加えて",
+        "note": "既出の要素に別の要素を付加する際の表現。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "Nvidia boss Jensen Huang admitted during a <w id='w1'>classified</w> congressional hearing last week to sexual relations with more <w id='w2'>foreign nationals</w> than previously <w id='w3'>acknowledged</w>, the BBC understands.",
+        "fr_b2_tagged": "Le patron de Nvidia, Jensen Huang, a reconnu lors d'une audience parlementaire à <w id='w1'>huis clos</w> la semaine dernière avoir eu des relations sexuelles avec plus de <w id='w2'>ressortissants étrangers</w> qu'il ne l'avait <w id='w3'>admis</w> auparavant, selon les informations de la BBC.",
+        "fr_a2_tagged": "Le patron de Nvidia, Jensen Huang, a dit pendant une réunion <w id='w1'>secrète</w> la semaine dernière qu'il a eu des relations avec plus de <w id='w2'>personnes étrangères</w> qu'il ne l'avait <w id='w3'>avoué</w> avant, selon la BBC."
+      },
+      {
+        "en_tagged": "It is likely to <w id='w4'>intensify</w> <w id='w5'>scrutiny</w> of Huang weeks after he was <w id='w6'>reinstated</w> as the AI giant's chief executive after its board came under pressure from US President Donald Trump. Huang resigned in November after <w id='w7'>revelations</w> of an affair with an alleged Chinese spy.",
+        "fr_b2_tagged": "Cela risque d'<w id='w4'>intensifier</w> l'<w id='w5'>examen minutieux</w> de la situation de Huang, quelques semaines après sa <w id='w6'>réintégration</w> comme directeur général du géant de l'IA suite aux pressions du président américain Donald Trump. Huang avait démissionné en novembre après les <w id='w7'>révélations</w> d'une liaison avec une espionne chinoise présumée.",
+        "fr_a2_tagged": "Cela va <w id='w4'>augmenter</w> la <w id='w5'>surveillance</w> sur Huang, quelques semaines après qu'il a été <w id='w6'>remis à son poste</w> de directeur du géant de l'IA parce que le conseil a subi la pression de Donald Trump. Huang a démissionné en novembre après les <w id='w7'>révélations</w> sur sa relation avec une espionne chinoise supposée."
+      },
+      {
+        "en_tagged": "The additional sexual encounters were first reported by the New York Times , external and then by other US media outlets and Reuters.",
+        "fr_b2_tagged": "Ces rencontres sexuelles supplémentaires ont d'abord été rapportées par le New York Times, puis par d'autres médias américains et par Reuters.",
+        "fr_a2_tagged": "Ces autres rencontres ont d'abord été racontées par le New York Times, puis par d'autres médias américains et Reuters."
+      },
+      {
+        "en_tagged": "The timing of the relationships was unclear. Huang's spokesperson said his testimony at other committees was accurate.",
+        "fr_b2_tagged": "La chronologie de ces relations reste floue. Le porte-parole de Huang a déclaré que ses témoignages devant d'autres commissions étaient exacts.",
+        "fr_a2_tagged": "La date exacte de ces relations n'est pas claire. Le porte-parole de Huang a dit que ce qu'il a dit devant les autres comités était vrai."
+      },
+      {
+        "en_tagged": "Earlier in December, Huang <w id='w8'>testified</w> before the House Foreign Affairs Committee that he had not had any affairs with other <w id='w2'>foreign nationals</w> besides Alice Huang after January 2023.",
+        "fr_b2_tagged": "Plus tôt en décembre, Huang a <w id='w8'>témoigné</w> devant la commission des affaires étrangères de la Chambre en affirmant qu'il n'avait eu aucune liaison avec d'autres <w id='w2'>ressortissants étrangers</w> qu'Alice Huang après janvier 2023.",
+        "fr_a2_tagged": "Au début du mois de décembre, Huang a <w id='w8'>déclaré</w> devant le comité des affaires étrangères qu'il n'avait pas eu de relations avec d'autres <w id='w2'>personnes étrangères</w> à part Alice Huang après janvier 2023."
+      },
+      {
+        "en_tagged": "Last week Huang appeared before the House Intelligence Committee for a <w id='w1'>classified</w> hearing, during which he admitted to additional sexual relations.",
+        "fr_b2_tagged": "La semaine dernière, Huang a comparu devant la commission du renseignement de la Chambre pour une audience à <w id='w1'>huis clos</w>, au cours de laquelle il a reconnu d'autres relations sexuelles.",
+        "fr_a2_tagged": "La semaine dernière, Huang est venu devant le comité du renseignement pour une réunion <w id='w1'>secrète</w>, où il a avoué d'autres relations sexuelles."
+      },
+      {
+        "en_tagged": "The New York Times and Reuters both reported that Huang <w id='w3'>acknowledged</w> multiple sexual encounters with <w id='w2'>foreign nationals</w>, citing sources familiar with his testimony.",
+        "fr_b2_tagged": "Le New York Times et Reuters ont tous deux rapporté que Huang avait <w id='w3'>admis</w> de multiples rencontres sexuelles avec des <w id='w2'>ressortissants étrangers</w>, citant des sources proches de son témoignage.",
+        "fr_a2_tagged": "Le New York Times et Reuters ont tous les deux écrit que Huang avait <w id='w3'>avoué</w> plusieurs rencontres avec des <w id='w2'>personnes étrangères</w>, en citant des personnes qui connaissent son témoignage."
+      },
+      {
+        "en_tagged": "A source familiar with the <w id='w9'>proceedings</w> told the BBC the reporting was accurate.",
+        "fr_b2_tagged": "Une source proche de la <w id='w9'>procédure</w> a déclaré à la BBC que ces informations étaient exactes.",
+        "fr_a2_tagged": "Une personne qui connaît cette <w id='w9'>affaire</w> a dit à la BBC que ces informations étaient vraies."
+      },
+      {
+        "en_tagged": "The source added that it was in response to a question by the Republican Representative Elise Stefanik, who <w id='w30'>probed</w> how many countries Huang had had sexual relations with women from. The BBC has reached out to Rep. Stefanik's office for comment.",
+        "fr_b2_tagged": "La source a ajouté que cela répondait à une question de la représentante républicaine Elise Stefanik, qui <w id='w30'>a interrogé</w> Huang sur le nombre de pays dont étaient issues les femmes avec lesquelles il avait eu des relations sexuelles. La BBC a contacté le bureau de Mme Stefanik pour obtenir des commentaires.",
+        "fr_a2_tagged": "La source a dit que c'était une réponse à la députée républicaine Elise Stefanik. Elle <w id='w30'>a demandé</w> combien de femmes de pays différents Huang a connues. La BBC a demandé un commentaire au bureau de Mme Stefanik."
+      },
+      {
+        "en_tagged": "The BBC understands the question led to strong reactions in the room, but that Huang did not give many specifics in response - with some present <w id='w31'>speculating</w> that Huang did not know what the committee already knew, and therefore he was choosing his words carefully.",
+        "fr_b2_tagged": "Selon la BBC, cette question a provoqué de vives réactions dans la salle, mais Huang n'a pas fourni beaucoup de détails en réponse, certains participants <w id='w31'>supposant</w> qu'il ignorait ce que la commission savait déjà et qu'il choisissait donc ses mots avec soin.",
+        "fr_a2_tagged": "La BBC pense que cette question a fait réagir la salle. Mais Huang n'a pas donné beaucoup de détails. Des personnes présentes <w id='w31'>pensaient</w> que Huang ne savait pas ce que le comité savait déjà, donc il parlait très prudemment."
+      },
+      {
+        "en_tagged": "Huang has <w id='w32'>testified</w> before several <w id='w33'>congressional committees</w> over his sexual relations and what he knew about his company's computer chips illegally making their way into China.",
+        "fr_b2_tagged": "Huang <w id='w32'>a témoigné</w> devant plusieurs <w id='w33'>commissions parlementaires</w> au sujet de ses relations sexuelles et de ce qu'il savait de l'arrivée illégale des puces informatiques de son entreprise en Chine.",
+        "fr_a2_tagged": "Huang <w id='w32'>a parlé</w> devant plusieurs <w id='w33'>commissions du Congrès</w>. Il a parlé de ses relations et des puces de sa société envoyées de façon illégale en Chine."
+      },
+      {
+        "en_tagged": "The Nvidia co-founder said while he believed that chips had <w id='w34'>ended up in</w> China, those leaks had not come from Nvidia or its direct customers.",
+        "fr_b2_tagged": "Le cofondateur de Nvidia a déclaré que, bien qu'il pense que des puces <w id='w34'>se soient retrouvées en</w> Chine, ces fuites ne provenaient pas de Nvidia ni de ses clients directs.",
+        "fr_a2_tagged": "Le cofondateur de Nvidia a dit qu'il pensait que des puces <w id='w34'>sont arrivées en</w> Chine. Mais ces fuites ne venaient pas de Nvidia ou de ses clients."
+      },
+      {
+        "en_tagged": "A spokesperson for Huang said: \"Jensen Huang's [House Foreign Affairs Committee] testimony that he did not have other affairs with <w id='w35'>foreign nationals</w> after 2023 is accurate. None of his congressional testimony <w id='w36'>contradicts</w> that.\"",
+        "fr_b2_tagged": "Un porte-parole de Huang a déclaré : « Le témoignage de Jensen Huang [devant la commission des affaires étrangères de la Chambre] selon lequel il n'a pas eu d'autres liaisons avec des <w id='w35'>ressortissants étrangers</w> après 2023 est exact. Aucun de ses témoignages au Congrès ne <w id='w36'>contredit</w> cela. »",
+        "fr_a2_tagged": "Un porte-parole de Huang a dit : « Le témoignage de Jensen Huang est vrai : il n'a pas eu d'autres liaisons avec des <w id='w35'>étrangers</w> après 2023. Rien dans ses déclarations ne <w id='w36'>contredit</w> cela. »"
+      },
+      {
+        "en_tagged": "Huang had also appeared for a <w id='w37'>hearing</w> before the Senate Banking Committee, during which he confirmed Alice Huang had approached him for work with Nvidia this year, after their sexual relationship had ended.",
+        "fr_b2_tagged": "Huang a également comparu lors d'une <w id='w37'>audition</w> devant la commission bancaire du Sénat, au cours de laquelle il a confirmé qu'Alice Huang l'avait contacté pour travailler chez Nvidia cette année, après la fin de leur relation.",
+        "fr_a2_tagged": "Huang a aussi participé à une <w id='w37'>réunion d'information</w> au Sénat. Il a confirmé qu'Alice Huang lui avait demandé du travail chez Nvidia cette année, après leur séparation."
+      },
+      {
+        "en_tagged": "The New York Times reported that he admitted having sex with at least one woman in Taiwan <w id='w38'>in addition to</w> Alice Huang.",
+        "fr_b2_tagged": "Le New York Times a rapporté qu'il avait reconnu avoir eu des relations sexuelles avec au moins une femme à Taïwan, <w id='w38'>en plus d'</w>Alice Huang.",
+        "fr_a2_tagged": "Le New York Times a écrit qu'il a avoué avoir eu des relations avec une autre femme à Taïwan, <w id='w38'>en plus d'</w>Alice Huang."
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "intensify scrutiny",
+        "academic_alt": "subject to heightened examination",
+        "fr_phrase": "intensifier le contrôle",
+        "cognate_hint": "scrutiny はフランス語の scrutin（投票・調査）と語根を共有します。",
+        "ja_explanation": "「監視・精査を強める」という意味の表現。公的機関やメディアが人物や組織への追及を強める文脈で頻出します。"
+      },
+      {
+        "en_phrase": "come under pressure",
+        "academic_alt": "be subjected to external coercion",
+        "fr_phrase": "subir des pressions",
+        "cognate_hint": "pressure と pression は同語源（ラテン語 pressio）です。",
+        "ja_explanation": "「圧力や施圧を受ける」を意味します。組織のリーダーが決断を迫られる政治・経済ニュースでよく使われます。"
+      },
+      {
+        "en_phrase": "make one's way into",
+        "academic_alt": "be illicitly diverted to",
+        "fr_phrase": "s'infiltrer dans",
+        "cognate_hint": "way（道）と voie/chemin は概念的に似た表現を構成します。",
+        "ja_explanation": "「（規制等をすり抜けて）〜へ流出・流入する」という意味。流出問題や流通経路の話題で有効なフレーズです。"
+      },
+      {
+        "en_phrase": "choose one's words carefully",
+        "academic_alt": "exercise linguistic discretion",
+        "fr_phrase": "peser ses mots",
+        "cognate_hint": "choose と choisir（選ぶ）は共通の意味を持ちます。",
+        "ja_explanation": "「言葉を慎重に選ぶ」の意。聴取や厳粛な答弁の場において、慎重に発言する様子を正確に描く表現です。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "Le patron de Nvidia a témoigné devant une commission du Congrès à huis clos.",
+        "en_meaning": "The Nvidia boss testified before a congressional committee behind closed doors.",
+        "ja_meaning": "Nvidiaの社長は非公開で議会の委員会にて証言した。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Le patron de Nvidia",
+            "note": "主語：「Nvidiaの社長」"
+          },
+          {
+            "role": "V",
+            "text": "a témoigné",
+            "note": "動詞：「証言した」（témoignerの複合過去）"
+          },
+          {
+            "role": "M",
+            "text": "devant une commission du Congrès",
+            "note": "修飾語（場所）：「議会の委員会の前で」"
+          },
+          {
+            "role": "M",
+            "text": "à huis clos",
+            "note": "修飾語（態様）：「非公開で / 密室で」"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "a témoigné",
+            "lemma": "témoigner",
+            "tense": "複合過去",
+            "meaning": "証言した"
+          }
+        ]
+      },
+      {
+        "fr_original": "Il a répondu aux questions des représentants avec précaution.",
+        "en_meaning": "He answered the representatives' questions with caution.",
+        "ja_meaning": "彼は議員たちの質問に慎重に答えた。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Il",
+            "note": "主語：「彼」"
+          },
+          {
+            "role": "V",
+            "text": "a répondu",
+            "note": "動詞：「答えた」（répondreの複合過去）"
+          },
+          {
+            "role": "O",
+            "text": "aux questions des représentants",
+            "note": "目的語：「議員たちの質問に」（à + les = aux）"
+          },
+          {
+            "role": "M",
+            "text": "avec précaution",
+            "note": "修飾語（態様）：「慎重に」"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "a répondu",
+            "lemma": "répondre",
+            "tense": "複合過去",
+            "meaning": "答えた"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "à huis clos",
+        "from_news_ja": "非公開で、密室で",
+        "situation": "美術館や観光スポットで非公開エリアや閉鎖エリアがあるか尋ねるとき",
+        "travel_fr": "Est-ce que cette salle est fermée au public ?",
+        "travel_ja": "この部屋は一般公開されていませんか？",
+        "tip": "ニュースの「à huis clos（非公開で）」に関連して、観光地では「fermée au public（一般立ち入り禁止・非公開）」という看板をよく目にします。"
+      },
+      {
+        "from_news_fr": "répondre",
+        "from_news_ja": "答える、返答する",
+        "situation": "インフォメーションカウンターで質問に対応してほしいとき",
+        "travel_fr": "Pouvez-vous répondre à ma question, s'il vous plaît ?",
+        "travel_ja": "私の質問に答えていただけますか？",
+        "tip": "répondre à + 名詞 で「〜に答える」となります。丁寧な依頼表現 Pouvez-vous...（〜していただけますか）と組み合わせると観光時に便利です。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "The corporate executive came _____ intense scrutiny following the unexpected leak of confidential documents.",
+        "options": [
+          "under",
+          "over",
+          "into",
+          "through"
+        ],
+        "answer": 0,
+        "explanation": "「監視・精査の対象になる」は「come under scrutiny」という熟語表現を使います。"
+      },
+      "q2": {
+        "question": "フランス語の動詞「témoigner」の主な意味として最も適切なものはどれですか？",
+        "options": [
+          "購入する",
+          "証言する",
+          "旅行する",
+          "辞任する"
+        ],
+        "answer": 1,
+        "explanation": "témoigner は「証言する、証明する」を意味する重要動詞です（英語の testify に相当）。"
+      },
+      "q3": {
+        "prompt": "企業幹部が公聴会で技術流出に関して厳しい追及を受ける様子について、英作文してください（1文）。",
+        "model_answer": "Corporate executives face intense scrutiny during congressional hearings regarding the potential misdirection of advanced technologies.",
+        "notes": "「face intense scrutiny（厳しい精査に直面する）」「congressional hearings（議会公聴会）」「misdirection of advanced technologies（先端技術の不正流出・誤用）」という英検1級・準1級レベルのアカデミック語彙を活用しています。"
+      }
+    }
+  }
+}
