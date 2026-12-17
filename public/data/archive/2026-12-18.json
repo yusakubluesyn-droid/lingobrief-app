@@ -1,0 +1,395 @@
+{
+  "date": "2026-12-18",
+  "category": "Environment",
+  "source": "BBC Science & Environment",
+  "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+  "lesson": {
+    "title_en": "At least 13 killed by mudslide in Peruvian Andes",
+    "title_fr": "Au moins 13 morts dans un glissement de terrain dans les Andes péruviennes",
+    "vocab": {
+      "w1": {
+        "en": "debris",
+        "fr": "débris",
+        "pos": "名詞",
+        "lemma": "débris",
+        "cognate": "英語の debris と同源 (フランス語からの借用語)",
+        "ja": "瓦礫、残骸",
+        "note": "フランス語でも単数・複数同形（un débris / des débris）として扱われることが多く、災害報道で頻出します。"
+      },
+      "w2": {
+        "en": "under way",
+        "fr": "en cours",
+        "pos": "形容詞句",
+        "lemma": "en cours",
+        "cognate": "英語の course と同源",
+        "ja": "進行中で",
+        "note": "「en cours de + 名詞」の形で「〜の最中で」を表すほか、述語として「être en cours」の形でもよく使われます。"
+      },
+      "w3": {
+        "en": "torrent",
+        "fr": "torrent",
+        "pos": "名詞",
+        "lemma": "torrent",
+        "cognate": "英語と同形（ラテン語 torrentem に由来）",
+        "ja": "激流、土石流",
+        "note": "水や泥の猛烈な流れを指します。比喩的に「un torrent de larmes（大粒の涙）」のようにも用いられます。"
+      },
+      "w4": {
+        "en": "mudslide",
+        "fr": "glissement de terrain",
+        "pos": "名詞",
+        "lemma": "glissement de terrain",
+        "cognate": "なし（英語の直訳表現）",
+        "ja": "土石流、地滑り",
+        "note": "glissement（滑ること）+ terrain（土地）。特に泥流を強調する場合は「coulée de boue」とも表現されます。"
+      },
+      "w5": {
+        "en": "engulfed",
+        "fr": "englouti",
+        "pos": "動詞 (過去分詞)",
+        "lemma": "engloutir",
+        "cognate": "英語の engulf と造語構造が類似（en- + gouffre 淵）",
+        "ja": "飲み込んだ、没頭させた",
+        "note": "engloutir は「〜を飲み込む、水や泥の中に沈める」を意味する第2群動詞（-ir語尾）です。"
+      },
+      "w6": {
+        "en": "state of emergency",
+        "fr": "état d'urgence",
+        "pos": "名詞句",
+        "lemma": "état d'urgence",
+        "cognate": "state = état, emergency = urgence",
+        "ja": "非常事態宣言、緊急事態",
+        "note": "「décréter l'état d'urgence（非常事態を宣言する）」という動詞とのコロケーションが典型的です。"
+      },
+      "w7": {
+        "en": "erratic",
+        "fr": "erratique",
+        "pos": "形容詞",
+        "lemma": "erratique",
+        "cognate": "英語の erratic と同源（ラテン語 errare「さまよう」に由来）",
+        "ja": "不規則な、予測不能な",
+        "note": "気候や行動などが定まらず、不規則に変動する様子を表します。"
+      },
+      "w8": {
+        "en": "homeless",
+        "fr": "sans-abri",
+        "pos": "形容詞 / 名詞",
+        "lemma": "sans-abri",
+        "cognate": "なし（sans=〜なしの, abri=避難場所）",
+        "ja": "家を失った、ホームレスの",
+        "note": "名詞・形容詞ともに不変語として扱われることが多く、複数形でも「des sans-abri」と s を付けないのが標準的です。"
+      },
+      "w30": {
+        "en": "massive",
+        "fr": "massif",
+        "pos": "形容詞",
+        "lemma": "massif",
+        "cognate": "英語とほぼ同じ綴りです",
+        "ja": "大規模な、巨体の",
+        "note": "規模や量が非常に大きいことを表します。"
+      },
+      "w31": {
+        "en": "buried",
+        "fr": "ensevelis",
+        "pos": "動詞（過去分詞）",
+        "lemma": "ensevelir",
+        "cognate": "特になし",
+        "ja": "埋まった、埋蔵された",
+        "note": "雪や土砂などにすっぽり覆われて見えなくなる状態です。"
+      },
+      "w32": {
+        "en": "search and rescue",
+        "fr": "recherche et de sauvetage",
+        "pos": "名詞句",
+        "lemma": "recherche et sauvetage",
+        "cognate": "特になし",
+        "ja": "捜索救助",
+        "note": "災害や遭難の際に行われる救助活動を指す定型句です。"
+      },
+      "w33": {
+        "en": "debris",
+        "fr": "débris",
+        "pos": "名詞",
+        "lemma": "débris",
+        "cognate": "フランス語由来の借用語です",
+        "ja": "がれき、残骸",
+        "note": "破壊された建造物や自然物の破片を意味します。"
+      },
+      "w34": {
+        "en": "flee",
+        "fr": "fuir",
+        "pos": "動詞",
+        "lemma": "fuir",
+        "cognate": "特になし",
+        "ja": "逃げる",
+        "note": "危険や脅威から急いでその場を去る時に使います。"
+      },
+      "w35": {
+        "en": "landslide",
+        "fr": "glissement de terrain",
+        "pos": "名詞",
+        "lemma": "glissement de terrain",
+        "cognate": "特になし",
+        "ja": "土砂崩れ、地すべり",
+        "note": "斜面の土砂が重力によって一気に崩れ落ちる現象です。"
+      },
+      "w36": {
+        "en": "condolences",
+        "fr": "condoléances",
+        "pos": "名詞",
+        "lemma": "condoléances",
+        "cognate": "英語と同系のラテン語由来",
+        "ja": "お悔やみ、哀悼",
+        "note": "不幸があった際に相手を悼む気持ちを表します（通常複数形）。"
+      },
+      "w37": {
+        "en": "deployed",
+        "fr": "déployés",
+        "pos": "動詞（過去分詞）",
+        "lemma": "déployer",
+        "cognate": "英語のdeployと同源",
+        "ja": "配備された、展開された",
+        "note": "人員や装備を目的の場所に配置することを指します。"
+      },
+      "w38": {
+        "en": "rainfall",
+        "fr": "précipitations",
+        "pos": "名詞",
+        "lemma": "précipitations",
+        "cognate": "英語のprecipitationに対応",
+        "ja": "降雨、降水量",
+        "note": "雨だけでなく雪なども含めた降水全般を指すことが多いです。"
+      },
+      "w39": {
+        "en": "atmosphere",
+        "fr": "atmosphère",
+        "pos": "名詞",
+        "lemma": "atmosphère",
+        "cognate": "英語とほぼ同じ綴りです",
+        "ja": "大気、雰囲気",
+        "note": "気象文脈では地球を取り巻く空気の層を指します。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "Images from the scene show emergency workers moving buckets of <w id='w1'>debris</w>",
+        "fr_b2_tagged": "Les images du sinistre montrent les secouristes déblayant des seaux de <w id='w1'>débris</w>.",
+        "fr_a2_tagged": "Des photos montrent des secours qui enlèvent des <w id='w1'>débris</w>."
+      },
+      {
+        "en_tagged": "A massive search and rescue effort is now <w id='w2'>under way</w> to find the four missing people",
+        "fr_b2_tagged": "Une vaste opération de recherche et de sauvetage est actuellement <w id='w2'>en cours</w> pour retrouver les quatre personnes disparues.",
+        "fr_a2_tagged": "Des recherches importantes sont <w id='w2'>en cours</w> pour trouver les quatre personnes disparues."
+      },
+      {
+        "en_tagged": "Four people remain missing after a <w id='w3'>torrent</w> of mud, water and rocks swept over a group of houses on Wednesday night",
+        "fr_b2_tagged": "Quatre personnes sont toujours portées disparues après qu'un <w id='w3'>torrent</w> de boue, d'eau et de rochers a balayé un groupe de maisons mercredi soir.",
+        "fr_a2_tagged": "Quatre personnes ont disparu après qu'un gros <w id='w3'>torrent</w> de boue et de rochers a touché des maisons mercredi soir."
+      },
+      {
+        "en_tagged": "At least 13 people have been killed and 10 more injured by a <w id='w4'>mudslide</w> that <w id='w5'>engulfed</w> a group of houses in Peru's mountainous Andes region, officials have said.",
+        "fr_b2_tagged": "Au moins 13 personnes ont été tuées et 10 autres blessées par un <w id='w4'>glissement de terrain</w> qui a <w id='w5'>englouti</w> un groupe de maisons dans la région montagneuse des Andes au Pérou, ont déclaré les autorités.",
+        "fr_a2_tagged": "Au moins 13 personnes sont mortes et 10 sont blessées après un <w id='w4'>glissement de terrain</w> qui a <w id='w5'>englouti</w> des maisons dans les Andes au Pérou, selon les autorités."
+      },
+      {
+        "en_tagged": "Four people remain missing after a torrent of mud, water and rocks swept through Huancavelica region's Ascension district, to the east of the capital, Lima, on Wednesday night, Peru's civil defence agency said.",
+        "fr_b2_tagged": "Quatre personnes sont toujours portées disparues après qu'un torrent de boue, d'eau et de rochers a traversé le district d'Ascensión, dans la région de Huancavelica, à l'est de la capitale Lima, mercredi soir, a annoncé l'agence de protection civile du Pérou.",
+        "fr_a2_tagged": "Quatre personnes ont disparu après le passage d'un torrent de boue et de rochers dans le district d'Ascensión, à l'est de Lima, mercredi soir, selon la protection civile du Pérou."
+      },
+      {
+        "en_tagged": "It came after heavy rainfall in the area. Peru is under a <w id='w6'>state of emergency</w> over increased rain and flooding linked to this year's strongest-ever El NiÃ±o phenomenon.",
+        "fr_b2_tagged": "Cela fait suite à de fortes précipitations dans la zone. Le Pérou est en <w id='w6'>état d'urgence</w> en raison de l'augmentation des pluies et des inondations liées au phénomène El Niño, le plus intense jamais enregistré cette année.",
+        "fr_a2_tagged": "Il a beaucoup plu dans la région. Le Pérou est en <w id='w6'>état d'urgence</w> à cause des fortes pluies et des inondations liées au phénomène El Niño."
+      },
+      {
+        "en_tagged": "The periodic warming of nearby Pacific seawater has made global weather patterns, already becoming more extreme due to climate change, more <w id='w7'>erratic</w>.",
+        "fr_b2_tagged": "Le réchauffement périodique des eaux de l'océan Pacifique environnant a rendu les schémas météorologiques mondiaux, déjà devenus plus extrêmes en raison du changement climatique, encore plus <w id='w7'>erratiques</w>.",
+        "fr_a2_tagged": "Le réchauffement de l'eau du Pacifique rend le temps dans le monde plus <w id='w7'>erratique</w>, en plus du changement climatique."
+      },
+      {
+        "en_tagged": "Peru's National Institute of Civil Defense (Indeci) said 68 people had been left <w id='w8'>homeless</w> after the mudslide destroyed 23 homes and damaged 54 others.",
+        "fr_b2_tagged": "L'Institut national de défense civile du Pérou (Indeci) a déclaré que 68 personnes se retrouvaient <w id='w8'>sans-abri</w> après que le glissement de terrain a détruit 23 habitations et en a endommagé 54 autres.",
+        "fr_a2_tagged": "Selon la défense civile du Pérou (Indeci), 68 personnes sont <w id='w8'>sans-abri</w> parce que le glissement de terrain a détruit 23 maisons et abîmé 54 autres."
+      },
+      {
+        "en_tagged": "\"The <w id='w30'>massive</w> flow of mud and earth <w id='w31'>buried</w> homes that were more than three storeys high,\" Huancavelica Mayor Toribio Castro told Peruvian broadcaster RPP. \"There is great pain and destruction.\"",
+        "fr_b2_tagged": "« Le flux <w id='w30'>massif</w> de boue et de terre a <w id='w31'>enseveli</w> des maisons de plus de trois étages », a déclaré le maire de Huancavelica, Toribio Castro, au radiodiffuseur péruvien RPP. « Il y a une grande douleur et destruction. »",
+        "fr_a2_tagged": "« La grande boue a <w id='w31'>enseveli</w> des maisons de trois étages », a dit le maire Toribio Castro à la radio RPP. « C'est très triste. »"
+      },
+      {
+        "en_tagged": "A massive search and rescue effort drawing on national resources is now under way to find the missing people.",
+        "fr_b2_tagged": "Un effort de <w id='w32'>recherche et de sauvetage</w> mobilisant des ressources nationales est actuellement en cours pour retrouver les personnes disparues.",
+        "fr_a2_tagged": "On cherche les personnes disparues avec l'aide de tout le pays."
+      },
+      {
+        "en_tagged": "Images from the scene show emergency workers lifting large rocks and moving buckets of <w id='w33'>debris</w>.",
+        "fr_b2_tagged": "Des images de la scène montrent des secouristes soulevant de grosses roches et déplaçant des seaux de <w id='w33'>débris</w>.",
+        "fr_a2_tagged": "Les images montrent des travailleurs qui bougent de grosses pierres et des <w id='w33'>débris</w>."
+      },
+      {
+        "en_tagged": "\"We are families who have lost everything. We had to <w id='w34'>flee</w> for our safety, but the <w id='w35'>landslide</w> continues to advance,\" Karina Paucar, a woman who managed to escape from her collapsed house, told RPP.",
+        "fr_b2_tagged": "« Nous sommes des familles qui ont tout perdu. Nous avons dû <w id='w34'>fuir</w> pour notre sécurité, mais le <w id='w35'>glissement de terrain</w> continue d'avancer », a déclaré à RPP Karina Paucar, une femme qui a réussi à s'échapper de sa maison effondrée.",
+        "fr_a2_tagged": "« Nous avons tout perdu. Nous avons dû <w id='w34'>fuir</w>, mais le <w id='w35'>glissement de terrain</w> continue », a dit Karina Paucar, qui a quitté sa maison détruite."
+      },
+      {
+        "en_tagged": "Peru's new President Keiko Fujimori offered her \"heartfelt <w id='w36'>condolences</w>\" to the families of victims, adding that more than 300 police officers had been <w id='w37'>deployed</w> to the search.",
+        "fr_b2_tagged": "La nouvelle présidente du Pérou, Keiko Fujimori, a présenté ses « sincères <w id='w36'>condolences</w> » aux familles des victimes, ajoutant que plus de 300 policiers avaient été <w id='w37'>déployés</w> pour les recherches.",
+        "fr_a2_tagged": "La présidente Keiko Fujimori a présenté ses <w id='w36'>condolences</w> aux familles. Plus de 300 policiers ont été <w id='w37'>déployés</w> pour chercher."
+      },
+      {
+        "en_tagged": "The mudslide occurred after a water channel fed by a small stream burst due to the heavy <w id='w38'>rainfall</w>, local officials said.",
+        "fr_b2_tagged": "La coulée de boue s'est produite après qu'un canal d'eau alimenté par un petit ruisseau a éclaté en raison des fortes <w id='w38'>précipitations</w>, ont indiqué les autorités locales.",
+        "fr_a2_tagged": "La boue a coulé après la forte <w id='w38'>pluie</w>, selon les autorités."
+      },
+      {
+        "en_tagged": "This year's El NiÃ±o has caused severe rainfall and flooding across Latin America. The unusually warm surface water pushes more energy and moisture into the atmosphere, intensifying weather patterns and increasing precipitation.",
+        "fr_b2_tagged": "L'El Niño de cette année a provoqué de graves <w id='w38'>précipitations</w> et des inondations dans toute l'Amérique latine. L'eau de surface anormalement chaude pousse plus d'énergie et d'humidité dans <w id='w39'>l'atmosphère</w>, intensifiant les régimes météorologiques et augmentant les <w id='w38'>précipitations</w>.",
+        "fr_a2_tagged": "El Niño a causé de fortes <w id='w38'>pluies</w> en Amérique latine. L'eau chaude envoie plus d'énergie dans <w id='w39'>l'atmosphère</w>."
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "under way",
+        "academic_alt": "in progress / currently being executed",
+        "fr_phrase": "en cours",
+        "cognate_hint": "英語の way (進行) とフランス語の cours (進行・経過) はプロセスの進行を表します。",
+        "ja_explanation": "「進行中で」「実施されて」を意味する重要表現。ニュース報道や学術論文で調査やプロジェクトが現在行われていることを記述する際に頻出します。"
+      },
+      {
+        "en_phrase": "drawing on",
+        "academic_alt": "utilizing / leveraging / exploiting",
+        "fr_phrase": "s'appuyant sur / faisant appel à",
+        "cognate_hint": "引き出す (draw on) と 依拠する (s'appuyer sur) の機能的対応関係。",
+        "ja_explanation": "「〜を活用して」「〜に依拠して」という意味。資源、データ、過去の知見や公的機関の支援を引き出して利用する文脈で学術的にも頻用されます。"
+      },
+      {
+        "en_phrase": "state of emergency",
+        "academic_alt": "state of exception / declared crisis status",
+        "fr_phrase": "état d'urgence",
+        "cognate_hint": "state = état (状態), emergency = urgence (緊急) の同根語・対応語。",
+        "ja_explanation": "「非常事態宣言」。大規模な自然災害や危機的状況において、政府や地方自治体が発令する法的・行政的状態を指します。"
+      },
+      {
+        "en_phrase": "intensifying weather patterns",
+        "academic_alt": "exacerbating meteorological phenomena",
+        "fr_phrase": "intensifier les phénomènes météorologiques",
+        "cognate_hint": "intensify = intensifier (強める・増幅させる) は共通のラテン語語根をもつ同根語。",
+        "ja_explanation": "「気象パターンを激化・増幅させる」。気候変動やエルニーニョ現象などの環境問題を論じる論文や記事で必須のアカデミック語彙です。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "Au moins 13 personnes / ont été tuées / par un glissement de terrain / au Pérou.",
+        "en_meaning": "At least 13 people were killed by a mudslide in Peru.",
+        "ja_meaning": "ペルーでの土砂崩れにより、少なくとも13人が死亡した。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Au moins 13 personnes",
+            "note": "主語「少なくとも13人」"
+          },
+          {
+            "role": "V",
+            "text": "ont été tuées",
+            "note": "動詞（受動態・複合過去）「犠牲になった、殺された」"
+          },
+          {
+            "role": "M",
+            "text": "par un glissement de terrain",
+            "note": "修飾語（原因・行為者）「土砂崩れによって」"
+          },
+          {
+            "role": "M",
+            "text": "au Pérou",
+            "note": "修飾語（場所）「ペルーにおいて」"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "ont été tuées",
+            "lemma": "tuer",
+            "tense": "複合過去（受動態）",
+            "meaning": "命を奪われた・死亡した"
+          }
+        ]
+      },
+      {
+        "fr_original": "Une vaste opération de recherche et de sauvetage / est / en cours.",
+        "en_meaning": "A massive search and rescue operation is under way.",
+        "ja_meaning": "大規模な捜索救助活動が現在進行中である。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Une vaste opération de recherche et de sauvetage",
+            "note": "主語「大規模な捜索・救助活動」"
+          },
+          {
+            "role": "V",
+            "text": "est",
+            "note": "動詞（直説法現在）「〜の状態にある」"
+          },
+          {
+            "role": "O",
+            "text": "en cours",
+            "note": "属元・状態補語「進行中で」"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "est",
+            "lemma": "être",
+            "tense": "直説法現在",
+            "meaning": "〜である"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "sauvetage / secours (救助・支援)",
+        "from_news_ja": "救助・救援",
+        "situation": "旅先で緊急事態が発生し、助けを求めるとき",
+        "travel_fr": "Au secours ! J'ai besoin d'aide緊急事態です！",
+        "travel_ja": "助けて！手助けが必要です。",
+        "tip": "「Au secours !」（オ・スクール）は大声で助けを呼ぶときの決め台詞です。標識の「sortie de secours」は非常口を意味します。"
+      },
+      {
+        "from_news_fr": "sécurité (安全)",
+        "from_news_ja": "安全・保安",
+        "situation": "ホテルや駅で非常口や避難経路を確認するとき",
+        "travel_fr": "Où se trouve la sortie de secours pour notre sécurité ?",
+        "travel_ja": "私たちの安全のための非常口はどこにありますか？",
+        "tip": "「Où se trouve ... ?」（〜はどこにありますか？）は旅行中あらゆる場面で活用できる基本疑問文です。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "A massive search operation is currently _____ way to locate the survivors of the mudslide.",
+        "options": [
+          "under",
+          "on",
+          "in",
+          "by"
+        ],
+        "answer": 0,
+        "explanation": "「under way」で「（計画や活動が）進行中で、実施中で」という意味の定番イディオムになります。"
+      },
+      "q2": {
+        "question": "フランス語の「état d'urgence」の日本語訳として最も適切なものはどれですか？",
+        "options": [
+          "避難準備情報",
+          "非常事態（宣言）",
+          "気象警報",
+          "救急救命室"
+        ],
+        "answer": 1,
+        "explanation": "「état（状態）」と「urgence（緊急）」が組み合わさった表現で、「非常事態（宣言）」を意味します。"
+      },
+      "q3": {
+        "prompt": "自然災害への対応について、「〜を活用して捜索救援活動を実施している」という文脈でフォーマルな英語文を1文書いてください。",
+        "model_answer": "In response to the devastating mudslide, emergency services are conducting extensive search and rescue operations while drawing on national resources.",
+        "notes": "「In response to（〜に対応して）」「extensive search and rescue operations（広範な捜索救助活動）」「drawing on national resources（国家の資源を活用して）」といったアカデミックかつニュースでよく用いられるフォーマル語彙を活用しています。"
+      }
+    }
+  }
+}
