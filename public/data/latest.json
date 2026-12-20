@@ -1,380 +1,400 @@
 {
-  "date": "2026-12-20",
-  "category": "Technology",
-  "source": "BBC Technology",
-  "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-21",
+  "category": "Military & Geopolitics",
+  "source": "BBC World",
+  "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
   "lesson": {
-    "title_en": "007 will return - James Bond game sequel revealed to be in the works",
-    "title_fr": "007 va revenir - La suite du jeu James Bond annoncée en préparation",
+    "title_en": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+    "title_fr": "Des dizaines de milliers de partisans du Hezbollah manifestent en masse au centre de Beyrouth",
     "vocab": {
       "w1": {
-        "en": "in collaboration with",
-        "fr": "en collaboration avec",
-        "pos": "前置詞句",
-        "lemma": "en collaboration avec",
-        "cognate": "collaboration（英語と同じ）",
-        "ja": "〜と協力して、〜と共同で",
-        "note": "共同制作やビジネスにおける提携を表す標準的なフレーズです。"
+        "en": "stand-off",
+        "fr": "bras de fer",
+        "pos": "名詞",
+        "lemma": "bras de fer",
+        "cognate": "なし",
+        "ja": "対立、膠着状態",
+        "note": "フランス語では「腕相撲」を意味する bras de fer が政治的・外向的な「にらみ合い・対立」の比喩表現として頻出します。"
       },
       "w2": {
-        "en": "chief executive",
-        "fr": "directeur général",
+        "en": "headquarters",
+        "fr": "siège",
         "pos": "名詞",
-        "lemma": "directeur général",
-        "cognate": "directeur (director) / général (general)",
-        "ja": "最高経営責任者（CEO）",
-        "note": "フランス語では「DG (Directeur Général)」と略されるのが一般的です。"
+        "lemma": "siège",
+        "cognate": "siège (英語の siege と同源だが意味は異なる)",
+        "ja": "本部、庁舎",
+        "note": "政府機関や企業の本部・本拠地を指します。siege of power（権力の座）のように「座席」から転じた語です。"
       },
       "w3": {
-        "en": "standalone",
-        "fr": "indépendant",
-        "pos": "形容詞",
-        "lemma": "indépendant",
-        "cognate": "independent",
-        "ja": "単独の、独立した",
-        "note": "前作などの予備知識を必要としない「単体で完結する作品」を意味します。"
+        "en": "in the wake of",
+        "fr": "dans le sillage de",
+        "pos": "前置詞句",
+        "lemma": "dans le sillage de",
+        "cognate": "sillage（航跡）",
+        "ja": "〜を受けて、〜の結果として",
+        "note": "sillage は船が通った後の「航跡・引き波」を指し、そこから「〜に続いて・〜の影響で」という意味になります。"
       },
       "w4": {
-        "en": "origin story",
-        "fr": "récit des origines",
-        "pos": "名詞句",
-        "lemma": "récit des origines",
-        "cognate": "récit (recite) / origine (origin)",
-        "ja": "誕生秘話、オリジンストーリー",
-        "note": "キャラクターの原点や若き日を描いた物語を指します。"
+        "en": "disarm",
+        "fr": "désarmer",
+        "pos": "動詞",
+        "lemma": "désarmer",
+        "cognate": "disarm",
+        "ja": "武装解除する",
+        "note": "否定の接頭辞 dés- + armer（武装させる）。英語の disarm と同構造です。"
       },
       "w5": {
-        "en": "set pieces",
-        "fr": "scènes d'action",
-        "pos": "名詞句",
-        "lemma": "scène d'action",
-        "cognate": "scene / action",
-        "ja": "見せ場、派手なアクションシーン",
-        "note": "映画やゲームで演出が作り込まれた見せ場・大規模アクション場面のことです。"
+        "en": "brokered",
+        "fr": "négocié",
+        "pos": "動詞（過去分詞）",
+        "lemma": "négocier",
+        "cognate": "negotiate",
+        "ja": "（仲介して）取りまとめた",
+        "note": "英語の broker（仲介・斡旋する）に対して、フランス語では parrainer（後援・仲介する）や négocier（交渉する）が用いられます。"
       },
       "w6": {
-        "en": "lost out to",
-        "fr": "a perdu face à",
-        "pos": "動詞句",
-        "lemma": "perdre face à",
-        "cognate": "perdre (lose)",
-        "ja": "〜に敗れた、〜に競り負けた",
-        "note": "賞や競争などで特定の相手に敗北した際に用いられる表現です。"
+        "en": "capitulation",
+        "fr": "capitulation",
+        "pos": "名詞",
+        "lemma": "capitulation",
+        "cognate": "capitulation",
+        "ja": "降伏、屈服",
+        "note": "ラテン語 capitulum（条項）に由来し、条文を交わして降伏したことに因みます。英仏同形です。"
       },
       "w7": {
-        "en": "stealth-action",
-        "fr": "d'infiltration et d'action",
-        "pos": "形容詞句",
-        "lemma": "infiltration",
-        "cognate": "infiltration / action",
-        "ja": "ステルスアクション",
-        "note": "フランス語では「忍び込むこと」を意味する infiltration を用いて表現します。"
+        "en": "baseless",
+        "fr": "infondée",
+        "pos": "形容詞",
+        "lemma": "infondé",
+        "cognate": "unfounded",
+        "ja": "根拠のない、無根の",
+        "note": "in-（否定）+ fondé（根拠がある/fondation由来）。英語の unfounded に相当します。"
       },
       "w8": {
-        "en": "genetically engineered",
-        "fr": "génétiquement modifié",
-        "pos": "形容詞句",
-        "lemma": "génétiquement modifié",
-        "cognate": "genetically / modify",
-        "ja": "遺伝子操作された、遺伝子組み換えの",
-        "note": "人為的に遺伝子を改変された状態を表す科学・SF用語です。"
+        "en": "took part in",
+        "fr": "ont participé à",
+        "pos": "動詞句",
+        "lemma": "participer à",
+        "cognate": "participate in",
+        "ja": "〜に参加した",
+        "note": "take part in に対応するフランス語の標準的表現は participer à です。"
       },
       "w9": {
-        "en": "carries out",
-        "fr": "exécute",
-        "pos": "動詞句",
-        "lemma": "exécuter",
-        "cognate": "execute",
-        "ja": "（任務などを）遂行する、実行する",
-        "note": "計画や暗殺などの契約（contract）を実行に移す際に使います。"
+        "en": "late",
+        "fr": "défunt",
+        "pos": "形容詞",
+        "lemma": "défunt",
+        "cognate": "defunct",
+        "ja": "故〜、亡き〜",
+        "note": "「亡くなった指導者・人物」を表す形容詞。フランス語では défunt や feu が用いられます。"
+      },
+      "w10": {
+        "en": "expulsion",
+        "fr": "expulsion",
+        "pos": "名詞",
+        "lemma": "expulsion",
+        "cognate": "expulsion",
+        "ja": "追放、国外退去",
+        "note": "ラテン語 expellere（追い出す）由来の英仏共通語彙です。"
       },
       "w30": {
-        "en": "replicated",
-        "fr": "reproduisait",
-        "pos": "動詞",
-        "lemma": "reproduire",
-        "cognate": "英語の replicate と同語源",
-        "ja": "再現した",
-        "note": "過去のゲームの自由度や特性を受け継いで再び作り出すニュアンス。"
+        "en": "protesters",
+        "fr": "manifestants",
+        "pos": "名詞",
+        "lemma": "manifestant",
+        "cognate": "特になし",
+        "ja": "抗議者、デモ参加者",
+        "note": "政治的なデモや抗議活動に参加している人々を指す一般的な語。"
       },
       "w31": {
-        "en": "story-driven",
-        "fr": "narratif",
-        "pos": "形容詞",
-        "lemma": "narratif",
-        "cognate": "特になし",
-        "ja": "ストーリー主導の",
-        "note": "ゲームの進行において物語の比重が大きいことを表す現代的な表現。"
+        "en": "depicting",
+        "fr": "représentant",
+        "pos": "動詞（現在分詞）",
+        "lemma": "représenter",
+        "cognate": "代表する（英語 represent と同系統）",
+        "ja": "〜を描いている、描写している",
+        "note": "絵画や写真、像などが何かを表現している状態を表す。"
       },
       "w32": {
-        "en": "blur",
-        "fr": "s'estomper",
-        "pos": "動詞",
-        "lemma": "s'estomper",
-        "cognate": "特になし",
-        "ja": "曖昧になる、ぼやける",
-        "note": "境界線がはっきりしなくなる様子を比喩的に表す。"
+        "en": "organised",
+        "fr": "organisé",
+        "pos": "動詞（過去分詞）",
+        "lemma": "organiser",
+        "cognate": "organize（英語）",
+        "ja": "組織した、主催した",
+        "note": "イベントや抗議活動などを計画・実行する際に使う。"
       },
       "w33": {
-        "en": "sequel",
-        "fr": "suite",
-        "pos": "名詞",
-        "lemma": "suite",
+        "en": "wounded",
+        "fr": "blessés",
+        "pos": "形容詞 / 動詞（過去分詞）",
+        "lemma": "blesser",
         "cognate": "特になし",
-        "ja": "続編",
-        "note": "映画やゲームなどの作品の続きを指す定番語。"
+        "ja": "負傷した",
+        "note": "事故や戦闘などで身体に傷を負った状態を指す。"
       },
       "w34": {
-        "en": "structural",
-        "fr": "structurelles",
+        "en": "isolated",
+        "fr": "isolé",
         "pos": "形容詞",
-        "lemma": "structurel",
-        "cognate": "structural",
-        "ja": "構造的な",
-        "note": "システムや枠組みに関する性質を指す。"
+        "lemma": "isoler",
+        "cognate": "isolate（英語）",
+        "ja": "孤立した",
+        "note": "周囲から切り離され、支援や味方がいない状態を示す。"
       },
       "w35": {
-        "en": "continuation",
-        "fr": "continuité",
-        "pos": "名詞",
-        "lemma": "continuité",
-        "cognate": "continuation",
-        "ja": "継続、続き",
-        "note": "前の作品から物語や設定が直接引き継がれていること。"
+        "en": "vowed",
+        "fr": "promis",
+        "pos": "動詞（過去形）",
+        "lemma": "promettre",
+        "cognate": "promise（英語の関連語）",
+        "ja": "誓約した、固く誓った",
+        "note": "公式な場や強い決意を持って何かを成し遂げると約束すること。"
       },
       "w36": {
-        "en": "standalone",
-        "fr": "indépendant",
-        "pos": "形容詞",
-        "lemma": "indépendant",
-        "cognate": "independent",
-        "ja": "独立した",
-        "note": "他の作品に依存せず、単体で完結している状態。"
+        "en": "seizure",
+        "fr": "saisie",
+        "pos": "名詞",
+        "lemma": "saisie",
+        "cognate": " seize（英語）",
+        "ja": "押収、没収",
+        "note": "警察や当局が違法な物品などを強制的に取り上げる行為。"
       },
       "w37": {
-        "en": "franchise",
-        "fr": "franchise",
-        "pos": "名詞",
-        "lemma": "franchise",
-        "cognate": "franchise",
-        "ja": "フランチャイズ、シリーズ作品",
-        "note": "商標や版権に基づく一連の作品群を指す。"
+        "en": "surrender",
+        "fr": "rendre",
+        "pos": "動詞",
+        "lemma": "rendre",
+        "cognate": "surrender（英語）",
+        "ja": "引き渡す、降伏する",
+        "note": "ここでは武器などを当局へ差し出す文脈で使用されている。"
       }
     },
     "paragraphs": [
       {
-        "en_tagged": "IO Interactive has announced it is developing a sequel to its James Bond video game 007 First Light, <w id='w1'>in collaboration with</w> Amazon MGM Studios.",
-        "fr_b2_tagged": "IO Interactive a annoncé le développement d'une suite à son jeu vidéo James Bond 007 First Light, <w id='w1'>en collaboration avec</w> Amazon MGM Studios.",
-        "fr_a2_tagged": "IO Interactive a annoncé qu'il prépare une suite au jeu vidéo James Bond 007 First Light, <w id='w1'>en collaboration avec</w> Amazon MGM Studios."
+        "en_tagged": "Tens of thousands of supporters of the Lebanese Shia armed group Hezbollah have joined a protest in central Beirut, as a <w id='w1'>stand-off</w> with the government intensifies.",
+        "fr_b2_tagged": "Des dizaines de milliers de partisans du groupe armé chiite libanais Hezbollah ont rejoint une manifestation dans le centre de Beyrouth, alors qu'un <w id='w1'>bras de fer</w> avec le gouvernement s'intensifie.",
+        "fr_a2_tagged": "Des dizaines de milliers de supporters du Hezbollah ont manifesté au centre de Beyrouth, alors que le <w id='w1'>conflit</w> avec le gouvernement devient plus fort."
       },
       {
-        "en_tagged": "Hakan Abrak, <w id='w2'>chief executive</w> of the Danish studio, told the BBC it had been a \"great honour\" to work on the first game and that the team were \"very excited\" to work on the sequel.",
-        "fr_b2_tagged": "Hakan Abrak, <w id='w2'>directeur général</w> du studio danois, a confié à la BBC que c'était un « grand honneur » de travailler sur le premier jeu et que l'équipe était « très enthousiaste » à l'idée de concevoir la suite.",
-        "fr_a2_tagged": "Hakan Abrak, le <w id='w2'>directeur général</w> du studio danois, a dit à la BBC que c'était un « grand honneur » de faire le premier jeu et que l'équipe était « très contente » de faire la suite."
+        "en_tagged": "The crowds waved the group's yellow flag and pictures of fighters killed in wars against Israel near the government's <w id='w2'>headquarters</w>. At least one person was killed after shots were fired as the crowds left the rally.",
+        "fr_b2_tagged": "La foule a agité le drapeau jaune du groupe et des photos de combattants tués lors des guerres contre Israël près du <w id='w2'>siège</w> du gouvernement. Au moins une personne a été tuée après des tirs de coups de feu au moment où la foule quittait le rassemblement.",
+        "fr_a2_tagged": "Les gens ont agité des drapeaux jaunes et des photos de combattants tués près du <w id='w2'>siège</w> du gouvernement. Au moins une personne est morte après des tirs quand la foule partait."
       },
       {
-        "en_tagged": "007 First Light starred Patrick Gibson as a young James Bond in a <w id='w3'>standalone</w> <w id='w4'>origin story</w>. It was a hit, selling five million copies since its launch in May.",
-        "fr_b2_tagged": "007 First Light mettait en vedette Patrick Gibson dans le rôle d'un jeune James Bond au sein d'un <w id='w4'>récit des origines</w> <w id='w3'>indépendant</w>. Le jeu a rencontré un franc succès, s'écoulant à cinq millions d'exemplaires depuis son lancement en mai.",
-        "fr_a2_tagged": "007 First Light présentait Patrick Gibson dans le rôle d'un jeune James Bond dans une <w id='w4'>histoire d'origine</w> <w id='w3'>indépendante</w>. Ce fut un grand succès, avec cinq millions de copies vendues depuis mai."
+        "en_tagged": "The protest comes amid the group's worst confrontation with the Lebanese state in almost two decades and <w id='w3'>in the wake of</w> the government's decision to <w id='w4'>disarm</w> Hezbollah.",
+        "fr_b2_tagged": "Cette manifestation intervient au milieu de la pire confrontation du groupe avec l'État libanais depuis près de deux décennies et <w id='w3'>dans le sillage de</w> la décision du gouvernement de <w id='w4'>désarmer</w> le Hezbollah.",
+        "fr_a2_tagged": "Cette manifestation arrive pendant un grave conflit avec l'État libanais et <w id='w3'>après</w> la décision du gouvernement de <w id='w4'>désarmer</w> le Hezbollah."
       },
       {
-        "en_tagged": "Abrak said the studio \"would love\" to have the actor return and he hoped to have \"crazier and more spectacular\" action <w id='w5'>set pieces</w> in the new game - which will be another original story.",
-        "fr_b2_tagged": "Abrak a déclaré que le studio « adorerait » retrouver l'acteur et qu'il espérait proposer des <w id='w5'>scènes d'action</w> « encore plus folles et spectaculaires » dans ce nouveau titre, qui sera à nouveau une histoire originale.",
-        "fr_a2_tagged": "Abrak a dit que le studio aimerait faire revenir l'acteur. Il espère aussi créer des <w id='w5'>scènes d'action</w> plus spectaculaires dans le nouveau jeu, qui aura une autre histoire originale."
+        "en_tagged": "It also follows a deal between Lebanon and Israel , external <w id='w5'>brokered</w> by the US earlier this year which the Shia group condemned as <w id='w6'>capitulation</w>. The Lebanese president's office has rejected the accusation as \"<w id='w7'>baseless</w>\".",
+        "fr_b2_tagged": "Elle fait également suite à un accord entre le Liban et Israël, <w id='w5'>négocié</w> par les États-Unis plus tôt cette année, que le groupe chiite a condamné comme une <w id='w6'>capitulation</w>. La présidence libanaise a rejeté cette accusation, la qualifiant d'« <w id='w7'>infondée</w> ».",
+        "fr_a2_tagged": "Elle vient aussi après un accord entre le Liban et Israël, <w id='w5'>préparé</w> par les États-Unis, que le groupe chiite a appelé une <w id='w6'>capitulation</w>. Le bureau du président libanais dit que cette accusation est « <w id='w7'>fausse</w> »."
       },
       {
-        "en_tagged": "007 First Light was nominated for game of the year at this year's Game Awards - though it <w id='w6'>lost out to</w> Grand Theft Auto 6.",
-        "fr_b2_tagged": "007 First Light a été nommé pour le titre de jeu de l'année aux Game Awards de cette année, bien qu'il <w id='w6'>ait perdu face à</w> Grand Theft Auto 6.",
-        "fr_a2_tagged": "007 First Light a été nommé pour le jeu de l'année aux Game Awards, mais il <w id='w6'>a perdu face à</w> Grand Theft Auto 6."
+        "en_tagged": "More than 150,000 Hezbollah supporters <w id='w8'>took part in</w> the protest, AFP news agency reported, citing an unnamed security source.",
+        "fr_b2_tagged": "Plus de 150 000 partisans du Hezbollah <w id='w8'>ont participé à</w> la manifestation, a rapporté l'agence AFP, citant une source de sécurité anonyme.",
+        "fr_a2_tagged": "Plus de 150 000 personnes <w id='w8'>ont participé à</w> la manifestation, selon l'agence AFP et une source anonyme."
       },
       {
-        "en_tagged": "The announcement of a sequel will be good news for Bond fans, who previously had to wait 14 years for a new game in the series following 2012's 007 Legends.",
-        "fr_b2_tagged": "L'annonce d'une suite sera une excellente nouvelle pour les fans de Bond, qui avaient dû attendre 14 ans pour obtenir un nouveau jeu de la franchise après 007 Legends en 2012.",
-        "fr_a2_tagged": "L'annonce d'une suite est une bonne nouvelle pour les fans de Bond. Ils ont dû attendre 14 ans pour avoir un nouveau jeu après 007 Legends en 2012."
+        "en_tagged": "Crowds in the capital, Beirut, chanted and carried pictures of Hezbollah's <w id='w9'>late</w> leader Hassan Nasrallah, as part of one of the largest demonstrations organised by the group recently.",
+        "fr_b2_tagged": "Dans la capitale, Beyrouth, la foule a scandé des slogans et porté des portraits du <w id='w9'>défunt</w> chef du Hezbollah, Hassan Nasrallah, dans le cadre de l'une des plus grandes manifestations organisées par le groupe ces derniers temps.",
+        "fr_a2_tagged": "À Beyrouth, les gens ont crié des slogans et porté des photos de l'<w id='w9'>ancien</w> chef Hassan Nasrallah, pendant une très grande manifestation."
       },
       {
-        "en_tagged": "Its developer IO Interactive is well-known to gamers as the creator of the <w id='w7'>stealth-action</w> video game franchise Hitman.",
-        "fr_b2_tagged": "Son développeur, IO Interactive, est bien connu des joueurs pour être le créateur de la franchise de jeux vidéo <w id='w7'>d'infiltration et d'action</w> Hitman.",
-        "fr_a2_tagged": "Son développeur IO Interactive est très connu des joueurs comme le créateur de la série de jeux <w id='w7'>d'infiltration et d'action</w> Hitman."
+        "en_tagged": "On a stage fitted with a large screen, Hezbollah leader, Naim Qassem, called for the <w id='w10'>expulsion</w> of US Ambassador Michel Issa, accusing him of wanting \"the [Lebanese] army to fight its own people\".",
+        "fr_b2_tagged": "Sur une scène équipée d'un grand écran, le chef du Hezbollah, Naïm Kassem, a réclamé l'<w id='w10'>expulsion</w> de l'ambassadeur américain Michel Issa, l'accusant de vouloir « que l'armée [libanaise] combatte son propre peuple ».",
+        "fr_a2_tagged": "Sur une scène avec un grand écran, le chef Naim Qassem a demandé l'<w id='w10'>expulsion</w> de l'ambassadeur américain, en disant qu'il veut que l'armée attaque son propre peuple."
       },
       {
-        "en_tagged": "The series sees players take the role of the <w id='w8'>genetically engineered</w> assassin Agent 47 as he <w id='w9'>carries out</w> contract hits around the world, often with a lot of options as to how they take out their targets.",
-        "fr_b2_tagged": "La série permet aux joueurs d'incarner l'agent 47, un assassin <w id='w8'>génétiquement modifié</w>, alors qu'il <w id='w9'>exécute</w> des contrats d'assassinat à travers le monde, disposant souvent de multiples options pour éliminer ses cibles.",
-        "fr_a2_tagged": "Dans cette série, les joueurs jouent le rôle de l'Agent 47, un tueur <w id='w8'>génétiquement modifié</w>. Il <w id='w9'>effectue</w> des missions partout dans le monde avec beaucoup de choix pour éliminer ses cibles."
+        "en_tagged": "He also told the crowd that \"there are no limits to this mobilisation\", adding that Hezbollah would take \"every measure necessary to protect Lebanon on all fronts\".",
+        "fr_b2_tagged": "Il a également déclaré à la foule qu'« il n'y a pas de limites à cette mobilisation », ajoutant que le Hezbollah prendrait « toutes les mesures nécessaires pour protéger le Liban sur tous les fronts ».",
+        "fr_a2_tagged": "Il a aussi dit qu'il n'y a pas de limite à cette mobilisation et que le Hezbollah va tout faire pour protéger le Liban."
       },
       {
-        "en_tagged": "Elements of First Light <w id='w30'>replicated</w> that freedom, but the game was much more <w id='w31'>story-driven</w> and linear than Hitman.",
-        "fr_b2_tagged": "Des éléments de First Light <w id='w30'>reproduisaient</w> cette liberté, mais le jeu était beaucoup plus <w id='w31'>narratif</w> et linéaire que Hitman.",
-        "fr_a2_tagged": "Des éléments de First Light <w id='w30'>reproduisaient</w> cette liberté, mais le jeu était beaucoup plus <w id='w31'>narratif</w> et linéaire que Hitman."
+        "en_tagged": "Some <w id='w30'>protesters</w> burned sheets of paper <w id='w31'>depicting</w> Lebanese President Joseph Aoun and Prime Minister Nawaf Salam",
+        "fr_b2_tagged": "Certains <w id='w30'>manifestants</w> ont brûlé des feuilles de papier <w id='w31'>représentant</w> le président libanais Joseph Aoun et le Premier ministre Nawaf Salam",
+        "fr_a2_tagged": "Des <w id='w30'>manifestants</w> ont brûlé du papier qui <w id='w31'>représentant</w> le président Joseph Aoun et le premier ministre Nawaf Salam"
       },
       {
-        "en_tagged": "Abrak suggested those lines may <w id='w32'>blur</w> slightly with the <w id='w33'>sequel</w>, suggesting the new 007 game could potentially have \"even more freedom that still wears true to the brand and the style of Bond\".",
-        "fr_b2_tagged": "Abrak a laissé entendre que ces frontières pourraient <w id='w32'>s'estomper</w> légèrement avec la <w id='w33'>suite</w>, suggérant que le nouveau jeu 007 pourrait potentiellement offrir « encore plus de liberté tout en restant fidèle à la marque et au style de Bond ».",
-        "fr_a2_tagged": "Abrak a dit que ces limites pouvaient un peu <w id='w32'>changer</w> avec la <w id='w33'>suite</w>, disant que le nouveau jeu 007 pourrait avoir « encore plus de liberté tout en restant fidèle à la marque et au style de Bond »."
+        "en_tagged": "For nearly three weeks, Hezbollah has <w id='w32'>organised</w> protests in Beirut and other parts of the country.",
+        "fr_b2_tagged": "Depuis près de trois semaines, le Hezbollah a <w id='w32'>organisé</w> des manifestations à Beyrouth et dans d'autres régions du pays.",
+        "fr_a2_tagged": "Depuis presque trois semaines, le Hezbollah a <w id='w32'>organisé</w> des manifestations à Beyrouth et dans le pays."
       },
       {
-        "en_tagged": "\"Maybe we can even look at some <w id='w34'>structural</w> things where you choose not only which route, but which mission to take before another one, stuff like that,\" he said.",
-        "fr_b2_tagged": "« Nous pourrions peut-être même examiner certains aspects <w id='w34'>structurels</w> où vous choisissez non seulement quel itinéraire, mais quelle mission entreprendre avant une autre, des choses comme ça », a-t-il déclaré.",
-        "fr_a2_tagged": "« Peut-être qu'on peut même regarder des choses <w id='w34'>structurelles</w> où l'on choisit non seulement le chemin, mais quelle mission faire avant une autre, des choses comme ça », a-t-il dit."
+        "en_tagged": "More than 150 security forces and soldiers have been <w id='w33'>wounded</w>, according to the prime minister.",
+        "fr_b2_tagged": "Plus de 150 membres des forces de sécurité et soldats ont été <w id='w33'>blessés</w>, selon le Premier ministre.",
+        "fr_a2_tagged": "Plus de 150 policiers et soldats ont été <w id='w33'>blessés</w>, d'après le premier ministre."
       },
       {
-        "en_tagged": "He said the story would be a \"<w id='w35'>continuation</w>\" from First Light in \"many ways\".",
-        "fr_b2_tagged": "Il a indiqué que l'histoire serait une « <w id='w35'>continuité</w> » de First Light à « bien des égards ».",
-        "fr_a2_tagged": "Il a dit que l'histoire serait une « <w id='w35'>suite</w> » de First Light de « plusieurs façons »."
+        "en_tagged": "Hezbollah is weakened and increasingly <w id='w34'>isolated</w> after two devastating conflicts with Israel, and authorities have <w id='w35'>vowed</w> to disarm the Shia militia. Critics say the group has taken Lebanon into unnecessary wars and that it defends the positions of its main supporter, Iran.",
+        "fr_b2_tagged": "Le Hezbollah est affaibli et de plus en plus <w id='w34'>isolé</w> après deux conflits dévastateurs avec Israël, et les autorités ont <w id='w35'>promis</w> de désarmer la milice chiite. Les critiques affirment que le groupe a entraîné le Liban dans des guerres inutiles et qu'il défend les positions de son principal soutien, l'Iran.",
+        "fr_a2_tagged": "Le Hezbollah est faible et très <w id='w34'>isolé</w> après deux guerres contre Israël, et le gouvernement a <w id='w35'>promis</w> de désarmer la milice chiite. Des critiques disent que le groupe a fait entrer le Liban dans des guerres et qu'il défend l'Iran."
       },
       {
-        "en_tagged": "\"We're not looking at changing it to a <w id='w36'>standalone</w> story that has no connection to the first one,\" he said.",
-        "fr_b2_tagged": "« Nous ne cherchons pas à en faire une histoire <w id='w36'>indépendante</w> qui n'a aucun lien avec la première », a-t-il affirmé.",
-        "fr_a2_tagged": "« Nous ne voulons pas en faire une histoire <w id='w36'>indépendante</w> qui n'a aucun lien avec la première », a-t-il dit."
+        "en_tagged": "Sunday's protest came after the government decided to refer the <w id='w36'>seizure</w> of half a tonne of explosives to Lebanon's top exceptional criminal court, which handles national security crimes.",
+        "fr_b2_tagged": "La manifestation de dimanche est intervenue après que le gouvernement a décidé de renvoyer la <w id='w36'>saisie</w> d'une demi-tonne d'explosifs devant la plus haute cour criminelle d'exception du Liban, qui traite des crimes contre la sécurité nationale.",
+        "fr_a2_tagged": "La manifestation de dimanche arrive après la décision du gouvernement d'envoyer la <w id='w36'>saisie</w> de 500 kilos d'explosifs au tribunal criminel."
       },
       {
-        "en_tagged": "The news comes around a month after the announcement of a new big screen Bond in actor Robert Pattinson.",
-        "fr_b2_tagged": "Cette nouvelle tombe environ un mois après l'annonce d'un nouveau Bond sur grand écran incarné par l'acteur Robert Pattinson.",
-        "fr_a2_tagged": "Cette nouvelle arrive environ un mois après l'annonce d'un nouveau Bond au cinéma avec l'acteur Robert Pattinson."
+        "en_tagged": "Hezbollah says the explosives were intended for the fight against Israel, whose forces occupy parts of southern Lebanon.",
+        "fr_b2_tagged": "Le Hezbollah affirme que les explosifs étaient destinés à la lutte contre Israël, dont les forces occupent des parties du sud du Liban.",
+        "fr_a2_tagged": "Le Hezbollah dit que les explosifs étaient pour combattre Israël, qui occupe le sud du Liban."
       },
       {
-        "en_tagged": "But Abrak said the game and the film <w id='w37'>franchise</w> would remain \"two different things\", suggesting there was no danger of the video game Bond being replaced.",
-        "fr_b2_tagged": "Mais Abrak a précisé que le jeu et la <w id='w37'>franchise</w> cinématographique resteraient « deux choses différentes », suggérant qu'il n'y avait aucun risque que le Bond du jeu vidéo soit remplacé.",
-        "fr_a2_tagged": "Mais Abrak a dit que le jeu et la <w id='w37'>franchise</w> de films resteraient « deux choses différentes », disant qu'il n'y avait pas de danger que le Bond du jeu vidéo soit remplacé."
+        "en_tagged": "But the government said the authority to defend the country is limited to the state. In March, it banned the group's military activities and demanded it <w id='w37'>surrender</w> its weapons after it fired rockets into Israel at the start of the US-Israel war against Iran.",
+        "fr_b2_tagged": "Mais le gouvernement a déclaré que l'autorité de défendre le pays est limitée à l'État. En mars, il a interdit les activités militaires du groupe et a exigé qu'il <w id='w37'>rende</w> ses armes après avoir tiré des roquettes sur Israël au début de la guerre américano-israélienne contre l'Iran.",
+        "fr_a2_tagged": "Mais le gouvernement a dit que seul l'État peut défendre le pays. En mars, il a interdit les activités militaires du groupe et a demandé de <w id='w37'>rendre</w> les armes après des tirs de roquettes vers Israël."
       }
     ],
     "expressions": [
       {
-        "en_phrase": "in the works",
-        "academic_alt": "under development / in preparation",
-        "fr_phrase": "en préparation",
-        "cognate_hint": "work（作品・作業）に関連する表現",
-        "ja_explanation": "「現在進行形で準備が進められている、開発中である」という意味の慣用表現。英検準1級のリスニングや長文で頻出の、ビジネスやプロジェクトの文脈でよく使われるフォーマルな言い回しです。"
+        "en_phrase": "in the wake of",
+        "academic_alt": "subsequent to / in the aftermath of",
+        "fr_phrase": "à la suite de / dans le sillage de",
+        "cognate_hint": "wake（航跡・波紋）＝ sillage（航跡）。英語の in the wake of はフランス語の dans le sillage de と同じイメージの定型表現。",
+        "ja_explanation": "「〜の結果として」「〜をうけて」。重大な出来事や決断の直後に生じた影響を述べる際に頻出する表現です。"
       },
       {
-        "en_phrase": "collaborate with",
-        "academic_alt": "partner with / cooperate with",
-        "fr_phrase": "collaborer avec",
-        "cognate_hint": "collaborate = 英語とフランス語でほぼ同じスペル・意味（共作する）",
-        "ja_explanation": "共同で作業する、提携するという意味。学術論文やビジネス英語では 'partner with' や 'collaborate with' が好まれます。"
+        "en_phrase": "stage a protest",
+        "academic_alt": "orchestrate a demonstration / conduct a protest",
+        "fr_phrase": "organiser une manifestation",
+        "cognate_hint": "stage（舞台に乗せる・準備する）は organize（組織する）と同義。",
+        "ja_explanation": "抗議運動などを「主催する」「展開する」という意味。計画的に公の場で行動を起こすニュアンスを含みます。"
       },
       {
-        "en_phrase": "standalone origin story",
-        "academic_alt": "independent genesis narrative",
-        "fr_phrase": "une histoire originale indépendante",
-        "cognate_hint": "original = オリジナルの、独立した",
-        "ja_explanation": "他作品に依存せず単体で完結する（standalone）、キャラクターの誕生秘話を描いた（origin story）物語を指します。"
+        "en_phrase": "amid a confrontation",
+        "academic_alt": "in the midst of a dispute",
+        "fr_phrase": "au milieu d'un affrontement",
+        "cognate_hint": "confrontation は英仏共通語幹（フロント/対峙する）。",
+        "ja_explanation": "「対立の渦中に」。amid は前置詞で、背景情勢や混乱した状況を描写する報道・学術英語で好まれます。"
       },
       {
-        "en_phrase": "lost out to",
-        "academic_alt": "be defeated by / be superseded by",
-        "fr_phrase": "être devancé par",
-        "cognate_hint": "なし（イディオム表現）",
-        "ja_explanation": "競争や賞の選考などで「〜に敗れる、〜に後れを取る」という意味の句動詞。日常会話からニュースまで幅広く使われます。"
+        "en_phrase": "take every measure necessary",
+        "academic_alt": "implement all requisite measures",
+        "fr_phrase": "prendre toutes les mesures nécessaires",
+        "cognate_hint": "measure = mesure, necessary = nécessaire（どちらもラテン語由来の同源語）。",
+        "ja_explanation": "「あらゆる必要な措置を講じる」。政府演説や公式声明、安全保障関連の文脈で頻出する格式高い表現です。"
       }
     ],
     "slash_reading": [
       {
-        "fr_original": "Le studio développe une suite.",
-        "en_meaning": "The studio is developing a sequel.",
-        "ja_meaning": "そのスタジオは続編を開発している。",
+        "fr_original": "Des milliers de personnes manifestent au centre de la ville.",
+        "en_meaning": "Thousands of people are protesting in the city center.",
+        "ja_meaning": "数千人の人々が街の中心部で抗議デモを行っています。",
         "chunks": [
           {
             "role": "S",
-            "text": "Le studio",
-            "note": "主語 (定冠詞 le + 男性名詞 studio)"
+            "text": "Des milliers de personnes",
+            "note": "主語「数千人の人々」"
           },
           {
             "role": "V",
-            "text": "développe",
-            "note": "動詞 (développer の現在形)"
+            "text": "manifestent",
+            "note": "動詞「デモをする」（3人称複数形）"
           },
           {
-            "role": "O",
-            "text": "une suite",
-            "note": "目的語 (女性名詞 suite)"
+            "role": "M",
+            "text": "au centre de la ville",
+            "note": "修飾語（場所）「街の中心で」"
           }
         ],
         "verbs": [
           {
-            "word": "développe",
-            "lemma": "développer",
-            "tense": "現在形",
-            "meaning": "開発する"
+            "word": "manifestent",
+            "lemma": "manifester",
+            "tense": "直説法現在",
+            "meaning": "デモを行う、主張を表明する"
           }
         ]
       },
       {
-        "fr_original": "James Bond est un agent secret.",
-        "en_meaning": "James Bond is a secret agent.",
-        "ja_meaning": "ジェームズ・ボンドは秘密工作員である。",
+        "fr_original": "Le gouvernement veut prendre des mesures pour la sécurité.",
+        "en_meaning": "The government wants to take measures for security.",
+        "ja_meaning": "政府は安全のために措置を講じたいと考えています。",
         "chunks": [
           {
             "role": "S",
-            "text": "James Bond",
-            "note": "主語"
+            "text": "Le gouvernement",
+            "note": "主語「政府」"
           },
           {
             "role": "V",
-            "text": "est",
-            "note": "動詞 (être の現在形)"
+            "text": "veut prendre",
+            "note": "動詞句「講じたい（vouloir + 不定詞）」"
           },
           {
             "role": "O",
-            "text": "un agent secret",
-            "note": "属詞 (名詞句)"
+            "text": "des mesures",
+            "note": "目的語「措置を」"
+          },
+          {
+            "role": "M",
+            "text": "pour la sécurité",
+            "note": "修飾語（目的）「安全のために」"
           }
         ],
         "verbs": [
           {
-            "word": "est",
-            "lemma": "être",
-            "tense": "現在形",
-            "meaning": "〜である"
+            "word": "veut",
+            "lemma": "vouloir",
+            "tense": "直説法現在",
+            "meaning": "〜したい、望む"
+          },
+          {
+            "word": "prendre",
+            "lemma": "prendre",
+            "tense": "不定詞（原形）",
+            "meaning": "取る、講じる"
           }
         ]
       }
     ],
     "travel_apps": [
       {
-        "from_news_fr": "en préparation",
-        "from_news_ja": "準備中で",
-        "situation": "レストランの予約や注文で、料理を待っている時",
-        "travel_fr": "Est-ce que le plat est en préparation ?",
-        "travel_ja": "料理は今準備中ですか？",
-        "tip": "旅行先でオーダーの進捗を確認したい時に便利なお役立ちフレーズです。"
+        "from_news_fr": "centre (au centre de)",
+        "from_news_ja": "中心部（〜の中心に）",
+        "situation": "街中で観光地や中心街への行き方を尋ねるとき",
+        "travel_fr": "Où se trouve le centre-ville, s'il vous plaît ?",
+        "travel_ja": "市街の中心部はどこにありますか？",
+        "tip": "新聞では「au centre de Beyrouth」のように使われますが、旅先では「centre-ville（ダウンタウン・街の中心部）」という単語をよく使います。"
       },
       {
-        "from_news_fr": "collaborer avec",
-        "from_news_ja": "〜と協力する",
-        "situation": "現地のツアー会社やスタッフとやり取りする時",
-        "travel_fr": "Je souhaite collaborer avec votre agence pour cette visite.",
-        "travel_ja": "この見学のために、そちらの代理店と協力したいのですが。",
-        "tip": "旅行先でのビジネスや特別な手配の際に使える、少し丁寧な表現です。"
+        "from_news_fr": "mesure",
+        "from_news_ja": "措置・採寸",
+        "situation": "洋服店などでサイズ確認やオーダーメイドについて話すとき",
+        "travel_fr": "Pouvez-vous prendre mes mesures pour cette veste ?",
+        "travel_ja": "このジャケットのために私のサイズを測っていただけますか？",
+        "tip": "ニュースでは「prendre des mesures（措置を講じる）」の意味ですが、日常やショッピングでは「寸法を測る」という意味になります。「sur-mesure（オーダーメイド）」も覚えておくと便利です。"
       }
     ],
     "quiz": {
       "q1": {
-        "question": "The new video game is currently _____ and expected to be released next year.",
+        "question": "The university introduced new guidelines _____ the recent security incidents on campus.",
         "options": [
-          "in the works",
-          "out of order",
-          "on the house",
-          "by the way"
+          "in the wake of",
+          "at the mercy of",
+          "by virtue of",
+          "in lieu of"
         ],
         "answer": 0,
-        "explanation": "「現在進行形で準備・開発中である」を意味するイディオム 'in the works' が適切です。"
+        "explanation": "「in the wake of 〜」は「〜の結果として、〜を受けて」という意味です。他の選択肢：at the mercy of（〜のなすがままになって）、by virtue of（〜のおかげで）、in lieu of（〜の代わりに）。"
       },
       "q2": {
-        "question": "フランス語の「développer」の意味として正しいものはどれか？",
+        "question": "ニュースでよく使われる「manifestation（デモ・抗議運動）」の、フランスの日常会話で使われる一般的な略称はどれでしょう？",
         "options": [
-          "破壊する",
-          "開発する、発展させる",
-          "延期する",
-          "到着する"
+          "resto",
+          "manif",
+          "info",
+          "pub"
         ],
         "answer": 1,
-        "explanation": "développer は英語の develop に相当し、「開発する、発展させる」という意味の第1グループ規則動詞です。"
+        "explanation": "「manifestation」はフランスで非常に頻繁に行われるため、会話では口語的に「la manif」と略されます。（他の選択肢：resto = restaurant, info = information, pub = publicité）"
       },
       "q3": {
-        "prompt": "「IO Interactive社はAmazon MGM Studiosと協力してジェームズ・ボンドのゲームの続編を開発している」という内容の英文を1文で書きなさい。",
-        "model_answer": "IO Interactive is developing a sequel to its James Bond video game in collaboration with Amazon MGM Studios.",
-        "notes": "現在進行形 (is developing)、前置詞句 (in collaboration with) を用いることで、まとまりのあるアカデミックな英文になります。"
+        "prompt": "「政府の決定を受けて、市民は街の中心部で大規模な抗議活動を展開した」を学術的・フォーマルな英語で1文作成してください。",
+        "model_answer": "Subsequent to the government's official decision, citizens staged a mass demonstration in the central district of the city.",
+        "notes": "「〜を受けて」には Subsequent to や In the wake of を、「抗議活動を展開する」には stage a mass demonstration を使うと、学術・報道にふさわしい格調高い英文になります。"
       }
     }
   }

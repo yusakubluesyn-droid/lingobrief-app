@@ -1,0 +1,401 @@
+{
+  "date": "2026-12-21",
+  "category": "Military & Geopolitics",
+  "source": "BBC World",
+  "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+  "lesson": {
+    "title_en": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+    "title_fr": "Des dizaines de milliers de partisans du Hezbollah manifestent en masse au centre de Beyrouth",
+    "vocab": {
+      "w1": {
+        "en": "stand-off",
+        "fr": "bras de fer",
+        "pos": "名詞",
+        "lemma": "bras de fer",
+        "cognate": "なし",
+        "ja": "対立、膠着状態",
+        "note": "フランス語では「腕相撲」を意味する bras de fer が政治的・外向的な「にらみ合い・対立」の比喩表現として頻出します。"
+      },
+      "w2": {
+        "en": "headquarters",
+        "fr": "siège",
+        "pos": "名詞",
+        "lemma": "siège",
+        "cognate": "siège (英語の siege と同源だが意味は異なる)",
+        "ja": "本部、庁舎",
+        "note": "政府機関や企業の本部・本拠地を指します。siege of power（権力の座）のように「座席」から転じた語です。"
+      },
+      "w3": {
+        "en": "in the wake of",
+        "fr": "dans le sillage de",
+        "pos": "前置詞句",
+        "lemma": "dans le sillage de",
+        "cognate": "sillage（航跡）",
+        "ja": "〜を受けて、〜の結果として",
+        "note": "sillage は船が通った後の「航跡・引き波」を指し、そこから「〜に続いて・〜の影響で」という意味になります。"
+      },
+      "w4": {
+        "en": "disarm",
+        "fr": "désarmer",
+        "pos": "動詞",
+        "lemma": "désarmer",
+        "cognate": "disarm",
+        "ja": "武装解除する",
+        "note": "否定の接頭辞 dés- + armer（武装させる）。英語の disarm と同構造です。"
+      },
+      "w5": {
+        "en": "brokered",
+        "fr": "négocié",
+        "pos": "動詞（過去分詞）",
+        "lemma": "négocier",
+        "cognate": "negotiate",
+        "ja": "（仲介して）取りまとめた",
+        "note": "英語の broker（仲介・斡旋する）に対して、フランス語では parrainer（後援・仲介する）や négocier（交渉する）が用いられます。"
+      },
+      "w6": {
+        "en": "capitulation",
+        "fr": "capitulation",
+        "pos": "名詞",
+        "lemma": "capitulation",
+        "cognate": "capitulation",
+        "ja": "降伏、屈服",
+        "note": "ラテン語 capitulum（条項）に由来し、条文を交わして降伏したことに因みます。英仏同形です。"
+      },
+      "w7": {
+        "en": "baseless",
+        "fr": "infondée",
+        "pos": "形容詞",
+        "lemma": "infondé",
+        "cognate": "unfounded",
+        "ja": "根拠のない、無根の",
+        "note": "in-（否定）+ fondé（根拠がある/fondation由来）。英語の unfounded に相当します。"
+      },
+      "w8": {
+        "en": "took part in",
+        "fr": "ont participé à",
+        "pos": "動詞句",
+        "lemma": "participer à",
+        "cognate": "participate in",
+        "ja": "〜に参加した",
+        "note": "take part in に対応するフランス語の標準的表現は participer à です。"
+      },
+      "w9": {
+        "en": "late",
+        "fr": "défunt",
+        "pos": "形容詞",
+        "lemma": "défunt",
+        "cognate": "defunct",
+        "ja": "故〜、亡き〜",
+        "note": "「亡くなった指導者・人物」を表す形容詞。フランス語では défunt や feu が用いられます。"
+      },
+      "w10": {
+        "en": "expulsion",
+        "fr": "expulsion",
+        "pos": "名詞",
+        "lemma": "expulsion",
+        "cognate": "expulsion",
+        "ja": "追放、国外退去",
+        "note": "ラテン語 expellere（追い出す）由来の英仏共通語彙です。"
+      },
+      "w30": {
+        "en": "protesters",
+        "fr": "manifestants",
+        "pos": "名詞",
+        "lemma": "manifestant",
+        "cognate": "特になし",
+        "ja": "抗議者、デモ参加者",
+        "note": "政治的なデモや抗議活動に参加している人々を指す一般的な語。"
+      },
+      "w31": {
+        "en": "depicting",
+        "fr": "représentant",
+        "pos": "動詞（現在分詞）",
+        "lemma": "représenter",
+        "cognate": "代表する（英語 represent と同系統）",
+        "ja": "〜を描いている、描写している",
+        "note": "絵画や写真、像などが何かを表現している状態を表す。"
+      },
+      "w32": {
+        "en": "organised",
+        "fr": "organisé",
+        "pos": "動詞（過去分詞）",
+        "lemma": "organiser",
+        "cognate": "organize（英語）",
+        "ja": "組織した、主催した",
+        "note": "イベントや抗議活動などを計画・実行する際に使う。"
+      },
+      "w33": {
+        "en": "wounded",
+        "fr": "blessés",
+        "pos": "形容詞 / 動詞（過去分詞）",
+        "lemma": "blesser",
+        "cognate": "特になし",
+        "ja": "負傷した",
+        "note": "事故や戦闘などで身体に傷を負った状態を指す。"
+      },
+      "w34": {
+        "en": "isolated",
+        "fr": "isolé",
+        "pos": "形容詞",
+        "lemma": "isoler",
+        "cognate": "isolate（英語）",
+        "ja": "孤立した",
+        "note": "周囲から切り離され、支援や味方がいない状態を示す。"
+      },
+      "w35": {
+        "en": "vowed",
+        "fr": "promis",
+        "pos": "動詞（過去形）",
+        "lemma": "promettre",
+        "cognate": "promise（英語の関連語）",
+        "ja": "誓約した、固く誓った",
+        "note": "公式な場や強い決意を持って何かを成し遂げると約束すること。"
+      },
+      "w36": {
+        "en": "seizure",
+        "fr": "saisie",
+        "pos": "名詞",
+        "lemma": "saisie",
+        "cognate": " seize（英語）",
+        "ja": "押収、没収",
+        "note": "警察や当局が違法な物品などを強制的に取り上げる行為。"
+      },
+      "w37": {
+        "en": "surrender",
+        "fr": "rendre",
+        "pos": "動詞",
+        "lemma": "rendre",
+        "cognate": "surrender（英語）",
+        "ja": "引き渡す、降伏する",
+        "note": "ここでは武器などを当局へ差し出す文脈で使用されている。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "Tens of thousands of supporters of the Lebanese Shia armed group Hezbollah have joined a protest in central Beirut, as a <w id='w1'>stand-off</w> with the government intensifies.",
+        "fr_b2_tagged": "Des dizaines de milliers de partisans du groupe armé chiite libanais Hezbollah ont rejoint une manifestation dans le centre de Beyrouth, alors qu'un <w id='w1'>bras de fer</w> avec le gouvernement s'intensifie.",
+        "fr_a2_tagged": "Des dizaines de milliers de supporters du Hezbollah ont manifesté au centre de Beyrouth, alors que le <w id='w1'>conflit</w> avec le gouvernement devient plus fort."
+      },
+      {
+        "en_tagged": "The crowds waved the group's yellow flag and pictures of fighters killed in wars against Israel near the government's <w id='w2'>headquarters</w>. At least one person was killed after shots were fired as the crowds left the rally.",
+        "fr_b2_tagged": "La foule a agité le drapeau jaune du groupe et des photos de combattants tués lors des guerres contre Israël près du <w id='w2'>siège</w> du gouvernement. Au moins une personne a été tuée après des tirs de coups de feu au moment où la foule quittait le rassemblement.",
+        "fr_a2_tagged": "Les gens ont agité des drapeaux jaunes et des photos de combattants tués près du <w id='w2'>siège</w> du gouvernement. Au moins une personne est morte après des tirs quand la foule partait."
+      },
+      {
+        "en_tagged": "The protest comes amid the group's worst confrontation with the Lebanese state in almost two decades and <w id='w3'>in the wake of</w> the government's decision to <w id='w4'>disarm</w> Hezbollah.",
+        "fr_b2_tagged": "Cette manifestation intervient au milieu de la pire confrontation du groupe avec l'État libanais depuis près de deux décennies et <w id='w3'>dans le sillage de</w> la décision du gouvernement de <w id='w4'>désarmer</w> le Hezbollah.",
+        "fr_a2_tagged": "Cette manifestation arrive pendant un grave conflit avec l'État libanais et <w id='w3'>après</w> la décision du gouvernement de <w id='w4'>désarmer</w> le Hezbollah."
+      },
+      {
+        "en_tagged": "It also follows a deal between Lebanon and Israel , external <w id='w5'>brokered</w> by the US earlier this year which the Shia group condemned as <w id='w6'>capitulation</w>. The Lebanese president's office has rejected the accusation as \"<w id='w7'>baseless</w>\".",
+        "fr_b2_tagged": "Elle fait également suite à un accord entre le Liban et Israël, <w id='w5'>négocié</w> par les États-Unis plus tôt cette année, que le groupe chiite a condamné comme une <w id='w6'>capitulation</w>. La présidence libanaise a rejeté cette accusation, la qualifiant d'« <w id='w7'>infondée</w> ».",
+        "fr_a2_tagged": "Elle vient aussi après un accord entre le Liban et Israël, <w id='w5'>préparé</w> par les États-Unis, que le groupe chiite a appelé une <w id='w6'>capitulation</w>. Le bureau du président libanais dit que cette accusation est « <w id='w7'>fausse</w> »."
+      },
+      {
+        "en_tagged": "More than 150,000 Hezbollah supporters <w id='w8'>took part in</w> the protest, AFP news agency reported, citing an unnamed security source.",
+        "fr_b2_tagged": "Plus de 150 000 partisans du Hezbollah <w id='w8'>ont participé à</w> la manifestation, a rapporté l'agence AFP, citant une source de sécurité anonyme.",
+        "fr_a2_tagged": "Plus de 150 000 personnes <w id='w8'>ont participé à</w> la manifestation, selon l'agence AFP et une source anonyme."
+      },
+      {
+        "en_tagged": "Crowds in the capital, Beirut, chanted and carried pictures of Hezbollah's <w id='w9'>late</w> leader Hassan Nasrallah, as part of one of the largest demonstrations organised by the group recently.",
+        "fr_b2_tagged": "Dans la capitale, Beyrouth, la foule a scandé des slogans et porté des portraits du <w id='w9'>défunt</w> chef du Hezbollah, Hassan Nasrallah, dans le cadre de l'une des plus grandes manifestations organisées par le groupe ces derniers temps.",
+        "fr_a2_tagged": "À Beyrouth, les gens ont crié des slogans et porté des photos de l'<w id='w9'>ancien</w> chef Hassan Nasrallah, pendant une très grande manifestation."
+      },
+      {
+        "en_tagged": "On a stage fitted with a large screen, Hezbollah leader, Naim Qassem, called for the <w id='w10'>expulsion</w> of US Ambassador Michel Issa, accusing him of wanting \"the [Lebanese] army to fight its own people\".",
+        "fr_b2_tagged": "Sur une scène équipée d'un grand écran, le chef du Hezbollah, Naïm Kassem, a réclamé l'<w id='w10'>expulsion</w> de l'ambassadeur américain Michel Issa, l'accusant de vouloir « que l'armée [libanaise] combatte son propre peuple ».",
+        "fr_a2_tagged": "Sur une scène avec un grand écran, le chef Naim Qassem a demandé l'<w id='w10'>expulsion</w> de l'ambassadeur américain, en disant qu'il veut que l'armée attaque son propre peuple."
+      },
+      {
+        "en_tagged": "He also told the crowd that \"there are no limits to this mobilisation\", adding that Hezbollah would take \"every measure necessary to protect Lebanon on all fronts\".",
+        "fr_b2_tagged": "Il a également déclaré à la foule qu'« il n'y a pas de limites à cette mobilisation », ajoutant que le Hezbollah prendrait « toutes les mesures nécessaires pour protéger le Liban sur tous les fronts ».",
+        "fr_a2_tagged": "Il a aussi dit qu'il n'y a pas de limite à cette mobilisation et que le Hezbollah va tout faire pour protéger le Liban."
+      },
+      {
+        "en_tagged": "Some <w id='w30'>protesters</w> burned sheets of paper <w id='w31'>depicting</w> Lebanese President Joseph Aoun and Prime Minister Nawaf Salam",
+        "fr_b2_tagged": "Certains <w id='w30'>manifestants</w> ont brûlé des feuilles de papier <w id='w31'>représentant</w> le président libanais Joseph Aoun et le Premier ministre Nawaf Salam",
+        "fr_a2_tagged": "Des <w id='w30'>manifestants</w> ont brûlé du papier qui <w id='w31'>représentant</w> le président Joseph Aoun et le premier ministre Nawaf Salam"
+      },
+      {
+        "en_tagged": "For nearly three weeks, Hezbollah has <w id='w32'>organised</w> protests in Beirut and other parts of the country.",
+        "fr_b2_tagged": "Depuis près de trois semaines, le Hezbollah a <w id='w32'>organisé</w> des manifestations à Beyrouth et dans d'autres régions du pays.",
+        "fr_a2_tagged": "Depuis presque trois semaines, le Hezbollah a <w id='w32'>organisé</w> des manifestations à Beyrouth et dans le pays."
+      },
+      {
+        "en_tagged": "More than 150 security forces and soldiers have been <w id='w33'>wounded</w>, according to the prime minister.",
+        "fr_b2_tagged": "Plus de 150 membres des forces de sécurité et soldats ont été <w id='w33'>blessés</w>, selon le Premier ministre.",
+        "fr_a2_tagged": "Plus de 150 policiers et soldats ont été <w id='w33'>blessés</w>, d'après le premier ministre."
+      },
+      {
+        "en_tagged": "Hezbollah is weakened and increasingly <w id='w34'>isolated</w> after two devastating conflicts with Israel, and authorities have <w id='w35'>vowed</w> to disarm the Shia militia. Critics say the group has taken Lebanon into unnecessary wars and that it defends the positions of its main supporter, Iran.",
+        "fr_b2_tagged": "Le Hezbollah est affaibli et de plus en plus <w id='w34'>isolé</w> après deux conflits dévastateurs avec Israël, et les autorités ont <w id='w35'>promis</w> de désarmer la milice chiite. Les critiques affirment que le groupe a entraîné le Liban dans des guerres inutiles et qu'il défend les positions de son principal soutien, l'Iran.",
+        "fr_a2_tagged": "Le Hezbollah est faible et très <w id='w34'>isolé</w> après deux guerres contre Israël, et le gouvernement a <w id='w35'>promis</w> de désarmer la milice chiite. Des critiques disent que le groupe a fait entrer le Liban dans des guerres et qu'il défend l'Iran."
+      },
+      {
+        "en_tagged": "Sunday's protest came after the government decided to refer the <w id='w36'>seizure</w> of half a tonne of explosives to Lebanon's top exceptional criminal court, which handles national security crimes.",
+        "fr_b2_tagged": "La manifestation de dimanche est intervenue après que le gouvernement a décidé de renvoyer la <w id='w36'>saisie</w> d'une demi-tonne d'explosifs devant la plus haute cour criminelle d'exception du Liban, qui traite des crimes contre la sécurité nationale.",
+        "fr_a2_tagged": "La manifestation de dimanche arrive après la décision du gouvernement d'envoyer la <w id='w36'>saisie</w> de 500 kilos d'explosifs au tribunal criminel."
+      },
+      {
+        "en_tagged": "Hezbollah says the explosives were intended for the fight against Israel, whose forces occupy parts of southern Lebanon.",
+        "fr_b2_tagged": "Le Hezbollah affirme que les explosifs étaient destinés à la lutte contre Israël, dont les forces occupent des parties du sud du Liban.",
+        "fr_a2_tagged": "Le Hezbollah dit que les explosifs étaient pour combattre Israël, qui occupe le sud du Liban."
+      },
+      {
+        "en_tagged": "But the government said the authority to defend the country is limited to the state. In March, it banned the group's military activities and demanded it <w id='w37'>surrender</w> its weapons after it fired rockets into Israel at the start of the US-Israel war against Iran.",
+        "fr_b2_tagged": "Mais le gouvernement a déclaré que l'autorité de défendre le pays est limitée à l'État. En mars, il a interdit les activités militaires du groupe et a exigé qu'il <w id='w37'>rende</w> ses armes après avoir tiré des roquettes sur Israël au début de la guerre américano-israélienne contre l'Iran.",
+        "fr_a2_tagged": "Mais le gouvernement a dit que seul l'État peut défendre le pays. En mars, il a interdit les activités militaires du groupe et a demandé de <w id='w37'>rendre</w> les armes après des tirs de roquettes vers Israël."
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "in the wake of",
+        "academic_alt": "subsequent to / in the aftermath of",
+        "fr_phrase": "à la suite de / dans le sillage de",
+        "cognate_hint": "wake（航跡・波紋）＝ sillage（航跡）。英語の in the wake of はフランス語の dans le sillage de と同じイメージの定型表現。",
+        "ja_explanation": "「〜の結果として」「〜をうけて」。重大な出来事や決断の直後に生じた影響を述べる際に頻出する表現です。"
+      },
+      {
+        "en_phrase": "stage a protest",
+        "academic_alt": "orchestrate a demonstration / conduct a protest",
+        "fr_phrase": "organiser une manifestation",
+        "cognate_hint": "stage（舞台に乗せる・準備する）は organize（組織する）と同義。",
+        "ja_explanation": "抗議運動などを「主催する」「展開する」という意味。計画的に公の場で行動を起こすニュアンスを含みます。"
+      },
+      {
+        "en_phrase": "amid a confrontation",
+        "academic_alt": "in the midst of a dispute",
+        "fr_phrase": "au milieu d'un affrontement",
+        "cognate_hint": "confrontation は英仏共通語幹（フロント/対峙する）。",
+        "ja_explanation": "「対立の渦中に」。amid は前置詞で、背景情勢や混乱した状況を描写する報道・学術英語で好まれます。"
+      },
+      {
+        "en_phrase": "take every measure necessary",
+        "academic_alt": "implement all requisite measures",
+        "fr_phrase": "prendre toutes les mesures nécessaires",
+        "cognate_hint": "measure = mesure, necessary = nécessaire（どちらもラテン語由来の同源語）。",
+        "ja_explanation": "「あらゆる必要な措置を講じる」。政府演説や公式声明、安全保障関連の文脈で頻出する格式高い表現です。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "Des milliers de personnes manifestent au centre de la ville.",
+        "en_meaning": "Thousands of people are protesting in the city center.",
+        "ja_meaning": "数千人の人々が街の中心部で抗議デモを行っています。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Des milliers de personnes",
+            "note": "主語「数千人の人々」"
+          },
+          {
+            "role": "V",
+            "text": "manifestent",
+            "note": "動詞「デモをする」（3人称複数形）"
+          },
+          {
+            "role": "M",
+            "text": "au centre de la ville",
+            "note": "修飾語（場所）「街の中心で」"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "manifestent",
+            "lemma": "manifester",
+            "tense": "直説法現在",
+            "meaning": "デモを行う、主張を表明する"
+          }
+        ]
+      },
+      {
+        "fr_original": "Le gouvernement veut prendre des mesures pour la sécurité.",
+        "en_meaning": "The government wants to take measures for security.",
+        "ja_meaning": "政府は安全のために措置を講じたいと考えています。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Le gouvernement",
+            "note": "主語「政府」"
+          },
+          {
+            "role": "V",
+            "text": "veut prendre",
+            "note": "動詞句「講じたい（vouloir + 不定詞）」"
+          },
+          {
+            "role": "O",
+            "text": "des mesures",
+            "note": "目的語「措置を」"
+          },
+          {
+            "role": "M",
+            "text": "pour la sécurité",
+            "note": "修飾語（目的）「安全のために」"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "veut",
+            "lemma": "vouloir",
+            "tense": "直説法現在",
+            "meaning": "〜したい、望む"
+          },
+          {
+            "word": "prendre",
+            "lemma": "prendre",
+            "tense": "不定詞（原形）",
+            "meaning": "取る、講じる"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "centre (au centre de)",
+        "from_news_ja": "中心部（〜の中心に）",
+        "situation": "街中で観光地や中心街への行き方を尋ねるとき",
+        "travel_fr": "Où se trouve le centre-ville, s'il vous plaît ?",
+        "travel_ja": "市街の中心部はどこにありますか？",
+        "tip": "新聞では「au centre de Beyrouth」のように使われますが、旅先では「centre-ville（ダウンタウン・街の中心部）」という単語をよく使います。"
+      },
+      {
+        "from_news_fr": "mesure",
+        "from_news_ja": "措置・採寸",
+        "situation": "洋服店などでサイズ確認やオーダーメイドについて話すとき",
+        "travel_fr": "Pouvez-vous prendre mes mesures pour cette veste ?",
+        "travel_ja": "このジャケットのために私のサイズを測っていただけますか？",
+        "tip": "ニュースでは「prendre des mesures（措置を講じる）」の意味ですが、日常やショッピングでは「寸法を測る」という意味になります。「sur-mesure（オーダーメイド）」も覚えておくと便利です。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "The university introduced new guidelines _____ the recent security incidents on campus.",
+        "options": [
+          "in the wake of",
+          "at the mercy of",
+          "by virtue of",
+          "in lieu of"
+        ],
+        "answer": 0,
+        "explanation": "「in the wake of 〜」は「〜の結果として、〜を受けて」という意味です。他の選択肢：at the mercy of（〜のなすがままになって）、by virtue of（〜のおかげで）、in lieu of（〜の代わりに）。"
+      },
+      "q2": {
+        "question": "ニュースでよく使われる「manifestation（デモ・抗議運動）」の、フランスの日常会話で使われる一般的な略称はどれでしょう？",
+        "options": [
+          "resto",
+          "manif",
+          "info",
+          "pub"
+        ],
+        "answer": 1,
+        "explanation": "「manifestation」はフランスで非常に頻繁に行われるため、会話では口語的に「la manif」と略されます。（他の選択肢：resto = restaurant, info = information, pub = publicité）"
+      },
+      "q3": {
+        "prompt": "「政府の決定を受けて、市民は街の中心部で大規模な抗議活動を展開した」を学術的・フォーマルな英語で1文作成してください。",
+        "model_answer": "Subsequent to the government's official decision, citizens staged a mass demonstration in the central district of the city.",
+        "notes": "「〜を受けて」には Subsequent to や In the wake of を、「抗議活動を展開する」には stage a mass demonstration を使うと、学術・報道にふさわしい格調高い英文になります。"
+      }
+    }
+  }
+}
