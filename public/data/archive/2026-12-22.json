@@ -1,0 +1,418 @@
+{
+  "date": "2026-12-22",
+  "category": "Economy",
+  "source": "BBC Business",
+  "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+  "lesson": {
+    "title_en": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "title_fr": "Le Congrès américain adopte des restrictions sur l'exportation de puces d'IA à la suite du scandale Nvidia",
+    "vocab": {
+      "w1": {
+        "en": "legislation",
+        "fr": "législation",
+        "pos": "名詞",
+        "lemma": "législation",
+        "cognate": "legislation / législation（ラテン語 legis latio 由来）",
+        "ja": "法律制定、法案、法令",
+        "note": "不可算名詞として「法律群・立法措置」を指す。フランス語でも女性名詞 législation として法律体系や一連の法令を指す。"
+      },
+      "w2": {
+        "en": "smuggling",
+        "fr": "contrebande",
+        "pos": "名詞",
+        "lemma": "contrebande",
+        "cognate": "英語 contraband（密輸品）と同源",
+        "ja": "密輸、密輸行為",
+        "note": "動詞 smuggle の動名詞。フランス語の contrebande は「布告（ban）に反する（contre）」が原義。"
+      },
+      "w3": {
+        "en": "in the wake of",
+        "fr": "dans le sillage de",
+        "pos": "群前置詞",
+        "lemma": "dans le sillage de",
+        "cognate": "wake（航跡）と sillage（航跡）の直訳的メタファーが完全一致",
+        "ja": "〜の結果として、〜に続いて、〜の余波で",
+        "note": "船が通った後の引き波（wake / sillage）から転じて、重大な出来事の直後や影響下で何かが起きることを表す定型表現。"
+      },
+      "w4": {
+        "en": "diverted",
+        "fr": "détournés",
+        "pos": "動詞（過去分詞）",
+        "lemma": "détourner",
+        "cognate": "divert / détourner（語根は異なるが「方向をそらす」転義構造が共通）",
+        "ja": "不正に流用された、転売された、迂回された",
+        "note": "本来の目的地や用途から別の場所（特に規制対象国）へ不正に回される文脈でよく使われる。"
+      },
+      "w5": {
+        "en": "edge",
+        "fr": "avance",
+        "pos": "名詞",
+        "lemma": "avance",
+        "cognate": "advantage / avance（概念的対応）",
+        "ja": "優位性、優勢、強み",
+        "note": "刃物の「刃」から「わずかな差・優位（competitive edge）」の意味に転用される。フランス語では avance（リード）や avantage で表す。"
+      },
+      "w6": {
+        "en": "unanimously",
+        "fr": "à l'unanimité",
+        "pos": "副詞（句）",
+        "lemma": "à l'unanimité",
+        "cognate": "unanimous / unanime（ラテン語 unus「一つ」+ animus「心」）",
+        "ja": "満場一致で",
+        "note": "英語は副詞語尾 -ly だが、フランス語では前置詞句「à l'unanimité」とするのが標準的。"
+      },
+      "w7": {
+        "en": "veto-proof majority",
+        "fr": "majorité à l'épreuve du veto",
+        "pos": "名詞句",
+        "lemma": "majorité à l'épreuve du veto",
+        "cognate": "veto-proof / à l'épreuve du veto",
+        "ja": "大統領拒否権を覆せる圧倒的多数（3分の2以上の多数）",
+        "note": "米国議会で大統領の拒否権（veto）発動を再可決（override）で無効化できる2/3以上の圧倒的多数を指す専門政治用語。"
+      },
+      "w8": {
+        "en": "incorporates",
+        "fr": "intègre",
+        "pos": "動詞（三人称単数現在）",
+        "lemma": "intégrer",
+        "cognate": "incorporate / incorporer（同源）",
+        "ja": "（要素として）組み込む、盛り込む",
+        "note": "ラテン語 corpus（身体）に由来し、複数の独立した法案を一体のパッケージに組み込むことを表す。"
+      },
+      "w9": {
+        "en": "resolute measures",
+        "fr": "mesures résolues",
+        "pos": "名詞句",
+        "lemma": "mesure résolue",
+        "cognate": "resolute / résolu（ラテン語 resolutus 由来）",
+        "ja": "断固たる措置",
+        "note": "外交・政治声明で頻出する決まり文句。断固とした姿勢を示す公式表現。"
+      },
+      "w10": {
+        "en": "overstretching",
+        "fr": "élargir abusivement",
+        "pos": "動名詞",
+        "lemma": "élargir abusivement",
+        "cognate": "stretch（引き伸ばす）",
+        "ja": "過度に拡大解釈すること、拡大しすぎること",
+        "note": "概念や権限を限界を超えて引き伸ばし、都合よく乱用するニュアンスを持つ。"
+      },
+      "w30": {
+        "en": "scandal",
+        "fr": "scandale",
+        "pos": "名詞",
+        "lemma": "scandale",
+        "cognate": "英語の scandal と同語源です。",
+        "ja": "スキャンダル、不祥事",
+        "note": "社会的に大きな波紋を呼んだ事件を表す際に使われます。"
+      },
+      "w31": {
+        "en": "export controls",
+        "fr": "contrôles à l'exportation",
+        "pos": "名詞句",
+        "lemma": "contrôle à l'exportation",
+        "cognate": "control と export は仏語の contrôle と exportation に対応します。",
+        "ja": "輸出管理",
+        "note": "安全保障上の理由から特定商品の輸出を制限する政策です。"
+      },
+      "w32": {
+        "en": "executive",
+        "fr": "pouvoir exécutif",
+        "pos": "名詞",
+        "lemma": "exécutif",
+        "cognate": "executive はフランス語の exécutif に由来します。",
+        "ja": "行政政府、行政権",
+        "note": "アメリカ政治の文脈では主に大統領および政府機関を指します。"
+      },
+      "w33": {
+        "en": "critical step",
+        "fr": "étape cruciale",
+        "pos": "名詞句",
+        "lemma": "étape cruciale",
+        "cognate": "critical と crucial は類縁語です。",
+        "ja": "極めて重要なステップ",
+        "note": "物事を進める上で決定的な段階を意味します。"
+      },
+      "w34": {
+        "en": "responsibility",
+        "fr": "responsabilité",
+        "pos": "名詞",
+        "lemma": "responsabilité",
+        "cognate": "responsibility はフランス語の responsabilité とほぼ同じ綴りです。",
+        "ja": "責任",
+        "note": "公的な義務や道徳的な責務を表します。"
+      },
+      "w35": {
+        "en": "consequential",
+        "fr": "conséquent",
+        "pos": "形容詞",
+        "lemma": "conséquent",
+        "cognate": "consequential は consequence から派生した語です。",
+        "ja": "重大な、結果をもたらす",
+        "note": "影響力が大きく重要な事柄に使われます。"
+      },
+      "w36": {
+        "en": "diverted",
+        "fr": "détournées",
+        "pos": "動詞（過去分詞）",
+        "lemma": "détourner",
+        "cognate": "divert はフランス語の détourner に相当します。",
+        "ja": "流用された、転用された",
+        "note": "本来の目的地とは違う場所に不正に回されることを指します。"
+      },
+      "w37": {
+        "en": "adjourn",
+        "fr": "ajourner",
+        "pos": "動詞",
+        "lemma": "ajourner",
+        "cognate": "adjourn はフランス語の ajourner に由来します。",
+        "ja": "休会する、散会する",
+        "note": "議会や会議が一時的に終了・中断することです。"
+      },
+      "w38": {
+        "en": "momentum",
+        "fr": "élan",
+        "pos": "名詞",
+        "lemma": "élan",
+        "cognate": "ラテン語源の物理的・比喩的な勢いです。",
+        "ja": "勢い、弾み",
+        "note": "物事が進行する際の推進力や勢いを表します。"
+      },
+      "w39": {
+        "en": "smuggled",
+        "fr": "introduites en fraude",
+        "pos": "動詞（過去分詞）",
+        "lemma": "introduire en fraude",
+        "cognate": "英語の smuggle は密輸を意味します。",
+        "ja": "密輸された",
+        "note": "法律や規則に違反して隠し持ち込まれた状態です。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "The US Congress has passed export <w id='w1'>legislation</w> imposing controls on countries  building equipment with American-made AI chips, and requiring firms to track semiconductors to prevent <w id='w2'>smuggling</w> to restricted nations.",
+        "fr_b2_tagged": "Le Congrès américain a adopté une <w id='w1'>législation</w> sur les exportations imposant des contrôles aux pays fabriquant des équipements dotés de puces d'IA américaines, et obligeant les entreprises à tracer les semi-conducteurs afin d'empêcher la <w id='w2'>contrebande</w> vers des nations sous embargo.",
+        "fr_a2_tagged": "Le Congrès des États-Unis a voté une <w id='w1'>législation</w> sur les exportations. Elle contrôle les pays qui utilisent des puces d'IA américaines et veut stopper la <w id='w2'>contrebande</w> vers certains pays."
+      },
+      {
+        "en_tagged": "The move comes <w id='w3'>in the wake of</w> increased concern over whether advanced chips were illegally <w id='w4'>diverted</w> to China and after Jensen Huang, the CEO of top chip maker Nvidia, revealed that he had an affair with a businesswoman suspected of being a Chinese spy.",
+        "fr_b2_tagged": "Cette initiative intervient <w id='w3'>dans le sillage d'</w>inquiétudes croissantes quant au fait que des puces de pointe auraient été illégalement <w id='w4'>détournées</w> vers la Chine, et après que Jensen Huang, le PDG du géant des puces Nvidia, a révélé avoir eu une liaison avec une femme d'affaires soupçonnée d'être une espionne chinoise.",
+        "fr_a2_tagged": "Cette décision arrive <w id='w3'>dans le sillage d'</w>inquiétudes : des puces avancées ont été <w id='w4'>détournées</w> illégalement vers la Chine. De plus, le patron de Nvidia a avoué une relation avec une espionne chinoise présumée."
+      },
+      {
+        "en_tagged": "Lawmakers have been alarmed  in recent weeks about the US maintaining its <w id='w5'>edge</w> over China in the battle for chip technology.",
+        "fr_b2_tagged": "Ces dernières semaines, les parlementaires se sont alarmés de la capacité des États-Unis à préserver leur <w id='w5'>avance</w> sur la Chine dans la bataille des technologies de puces.",
+        "fr_a2_tagged": "Ces dernières semaines, les élus ont peur que les États-Unis perdent leur <w id='w5'>avance</w> face à la Chine dans la technologie des puces."
+      },
+      {
+        "en_tagged": "President Donald Trump has not indicated whether he will sign the bill.",
+        "fr_b2_tagged": "Le président Donald Trump n'a pas précisé s'il promulguerait le projet de loi.",
+        "fr_a2_tagged": "Le président Donald Trump n'a pas dit s'il allait signer la loi."
+      },
+      {
+        "en_tagged": "The House passed the legislation on Monday in a 331-0 vote, a day after the Senate <w id='w6'>unanimously</w> passed the package. This is considered to be a <w id='w7'>veto-proof majority</w>.",
+        "fr_b2_tagged": "La Chambre des représentants a adopté ce texte lundi par 331 voix contre 0, au lendemain de l'approbation <w id='w6'>à l'unanimité</w> du texte par le Sénat. Cela représente une <w id='w7'>majorité à l'épreuve du veto</w>.",
+        "fr_a2_tagged": "La Chambre a voté pour ce texte lundi (331 contre 0), un jour après le vote <w id='w6'>à l'unanimité</w> du Sénat. C'est une <w id='w7'>majorité à l'épreuve du veto</w>."
+      },
+      {
+        "en_tagged": "The export control legislation includes new requirements for businesses to track their chips in an effort to stop smuggling. It includes a requirement that US allies restrict more sales of chipmaking equipment to China.",
+        "fr_b2_tagged": "La législation sur le contrôle des exportations contient de nouvelles exigences imposant aux entreprises de suivre leurs puces afin d'enrayer la contrebande. Elle exige également que les alliés des États-Unis restreignent davantage les ventes d'équipements de fabrication de puces à destination de la Chine.",
+        "fr_a2_tagged": "La loi demande aux entreprises de suivre leurs puces pour arrêter le trafic illégal. Elle demande aussi aux alliés des États-Unis de vendre moins de machines de puces à la Chine."
+      },
+      {
+        "en_tagged": "The bill, which has been backed by both Republican and Democrat lawmakers, <w id='w8'>incorporates</w> parts of three separate proposed bills: the AI Overwatch act, the Chip Security act and the Match act.",
+        "fr_b2_tagged": "Le projet de loi, soutenu tant par les élus républicains que démocrates, <w id='w8'>intègre</w> des pans de trois propositions de loi distinctes : le AI Overwatch act, le Chip Security act et le Match act.",
+        "fr_a2_tagged": "Le projet de loi, soutenu par les républicains et les démocrates, <w id='w8'>intègre</w> trois textes différents : le AI Overwatch act, le Chip Security act et le Match act."
+      },
+      {
+        "en_tagged": "China has said it will take \"<w id='w9'>resolute measures</w>\" against the bill and accused the US of \"<w id='w10'>overstretching</w> the concept of national security\" and \"abuse\" of export controls.",
+        "fr_b2_tagged": "La Chine a déclaré qu'elle prendrait des « <w id='w9'>mesures résolues</w> » contre ce projet de loi et a accusé les États-Unis d'« <w id='w10'>élargir abusivement</w> le concept de sécurité nationale » ainsi que d'« abuser » des contrôles à l'exportation.",
+        "fr_a2_tagged": "La Chine promet des « <w id='w9'>mesures résolues</w> ». Elle accuse les États-Unis d'« <w id='w10'>élargir abusivement</w> » l'idée de sécurité nationale et d'abuser des contrôles."
+      },
+      {
+        "en_tagged": "\"It took a Nvidia <w id='w30'>scandal</w> to wake up the American people and that's why these <w id='w31'>export controls</w> are important to ensure it never happens again,\" Congressman Michael McCaul, a Texas Republican, said on the floor of the House before the vote. \"When the <w id='w32'>executive</w> fails to do its job, Congress must step up to the plate.\"",
+        "fr_b2_tagged": "\"Il a fallu un <w id='w30'>scandale</w> Nvidia pour réveiller le peuple américain et c'est pourquoi ces <w id='w31'>contrôles à l'exportation</w> sont importants pour garantir que cela ne se reproduise plus jamais,\" a déclaré le représentant Michael McCaul, républicain du Texas, à la tribune de la Chambre avant le vote. \"Lorsque le <w id='w32'>pouvoir exécutif</w> ne fait pas son travail, le Congrès doit monter au créneau.\"",
+        "fr_a2_tagged": "\"Il a fallu un <w id='w30'>scandale</w> chez Nvidia pour réveiller les Américains et c'est pourquoi ces <w id='w31'>contrôles à l'exportation</w> sont importants pour être sûr que cela ne se reproduise plus,\" a dit le député Michael McCaul, républicain du Texas, avant le vote. \"Quand le <w id='w32'>pouvoir exécutif</w> ne fait pas son travail, le Congrès doit agir.\""
+      },
+      {
+        "en_tagged": "Senator Elizabeth Warren, a Democrat from Massachusetts who will chair the Senate Banking Committee come January, called the effort a \"critical step\" in ensuring advanced American technology does not end up in China's hands.",
+        "fr_b2_tagged": "La sénatrice Elizabeth Warren, démocrate du Massachusetts qui présidera la commission bancaire du Sénat dès le mois de janvier, a qualifié cet effort <w id='w33'>d'étape cruciale</w> pour veiller à ce que la technologie américaine de pointe ne finisse pas entre les mains de la Chine.",
+        "fr_a2_tagged": "La sénatrice Elizabeth Warren, une démocrate du Massachusetts qui va diriger la commission bancaire du Sénat en janvier, a dit que cet effort est <w id='w33'>une étape très importante</w> pour que la technologie américaine ne finisse pas en Chine."
+      },
+      {
+        "en_tagged": "\"Congress has a <w id='w34'>responsibility</w> to ensure that Big Tech billionaires do not put their profits over our Nation's economic and national security,\" she said.",
+        "fr_b2_tagged": "\"Le Congrès a la <w id='w34'>responsabilité</w> de veiller à ce que les milliardaires de la Big Tech ne placent pas leurs profits au-dessus de la sécurité économique et nationale de notre nation,\" a-t-elle déclaré.",
+        "fr_a2_tagged": "\"Le Congrès a la <w id='w34'>responsabilité</w> de faire en sorte que les milliardaires de la tech ne mettent pas leurs profits avant la sécurité économique et nationale de notre pays,\" a-t-elle dit."
+      },
+      {
+        "en_tagged": "Florida Republican Brian Mast called passing the bill among \"the most consequential national security actions\" taken by this Congress.",
+        "fr_b2_tagged": "Le républicain de Floride Brian Mast a qualifié l'adoption de ce projet de loi de l'une des <w id='w35'>actions de sécurité nationale les plus conséquentes</w> menées par ce Congrès.",
+        "fr_a2_tagged": "Le républicain de Floride Brian Mast a dit que voter cette loi est l'une des <w id='w35'>plus importantes actions pour la sécurité nationale</w> faites par ce Congrès."
+      },
+      {
+        "en_tagged": "Illinois Democrat Bill Foster, on the House floor, added that being able to locate the chips is the first step in making sure that US chips cannot be <w id='w36'>diverted</w> to China, North Korea, Russia, Iran or other \"bad actors\".",
+        "fr_b2_tagged": "Le démocrate de l'Illinois Bill Foster, à la tribune de la Chambre, a ajouté que la capacité de localiser les puces est la première étape pour s'assurer que les puces américaines ne puissent pas être <w id='w36'>détournées</w> vers la Chine, la Corée du Nord, la Russie, l'Iran ou d'autres \"acteurs malveillants\".",
+        "fr_a2_tagged": "Le démocrate de l'Illinois Bill Foster a ajouté que pouvoir situer les puces est le premier pas pour s'assurer que les puces américaines ne soient pas <w id='w36'>envoyées</w> en Chine, en Corée du Nord, en Russie, en Iran ou vers d'autres pays dangereux."
+      },
+      {
+        "en_tagged": "The vote came just before the House was to <w id='w37'>adjourn</w> for the year. The newly elected Congress, chosen in November's midterm elections, will be sworn in on 3 January.",
+        "fr_b2_tagged": "Le vote a eu lieu juste avant que la Chambre ne s'<w id='w37'>ajourne</w> pour l'année. Le Congrès nouvellement élu, choisi lors des élections de mi-mandat de novembre, prêtera serment le 3 janvier.",
+        "fr_a2_tagged": "Le vote est arrivé juste avant que la Chambre ne <w id='w37'>ferme</w> pour l'année. Le nouveau Congrès, choisi aux élections de novembre, va commencer le 3 janvier."
+      },
+      {
+        "en_tagged": "<w id='w38'>Momentum</w> to pass export-control legislation has been building since Huang came to Capitol Hill earlier this month and testified that he believed that computers with Nvidia's chips were being <w id='w39'>smuggled</w> into China.",
+        "fr_b2_tagged": "L'<w id='w38'>élan</w> en faveur de l'adoption d'une législation sur le contrôle des exportations s'est intensifié depuis que Huang est venu au Capitole au début du mois et a témoigné qu'il pensait que des ordinateurs équipés de puces Nvidia étaient <w id='w39'>introduits en fraude</w> en Chine.",
+        "fr_a2_tagged": "L'<w id='w38'>élan</w> pour voter la loi sur le contrôle des exportations a grandi depuis que Huang est venu au Capitole ce mois-ci et a dit qu'il pensait que des ordinateurs avec des puces Nvidia étaient <w id='w39'>passés en cachette</w> en Chine."
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "in the wake of",
+        "academic_alt": "in the aftermath of",
+        "fr_phrase": "à la suite de",
+        "cognate_hint": "wake は舟の航跡から「余波、直後」を意味します。",
+        "ja_explanation": "英検準1級以上の論説文で頻出の表現。「〜の直後に」「〜の余波を受けて」という意味で、事件や災害の直後の動向を示すのに使われます。"
+      },
+      {
+        "en_phrase": "overstretching the concept",
+        "academic_alt": "broadening excessively the scope",
+        "fr_phrase": "exagérer le concept",
+        "cognate_hint": "over (過度に) + stretch (伸ばす) で「拡大解釈する」という意味になります。",
+        "ja_explanation": "概念や規制の適用範囲を本来の意図を超えて広げすぎることを指します。国際政治の文脈で批判する際によく使われる高度な表現です。"
+      },
+      {
+        "en_phrase": "step up to the plate",
+        "academic_alt": "take responsibility and act",
+        "fr_phrase": "prendre ses responsabilités",
+        "cognate_hint": "野球のバッターボックス（plate）に入ることから来たイディオムです。",
+        "ja_explanation": "「（困難な状況で）責任を引き受けて行動を起こす」という意味の北米発祥の慣用句。政治家のスピーチなどで好まれます。"
+      },
+      {
+        "en_phrase": "veto-proof majority",
+        "academic_alt": "a supermajority capable of overriding a veto",
+        "fr_phrase": "majorité opposée au veto",
+        "cognate_hint": "veto（拒否権）+ proof（防ぐ）で、拒否権を無効化できる強力な多数派を意味します。",
+        "ja_explanation": "大統領の拒否権を覆すことができる3分の2以上の議席・多数派を指す政治・法律分野の重要語彙です。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "Le Congrès américain a adopté une nouvelle loi sur l'exportation.",
+        "en_meaning": "The US Congress has passed a new export law.",
+        "ja_meaning": "米議会は新しい輸出法を可決した。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Le Congrès américain",
+            "note": "主語の名詞句"
+          },
+          {
+            "role": "V",
+            "text": "a adopté",
+            "note": "複合過去の動詞句"
+          },
+          {
+            "role": "O",
+            "text": "une nouvelle loi",
+            "note": "直接目的語の名詞句"
+          },
+          {
+            "role": "M",
+            "text": "sur l'exportation.",
+            "note": "前置詞句による修飾"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "a adopté",
+            "lemma": "adopter",
+            "tense": "複合過去",
+            "meaning": "採択した、可決した"
+          }
+        ]
+      },
+      {
+        "fr_original": "La Chine a critiqué sévèrement ces mesures strictes.",
+        "en_meaning": "China has severely criticized these strict measures.",
+        "ja_meaning": "中国はこれらの厳格な措置を厳しく批判した。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "La Chine",
+            "note": "主語"
+          },
+          {
+            "role": "V",
+            "text": "a critiqué",
+            "note": "複合過去の動詞句"
+          },
+          {
+            "role": "M",
+            "text": "sévèrement",
+            "note": "様態の副詞"
+          },
+          {
+            "role": "O",
+            "text": "ces mesures strictes.",
+            "note": "直接目的語の名詞句"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "a critiqué",
+            "lemma": "critiquer",
+            "tense": "複合過去",
+            "meaning": "批判した"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "restrictions",
+        "from_news_ja": "制限、規制",
+        "situation": "空港の税関や手荷物受取所で",
+        "travel_fr": "Y a-t-il des restrictions sur l'importation de produits électroniques?",
+        "travel_ja": "電子機器の持ち込みに制限はありますか？",
+        "tip": "restriction は英語とほぼ同じ綴り・発音で通じる便利なフランス語の cognate（同根語）です。"
+      },
+      {
+        "from_news_fr": "mesures",
+        "from_news_ja": "措置、対策",
+        "situation": "美術館や公共施設に入る際の安全確認で",
+        "travel_fr": "Quelles sont les mesures de sécurité actuelles ?",
+        "travel_ja": "現在の安全対策は何ですか？",
+        "tip": "mesure は「測定」のほかに「対策・措置」の意味としても旅行会話で頻出します。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "The export legislation comes _____ increased concern over advanced technology smuggling.",
+        "options": [
+          "in the wake of",
+          "by means of",
+          "in terms of",
+          "on behalf of"
+        ],
+        "answer": 0,
+        "explanation": "「〜の直後に」「〜の余波を受けて」という意味を表す 'in the wake of' が文脈に最も適しています。"
+      },
+      "q2": {
+        "question": "フランス語の「mesures」の意味として正しいものはどれか？",
+        "options": [
+          "思い出",
+          "措置・対策",
+          "未来",
+          "偶然"
+        ],
+        "answer": 1,
+        "explanation": "mesures は英語の measures にあたり、ここでは「措置」や「対策」という意味を持ちます。"
+      },
+      "q3": {
+        "prompt": "「米国の新しい半導体規制は、中国の技術的な台頭を抑制することを目的としている。」という内容を英検準1級レベルの文で1文で書きなさい。",
+        "model_answer": "The new US semiconductor regulations are designed to curb China's technological rise.",
+        "notes": "be designed to 〜（〜するように設計されている・意図されている）や curb（抑制する）といったアカデミックな表現を活用しています。"
+      }
+    }
+  }
+}
