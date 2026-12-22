@@ -1,417 +1,360 @@
 {
-  "date": "2026-12-22",
-  "category": "Economy",
-  "source": "BBC Business",
-  "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-23",
+  "category": "Technology",
+  "source": "BBC Technology",
+  "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
   "lesson": {
-    "title_en": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-    "title_fr": "Le Congrès américain adopte des restrictions sur l'exportation de puces d'IA à la suite du scandale Nvidia",
+    "title_en": "Major Xbox outage resolved after gamers were unable to log in and play games",
+    "title_fr": "Panne majeure de l'Xbox résolue après l'impossibilité pour les joueurs de se connecter et de jouer",
     "vocab": {
       "w1": {
-        "en": "legislation",
-        "fr": "législation",
+        "en": "outage",
+        "fr": "panne",
         "pos": "名詞",
-        "lemma": "législation",
-        "cognate": "legislation / législation（ラテン語 legis latio 由来）",
-        "ja": "法律制定、法案、法令",
-        "note": "不可算名詞として「法律群・立法措置」を指す。フランス語でも女性名詞 législation として法律体系や一連の法令を指す。"
+        "lemma": "panne",
+        "cognate": "なし",
+        "ja": "停止、停電、通信障害",
+        "note": "電力やサービスの一時的な停止を表す頻出単語です。"
       },
       "w2": {
-        "en": "smuggling",
-        "fr": "contrebande",
-        "pos": "名詞",
-        "lemma": "contrebande",
-        "cognate": "英語 contraband（密輸品）と同源",
-        "ja": "密輸、密輸行為",
-        "note": "動詞 smuggle の動名詞。フランス語の contrebande は「布告（ban）に反する（contre）」が原義。"
+        "en": "resolved",
+        "fr": "résolue",
+        "pos": "形容詞 (過去分詞)",
+        "lemma": "résoudre",
+        "cognate": "resolve (英語)",
+        "ja": "解決された",
+        "note": "問題や障害が解消された状態を指します。"
       },
       "w3": {
-        "en": "in the wake of",
-        "fr": "dans le sillage de",
-        "pos": "群前置詞",
-        "lemma": "dans le sillage de",
-        "cognate": "wake（航跡）と sillage（航跡）の直訳的メタファーが完全一致",
-        "ja": "〜の結果として、〜に続いて、〜の余波で",
-        "note": "船が通った後の引き波（wake / sillage）から転じて、重大な出来事の直後や影響下で何かが起きることを表す定型表現。"
+        "en": "tracker",
+        "fr": "outil de suivi",
+        "pos": "名詞",
+        "lemma": "outil de suivi",
+        "cognate": "トラック・追跡者",
+        "ja": "追跡ツール、トラッカー",
+        "note": "ここでは障害発生状況などを追跡・監視するサイトを指しています。"
       },
       "w4": {
-        "en": "diverted",
-        "fr": "détournés",
-        "pos": "動詞（過去分詞）",
-        "lemma": "détourner",
-        "cognate": "divert / détourner（語根は異なるが「方向をそらす」転義構造が共通）",
-        "ja": "不正に流用された、転売された、迂回された",
-        "note": "本来の目的地や用途から別の場所（特に規制対象国）へ不正に回される文脈でよく使われる。"
+        "en": "launched",
+        "fr": "lancer",
+        "pos": "動詞",
+        "lemma": "lancer",
+        "cognate": "launch (英語)",
+        "ja": "起動する、開始する",
+        "note": "ソフトウェアやゲームを立ち上げる際によく使われます。"
       },
       "w5": {
-        "en": "edge",
-        "fr": "avance",
-        "pos": "名詞",
-        "lemma": "avance",
-        "cognate": "advantage / avance（概念的対応）",
-        "ja": "優位性、優勢、強み",
-        "note": "刃物の「刃」から「わずかな差・優位（competitive edge）」の意味に転用される。フランス語では avance（リード）や avantage で表す。"
+        "en": "recovered",
+        "fr": "rémis en marche",
+        "pos": "動詞",
+        "lemma": "recouvrer",
+        "cognate": "recover (英語)",
+        "ja": "回復した、復旧した",
+        "note": "元の正常な状態に戻ることを意味します。"
       },
       "w6": {
-        "en": "unanimously",
-        "fr": "à l'unanimité",
-        "pos": "副詞（句）",
-        "lemma": "à l'unanimité",
-        "cognate": "unanimous / unanime（ラテン語 unus「一つ」+ animus「心」）",
-        "ja": "満場一致で",
-        "note": "英語は副詞語尾 -ly だが、フランス語では前置詞句「à l'unanimité」とするのが標準的。"
+        "en": "disruption",
+        "fr": "perturbation",
+        "pos": "名詞",
+        "lemma": "perturbation",
+        "cognate": "disruption (英語)",
+        "ja": "混乱、中断",
+        "note": "サービスが妨げられたり止まったりした状況を表します。"
       },
       "w7": {
-        "en": "veto-proof majority",
-        "fr": "majorité à l'épreuve du veto",
-        "pos": "名詞句",
-        "lemma": "majorité à l'épreuve du veto",
-        "cognate": "veto-proof / à l'épreuve du veto",
-        "ja": "大統領拒否権を覆せる圧倒的多数（3分の2以上の多数）",
-        "note": "米国議会で大統領の拒否権（veto）発動を再可決（override）で無効化できる2/3以上の圧倒的多数を指す専門政治用語。"
+        "en": "highlighting",
+        "fr": "soulignant",
+        "pos": "動詞 (現在分詞)",
+        "lemma": "souligner",
+        "cognate": "ハイライトする",
+        "ja": "強調している、浮き彫りにしている",
+        "note": "重要性や問題を明確に示すニュアンスがあります。"
       },
       "w8": {
-        "en": "incorporates",
-        "fr": "intègre",
-        "pos": "動詞（三人称単数現在）",
-        "lemma": "intégrer",
-        "cognate": "incorporate / incorporer（同源）",
-        "ja": "（要素として）組み込む、盛り込む",
-        "note": "ラテン語 corpus（身体）に由来し、複数の独立した法案を一体のパッケージに組み込むことを表す。"
-      },
-      "w9": {
-        "en": "resolute measures",
-        "fr": "mesures résolues",
+        "en": "offline mode",
+        "fr": "mode hors-ligne",
         "pos": "名詞句",
-        "lemma": "mesure résolue",
-        "cognate": "resolute / résolu（ラテン語 resolutus 由来）",
-        "ja": "断固たる措置",
-        "note": "外交・政治声明で頻出する決まり文句。断固とした姿勢を示す公式表現。"
-      },
-      "w10": {
-        "en": "overstretching",
-        "fr": "élargir abusivement",
-        "pos": "動名詞",
-        "lemma": "élargir abusivement",
-        "cognate": "stretch（引き伸ばす）",
-        "ja": "過度に拡大解釈すること、拡大しすぎること",
-        "note": "概念や権限を限界を超えて引き伸ばし、都合よく乱用するニュアンスを持つ。"
+        "lemma": "mode hors-ligne",
+        "cognate": "オフライン・モード",
+        "ja": "オフラインモード",
+        "note": "インターネットに接続していない状態での利用法です。"
       },
       "w30": {
-        "en": "scandal",
-        "fr": "scandale",
-        "pos": "名詞",
-        "lemma": "scandale",
-        "cognate": "英語の scandal と同語源です。",
-        "ja": "スキャンダル、不祥事",
-        "note": "社会的に大きな波紋を呼んだ事件を表す際に使われます。"
+        "en": "aggravating",
+        "fr": "agaçant",
+        "pos": "形容詞",
+        "lemma": "agaçant",
+        "cognate": "英語の aggravating と語源が共通",
+        "ja": "いら立たせる、面倒な",
+        "note": "感情を逆なでするような不快な状況を表す際に用いる一般的な形容詞です。"
       },
       "w31": {
-        "en": "export controls",
-        "fr": "contrôles à l'exportation",
-        "pos": "名詞句",
-        "lemma": "contrôle à l'exportation",
-        "cognate": "control と export は仏語の contrôle と exportation に対応します。",
-        "ja": "輸出管理",
-        "note": "安全保障上の理由から特定商品の輸出を制限する政策です。"
+        "en": "subscription",
+        "fr": "abonnement",
+        "pos": "名詞",
+        "lemma": "abonnement",
+        "cognate": "なし",
+        "ja": "定期購読、サブスクリプション",
+        "note": "月額や年額でサービスを利用する契約全般を指します。"
       },
       "w32": {
-        "en": "executive",
-        "fr": "pouvoir exécutif",
-        "pos": "名詞",
-        "lemma": "exécutif",
-        "cognate": "executive はフランス語の exécutif に由来します。",
-        "ja": "行政政府、行政権",
-        "note": "アメリカ政治の文脈では主に大統領および政府機関を指します。"
+        "en": "physical media",
+        "fr": "support physique",
+        "pos": "名詞句",
+        "lemma": "support physique",
+        "cognate": "物理媒体の意",
+        "ja": "物理メディア、ディスク等の実物",
+        "note": "デジタル配信の対義語として使われる専門用語的な表現です。"
       },
       "w33": {
-        "en": "critical step",
-        "fr": "étape cruciale",
-        "pos": "名詞句",
-        "lemma": "étape cruciale",
-        "cognate": "critical と crucial は類縁語です。",
-        "ja": "極めて重要なステップ",
-        "note": "物事を進める上で決定的な段階を意味します。"
+        "en": "ownership",
+        "fr": "propriété",
+        "pos": "名詞",
+        "lemma": "propriété",
+        "cognate": "プロパティ等の語源",
+        "ja": "所有権",
+        "note": "デジタルコンテンツを「購入」した際に本当に自分のものになっているのかという議論でよく使われます。"
       },
       "w34": {
-        "en": "responsibility",
-        "fr": "responsabilité",
-        "pos": "名詞",
-        "lemma": "responsabilité",
-        "cognate": "responsibility はフランス語の responsabilité とほぼ同じ綴りです。",
-        "ja": "責任",
-        "note": "公的な義務や道徳的な責務を表します。"
-      },
-      "w35": {
-        "en": "consequential",
-        "fr": "conséquent",
+        "en": "controversial",
+        "fr": "controversé",
         "pos": "形容詞",
-        "lemma": "conséquent",
-        "cognate": "consequential は consequence から派生した語です。",
-        "ja": "重大な、結果をもたらす",
-        "note": "影響力が大きく重要な事柄に使われます。"
-      },
-      "w36": {
-        "en": "diverted",
-        "fr": "détournées",
-        "pos": "動詞（過去分詞）",
-        "lemma": "détourner",
-        "cognate": "divert はフランス語の détourner に相当します。",
-        "ja": "流用された、転用された",
-        "note": "本来の目的地とは違う場所に不正に回されることを指します。"
-      },
-      "w37": {
-        "en": "adjourn",
-        "fr": "ajourner",
-        "pos": "動詞",
-        "lemma": "ajourner",
-        "cognate": "adjourn はフランス語の ajourner に由来します。",
-        "ja": "休会する、散会する",
-        "note": "議会や会議が一時的に終了・中断することです。"
-      },
-      "w38": {
-        "en": "momentum",
-        "fr": "élan",
-        "pos": "名詞",
-        "lemma": "élan",
-        "cognate": "ラテン語源の物理的・比喩的な勢いです。",
-        "ja": "勢い、弾み",
-        "note": "物事が進行する際の推進力や勢いを表します。"
-      },
-      "w39": {
-        "en": "smuggled",
-        "fr": "introduites en fraude",
-        "pos": "動詞（過去分詞）",
-        "lemma": "introduire en fraude",
-        "cognate": "英語の smuggle は密輸を意味します。",
-        "ja": "密輸された",
-        "note": "法律や規則に違反して隠し持ち込まれた状態です。"
+        "lemma": "controversé",
+        "cognate": "英語の controversial と同系統",
+        "ja": "物議を醸す、論争の的となる",
+        "note": "意見が真っ二つに分かれるような問題に対して使われます。"
       }
     },
     "paragraphs": [
       {
-        "en_tagged": "The US Congress has passed export <w id='w1'>legislation</w> imposing controls on countries  building equipment with American-made AI chips, and requiring firms to track semiconductors to prevent <w id='w2'>smuggling</w> to restricted nations.",
-        "fr_b2_tagged": "Le Congrès américain a adopté une <w id='w1'>législation</w> sur les exportations imposant des contrôles aux pays fabriquant des équipements dotés de puces d'IA américaines, et obligeant les entreprises à tracer les semi-conducteurs afin d'empêcher la <w id='w2'>contrebande</w> vers des nations sous embargo.",
-        "fr_a2_tagged": "Le Congrès des États-Unis a voté une <w id='w1'>législation</w> sur les exportations. Elle contrôle les pays qui utilisent des puces d'IA américaines et veut stopper la <w id='w2'>contrebande</w> vers certains pays."
+        "en_tagged": "A major Xbox <w id='w1'>outage</w> which left some gamers unable to sign in to their Xbox Live account and play digital games has now been <w id='w2'>resolved</w>.",
+        "fr_b2_tagged": "Une importante panne sur Xbox qui a empêché certains joueurs de se connecter à leur compte Xbox Live et de jouer à des jeux numériques est désormais <w id='w2'>résolue</w>.",
+        "fr_a2_tagged": "Une grande <w id='w1'>panne</w> Xbox qui a empêché des joueurs de se connecter à leur compte et de jouer est maintenant <w id='w2'>résolue</w>."
       },
       {
-        "en_tagged": "The move comes <w id='w3'>in the wake of</w> increased concern over whether advanced chips were illegally <w id='w4'>diverted</w> to China and after Jensen Huang, the CEO of top chip maker Nvidia, revealed that he had an affair with a businesswoman suspected of being a Chinese spy.",
-        "fr_b2_tagged": "Cette initiative intervient <w id='w3'>dans le sillage d'</w>inquiétudes croissantes quant au fait que des puces de pointe auraient été illégalement <w id='w4'>détournées</w> vers la Chine, et après que Jensen Huang, le PDG du géant des puces Nvidia, a révélé avoir eu une liaison avec une femme d'affaires soupçonnée d'être une espionne chinoise.",
-        "fr_a2_tagged": "Cette décision arrive <w id='w3'>dans le sillage d'</w>inquiétudes : des puces avancées ont été <w id='w4'>détournées</w> illégalement vers la Chine. De plus, le patron de Nvidia a avoué une relation avec une espionne chinoise présumée."
+        "en_tagged": "According to outage <w id='w3'>tracker</w> Downdetector, thousands of people reported problems with the service from 1030 GMT on Tuesday - particularly with <w id='w4'>launching</w> games and logging in.",
+        "fr_b2_tagged": "Selon le <w id='w3'>tracker</w> de pannes Downdetector, des milliers de personnes ont signalé des problèmes avec le service à partir de 10h30 GMT mardi, en particulier lors du <w id='w4'>lancement</w> des jeux et de la connexion.",
+        "fr_a2_tagged": "Selon le site <w id='w3'>tracker</w> de pannes Downdetector, des milliers de personnes ont eu des problèmes avec le service mardi à 10h30 GMT, surtout pour <w id='w4'>lancer</w> des jeux."
       },
       {
-        "en_tagged": "Lawmakers have been alarmed  in recent weeks about the US maintaining its <w id='w5'>edge</w> over China in the battle for chip technology.",
-        "fr_b2_tagged": "Ces dernières semaines, les parlementaires se sont alarmés de la capacité des États-Unis à préserver leur <w id='w5'>avance</w> sur la Chine dans la bataille des technologies de puces.",
-        "fr_a2_tagged": "Ces dernières semaines, les élus ont peur que les États-Unis perdent leur <w id='w5'>avance</w> face à la Chine dans la technologie des puces."
+        "en_tagged": "\"Sign-in and other online services have now <w id='w5'>recovered</w>. Thank you for your patience today, and we're sorry for the <w id='w6'>disruption</w>,\" said Xbox support said in its latest update on X , external .",
+        "fr_b2_tagged": "\"La connexion et les autres services en ligne ont maintenant <w id='w5'>récupéré</w>. Merci pour votre patience aujourd'hui, et nous sommes désolés pour la <w id='w6'>perturbation</w>\", a déclaré le support Xbox dans sa dernière mise à jour sur X.",
+        "fr_a2_tagged": "\"La connexion et les services en ligne ont <w id='w5'>récupéré</w>. Merci pour votre patience, et désolés pour la <w id='w6'>perturbation</w>\", a dit le support Xbox sur X."
       },
       {
-        "en_tagged": "President Donald Trump has not indicated whether he will sign the bill.",
-        "fr_b2_tagged": "Le président Donald Trump n'a pas précisé s'il promulguerait le projet de loi.",
-        "fr_a2_tagged": "Le président Donald Trump n'a pas dit s'il allait signer la loi."
+        "en_tagged": "\"Any chance you can let us play the games we own offline,\" one gamer , external posted after the initial disruption, <w id='w7'>highlighting</w> how such issues can leave players locked out of digital-only titles like GTA 6.",
+        "fr_b2_tagged": "\"Y a-t-il une chance que vous nous laissiez jouer aux jeux que nous possédons hors ligne\", a posté un joueur après la perturbation initiale, <w id='w7'>soulignant</w> comment de tels problèmes peuvent laisser les joueurs bloqués hors des titres 100% numériques comme GTA 6.",
+        "fr_a2_tagged": "\"Est-ce possible de jouer aux jeux hors-ligne ?\" a écrit un joueur après le problème, <w id='w7'>soulignant</w> que ces soucis bloquent l'accès aux jeux numériques comme GTA 6."
       },
       {
-        "en_tagged": "The House passed the legislation on Monday in a 331-0 vote, a day after the Senate <w id='w6'>unanimously</w> passed the package. This is considered to be a <w id='w7'>veto-proof majority</w>.",
-        "fr_b2_tagged": "La Chambre des représentants a adopté ce texte lundi par 331 voix contre 0, au lendemain de l'approbation <w id='w6'>à l'unanimité</w> du texte par le Sénat. Cela représente une <w id='w7'>majorité à l'épreuve du veto</w>.",
-        "fr_a2_tagged": "La Chambre a voté pour ce texte lundi (331 contre 0), un jour après le vote <w id='w6'>à l'unanimité</w> du Sénat. C'est une <w id='w7'>majorité à l'épreuve du veto</w>."
+        "en_tagged": "Xbox's status page , external previously said there was a major <w id='w1'>outage</w> in the account and profile section of its services.",
+        "fr_b2_tagged": "La page de statut de Xbox avait précédemment indiqué qu'il y avait une panne majeure dans la section des comptes et des profils de ses services.",
+        "fr_a2_tagged": "La page de statut Xbox a dit avant qu'il y avait une grande <w id='w1'>panne</w> pour les comptes et les profils."
       },
       {
-        "en_tagged": "The export control legislation includes new requirements for businesses to track their chips in an effort to stop smuggling. It includes a requirement that US allies restrict more sales of chipmaking equipment to China.",
-        "fr_b2_tagged": "La législation sur le contrôle des exportations contient de nouvelles exigences imposant aux entreprises de suivre leurs puces afin d'enrayer la contrebande. Elle exige également que les alliés des États-Unis restreignent davantage les ventes d'équipements de fabrication de puces à destination de la Chine.",
-        "fr_a2_tagged": "La loi demande aux entreprises de suivre leurs puces pour arrêter le trafic illégal. Elle demande aussi aux alliés des États-Unis de vendre moins de machines de puces à la Chine."
+        "en_tagged": "\"You may not be able to sign-in to your Xbox profile, may be disconnected while signed in, or have other related problems,\" it said.",
+        "fr_b2_tagged": "\"Vous ne pourrez peut-être pas vous connecter à votre profil Xbox, pourriez être déconnecté pendant la session, ou rencontrer d'autres problèmes connexes\", a-t-il déclaré.",
+        "fr_a2_tagged": "\"Vous ne pouvez peut-être pas vous connecter à votre profil Xbox, être déconnecté, ou avoir d'autres problèmes\", a-t-il dit."
       },
       {
-        "en_tagged": "The bill, which has been backed by both Republican and Democrat lawmakers, <w id='w8'>incorporates</w> parts of three separate proposed bills: the AI Overwatch act, the Chip Security act and the Match act.",
-        "fr_b2_tagged": "Le projet de loi, soutenu tant par les élus républicains que démocrates, <w id='w8'>intègre</w> des pans de trois propositions de loi distinctes : le AI Overwatch act, le Chip Security act et le Match act.",
-        "fr_a2_tagged": "Le projet de loi, soutenu par les républicains et les démocrates, <w id='w8'>intègre</w> trois textes différents : le AI Overwatch act, le Chip Security act et le Match act."
+        "en_tagged": "\"Features that require sign-in like most games, apps and social activity won't be available\".",
+        "fr_b2_tagged": "\"Les fonctionnalités qui nécessitent une connexion comme la plupart des jeux, des applications et l'activité sociale ne seront pas disponibles\".",
+        "fr_a2_tagged": "\"Les fonctions qui demandent une connexion comme les jeux et les applications ne seront pas disponibles\"."
       },
       {
-        "en_tagged": "China has said it will take \"<w id='w9'>resolute measures</w>\" against the bill and accused the US of \"<w id='w10'>overstretching</w> the concept of national security\" and \"abuse\" of export controls.",
-        "fr_b2_tagged": "La Chine a déclaré qu'elle prendrait des « <w id='w9'>mesures résolues</w> » contre ce projet de loi et a accusé les États-Unis d'« <w id='w10'>élargir abusivement</w> le concept de sécurité nationale » ainsi que d'« abuser » des contrôles à l'exportation.",
-        "fr_a2_tagged": "La Chine promet des « <w id='w9'>mesures résolues</w> ». Elle accuse les États-Unis d'« <w id='w10'>élargir abusivement</w> » l'idée de sécurité nationale et d'abuser des contrôles."
+        "en_tagged": "\"While Xbox does have an <w id='w8'>offline mode</w>, it requires that your console is set up as such,\" said Jez Corden from Windows Central.",
+        "fr_b2_tagged": "\"Bien qu'Xbox dispose d'un <w id='w8'>mode hors-ligne</w>, cela exige que votre console soit configurée comme telle\", a déclaré Jez Corden de Windows Central.",
+        "fr_a2_tagged": "\"Bien qu'Xbox ait un <w id='w8'>mode hors-ligne</w>, il faut que votre console soit configurée ainsi\", a dit Jez Corden de Windows Central."
       },
       {
-        "en_tagged": "\"It took a Nvidia <w id='w30'>scandal</w> to wake up the American people and that's why these <w id='w31'>export controls</w> are important to ensure it never happens again,\" Congressman Michael McCaul, a Texas Republican, said on the floor of the House before the vote. \"When the <w id='w32'>executive</w> fails to do its job, Congress must step up to the plate.\"",
-        "fr_b2_tagged": "\"Il a fallu un <w id='w30'>scandale</w> Nvidia pour réveiller le peuple américain et c'est pourquoi ces <w id='w31'>contrôles à l'exportation</w> sont importants pour garantir que cela ne se reproduise plus jamais,\" a déclaré le représentant Michael McCaul, républicain du Texas, à la tribune de la Chambre avant le vote. \"Lorsque le <w id='w32'>pouvoir exécutif</w> ne fait pas son travail, le Congrès doit monter au créneau.\"",
-        "fr_a2_tagged": "\"Il a fallu un <w id='w30'>scandale</w> chez Nvidia pour réveiller les Américains et c'est pourquoi ces <w id='w31'>contrôles à l'exportation</w> sont importants pour être sûr que cela ne se reproduise plus,\" a dit le député Michael McCaul, républicain du Texas, avant le vote. \"Quand le <w id='w32'>pouvoir exécutif</w> ne fait pas son travail, le Congrès doit agir.\""
+        "en_tagged": "\"For those paying a monthly fee for access to Xbox's network for \"premium\" online games like Call of Duty, it can be particularly <w id='w30'>aggravating</w> not getting access to a paid <w id='w31'>subscription</w> service.\"",
+        "fr_b2_tagged": "\"Pour ceux qui paient un forfait mensuel pour accéder au réseau de Xbox pour des jeux en ligne \"premium\" comme Call of Duty, il peut être particulièrement <w id='w30'>agaçant</w> de ne pas avoir accès à un service d'<w id='w31'>abonnement</w> payant.\"",
+        "fr_a2_tagged": "\"Pour les personnes qui paient chaque mois pour jouer en ligne à des jeux comme Call of Duty, c'est très <w id='w30'>agaçant</w> de ne pas pouvoir utiliser un service d'<w id='w31'>abonnement</w> payant.\""
       },
       {
-        "en_tagged": "Senator Elizabeth Warren, a Democrat from Massachusetts who will chair the Senate Banking Committee come January, called the effort a \"critical step\" in ensuring advanced American technology does not end up in China's hands.",
-        "fr_b2_tagged": "La sénatrice Elizabeth Warren, démocrate du Massachusetts qui présidera la commission bancaire du Sénat dès le mois de janvier, a qualifié cet effort <w id='w33'>d'étape cruciale</w> pour veiller à ce que la technologie américaine de pointe ne finisse pas entre les mains de la Chine.",
-        "fr_a2_tagged": "La sénatrice Elizabeth Warren, une démocrate du Massachusetts qui va diriger la commission bancaire du Sénat en janvier, a dit que cet effort est <w id='w33'>une étape très importante</w> pour que la technologie américaine ne finisse pas en Chine."
+        "en_tagged": "\"Fresh off a 10 overnight shift just wanted to play GTA, please hurry up and fix this,\" wrote one person on X , external .",
+        "fr_b2_tagged": "\"Tout juste sorti d'un quart de nuit de 10 heures, je voulais juste jouer à GTA, s'il vous plaît, dépêchez-vous de réparer cela\", a écrit une personne sur X , externe .",
+        "fr_a2_tagged": "\"Je sors d'une nuit de travail de 10 heures, je voulais juste jouer à GTA, s'il vous plaît réparez vite ce problème\", a écrit une personne sur X , externe ."
       },
       {
-        "en_tagged": "\"Congress has a <w id='w34'>responsibility</w> to ensure that Big Tech billionaires do not put their profits over our Nation's economic and national security,\" she said.",
-        "fr_b2_tagged": "\"Le Congrès a la <w id='w34'>responsabilité</w> de veiller à ce que les milliardaires de la Big Tech ne placent pas leurs profits au-dessus de la sécurité économique et nationale de notre nation,\" a-t-elle déclaré.",
-        "fr_a2_tagged": "\"Le Congrès a la <w id='w34'>responsabilité</w> de faire en sorte que les milliardaires de la tech ne mettent pas leurs profits avant la sécurité économique et nationale de notre pays,\" a-t-elle dit."
+        "en_tagged": "GTA 6 launched in November as a digital version and a physical version with a code in a box , rather than a disc.",
+        "fr_b2_tagged": "GTA 6 a été lancé en novembre en version numérique et en version physique avec un code dans une boîte, plutôt que sur disque.",
+        "fr_a2_tagged": "GTA 6 est sorti en novembre en version numérique et en version physique avec un code dans une boîte, au lieu d'un disque."
       },
       {
-        "en_tagged": "Florida Republican Brian Mast called passing the bill among \"the most consequential national security actions\" taken by this Congress.",
-        "fr_b2_tagged": "Le républicain de Floride Brian Mast a qualifié l'adoption de ce projet de loi de l'une des <w id='w35'>actions de sécurité nationale les plus conséquentes</w> menées par ce Congrès.",
-        "fr_a2_tagged": "Le républicain de Floride Brian Mast a dit que voter cette loi est l'une des <w id='w35'>plus importantes actions pour la sécurité nationale</w> faites par ce Congrès."
+        "en_tagged": "Xbox boss Asha Sharma revealed in an August interview with the BBC that gamers would be able to get digital versions of many of the physical games they currently own, potentially meaning their old games can be played on future Xbox consoles without having to put a disc in a drive.",
+        "fr_b2_tagged": "La patronne de Xbox, Asha Sharma, a révélé dans une interview accordée en août à la BBC que les joueurs pourraient obtenir des versions numériques de nombreux <w id='w32'>supports physiques</w> qu'ils possèdent actuellement, ce qui signifie potentiellement que leurs anciens jeux pourront être joués sur les futures consoles Xbox sans avoir à insérer de disque dans un lecteur.",
+        "fr_a2_tagged": "La responsable de Xbox, Asha Sharma, a dit en août à la BBC que les joueurs pourront avoir des versions numériques de leurs jeux actuels sur <w id='w32'>support physique</w>, ce qui veut dire qu'on pourra peut-être jouer aux vieux jeux sur les futures consoles Xbox sans mettre de disque."
       },
       {
-        "en_tagged": "Illinois Democrat Bill Foster, on the House floor, added that being able to locate the chips is the first step in making sure that US chips cannot be <w id='w36'>diverted</w> to China, North Korea, Russia, Iran or other \"bad actors\".",
-        "fr_b2_tagged": "Le démocrate de l'Illinois Bill Foster, à la tribune de la Chambre, a ajouté que la capacité de localiser les puces est la première étape pour s'assurer que les puces américaines ne puissent pas être <w id='w36'>détournées</w> vers la Chine, la Corée du Nord, la Russie, l'Iran ou d'autres \"acteurs malveillants\".",
-        "fr_a2_tagged": "Le démocrate de l'Illinois Bill Foster a ajouté que pouvoir situer les puces est le premier pas pour s'assurer que les puces américaines ne soient pas <w id='w36'>envoyées</w> en Chine, en Corée du Nord, en Russie, en Iran ou vers d'autres pays dangereux."
+        "en_tagged": "\"I know players love physical media, and I know there's a lot of benefits in digital media, and I want to make sure people have a choice,\" Sharma said.",
+        "fr_b2_tagged": "\"Je sais que les joueurs aiment les <w id='w32'>supports physiques</w>, et je sais que le numérique présente de nombreux avantages, et je veux m'assurer que les gens ont le choix\", a déclaré Sharma.",
+        "fr_a2_tagged": "\"Je sais que les joueurs aiment le <w id='w32'>support physique</w>, et je sais qu'il y a des avantages dans le numérique, et je veux que les gens puissent choisir\", a dit Sharma."
       },
       {
-        "en_tagged": "The vote came just before the House was to <w id='w37'>adjourn</w> for the year. The newly elected Congress, chosen in November's midterm elections, will be sworn in on 3 January.",
-        "fr_b2_tagged": "Le vote a eu lieu juste avant que la Chambre ne s'<w id='w37'>ajourne</w> pour l'année. Le Congrès nouvellement élu, choisi lors des élections de mi-mandat de novembre, prêtera serment le 3 janvier.",
-        "fr_a2_tagged": "Le vote est arrivé juste avant que la Chambre ne <w id='w37'>ferme</w> pour l'année. Le nouveau Congrès, choisi aux élections de novembre, va commencer le 3 janvier."
+        "en_tagged": "The topic around <w id='w33'>ownership</w> over digital games and the push away from physical media has proven <w id='w34'>controversial</w>, with Sony announcing new PlayStation games will no longer be released on discs from January 2028.",
+        "fr_b2_tagged": "Le sujet de la <w id='w33'>propriété</w> des jeux numériques et l'abandon progressif des <w id='w32'>supports physiques</w> se sont révélés <w id='w34'>controversés</w>, Sony ayant annoncé que les nouveaux jeux PlayStation ne sortiraient plus sur disque à partir de janvier 2028.",
+        "fr_a2_tagged": "Le sujet de la <w id='w33'>propriété</w> des jeux numériques et le départ des <w id='w32'>supports physiques</w> sont très <w id='w34'>controversés</w>, car Sony a annoncé que les nouveaux jeux PlayStation ne seront plus sur disque à partir de janvier 2028."
       },
       {
-        "en_tagged": "<w id='w38'>Momentum</w> to pass export-control legislation has been building since Huang came to Capitol Hill earlier this month and testified that he believed that computers with Nvidia's chips were being <w id='w39'>smuggled</w> into China.",
-        "fr_b2_tagged": "L'<w id='w38'>élan</w> en faveur de l'adoption d'une législation sur le contrôle des exportations s'est intensifié depuis que Huang est venu au Capitole au début du mois et a témoigné qu'il pensait que des ordinateurs équipés de puces Nvidia étaient <w id='w39'>introduits en fraude</w> en Chine.",
-        "fr_a2_tagged": "L'<w id='w38'>élan</w> pour voter la loi sur le contrôle des exportations a grandi depuis que Huang est venu au Capitole ce mois-ci et a dit qu'il pensait que des ordinateurs avec des puces Nvidia étaient <w id='w39'>passés en cachette</w> en Chine."
+        "en_tagged": "Have you been affected by issues covered in this story? Share your experiences.",
+        "fr_b2_tagged": "Avez-vous été affecté par les problèmes abordés dans cet article ? Partagez vos expériences.",
+        "fr_a2_tagged": "Est-ce que vous avez eu des problèmes comme dans cette histoire ? Racontez vos expériences."
       }
     ],
     "expressions": [
       {
-        "en_phrase": "in the wake of",
-        "academic_alt": "in the aftermath of",
-        "fr_phrase": "à la suite de",
-        "cognate_hint": "wake は舟の航跡から「余波、直後」を意味します。",
-        "ja_explanation": "英検準1級以上の論説文で頻出の表現。「〜の直後に」「〜の余波を受けて」という意味で、事件や災害の直後の動向を示すのに使われます。"
+        "en_phrase": "leave players locked out of",
+        "academic_alt": "render users unable to access",
+        "fr_phrase": "priver les joueurs d'accès à",
+        "cognate_hint": "locked out (英語) ≠ verrouillé dehors (仏語)",
+        "ja_explanation": "「（システムやサービスから）利用者を締め出す・アクセス不能にする」という意味の慣用表現。論文やレポートでは「render users unable to access」や「restrict user access to」などのフォーマルな動詞パターンに置き換えることができます。"
       },
       {
-        "en_phrase": "overstretching the concept",
-        "academic_alt": "broadening excessively the scope",
-        "fr_phrase": "exagérer le concept",
-        "cognate_hint": "over (過度に) + stretch (伸ばす) で「拡大解釈する」という意味になります。",
-        "ja_explanation": "概念や規制の適用範囲を本来の意図を超えて広げすぎることを指します。国際政治の文脈で批判する際によく使われる高度な表現です。"
+        "en_phrase": "Fresh off a 10 overnight shift",
+        "academic_alt": "Immediately following a ten-hour nocturnal work cycle",
+        "fr_phrase": "Frais sorti d'un travail de nuit de 10 heures",
+        "cognate_hint": "shift (英語: 交代勤務) ≈ poste / travail (仏語)",
+        "ja_explanation": "「〜（勤務など）を終えたばかりで」という口語表現。fresh off 〜 は「〜からあがったばかりで」を意味します。学術・ビジネス文章では「Immediately subsequent to...」などと表現されます。"
       },
       {
-        "en_phrase": "step up to the plate",
-        "academic_alt": "take responsibility and act",
-        "fr_phrase": "prendre ses responsabilités",
-        "cognate_hint": "野球のバッターボックス（plate）に入ることから来たイディオムです。",
-        "ja_explanation": "「（困難な状況で）責任を引き受けて行動を起こす」という意味の北米発祥の慣用句。政治家のスピーチなどで好まれます。"
+        "en_phrase": "the push away from physical media",
+        "academic_alt": "the paradigm shift away from physical formats",
+        "fr_phrase": "l'abandon progressif des supports physiques",
+        "cognate_hint": "media (英/仏ともに「メディア・媒体」)",
+        "ja_explanation": "「物理メディア（ディスク等）からの脱却の動き」を指します。push away from はある慣習や手法からの離脱を主導する動きを表すため、学術文脈では「transition away from」や「shift away from」が適しています。"
       },
       {
-        "en_phrase": "veto-proof majority",
-        "academic_alt": "a supermajority capable of overriding a veto",
-        "fr_phrase": "majorité opposée au veto",
-        "cognate_hint": "veto（拒否権）+ proof（防ぐ）で、拒否権を無効化できる強力な多数派を意味します。",
-        "ja_explanation": "大統領の拒否権を覆すことができる3分の2以上の議席・多数派を指す政治・法律分野の重要語彙です。"
+        "en_phrase": "proven controversial",
+        "academic_alt": "remains a subject of significant debate",
+        "fr_phrase": "s'avérer controversé",
+        "cognate_hint": "controversial (英語) ≈ controversé(e) (仏語：形容詞の性数一致に注意)",
+        "ja_explanation": "「議論を呼んでいる／物議を醸していることが判明した」という意味。prove + 形容詞の構文です。フランス語の s'avérer（〜であることが判明する）は動詞の原形・過去分詞ともにニュース記事で多用されます。"
       }
     ],
     "slash_reading": [
       {
-        "fr_original": "Le Congrès américain a adopté une nouvelle loi sur l'exportation.",
-        "en_meaning": "The US Congress has passed a new export law.",
-        "ja_meaning": "米議会は新しい輸出法を可決した。",
+        "fr_original": "Une panne majeure a empêché les joueurs de se connecter à leur compte Xbox.",
+        "en_meaning": "A major outage prevented players from logging into their Xbox account.",
+        "ja_meaning": "大規模な障害により、プレイヤーがXboxアカウントにログインできなくなりました。",
         "chunks": [
           {
             "role": "S",
-            "text": "Le Congrès américain",
-            "note": "主語の名詞句"
+            "text": "Une panne majeure",
+            "note": "主語：大規模な障害（panneは女性名詞）"
           },
           {
             "role": "V",
-            "text": "a adopté",
-            "note": "複合過去の動詞句"
+            "text": "a empêché",
+            "note": "動詞：〜を妨げた（助動詞avoir + 過去分詞empêchéの複合過去）"
           },
           {
             "role": "O",
-            "text": "une nouvelle loi",
-            "note": "直接目的語の名詞句"
+            "text": "les joueurs",
+            "note": "直接目的語：プレイヤーたちを"
           },
           {
             "role": "M",
-            "text": "sur l'exportation.",
-            "note": "前置詞句による修飾"
+            "text": "de se connecter à leur compte Xbox",
+            "note": "修飾語（前置詞句）：自身のXboxアカウントへログインすることから（empêcher A de V で「AがVするのを防ぐ」）"
           }
         ],
         "verbs": [
           {
-            "word": "a adopté",
-            "lemma": "adopter",
-            "tense": "複合過去",
-            "meaning": "採択した、可決した"
+            "word": "a empêché",
+            "lemma": "empêcher",
+            "tense": "複合過去 (Passé composé)",
+            "meaning": "妨げた、〜できないようにした"
+          },
+          {
+            "word": "se connecter",
+            "lemma": "se connecter",
+            "tense": "不定詞 (Infinitif)",
+            "meaning": "接続する、ログインする"
           }
         ]
       },
       {
-        "fr_original": "La Chine a critiqué sévèrement ces mesures strictes.",
-        "en_meaning": "China has severely criticized these strict measures.",
-        "ja_meaning": "中国はこれらの厳格な措置を厳しく批判した。",
+        "fr_original": "Les services en ligne sont maintenant rétablis après cette interruption.",
+        "en_meaning": "Online services are now restored after this disruption.",
+        "ja_meaning": "オンラインサービスはこの中断の後、現在は復旧しています。",
         "chunks": [
           {
             "role": "S",
-            "text": "La Chine",
-            "note": "主語"
+            "text": "Les services en ligne",
+            "note": "主語：オンラインサービス（男性複数名詞）"
           },
           {
             "role": "V",
-            "text": "a critiqué",
-            "note": "複合過去の動詞句"
+            "text": "sont rétablis",
+            "note": "動詞：復旧されている（être + 過去分詞rétablisの受動態・主語に合わせて複数形のsが付く）"
           },
           {
             "role": "M",
-            "text": "sévèrement",
-            "note": "様態の副詞"
+            "text": "maintenant",
+            "note": "修飾語（副詞）：今、現在は"
           },
           {
-            "role": "O",
-            "text": "ces mesures strictes.",
-            "note": "直接目的語の名詞句"
+            "role": "M",
+            "text": "après cette interruption",
+            "note": "修飾語（前置詞句）：この中断の後に"
           }
         ],
         "verbs": [
           {
-            "word": "a critiqué",
-            "lemma": "critiquer",
-            "tense": "複合過去",
-            "meaning": "批判した"
+            "word": "sont rétablis",
+            "lemma": "rétablir",
+            "tense": "現在受動態 (Présent passif)",
+            "meaning": "復旧される、回復する"
           }
         ]
       }
     ],
     "travel_apps": [
       {
-        "from_news_fr": "restrictions",
-        "from_news_ja": "制限、規制",
-        "situation": "空港の税関や手荷物受取所で",
-        "travel_fr": "Y a-t-il des restrictions sur l'importation de produits électroniques?",
-        "travel_ja": "電子機器の持ち込みに制限はありますか？",
-        "tip": "restriction は英語とほぼ同じ綴り・発音で通じる便利なフランス語の cognate（同根語）です。"
+        "from_news_fr": "panne",
+        "from_news_ja": "故障、障害、停電",
+        "situation": "フランスの駅で電車が運転見合わせ・遅延になっている時",
+        "travel_fr": "Excusez-moi, est-ce qu'il y a une panne de train ?",
+        "travel_ja": "すみません、電車の故障（トラブル）ですか？",
+        "tip": "「panne（パンヌ）」は旅行中に遭遇するあらゆる「機械の故障・システム障害・停電」に使える超重要単語です。Panne de Wi-Fi（Wi-Fi障害）や Panne d'électricité（停電）などにも応用できます。"
       },
       {
-        "from_news_fr": "mesures",
-        "from_news_ja": "措置、対策",
-        "situation": "美術館や公共施設に入る際の安全確認で",
-        "travel_fr": "Quelles sont les mesures de sécurité actuelles ?",
-        "travel_ja": "現在の安全対策は何ですか？",
-        "tip": "mesure は「測定」のほかに「対策・措置」の意味としても旅行会話で頻出します。"
+        "from_news_fr": "service",
+        "from_news_ja": "サービス、提供",
+        "situation": "パリのカフェやレストランで会計をする時",
+        "travel_fr": "Est-ce que le service est compris ?",
+        "travel_ja": "サービス料（チップ）は含まれていますか？",
+        "tip": "フランスの飲食店では「service compris（サービス料込み）」とメニューの隅に書かれていることが一般的ですが、レシートや会計時に確認したい場合にこのフレーズが役立ちます。"
       }
     ],
     "quiz": {
       "q1": {
-        "question": "The export legislation comes _____ increased concern over advanced technology smuggling.",
+        "question": "The unexpected server crash left thousands of remote workers _____ out of their corporate network.",
         "options": [
-          "in the wake of",
-          "by means of",
-          "in terms of",
-          "on behalf of"
+          "locked",
+          "pushed",
+          "turned",
+          "backed"
         ],
         "answer": 0,
-        "explanation": "「〜の直後に」「〜の余波を受けて」という意味を表す 'in the wake of' が文脈に最も適しています。"
+        "explanation": "「leave someone locked out of ~」で「（システムやネットワークから）人を締め出す／アクセス不能にする」という意味になります。"
       },
       "q2": {
-        "question": "フランス語の「mesures」の意味として正しいものはどれか？",
+        "question": "ニュース記事にも登場したフランス語の単語「panne」の意味として、観光時にも最も役立つ日本語訳はどれですか？",
         "options": [
-          "思い出",
-          "措置・対策",
-          "未来",
-          "偶然"
+          "予約キャンセル",
+          "故障・システム障害",
+          "特別割引",
+          "手荷物預かり所"
         ],
         "answer": 1,
-        "explanation": "mesures は英語の measures にあたり、ここでは「措置」や「対策」という意味を持ちます。"
+        "explanation": "「panne（パンヌ）」は機械の故障や停電、システムの障害を意味する女性名詞です。"
       },
       "q3": {
-        "prompt": "「米国の新しい半導体規制は、中国の技術的な台頭を抑制することを目的としている。」という内容を英検準1級レベルの文で1文で書きなさい。",
-        "model_answer": "The new US semiconductor regulations are designed to curb China's technological rise.",
-        "notes": "be designed to 〜（〜するように設計されている・意図されている）や curb（抑制する）といったアカデミックな表現を活用しています。"
+        "prompt": "「デジタル配信への移行と物理メディアの衰退」というテーマについて、消費者の権利やアクセス可能性に触れながら英作文（1文）を作成してください。",
+        "model_answer": "The accelerated transition toward cloud-based digital distribution poses significant challenges regarding long-term consumer ownership and the perpetual accessibility of purchased media.",
+        "notes": "accelerated transition（加速する移行）、cloud-based digital distribution（クラウド基盤のデジタル配信）、perpetual accessibility（永続的なアクセス可能性）といった英検1級・学術論文レベルの語彙を盛り込んでいます。"
       }
     }
   }

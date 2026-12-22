@@ -1,0 +1,361 @@
+{
+  "date": "2026-12-23",
+  "category": "Technology",
+  "source": "BBC Technology",
+  "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+  "lesson": {
+    "title_en": "Major Xbox outage resolved after gamers were unable to log in and play games",
+    "title_fr": "Panne majeure de l'Xbox résolue après l'impossibilité pour les joueurs de se connecter et de jouer",
+    "vocab": {
+      "w1": {
+        "en": "outage",
+        "fr": "panne",
+        "pos": "名詞",
+        "lemma": "panne",
+        "cognate": "なし",
+        "ja": "停止、停電、通信障害",
+        "note": "電力やサービスの一時的な停止を表す頻出単語です。"
+      },
+      "w2": {
+        "en": "resolved",
+        "fr": "résolue",
+        "pos": "形容詞 (過去分詞)",
+        "lemma": "résoudre",
+        "cognate": "resolve (英語)",
+        "ja": "解決された",
+        "note": "問題や障害が解消された状態を指します。"
+      },
+      "w3": {
+        "en": "tracker",
+        "fr": "outil de suivi",
+        "pos": "名詞",
+        "lemma": "outil de suivi",
+        "cognate": "トラック・追跡者",
+        "ja": "追跡ツール、トラッカー",
+        "note": "ここでは障害発生状況などを追跡・監視するサイトを指しています。"
+      },
+      "w4": {
+        "en": "launched",
+        "fr": "lancer",
+        "pos": "動詞",
+        "lemma": "lancer",
+        "cognate": "launch (英語)",
+        "ja": "起動する、開始する",
+        "note": "ソフトウェアやゲームを立ち上げる際によく使われます。"
+      },
+      "w5": {
+        "en": "recovered",
+        "fr": "rémis en marche",
+        "pos": "動詞",
+        "lemma": "recouvrer",
+        "cognate": "recover (英語)",
+        "ja": "回復した、復旧した",
+        "note": "元の正常な状態に戻ることを意味します。"
+      },
+      "w6": {
+        "en": "disruption",
+        "fr": "perturbation",
+        "pos": "名詞",
+        "lemma": "perturbation",
+        "cognate": "disruption (英語)",
+        "ja": "混乱、中断",
+        "note": "サービスが妨げられたり止まったりした状況を表します。"
+      },
+      "w7": {
+        "en": "highlighting",
+        "fr": "soulignant",
+        "pos": "動詞 (現在分詞)",
+        "lemma": "souligner",
+        "cognate": "ハイライトする",
+        "ja": "強調している、浮き彫りにしている",
+        "note": "重要性や問題を明確に示すニュアンスがあります。"
+      },
+      "w8": {
+        "en": "offline mode",
+        "fr": "mode hors-ligne",
+        "pos": "名詞句",
+        "lemma": "mode hors-ligne",
+        "cognate": "オフライン・モード",
+        "ja": "オフラインモード",
+        "note": "インターネットに接続していない状態での利用法です。"
+      },
+      "w30": {
+        "en": "aggravating",
+        "fr": "agaçant",
+        "pos": "形容詞",
+        "lemma": "agaçant",
+        "cognate": "英語の aggravating と語源が共通",
+        "ja": "いら立たせる、面倒な",
+        "note": "感情を逆なでするような不快な状況を表す際に用いる一般的な形容詞です。"
+      },
+      "w31": {
+        "en": "subscription",
+        "fr": "abonnement",
+        "pos": "名詞",
+        "lemma": "abonnement",
+        "cognate": "なし",
+        "ja": "定期購読、サブスクリプション",
+        "note": "月額や年額でサービスを利用する契約全般を指します。"
+      },
+      "w32": {
+        "en": "physical media",
+        "fr": "support physique",
+        "pos": "名詞句",
+        "lemma": "support physique",
+        "cognate": "物理媒体の意",
+        "ja": "物理メディア、ディスク等の実物",
+        "note": "デジタル配信の対義語として使われる専門用語的な表現です。"
+      },
+      "w33": {
+        "en": "ownership",
+        "fr": "propriété",
+        "pos": "名詞",
+        "lemma": "propriété",
+        "cognate": "プロパティ等の語源",
+        "ja": "所有権",
+        "note": "デジタルコンテンツを「購入」した際に本当に自分のものになっているのかという議論でよく使われます。"
+      },
+      "w34": {
+        "en": "controversial",
+        "fr": "controversé",
+        "pos": "形容詞",
+        "lemma": "controversé",
+        "cognate": "英語の controversial と同系統",
+        "ja": "物議を醸す、論争の的となる",
+        "note": "意見が真っ二つに分かれるような問題に対して使われます。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "A major Xbox <w id='w1'>outage</w> which left some gamers unable to sign in to their Xbox Live account and play digital games has now been <w id='w2'>resolved</w>.",
+        "fr_b2_tagged": "Une importante panne sur Xbox qui a empêché certains joueurs de se connecter à leur compte Xbox Live et de jouer à des jeux numériques est désormais <w id='w2'>résolue</w>.",
+        "fr_a2_tagged": "Une grande <w id='w1'>panne</w> Xbox qui a empêché des joueurs de se connecter à leur compte et de jouer est maintenant <w id='w2'>résolue</w>."
+      },
+      {
+        "en_tagged": "According to outage <w id='w3'>tracker</w> Downdetector, thousands of people reported problems with the service from 1030 GMT on Tuesday - particularly with <w id='w4'>launching</w> games and logging in.",
+        "fr_b2_tagged": "Selon le <w id='w3'>tracker</w> de pannes Downdetector, des milliers de personnes ont signalé des problèmes avec le service à partir de 10h30 GMT mardi, en particulier lors du <w id='w4'>lancement</w> des jeux et de la connexion.",
+        "fr_a2_tagged": "Selon le site <w id='w3'>tracker</w> de pannes Downdetector, des milliers de personnes ont eu des problèmes avec le service mardi à 10h30 GMT, surtout pour <w id='w4'>lancer</w> des jeux."
+      },
+      {
+        "en_tagged": "\"Sign-in and other online services have now <w id='w5'>recovered</w>. Thank you for your patience today, and we're sorry for the <w id='w6'>disruption</w>,\" said Xbox support said in its latest update on X , external .",
+        "fr_b2_tagged": "\"La connexion et les autres services en ligne ont maintenant <w id='w5'>récupéré</w>. Merci pour votre patience aujourd'hui, et nous sommes désolés pour la <w id='w6'>perturbation</w>\", a déclaré le support Xbox dans sa dernière mise à jour sur X.",
+        "fr_a2_tagged": "\"La connexion et les services en ligne ont <w id='w5'>récupéré</w>. Merci pour votre patience, et désolés pour la <w id='w6'>perturbation</w>\", a dit le support Xbox sur X."
+      },
+      {
+        "en_tagged": "\"Any chance you can let us play the games we own offline,\" one gamer , external posted after the initial disruption, <w id='w7'>highlighting</w> how such issues can leave players locked out of digital-only titles like GTA 6.",
+        "fr_b2_tagged": "\"Y a-t-il une chance que vous nous laissiez jouer aux jeux que nous possédons hors ligne\", a posté un joueur après la perturbation initiale, <w id='w7'>soulignant</w> comment de tels problèmes peuvent laisser les joueurs bloqués hors des titres 100% numériques comme GTA 6.",
+        "fr_a2_tagged": "\"Est-ce possible de jouer aux jeux hors-ligne ?\" a écrit un joueur après le problème, <w id='w7'>soulignant</w> que ces soucis bloquent l'accès aux jeux numériques comme GTA 6."
+      },
+      {
+        "en_tagged": "Xbox's status page , external previously said there was a major <w id='w1'>outage</w> in the account and profile section of its services.",
+        "fr_b2_tagged": "La page de statut de Xbox avait précédemment indiqué qu'il y avait une panne majeure dans la section des comptes et des profils de ses services.",
+        "fr_a2_tagged": "La page de statut Xbox a dit avant qu'il y avait une grande <w id='w1'>panne</w> pour les comptes et les profils."
+      },
+      {
+        "en_tagged": "\"You may not be able to sign-in to your Xbox profile, may be disconnected while signed in, or have other related problems,\" it said.",
+        "fr_b2_tagged": "\"Vous ne pourrez peut-être pas vous connecter à votre profil Xbox, pourriez être déconnecté pendant la session, ou rencontrer d'autres problèmes connexes\", a-t-il déclaré.",
+        "fr_a2_tagged": "\"Vous ne pouvez peut-être pas vous connecter à votre profil Xbox, être déconnecté, ou avoir d'autres problèmes\", a-t-il dit."
+      },
+      {
+        "en_tagged": "\"Features that require sign-in like most games, apps and social activity won't be available\".",
+        "fr_b2_tagged": "\"Les fonctionnalités qui nécessitent une connexion comme la plupart des jeux, des applications et l'activité sociale ne seront pas disponibles\".",
+        "fr_a2_tagged": "\"Les fonctions qui demandent une connexion comme les jeux et les applications ne seront pas disponibles\"."
+      },
+      {
+        "en_tagged": "\"While Xbox does have an <w id='w8'>offline mode</w>, it requires that your console is set up as such,\" said Jez Corden from Windows Central.",
+        "fr_b2_tagged": "\"Bien qu'Xbox dispose d'un <w id='w8'>mode hors-ligne</w>, cela exige que votre console soit configurée comme telle\", a déclaré Jez Corden de Windows Central.",
+        "fr_a2_tagged": "\"Bien qu'Xbox ait un <w id='w8'>mode hors-ligne</w>, il faut que votre console soit configurée ainsi\", a dit Jez Corden de Windows Central."
+      },
+      {
+        "en_tagged": "\"For those paying a monthly fee for access to Xbox's network for \"premium\" online games like Call of Duty, it can be particularly <w id='w30'>aggravating</w> not getting access to a paid <w id='w31'>subscription</w> service.\"",
+        "fr_b2_tagged": "\"Pour ceux qui paient un forfait mensuel pour accéder au réseau de Xbox pour des jeux en ligne \"premium\" comme Call of Duty, il peut être particulièrement <w id='w30'>agaçant</w> de ne pas avoir accès à un service d'<w id='w31'>abonnement</w> payant.\"",
+        "fr_a2_tagged": "\"Pour les personnes qui paient chaque mois pour jouer en ligne à des jeux comme Call of Duty, c'est très <w id='w30'>agaçant</w> de ne pas pouvoir utiliser un service d'<w id='w31'>abonnement</w> payant.\""
+      },
+      {
+        "en_tagged": "\"Fresh off a 10 overnight shift just wanted to play GTA, please hurry up and fix this,\" wrote one person on X , external .",
+        "fr_b2_tagged": "\"Tout juste sorti d'un quart de nuit de 10 heures, je voulais juste jouer à GTA, s'il vous plaît, dépêchez-vous de réparer cela\", a écrit une personne sur X , externe .",
+        "fr_a2_tagged": "\"Je sors d'une nuit de travail de 10 heures, je voulais juste jouer à GTA, s'il vous plaît réparez vite ce problème\", a écrit une personne sur X , externe ."
+      },
+      {
+        "en_tagged": "GTA 6 launched in November as a digital version and a physical version with a code in a box , rather than a disc.",
+        "fr_b2_tagged": "GTA 6 a été lancé en novembre en version numérique et en version physique avec un code dans une boîte, plutôt que sur disque.",
+        "fr_a2_tagged": "GTA 6 est sorti en novembre en version numérique et en version physique avec un code dans une boîte, au lieu d'un disque."
+      },
+      {
+        "en_tagged": "Xbox boss Asha Sharma revealed in an August interview with the BBC that gamers would be able to get digital versions of many of the physical games they currently own, potentially meaning their old games can be played on future Xbox consoles without having to put a disc in a drive.",
+        "fr_b2_tagged": "La patronne de Xbox, Asha Sharma, a révélé dans une interview accordée en août à la BBC que les joueurs pourraient obtenir des versions numériques de nombreux <w id='w32'>supports physiques</w> qu'ils possèdent actuellement, ce qui signifie potentiellement que leurs anciens jeux pourront être joués sur les futures consoles Xbox sans avoir à insérer de disque dans un lecteur.",
+        "fr_a2_tagged": "La responsable de Xbox, Asha Sharma, a dit en août à la BBC que les joueurs pourront avoir des versions numériques de leurs jeux actuels sur <w id='w32'>support physique</w>, ce qui veut dire qu'on pourra peut-être jouer aux vieux jeux sur les futures consoles Xbox sans mettre de disque."
+      },
+      {
+        "en_tagged": "\"I know players love physical media, and I know there's a lot of benefits in digital media, and I want to make sure people have a choice,\" Sharma said.",
+        "fr_b2_tagged": "\"Je sais que les joueurs aiment les <w id='w32'>supports physiques</w>, et je sais que le numérique présente de nombreux avantages, et je veux m'assurer que les gens ont le choix\", a déclaré Sharma.",
+        "fr_a2_tagged": "\"Je sais que les joueurs aiment le <w id='w32'>support physique</w>, et je sais qu'il y a des avantages dans le numérique, et je veux que les gens puissent choisir\", a dit Sharma."
+      },
+      {
+        "en_tagged": "The topic around <w id='w33'>ownership</w> over digital games and the push away from physical media has proven <w id='w34'>controversial</w>, with Sony announcing new PlayStation games will no longer be released on discs from January 2028.",
+        "fr_b2_tagged": "Le sujet de la <w id='w33'>propriété</w> des jeux numériques et l'abandon progressif des <w id='w32'>supports physiques</w> se sont révélés <w id='w34'>controversés</w>, Sony ayant annoncé que les nouveaux jeux PlayStation ne sortiraient plus sur disque à partir de janvier 2028.",
+        "fr_a2_tagged": "Le sujet de la <w id='w33'>propriété</w> des jeux numériques et le départ des <w id='w32'>supports physiques</w> sont très <w id='w34'>controversés</w>, car Sony a annoncé que les nouveaux jeux PlayStation ne seront plus sur disque à partir de janvier 2028."
+      },
+      {
+        "en_tagged": "Have you been affected by issues covered in this story? Share your experiences.",
+        "fr_b2_tagged": "Avez-vous été affecté par les problèmes abordés dans cet article ? Partagez vos expériences.",
+        "fr_a2_tagged": "Est-ce que vous avez eu des problèmes comme dans cette histoire ? Racontez vos expériences."
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "leave players locked out of",
+        "academic_alt": "render users unable to access",
+        "fr_phrase": "priver les joueurs d'accès à",
+        "cognate_hint": "locked out (英語) ≠ verrouillé dehors (仏語)",
+        "ja_explanation": "「（システムやサービスから）利用者を締め出す・アクセス不能にする」という意味の慣用表現。論文やレポートでは「render users unable to access」や「restrict user access to」などのフォーマルな動詞パターンに置き換えることができます。"
+      },
+      {
+        "en_phrase": "Fresh off a 10 overnight shift",
+        "academic_alt": "Immediately following a ten-hour nocturnal work cycle",
+        "fr_phrase": "Frais sorti d'un travail de nuit de 10 heures",
+        "cognate_hint": "shift (英語: 交代勤務) ≈ poste / travail (仏語)",
+        "ja_explanation": "「〜（勤務など）を終えたばかりで」という口語表現。fresh off 〜 は「〜からあがったばかりで」を意味します。学術・ビジネス文章では「Immediately subsequent to...」などと表現されます。"
+      },
+      {
+        "en_phrase": "the push away from physical media",
+        "academic_alt": "the paradigm shift away from physical formats",
+        "fr_phrase": "l'abandon progressif des supports physiques",
+        "cognate_hint": "media (英/仏ともに「メディア・媒体」)",
+        "ja_explanation": "「物理メディア（ディスク等）からの脱却の動き」を指します。push away from はある慣習や手法からの離脱を主導する動きを表すため、学術文脈では「transition away from」や「shift away from」が適しています。"
+      },
+      {
+        "en_phrase": "proven controversial",
+        "academic_alt": "remains a subject of significant debate",
+        "fr_phrase": "s'avérer controversé",
+        "cognate_hint": "controversial (英語) ≈ controversé(e) (仏語：形容詞の性数一致に注意)",
+        "ja_explanation": "「議論を呼んでいる／物議を醸していることが判明した」という意味。prove + 形容詞の構文です。フランス語の s'avérer（〜であることが判明する）は動詞の原形・過去分詞ともにニュース記事で多用されます。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "Une panne majeure a empêché les joueurs de se connecter à leur compte Xbox.",
+        "en_meaning": "A major outage prevented players from logging into their Xbox account.",
+        "ja_meaning": "大規模な障害により、プレイヤーがXboxアカウントにログインできなくなりました。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Une panne majeure",
+            "note": "主語：大規模な障害（panneは女性名詞）"
+          },
+          {
+            "role": "V",
+            "text": "a empêché",
+            "note": "動詞：〜を妨げた（助動詞avoir + 過去分詞empêchéの複合過去）"
+          },
+          {
+            "role": "O",
+            "text": "les joueurs",
+            "note": "直接目的語：プレイヤーたちを"
+          },
+          {
+            "role": "M",
+            "text": "de se connecter à leur compte Xbox",
+            "note": "修飾語（前置詞句）：自身のXboxアカウントへログインすることから（empêcher A de V で「AがVするのを防ぐ」）"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "a empêché",
+            "lemma": "empêcher",
+            "tense": "複合過去 (Passé composé)",
+            "meaning": "妨げた、〜できないようにした"
+          },
+          {
+            "word": "se connecter",
+            "lemma": "se connecter",
+            "tense": "不定詞 (Infinitif)",
+            "meaning": "接続する、ログインする"
+          }
+        ]
+      },
+      {
+        "fr_original": "Les services en ligne sont maintenant rétablis après cette interruption.",
+        "en_meaning": "Online services are now restored after this disruption.",
+        "ja_meaning": "オンラインサービスはこの中断の後、現在は復旧しています。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Les services en ligne",
+            "note": "主語：オンラインサービス（男性複数名詞）"
+          },
+          {
+            "role": "V",
+            "text": "sont rétablis",
+            "note": "動詞：復旧されている（être + 過去分詞rétablisの受動態・主語に合わせて複数形のsが付く）"
+          },
+          {
+            "role": "M",
+            "text": "maintenant",
+            "note": "修飾語（副詞）：今、現在は"
+          },
+          {
+            "role": "M",
+            "text": "après cette interruption",
+            "note": "修飾語（前置詞句）：この中断の後に"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "sont rétablis",
+            "lemma": "rétablir",
+            "tense": "現在受動態 (Présent passif)",
+            "meaning": "復旧される、回復する"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "panne",
+        "from_news_ja": "故障、障害、停電",
+        "situation": "フランスの駅で電車が運転見合わせ・遅延になっている時",
+        "travel_fr": "Excusez-moi, est-ce qu'il y a une panne de train ?",
+        "travel_ja": "すみません、電車の故障（トラブル）ですか？",
+        "tip": "「panne（パンヌ）」は旅行中に遭遇するあらゆる「機械の故障・システム障害・停電」に使える超重要単語です。Panne de Wi-Fi（Wi-Fi障害）や Panne d'électricité（停電）などにも応用できます。"
+      },
+      {
+        "from_news_fr": "service",
+        "from_news_ja": "サービス、提供",
+        "situation": "パリのカフェやレストランで会計をする時",
+        "travel_fr": "Est-ce que le service est compris ?",
+        "travel_ja": "サービス料（チップ）は含まれていますか？",
+        "tip": "フランスの飲食店では「service compris（サービス料込み）」とメニューの隅に書かれていることが一般的ですが、レシートや会計時に確認したい場合にこのフレーズが役立ちます。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "The unexpected server crash left thousands of remote workers _____ out of their corporate network.",
+        "options": [
+          "locked",
+          "pushed",
+          "turned",
+          "backed"
+        ],
+        "answer": 0,
+        "explanation": "「leave someone locked out of ~」で「（システムやネットワークから）人を締め出す／アクセス不能にする」という意味になります。"
+      },
+      "q2": {
+        "question": "ニュース記事にも登場したフランス語の単語「panne」の意味として、観光時にも最も役立つ日本語訳はどれですか？",
+        "options": [
+          "予約キャンセル",
+          "故障・システム障害",
+          "特別割引",
+          "手荷物預かり所"
+        ],
+        "answer": 1,
+        "explanation": "「panne（パンヌ）」は機械の故障や停電、システムの障害を意味する女性名詞です。"
+      },
+      "q3": {
+        "prompt": "「デジタル配信への移行と物理メディアの衰退」というテーマについて、消費者の権利やアクセス可能性に触れながら英作文（1文）を作成してください。",
+        "model_answer": "The accelerated transition toward cloud-based digital distribution poses significant challenges regarding long-term consumer ownership and the perpetual accessibility of purchased media.",
+        "notes": "accelerated transition（加速する移行）、cloud-based digital distribution（クラウド基盤のデジタル配信）、perpetual accessibility（永続的なアクセス可能性）といった英検1級・学術論文レベルの語彙を盛り込んでいます。"
+      }
+    }
+  }
+}
