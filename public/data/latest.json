@@ -1,360 +1,410 @@
 {
-  "date": "2026-12-23",
-  "category": "Technology",
-  "source": "BBC Technology",
-  "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-24",
+  "category": "Environment",
+  "source": "BBC Science & Environment",
+  "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
   "lesson": {
-    "title_en": "Major Xbox outage resolved after gamers were unable to log in and play games",
-    "title_fr": "Panne majeure de l'Xbox résolue après l'impossibilité pour les joueurs de se connecter et de jouer",
+    "title_en": "Severe weather sweeps across US on busiest travel day before Christmas",
+    "title_fr": "Des intempéries balayent les États-Unis lors de la journée de voyage la plus chargée avant Noël",
     "vocab": {
       "w1": {
-        "en": "outage",
-        "fr": "panne",
-        "pos": "名詞",
-        "lemma": "panne",
+        "en": "sweeping across",
+        "fr": "balayer",
+        "pos": "動詞句",
+        "lemma": "balayer",
         "cognate": "なし",
-        "ja": "停止、停電、通信障害",
-        "note": "電力やサービスの一時的な停止を表す頻出単語です。"
+        "ja": "〜を猛威を振るって通過する",
+        "note": "広範囲にわたって急速に移動・影響を及ぼす様子を表します。"
       },
       "w2": {
-        "en": "resolved",
-        "fr": "résolue",
-        "pos": "形容詞 (過去分詞)",
-        "lemma": "résoudre",
-        "cognate": "resolve (英語)",
-        "ja": "解決された",
-        "note": "問題や障害が解消された状態を指します。"
+        "en": "disrupting",
+        "fr": "perturber",
+        "pos": "動詞（現在分詞）",
+        "lemma": "perturber",
+        "cognate": "perturber",
+        "ja": "〜を混乱させる、乱す",
+        "note": "交通機関や予定などの正常な運行を妨げる文脈でよく使われます。"
       },
       "w3": {
-        "en": "tracker",
-        "fr": "outil de suivi",
-        "pos": "名詞",
-        "lemma": "outil de suivi",
-        "cognate": "トラック・追跡者",
-        "ja": "追跡ツール、トラッカー",
-        "note": "ここでは障害発生状況などを追跡・監視するサイトを指しています。"
+        "en": "Blizzard warnings",
+        "fr": "alertes au blizzard",
+        "pos": "名詞句",
+        "lemma": "alerte au blizzard",
+        "cognate": "alert",
+        "ja": "暴風雪警報",
+        "note": "blizzard は猛吹雪、warning はフランス語で alerte に対応します。"
       },
       "w4": {
-        "en": "launched",
-        "fr": "lancer",
-        "pos": "動詞",
-        "lemma": "lancer",
-        "cognate": "launch (英語)",
-        "ja": "起動する、開始する",
-        "note": "ソフトウェアやゲームを立ち上げる際によく使われます。"
+        "en": "flash flooding",
+        "fr": "inondations éclair",
+        "pos": "名詞句",
+        "lemma": "inondation éclair",
+        "cognate": "inondation",
+        "ja": "鉄砲水、急激な増水",
+        "note": "flash（一瞬の・急激な）＋ flooding（増水・洪水）の組み合わせです。"
       },
       "w5": {
-        "en": "recovered",
-        "fr": "rémis en marche",
-        "pos": "動詞",
-        "lemma": "recouvrer",
-        "cognate": "recover (英語)",
-        "ja": "回復した、復旧した",
-        "note": "元の正常な状態に戻ることを意味します。"
+        "en": "hazardous conditions",
+        "fr": "conditions dangereuses",
+        "pos": "名詞句",
+        "lemma": "condition dangereuse",
+        "cognate": "condition",
+        "ja": "危険な状況・状態",
+        "note": "hazardous は danger よりも環境や道路状況の危険性に用いられやすい形容詞です。"
       },
       "w6": {
-        "en": "disruption",
-        "fr": "perturbation",
-        "pos": "名詞",
-        "lemma": "perturbation",
-        "cognate": "disruption (英語)",
-        "ja": "混乱、中断",
-        "note": "サービスが妨げられたり止まったりした状況を表します。"
+        "en": "braced for",
+        "fr": "se préparer à",
+        "pos": "動詞句（受動態）",
+        "lemma": "se préparer",
+        "cognate": "brace",
+        "ja": "〜に備えている、身構えている",
+        "note": "be braced for は悪天候や衝撃などに備えて準備するニュアンスを持ちます。"
       },
       "w7": {
-        "en": "highlighting",
-        "fr": "soulignant",
-        "pos": "動詞 (現在分詞)",
-        "lemma": "souligner",
-        "cognate": "ハイライトする",
-        "ja": "強調している、浮き彫りにしている",
-        "note": "重要性や問題を明確に示すニュアンスがあります。"
+        "en": "declared a state of emergency",
+        "fr": "déclaré l'état d'urgence",
+        "pos": "動詞句",
+        "lemma": "déclarer",
+        "cognate": "déclarer / urgence",
+        "ja": "緊急事態宣言を発令した",
+        "note": "災害や重大事故の際に行政・公的機関が発する公式表現です。"
       },
       "w8": {
-        "en": "offline mode",
-        "fr": "mode hors-ligne",
+        "en": "scheduled",
+        "fr": "prévoir",
+        "pos": "動詞（過去分詞）",
+        "lemma": "prévoir",
+        "cognate": "schedule",
+        "ja": "予定されている",
+        "note": "名詞の後に過去分詞として修飾接続する用法です。"
+      },
+      "w9": {
+        "en": "leading cause",
+        "fr": "cause principale",
         "pos": "名詞句",
-        "lemma": "mode hors-ligne",
-        "cognate": "オフライン・モード",
-        "ja": "オフラインモード",
-        "note": "インターネットに接続していない状態での利用法です。"
+        "lemma": "cause principale",
+        "cognate": "cause",
+        "ja": "主な原因、最大の要因",
+        "note": "leading は「首位の、主要な」を意味し、フランス語では principale が相当します。"
+      },
+      "w10": {
+        "en": "urged",
+        "fr": "inciter",
+        "pos": "動詞（過去形）",
+        "lemma": "inciter",
+        "cognate": "urgente",
+        "ja": "強く促した、要請した",
+        "note": "urge + 人 + to do で「人に対して〜するよう強く要請する」という意味になります。"
       },
       "w30": {
-        "en": "aggravating",
-        "fr": "agaçant",
-        "pos": "形容詞",
-        "lemma": "agaçant",
-        "cognate": "英語の aggravating と語源が共通",
-        "ja": "いら立たせる、面倒な",
-        "note": "感情を逆なでするような不快な状況を表す際に用いる一般的な形容詞です。"
+        "en": "plan ahead",
+        "fr": "anticiper",
+        "pos": "動詞句",
+        "lemma": "anticiper",
+        "cognate": "英語の anticipate と同語根",
+        "ja": "前もって計画を立てる、事前に準備する",
+        "note": "planifier à l'avance とも表現されます。文脈に合わせて「見越して動く」の意味でも使われます。"
       },
       "w31": {
-        "en": "subscription",
-        "fr": "abonnement",
+        "en": "personnel",
+        "fr": "personnel",
         "pos": "名詞",
-        "lemma": "abonnement",
-        "cognate": "なし",
-        "ja": "定期購読、サブスクリプション",
-        "note": "月額や年額でサービスを利用する契約全般を指します。"
+        "lemma": "personnel",
+        "cognate": "英・仏同型（personnel）",
+        "ja": "職員、人員",
+        "note": "フランス語でも集合名詞（男性名詞）として組織の「職員全体」を指します。"
       },
       "w32": {
-        "en": "physical media",
-        "fr": "support physique",
-        "pos": "名詞句",
-        "lemma": "support physique",
-        "cognate": "物理媒体の意",
-        "ja": "物理メディア、ディスク等の実物",
-        "note": "デジタル配信の対義語として使われる専門用語的な表現です。"
+        "en": "sweeping across",
+        "fr": "balayer",
+        "pos": "動詞句",
+        "lemma": "balayer",
+        "cognate": "語根的同源語なし（英語 sweep / 仏 balayer）",
+        "ja": "〜を席巻する、猛威を振るって通過する",
+        "note": "元々は「ほうきで掃除する」の意味ですが、嵐や大雪などが広範囲を襲う様子にもよく使われます。"
       },
       "w33": {
-        "en": "ownership",
-        "fr": "propriété",
-        "pos": "名詞",
-        "lemma": "propriété",
-        "cognate": "プロパティ等の語源",
-        "ja": "所有権",
-        "note": "デジタルコンテンツを「購入」した際に本当に自分のものになっているのかという議論でよく使われます。"
+        "en": "holed up",
+        "fr": "terré(e)",
+        "pos": "形容詞句・過去分詞",
+        "lemma": "terrer",
+        "cognate": "語根 terra（地、穴）に由来",
+        "ja": "（家に）閉じこもって、潜んで",
+        "note": "se terrer（穴や家に身を隠す）の過去分詞。英語の hole up（穴にこもる）に対応します。"
       },
       "w34": {
-        "en": "controversial",
-        "fr": "controversé",
-        "pos": "形容詞",
-        "lemma": "controversé",
-        "cognate": "英語の controversial と同系統",
-        "ja": "物議を醸す、論争の的となる",
-        "note": "意見が真っ二つに分かれるような問題に対して使われます。"
+        "en": "dumping",
+        "fr": "déverser",
+        "pos": "動詞",
+        "lemma": "déverser",
+        "cognate": "語根 verser（注ぐ・流す）",
+        "ja": "（雪などを）大量に降らせる、ぶちまける",
+        "note": "déverser de la neige で「ドカ雪を降らせる」という意味合いになります。"
+      },
+      "w35": {
+        "en": "recorded history",
+        "fr": "l'histoire des relevés",
+        "pos": "名詞句",
+        "lemma": "histoire",
+        "cognate": "histoire (history)",
+        "ja": "観測史上、記録に残る歴史",
+        "note": "気象データなどの「観測史上」は l'histoire des relevés (météorologiques) と表現するのが自然です。"
+      },
+      "w36": {
+        "en": "unseasonably",
+        "fr": "anormalement chaud pour la saison",
+        "pos": "副詞句",
+        "lemma": "saison",
+        "cognate": "saison (season)",
+        "ja": "季節外れに",
+        "note": "hors de saison や pour la saison などのフレーズを使って「この時期としては不自然に」を表します。"
+      },
+      "w37": {
+        "en": "immense chaos",
+        "fr": "chaos immense",
+        "pos": "名詞句",
+        "lemma": "chaos",
+        "cognate": "chaos (chaos), immense (immense)",
+        "ja": "大混乱、莫大な混乱",
+        "note": "immense はフランス語でも「非常に巨大な、莫大な」を意味し、通常は名詞の後ろに置かれます。"
       }
     },
     "paragraphs": [
       {
-        "en_tagged": "A major Xbox <w id='w1'>outage</w> which left some gamers unable to sign in to their Xbox Live account and play digital games has now been <w id='w2'>resolved</w>.",
-        "fr_b2_tagged": "Une importante panne sur Xbox qui a empêché certains joueurs de se connecter à leur compte Xbox Live et de jouer à des jeux numériques est désormais <w id='w2'>résolue</w>.",
-        "fr_a2_tagged": "Une grande <w id='w1'>panne</w> Xbox qui a empêché des joueurs de se connecter à leur compte et de jouer est maintenant <w id='w2'>résolue</w>."
+        "en_tagged": "Severe storms are <w id='w1'>sweeping across</w> parts of the US, <w id='w2'>disrupting</w> Christmas travel plans for millions of Americans, with Wednesday expected to be among the busiest travel days of the year.",
+        "fr_b2_tagged": "De violentes tempêtes <w id='w1'>balayent une partie</w> des États-Unis, <w id='w2'>perturbant</w> les projets de voyage de Noël de millions d'Américains, alors que le mercredi devrait être l'un des jours de déplacement les plus chargés de l'année.",
+        "fr_a2_tagged": "De fortes tempêtes <w id='w1'>traversent</w> des régions des États-Unis et <w id='w2'>perturbent</w> les voyages de Noël de millions d'Américains. Le mercredi doit être un jour très chargé."
       },
       {
-        "en_tagged": "According to outage <w id='w3'>tracker</w> Downdetector, thousands of people reported problems with the service from 1030 GMT on Tuesday - particularly with <w id='w4'>launching</w> games and logging in.",
-        "fr_b2_tagged": "Selon le <w id='w3'>tracker</w> de pannes Downdetector, des milliers de personnes ont signalé des problèmes avec le service à partir de 10h30 GMT mardi, en particulier lors du <w id='w4'>lancement</w> des jeux et de la connexion.",
-        "fr_a2_tagged": "Selon le site <w id='w3'>tracker</w> de pannes Downdetector, des milliers de personnes ont eu des problèmes avec le service mardi à 10h30 GMT, surtout pour <w id='w4'>lancer</w> des jeux."
+        "en_tagged": "<w id='w3'>Blizzard warnings</w> are in effect across large parts of the central US, while the south faces the threat of <w id='w4'>flash flooding</w> and tornadoes. Heavy snow is hitting Minnesota and Iowa, where <w id='w5'>hazardous conditions</w> have forced the closure of some highways.",
+        "fr_b2_tagged": "Des <w id='w3'>alertes au blizzard</w> sont en vigueur dans une grande partie du centre des États-Unis, tandis que le Sud est menacé par des <w id='w4'>inondations éclair</w> et des tornades. D'abondantes chutes de neige touchent le Minnesota et l'Iowa, où des <w id='w5'>conditions dangereuses</w> ont contraint à la fermeture de certaines autoroutes.",
+        "fr_a2_tagged": "Des <w id='w3'>alertes au blizzard</w> sont données dans le centre des États-Unis, et le Sud a peur des <w id='w4'>inondations soudaines</w> et des tornades. Il neige beaucoup au Minnesota et en Iowa, où des <w id='w5'>conditions dangereuses</w> ont fermé des routes."
       },
       {
-        "en_tagged": "\"Sign-in and other online services have now <w id='w5'>recovered</w>. Thank you for your patience today, and we're sorry for the <w id='w6'>disruption</w>,\" said Xbox support said in its latest update on X , external .",
-        "fr_b2_tagged": "\"La connexion et les autres services en ligne ont maintenant <w id='w5'>récupéré</w>. Merci pour votre patience aujourd'hui, et nous sommes désolés pour la <w id='w6'>perturbation</w>\", a déclaré le support Xbox dans sa dernière mise à jour sur X.",
-        "fr_a2_tagged": "\"La connexion et les services en ligne ont <w id='w5'>récupéré</w>. Merci pour votre patience, et désolés pour la <w id='w6'>perturbation</w>\", a dit le support Xbox sur X."
+        "en_tagged": "The East Coast is <w id='w6'>braced for</w> strong winds and heavy rain. New Jersey's governor has <w id='w7'>declared a state of emergency</w> beginning 22:00 local time (03:00GMT).",
+        "fr_b2_tagged": "La côte Est <w id='w6'>se prépare à</w> affronter des vents violents et de fortes pluies. Le gouverneur du New Jersey a <w id='w7'>déclaré l'état d'urgence</w> à partir de 22 h 00 heure locale (03 h 00 GMT).",
+        "fr_a2_tagged": "La côte Est <w id='w6'>s'attend à</w> avoir de grands vents et beaucoup de pluie. Le gouverneur du New Jersey a <w id='w7'>déclaré l'état d'urgence</w> à 22 h 00 heure locale (03 h 00 GMT)."
       },
       {
-        "en_tagged": "\"Any chance you can let us play the games we own offline,\" one gamer , external posted after the initial disruption, <w id='w7'>highlighting</w> how such issues can leave players locked out of digital-only titles like GTA 6.",
-        "fr_b2_tagged": "\"Y a-t-il une chance que vous nous laissiez jouer aux jeux que nous possédons hors ligne\", a posté un joueur après la perturbation initiale, <w id='w7'>soulignant</w> comment de tels problèmes peuvent laisser les joueurs bloqués hors des titres 100% numériques comme GTA 6.",
-        "fr_a2_tagged": "\"Est-ce possible de jouer aux jeux hors-ligne ?\" a écrit un joueur après le problème, <w id='w7'>soulignant</w> que ces soucis bloquent l'accès aux jeux numériques comme GTA 6."
+        "en_tagged": "More than 7,000 flights have been cancelled or delayed, according to flight tracking site FlightAware.",
+        "fr_b2_tagged": "Plus de 7 000 vols ont été annulés ou retardés, selon le site de suivi des vols FlightAware.",
+        "fr_a2_tagged": "Plus de 7 000 vols sont annulés ou en retard, selon le site FlightAware."
       },
       {
-        "en_tagged": "Xbox's status page , external previously said there was a major <w id='w1'>outage</w> in the account and profile section of its services.",
-        "fr_b2_tagged": "La page de statut de Xbox avait précédemment indiqué qu'il y avait une panne majeure dans la section des comptes et des profils de ses services.",
-        "fr_a2_tagged": "La page de statut Xbox a dit avant qu'il y avait une grande <w id='w1'>panne</w> pour les comptes et les profils."
+        "en_tagged": "Travelers make their way through Boston Logan International Airport during the holiday travel rush on 23 December",
+        "fr_b2_tagged": "Les voyageurs se frayent un chemin à travers l'aéroport international Logan de Boston pendant la ruée des départs en vacances le 23 décembre",
+        "fr_a2_tagged": "Les voyageurs passent par l'aéroport international de Boston pendant les départs en vacances le 23 décembre"
       },
       {
-        "en_tagged": "\"You may not be able to sign-in to your Xbox profile, may be disconnected while signed in, or have other related problems,\" it said.",
-        "fr_b2_tagged": "\"Vous ne pourrez peut-être pas vous connecter à votre profil Xbox, pourriez être déconnecté pendant la session, ou rencontrer d'autres problèmes connexes\", a-t-il déclaré.",
-        "fr_a2_tagged": "\"Vous ne pouvez peut-être pas vous connecter à votre profil Xbox, être déconnecté, ou avoir d'autres problèmes\", a-t-il dit."
+        "en_tagged": "Several airlines, including American, Southwest, Delta, and JetBlue are offering many passengers the option to change or cancel their flights.",
+        "fr_b2_tagged": "Plusieurs compagnies aériennes, dont American, Southwest, Delta et JetBlue, offrent à de nombreux passagers la possibilité de modifier ou d'annuler leurs vols.",
+        "fr_a2_tagged": "Plusieurs compagnies aériennes, comme American, Southwest, Delta et JetBlue, proposent d'aider les passagers à changer ou annuler leurs vols."
       },
       {
-        "en_tagged": "\"Features that require sign-in like most games, apps and social activity won't be available\".",
-        "fr_b2_tagged": "\"Les fonctionnalités qui nécessitent une connexion comme la plupart des jeux, des applications et l'activité sociale ne seront pas disponibles\".",
-        "fr_a2_tagged": "\"Les fonctions qui demandent une connexion comme les jeux et les applications ne seront pas disponibles\"."
+        "en_tagged": "The Federal Aviation Administration (FAA) said last week there would be more than 305,000 flights <w id='w8'>scheduled</w> between 21-27 December - and Wednesday was expected to be the busiest with 49,297 flights.",
+        "fr_b2_tagged": "La Federal Aviation Administration (FAA) a déclaré la semaine dernière que plus de 305 000 vols étaient <w id='w8'>programmés</w> entre le 21 et le 27 décembre, le mercredi devant être la journée la plus chargée avec 49 297 vols.",
+        "fr_a2_tagged": "La FAA a dit la semaine dernière qu'il y aurait plus de 305 000 vols <w id='w8'>prévus</w> entre le 21 et le 27 décembre. Le mercredi sera le jour le plus chargé."
       },
       {
-        "en_tagged": "\"While Xbox does have an <w id='w8'>offline mode</w>, it requires that your console is set up as such,\" said Jez Corden from Windows Central.",
-        "fr_b2_tagged": "\"Bien qu'Xbox dispose d'un <w id='w8'>mode hors-ligne</w>, cela exige que votre console soit configurée comme telle\", a déclaré Jez Corden de Windows Central.",
-        "fr_a2_tagged": "\"Bien qu'Xbox ait un <w id='w8'>mode hors-ligne</w>, il faut que votre console soit configurée ainsi\", a dit Jez Corden de Windows Central."
+        "en_tagged": "The FAA warned bad weather was likely to be the \"<w id='w9'>leading cause</w> of flight delays\" - and it <w id='w10'>urged</w> passengers to check their flight status before heading to the airport.",
+        "fr_b2_tagged": "La FAA a prévenu que la mauvaise météo serait probablement la \"<w id='w9'>cause principale</w> des retards de vol\", et elle a <w id='w10'>incité</w> les passagers à vérifier le statut de leur vol avant de se rendre à l'aéroport.",
+        "fr_a2_tagged": "La FAA a dit que le mauvais temps serait la \"<w id='w9'>cause principale</w> des retards\". Elle a <w id='w10'>demandé aux</w> passagers de vérifier leur vol avant de partir."
       },
       {
-        "en_tagged": "\"For those paying a monthly fee for access to Xbox's network for \"premium\" online games like Call of Duty, it can be particularly <w id='w30'>aggravating</w> not getting access to a paid <w id='w31'>subscription</w> service.\"",
-        "fr_b2_tagged": "\"Pour ceux qui paient un forfait mensuel pour accéder au réseau de Xbox pour des jeux en ligne \"premium\" comme Call of Duty, il peut être particulièrement <w id='w30'>agaçant</w> de ne pas avoir accès à un service d'<w id='w31'>abonnement</w> payant.\"",
-        "fr_a2_tagged": "\"Pour les personnes qui paient chaque mois pour jouer en ligne à des jeux comme Call of Duty, c'est très <w id='w30'>agaçant</w> de ne pas pouvoir utiliser un service d'<w id='w31'>abonnement</w> payant.\""
+        "en_tagged": "\"Travelers should do their part and <w id='w30'>plan ahead</w>, be patient and treat fellow passengers and airport <w id='w31'>personnel</w> with respect,\" Transport Secretary Sean Duffy said.",
+        "fr_b2_tagged": "« Les voyageurs doivent y mettre du leur et <w id='w30'>anticiper</w>, faire preuve de patience et traiter les autres passagers ainsi que le <w id='w31'>personnel</w> aéroportuaire avec respect », a déclaré le secrétaire aux Transports, Sean Duffy.",
+        "fr_a2_tagged": "« Les voyageurs doivent <w id='w30'>préparer leur voyage à l'avance</w>, être patients et respecter les autres passagers et le <w id='w31'>personnel</w> de l'aéroport », a dit Sean Duffy."
       },
       {
-        "en_tagged": "\"Fresh off a 10 overnight shift just wanted to play GTA, please hurry up and fix this,\" wrote one person on X , external .",
-        "fr_b2_tagged": "\"Tout juste sorti d'un quart de nuit de 10 heures, je voulais juste jouer à GTA, s'il vous plaît, dépêchez-vous de réparer cela\", a écrit une personne sur X , externe .",
-        "fr_a2_tagged": "\"Je sors d'une nuit de travail de 10 heures, je voulais juste jouer à GTA, s'il vous plaît réparez vite ce problème\", a écrit une personne sur X , externe ."
+        "en_tagged": "Heavy snow is <w id='w32'>sweeping across</w> parts of Minnesota, Wisconsin, Iowa, Nebraska and western upstate New York.",
+        "fr_b2_tagged": "De fortes chutes de neige sont en train de <w id='w32'>balayer</w> plusieurs régions du Minnesota, du Wisconsin, de l'Iowa, du Nebraska et de l'ouest de l'État de New York.",
+        "fr_a2_tagged": "Beaucoup de neige <w id='w32'>tombe sur</w> le Minnesota, le Wisconsin, l'Iowa, le Nebraska et le nord de l'État de New York."
       },
       {
-        "en_tagged": "GTA 6 launched in November as a digital version and a physical version with a code in a box , rather than a disc.",
-        "fr_b2_tagged": "GTA 6 a été lancé en novembre en version numérique et en version physique avec un code dans une boîte, plutôt que sur disque.",
-        "fr_a2_tagged": "GTA 6 est sorti en novembre en version numérique et en version physique avec un code dans une boîte, au lieu d'un disque."
+        "en_tagged": "In Minneapolis, 32-year-old mother Kate Cleary said she had been <w id='w33'>holed up</w> in her house all day Wednesday since the storm started <w id='w34'>dumping</w> snow in the morning.",
+        "fr_b2_tagged": "À Minneapolis, Kate Cleary, une mère de 32 ans, a raconté qu'elle était restée <w id='w33'>terrée</w> chez elle toute la journée de mercredi, depuis que la tempête a commencé à <w id='w34'>déverser</w> de la neige dans la matinée.",
+        "fr_a2_tagged": "À Minneapolis, Kate Cleary, 32 ans, dit qu'elle est restée <w id='w33'>enfermée</w> chez elle mercredi, parce que la tempête a commencé à <w id='w34'>faire tomber</w> de la neige le matin."
       },
       {
-        "en_tagged": "Xbox boss Asha Sharma revealed in an August interview with the BBC that gamers would be able to get digital versions of many of the physical games they currently own, potentially meaning their old games can be played on future Xbox consoles without having to put a disc in a drive.",
-        "fr_b2_tagged": "La patronne de Xbox, Asha Sharma, a révélé dans une interview accordée en août à la BBC que les joueurs pourraient obtenir des versions numériques de nombreux <w id='w32'>supports physiques</w> qu'ils possèdent actuellement, ce qui signifie potentiellement que leurs anciens jeux pourront être joués sur les futures consoles Xbox sans avoir à insérer de disque dans un lecteur.",
-        "fr_a2_tagged": "La responsable de Xbox, Asha Sharma, a dit en août à la BBC que les joueurs pourront avoir des versions numériques de leurs jeux actuels sur <w id='w32'>support physique</w>, ce qui veut dire qu'on pourra peut-être jouer aux vieux jeux sur les futures consoles Xbox sans mettre de disque."
+        "en_tagged": "Even though she grew up in Minnesota, Cleary says this storm \"feels bigger than usual\".",
+        "fr_b2_tagged": "Même si elle a grandi dans le Minnesota, Cleary affirme que cette tempête « semble plus impressionnante que d'habitude ».",
+        "fr_a2_tagged": "Même si elle a grandi au Minnesota, Cleary dit que cette tempête « semble plus grande que d'habitude »."
       },
       {
-        "en_tagged": "\"I know players love physical media, and I know there's a lot of benefits in digital media, and I want to make sure people have a choice,\" Sharma said.",
-        "fr_b2_tagged": "\"Je sais que les joueurs aiment les <w id='w32'>supports physiques</w>, et je sais que le numérique présente de nombreux avantages, et je veux m'assurer que les gens ont le choix\", a déclaré Sharma.",
-        "fr_a2_tagged": "\"Je sais que les joueurs aiment le <w id='w32'>support physique</w>, et je sais qu'il y a des avantages dans le numérique, et je veux que les gens puissent choisir\", a dit Sharma."
+        "en_tagged": "The region got its first snow of the year just over a week ago, setting a new record for the latest first snowfall of the season in <w id='w35'>recorded history</w>.",
+        "fr_b2_tagged": "La région a reçu sa première neige de l'année il y a un peu plus d'une semaine, établissant un nouveau record pour la première chute de neige la plus tardive de la saison dans <w id='w35'>l'histoire des relevés</w>.",
+        "fr_a2_tagged": "La région a eu sa première neige il y a une semaine. C'est un record pour la première neige la plus tardive de <w id='w35'>l'histoire</w>."
       },
       {
-        "en_tagged": "The topic around <w id='w33'>ownership</w> over digital games and the push away from physical media has proven <w id='w34'>controversial</w>, with Sony announcing new PlayStation games will no longer be released on discs from January 2028.",
-        "fr_b2_tagged": "Le sujet de la <w id='w33'>propriété</w> des jeux numériques et l'abandon progressif des <w id='w32'>supports physiques</w> se sont révélés <w id='w34'>controversés</w>, Sony ayant annoncé que les nouveaux jeux PlayStation ne sortiraient plus sur disque à partir de janvier 2028.",
-        "fr_a2_tagged": "Le sujet de la <w id='w33'>propriété</w> des jeux numériques et le départ des <w id='w32'>supports physiques</w> sont très <w id='w34'>controversés</w>, car Sony a annoncé que les nouveaux jeux PlayStation ne seront plus sur disque à partir de janvier 2028."
+        "en_tagged": "\"So it's an abnormal year in the sense that it's been <w id='w36'>unseasonably</w> warm,\" Cleary said.",
+        "fr_b2_tagged": "« C'est donc une année anormale dans le sens où il a fait un temps <w id='w36'>anormalement chaud pour la saison</w> », a expliqué Cleary.",
+        "fr_a2_tagged": "« C'est une année bizarre parce qu'il a fait très chaud <w id='w36'>hors de saison</w> », a dit Cleary."
       },
       {
-        "en_tagged": "Have you been affected by issues covered in this story? Share your experiences.",
-        "fr_b2_tagged": "Avez-vous été affecté par les problèmes abordés dans cet article ? Partagez vos expériences.",
-        "fr_a2_tagged": "Est-ce que vous avez eu des problèmes comme dans cette histoire ? Racontez vos expériences."
+        "en_tagged": "Des Moines, Iowa resident Kate Garner, who hosts a Christmas music show on a local radio station, says the highways being closed causes \"<w id='w37'>immense chaos</w>\".",
+        "fr_b2_tagged": "Kate Garner, résidente de Des Moines dans l'Iowa et animatrice d'une émission de musique de Noël sur une station de radio locale, explique que la fermeture des autoroutes provoque un « <w id='w37'>chaos immense</w> ».",
+        "fr_a2_tagged": "Kate Garner habite à Des Moines dans l'Iowa. Elle travaille à la radio. Elle dit que la fermeture des routes cause un « <w id='w37'>grand chaos</w> »."
       }
     ],
     "expressions": [
       {
-        "en_phrase": "leave players locked out of",
-        "academic_alt": "render users unable to access",
-        "fr_phrase": "priver les joueurs d'accès à",
-        "cognate_hint": "locked out (英語) ≠ verrouillé dehors (仏語)",
-        "ja_explanation": "「（システムやサービスから）利用者を締め出す・アクセス不能にする」という意味の慣用表現。論文やレポートでは「render users unable to access」や「restrict user access to」などのフォーマルな動詞パターンに置き換えることができます。"
+        "en_phrase": "disrupt travel plans",
+        "academic_alt": "impede travel itineraries",
+        "fr_phrase": "perturber les plans de voyage",
+        "cognate_hint": "disrupt -> perturber（英語の disrupt とフランス語の perturber は共にラテン語起源で「乱す」）",
+        "ja_explanation": "「旅行計画を乱す・妨げる」の意。disrupt はアカデミックやビジネスでも供給網や予定の「混乱・中断」を表す頻出動詞です。"
       },
       {
-        "en_phrase": "Fresh off a 10 overnight shift",
-        "academic_alt": "Immediately following a ten-hour nocturnal work cycle",
-        "fr_phrase": "Frais sorti d'un travail de nuit de 10 heures",
-        "cognate_hint": "shift (英語: 交代勤務) ≈ poste / travail (仏語)",
-        "ja_explanation": "「〜（勤務など）を終えたばかりで」という口語表現。fresh off 〜 は「〜からあがったばかりで」を意味します。学術・ビジネス文章では「Immediately subsequent to...」などと表現されます。"
+        "en_phrase": "in effect",
+        "academic_alt": "currently operational",
+        "fr_phrase": "en vigueur",
+        "cognate_hint": "effect -> effet / en vigueur (英語の into force / in effect に相当)",
+        "ja_explanation": "警報や法律などが「発令中である・効力を持っている」状態を示します。"
       },
       {
-        "en_phrase": "the push away from physical media",
-        "academic_alt": "the paradigm shift away from physical formats",
-        "fr_phrase": "l'abandon progressif des supports physiques",
-        "cognate_hint": "media (英/仏ともに「メディア・媒体」)",
-        "ja_explanation": "「物理メディア（ディスク等）からの脱却の動き」を指します。push away from はある慣習や手法からの離脱を主導する動きを表すため、学術文脈では「transition away from」や「shift away from」が適しています。"
+        "en_phrase": "brace for",
+        "academic_alt": "prepare proactively for",
+        "fr_phrase": "se préparer à",
+        "cognate_hint": "brace -> 身体を固定して衝撃に備えるイメージ。フランス語では se préparer à",
+        "ja_explanation": "「（悪天候や試練などに）備える、覚悟を決める」という意味の重要句動詞。英検準1級以上の論説文で頻出します。"
       },
       {
-        "en_phrase": "proven controversial",
-        "academic_alt": "remains a subject of significant debate",
-        "fr_phrase": "s'avérer controversé",
-        "cognate_hint": "controversial (英語) ≈ controversé(e) (仏語：形容詞の性数一致に注意)",
-        "ja_explanation": "「議論を呼んでいる／物議を醸していることが判明した」という意味。prove + 形容詞の構文です。フランス語の s'avérer（〜であることが判明する）は動詞の原形・過去分詞ともにニュース記事で多用されます。"
+        "en_phrase": "plan ahead",
+        "academic_alt": "make prior arrangements",
+        "fr_phrase": "planifier à l'avance",
+        "cognate_hint": "plan -> planifier (英語の plan と同根のラテン語 planum 起源)",
+        "ja_explanation": "「事前に計画を立てる」という意味の表現。学術的な文章では make advance preparations などと言い換えられます。"
       }
     ],
     "slash_reading": [
       {
-        "fr_original": "Une panne majeure a empêché les joueurs de se connecter à leur compte Xbox.",
-        "en_meaning": "A major outage prevented players from logging into their Xbox account.",
-        "ja_meaning": "大規模な障害により、プレイヤーがXboxアカウントにログインできなくなりました。",
+        "fr_original": "De tempêtes violentes balayent le centre des États-Unis et perturbent les voyages de Noël.",
+        "en_meaning": "Severe storms are sweeping across the central US and disrupting Christmas travel.",
+        "ja_meaning": "激しい暴風雨がアメリカ中部を吹き荒れ、クリスマス旅行を混乱させています。",
         "chunks": [
           {
             "role": "S",
-            "text": "Une panne majeure",
-            "note": "主語：大規模な障害（panneは女性名詞）"
+            "text": "De tempêtes violentes",
+            "note": "主語：激しい暴風雨が"
           },
           {
             "role": "V",
-            "text": "a empêché",
-            "note": "動詞：〜を妨げた（助動詞avoir + 過去分詞empêchéの複合過去）"
+            "text": "balayent",
+            "note": "動詞1：吹き荒れており"
           },
           {
             "role": "O",
-            "text": "les joueurs",
-            "note": "直接目的語：プレイヤーたちを"
+            "text": "le centre des États-Unis",
+            "note": "目的語：アメリカ中部を"
           },
           {
-            "role": "M",
-            "text": "de se connecter à leur compte Xbox",
-            "note": "修飾語（前置詞句）：自身のXboxアカウントへログインすることから（empêcher A de V で「AがVするのを防ぐ」）"
+            "role": "V",
+            "text": "et perturbent",
+            "note": "動詞2：そして〜を乱している"
+          },
+          {
+            "role": "O",
+            "text": "les voyages de Noël",
+            "note": "目的語：クリスマスの旅行を"
           }
         ],
         "verbs": [
           {
-            "word": "a empêché",
-            "lemma": "empêcher",
-            "tense": "複合過去 (Passé composé)",
-            "meaning": "妨げた、〜できないようにした"
+            "word": "balayent",
+            "lemma": "balayer",
+            "tense": "直説法現在",
+            "meaning": "吹き荒れる・掃く"
           },
           {
-            "word": "se connecter",
-            "lemma": "se connecter",
-            "tense": "不定詞 (Infinitif)",
-            "meaning": "接続する、ログインする"
+            "word": "perturbent",
+            "lemma": "perturber",
+            "tense": "直説法現在",
+            "meaning": "混乱させる・乱す"
           }
         ]
       },
       {
-        "fr_original": "Les services en ligne sont maintenant rétablis après cette interruption.",
-        "en_meaning": "Online services are now restored after this disruption.",
-        "ja_meaning": "オンラインサービスはこの中断の後、現在は復旧しています。",
+        "fr_original": "Les compagnies aériennes annulent des milliers de vols en raison du mauvais temps.",
+        "en_meaning": "Airlines are cancelling thousands of flights due to bad weather.",
+        "ja_meaning": "航空会社は悪天候のため何千もの便をキャンセルしています。",
         "chunks": [
           {
             "role": "S",
-            "text": "Les services en ligne",
-            "note": "主語：オンラインサービス（男性複数名詞）"
+            "text": "Les compagnies aériennes",
+            "note": "主語：航空会社は"
           },
           {
             "role": "V",
-            "text": "sont rétablis",
-            "note": "動詞：復旧されている（être + 過去分詞rétablisの受動態・主語に合わせて複数形のsが付く）"
+            "text": "annulent",
+            "note": "動詞：取り消している"
+          },
+          {
+            "role": "O",
+            "text": "des milliers de vols",
+            "note": "目的語：何千もの便を"
           },
           {
             "role": "M",
-            "text": "maintenant",
-            "note": "修飾語（副詞）：今、現在は"
-          },
-          {
-            "role": "M",
-            "text": "après cette interruption",
-            "note": "修飾語（前置詞句）：この中断の後に"
+            "text": "en raison du mauvais temps",
+            "note": "修飾語：悪天候のために"
           }
         ],
         "verbs": [
           {
-            "word": "sont rétablis",
-            "lemma": "rétablir",
-            "tense": "現在受動態 (Présent passif)",
-            "meaning": "復旧される、回復する"
+            "word": "annulent",
+            "lemma": "annuler",
+            "tense": "直説法現在",
+            "meaning": "キャンセルする・取り消す"
           }
         ]
       }
     ],
     "travel_apps": [
       {
-        "from_news_fr": "panne",
-        "from_news_ja": "故障、障害、停電",
-        "situation": "フランスの駅で電車が運転見合わせ・遅延になっている時",
-        "travel_fr": "Excusez-moi, est-ce qu'il y a une panne de train ?",
-        "travel_ja": "すみません、電車の故障（トラブル）ですか？",
-        "tip": "「panne（パンヌ）」は旅行中に遭遇するあらゆる「機械の故障・システム障害・停電」に使える超重要単語です。Panne de Wi-Fi（Wi-Fi障害）や Panne d'électricité（停電）などにも応用できます。"
+        "from_news_fr": "annuler un vol",
+        "from_news_ja": "フライトをキャンセルする",
+        "situation": "空港や駅の窓口で変更・返金を依頼するとき",
+        "travel_fr": "Est-ce que je peux annuler ou modifier mon billet ?",
+        "travel_ja": "チケットのキャンセルや変更は可能ですか？",
+        "tip": "annuler（キャンセルする）と modifier（変更する）は旅行中の手続きでセットでよく使われます。"
       },
       {
-        "from_news_fr": "service",
-        "from_news_ja": "サービス、提供",
-        "situation": "パリのカフェやレストランで会計をする時",
-        "travel_fr": "Est-ce que le service est compris ?",
-        "travel_ja": "サービス料（チップ）は含まれていますか？",
-        "tip": "フランスの飲食店では「service compris（サービス料込み）」とメニューの隅に書かれていることが一般的ですが、レシートや会計時に確認したい場合にこのフレーズが役立ちます。"
+        "from_news_fr": "le mauvais temps",
+        "from_news_ja": "悪天候",
+        "situation": "悪天候時に施設が開いているかフロントで尋ねるとき",
+        "travel_fr": "Le musée est-il ouvert malgré le mauvais temps ?",
+        "travel_ja": "悪天候ですが、美術館は開館していますか？",
+        "tip": "malgré（〜にもかかわらず）を使うと、旅行時のトラブル時にも丁寧かつ的確に状況を質問できます。"
       }
     ],
     "quiz": {
       "q1": {
-        "question": "The unexpected server crash left thousands of remote workers _____ out of their corporate network.",
+        "question": "Travelers are strongly advised to _____ ahead to minimize the risk of holiday travel delays.",
         "options": [
-          "locked",
-          "pushed",
-          "turned",
-          "backed"
+          "plan",
+          "look",
+          "stay",
+          "turn"
         ],
         "answer": 0,
-        "explanation": "「leave someone locked out of ~」で「（システムやネットワークから）人を締め出す／アクセス不能にする」という意味になります。"
+        "explanation": "「plan ahead」で「あらかじめ計画を立てる」という意味のイディオムになります。"
       },
       "q2": {
-        "question": "ニュース記事にも登場したフランス語の単語「panne」の意味として、観光時にも最も役立つ日本語訳はどれですか？",
+        "question": "フランス語の動詞「annuler」の意味として最も適切なものはどれですか？",
         "options": [
-          "予約キャンセル",
-          "故障・システム障害",
-          "特別割引",
-          "手荷物預かり所"
+          "予約する",
+          "出発する",
+          "取り消す・キャンセルする",
+          "遅延する"
         ],
-        "answer": 1,
-        "explanation": "「panne（パンヌ）」は機械の故障や停電、システムの障害を意味する女性名詞です。"
+        "answer": 2,
+        "explanation": "annuler は英語の cancel や annul に相当し、「取り消す・キャンセルする」を意味します。"
       },
       "q3": {
-        "prompt": "「デジタル配信への移行と物理メディアの衰退」というテーマについて、消費者の権利やアクセス可能性に触れながら英作文（1文）を作成してください。",
-        "model_answer": "The accelerated transition toward cloud-based digital distribution poses significant challenges regarding long-term consumer ownership and the perpetual accessibility of purchased media.",
-        "notes": "accelerated transition（加速する移行）、cloud-based digital distribution（クラウド基盤のデジタル配信）、perpetual accessibility（永続的なアクセス可能性）といった英検1級・学術論文レベルの語彙を盛り込んでいます。"
+        "prompt": "悪天候が交通網や旅行計画に及ぼす影響について、学術的・フォーマルな英語で1文記述してください。",
+        "model_answer": "Severe meteorological conditions frequently impede regional transportation networks, compelling travelers to revise their itineraries well in advance.",
+        "notes": "meteorological conditions（気象条件）、impede（阻害する）、compel O to V（OにVすることを余儀なくさせる）、revise itineraries（旅程を変更する）といった学術論文調の語彙・構文を活用しています。"
       }
     }
   }
