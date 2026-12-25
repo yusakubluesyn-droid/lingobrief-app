@@ -1,410 +1,374 @@
 {
-  "date": "2026-12-24",
-  "category": "Environment",
-  "source": "BBC Science & Environment",
-  "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-25",
+  "category": "Military & Geopolitics",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
   "lesson": {
-    "title_en": "Severe weather sweeps across US on busiest travel day before Christmas",
-    "title_fr": "Des intempéries balayent les États-Unis lors de la journée de voyage la plus chargée avant Noël",
+    "title_en": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+    "title_fr": "Trump affirme que Rubio parle « beaucoup » à Cuba et qualifie l'île d'« État défaillant »",
     "vocab": {
       "w1": {
-        "en": "sweeping across",
-        "fr": "balayer",
-        "pos": "動詞句",
-        "lemma": "balayer",
-        "cognate": "なし",
-        "ja": "〜を猛威を振るって通過する",
-        "note": "広範囲にわたって急速に移動・影響を及ぼす様子を表します。"
+        "en": "regime change",
+        "fr": "changement de régime",
+        "pos": "名詞（句）",
+        "lemma": "changement de régime",
+        "cognate": "英語 regime change と同一の構成（régime + changement）。",
+        "ja": "政権交代、体制転換",
+        "note": "政治学や外交報道でよく用いられるフォーマルな言語表現です。"
       },
       "w2": {
-        "en": "disrupting",
-        "fr": "perturber",
-        "pos": "動詞（現在分詞）",
-        "lemma": "perturber",
-        "cognate": "perturber",
-        "ja": "〜を混乱させる、乱す",
-        "note": "交通機関や予定などの正常な運行を妨げる文脈でよく使われます。"
+        "en": "ramps up",
+        "fr": "intensifie",
+        "pos": "動詞",
+        "lemma": "intensifier",
+        "cognate": "英語 intense / intensify と同語源。",
+        "ja": "（圧力・活動などを）強化する、急増させる",
+        "note": "句動詞 ramp up に相当する仏語として intensifier や accroître が使われます。"
       },
       "w3": {
-        "en": "Blizzard warnings",
-        "fr": "alertes au blizzard",
-        "pos": "名詞句",
-        "lemma": "alerte au blizzard",
-        "cognate": "alert",
-        "ja": "暴風雪警報",
-        "note": "blizzard は猛吹雪、warning はフランス語で alerte に対応します。"
+        "en": "failed nation",
+        "fr": "État failli",
+        "pos": "名詞（句）",
+        "lemma": "État failli",
+        "cognate": "英語 fail (faillir) と同語源の過去分詞 failli。",
+        "ja": "破綻国家、機能不全国家",
+        "note": "「failed state」の標準的な仏訳は « État failli » です。"
       },
       "w4": {
-        "en": "flash flooding",
-        "fr": "inondations éclair",
-        "pos": "名詞句",
-        "lemma": "inondation éclair",
-        "cognate": "inondation",
-        "ja": "鉄砲水、急激な増水",
-        "note": "flash（一瞬の・急激な）＋ flooding（増水・洪水）の組み合わせです。"
+        "en": "diplomat",
+        "fr": "diplomate",
+        "pos": "名詞",
+        "lemma": "diplomate",
+        "cognate": "英語 diplomat と同形同義のコグネイト（ギリシャ語 diplōma 由来）。",
+        "ja": "外交官",
+        "note": "フランス語では名詞だけでなく「外交的な、駆け引き上手な」という形容詞としても使われます。"
       },
       "w5": {
-        "en": "hazardous conditions",
-        "fr": "conditions dangereuses",
-        "pos": "名詞句",
-        "lemma": "condition dangereuse",
-        "cognate": "condition",
-        "ja": "危険な状況・状態",
-        "note": "hazardous は danger よりも環境や道路状況の危険性に用いられやすい形容詞です。"
+        "en": "attitude",
+        "fr": "attitude",
+        "pos": "名詞（女性形）",
+        "lemma": "attitude",
+        "cognate": "英語 attitude と完全同形のコグネイト（ラテン語 aptitudo 由来）。",
+        "ja": "態度、姿勢",
+        "note": "英語と仏語で綴りが完全一致する単語です。"
       },
       "w6": {
-        "en": "braced for",
-        "fr": "se préparer à",
-        "pos": "動詞句（受動態）",
-        "lemma": "se préparer",
-        "cognate": "brace",
-        "ja": "〜に備えている、身構えている",
-        "note": "be braced for は悪天候や衝撃などに備えて準備するニュアンスを持ちます。"
+        "en": "amphibious",
+        "fr": "amphibie",
+        "pos": "形容詞",
+        "lemma": "amphibie",
+        "cognate": "英語 amphibious と同語源（ギリシャ語 amphi+bios 由来）。",
+        "ja": "水陸両用の、両生類の",
+        "note": "軍事用語の「水陸両用作戦（opérations amphibies）」などでよく使われます。"
       },
       "w7": {
-        "en": "declared a state of emergency",
-        "fr": "déclaré l'état d'urgence",
-        "pos": "動詞句",
-        "lemma": "déclarer",
-        "cognate": "déclarer / urgence",
-        "ja": "緊急事態宣言を発令した",
-        "note": "災害や重大事故の際に行政・公的機関が発する公式表現です。"
+        "en": "exercises",
+        "fr": "exercices",
+        "pos": "名詞（男性形・複数）",
+        "lemma": "exercice",
+        "cognate": "英語 exercise と同語源（ラテン語 exercitium 由来）。",
+        "ja": "演習、訓練、練習",
+        "note": "軍事・治安文脈での「軍事演習」を指します。"
       },
       "w8": {
-        "en": "scheduled",
-        "fr": "prévoir",
-        "pos": "動詞（過去分詞）",
-        "lemma": "prévoir",
-        "cognate": "schedule",
-        "ja": "予定されている",
-        "note": "名詞の後に過去分詞として修飾接続する用法です。"
+        "en": "threat",
+        "fr": "menace",
+        "pos": "名詞（女性形）",
+        "lemma": "menace",
+        "cognate": "英語の借用語 menace（脅威）と同語源（ラテン語 minacia 由来）。",
+        "ja": "脅威",
+        "note": "動詞形は menacer（脅かす）。"
       },
       "w9": {
-        "en": "leading cause",
-        "fr": "cause principale",
-        "pos": "名詞句",
-        "lemma": "cause principale",
-        "cognate": "cause",
-        "ja": "主な原因、最大の要因",
-        "note": "leading は「首位の、主要な」を意味し、フランス語では principale が相当します。"
+        "en": "dialogue",
+        "fr": "dialogue",
+        "pos": "名詞（男性形）",
+        "lemma": "dialogue",
+        "cognate": "英語 dialogue と完全同形のコグネイト。",
+        "ja": "対話",
+        "note": "外交交渉において « être ouvert au dialogue »（対話に前向きである）のように頻出します。"
       },
       "w10": {
-        "en": "urged",
-        "fr": "inciter",
-        "pos": "動詞（過去形）",
-        "lemma": "inciter",
-        "cognate": "urgente",
-        "ja": "強く促した、要請した",
-        "note": "urge + 人 + to do で「人に対して〜するよう強く要請する」という意味になります。"
+        "en": "blockade",
+        "fr": "blocus",
+        "pos": "名詞（男性形）",
+        "lemma": "blocus",
+        "cognate": "英語 block / blockade と同根（ゲルマン系由来）。",
+        "ja": "封鎖、経済封鎖",
+        "note": "« blocus pétrolier »（燃料封鎖）や « blocus économique »（経済封鎖）の形で用いられます。"
       },
       "w30": {
-        "en": "plan ahead",
-        "fr": "anticiper",
-        "pos": "動詞句",
-        "lemma": "anticiper",
-        "cognate": "英語の anticipate と同語根",
-        "ja": "前もって計画を立てる、事前に準備する",
-        "note": "planifier à l'avance とも表現されます。文脈に合わせて「見越して動く」の意味でも使われます。"
+        "en": "threat",
+        "fr": "menace",
+        "pos": "名詞",
+        "lemma": "menace",
+        "cognate": "なし",
+        "ja": "脅威、恐れ",
+        "note": "フランス語の menace は女性名詞 (une menace) です。"
       },
       "w31": {
-        "en": "personnel",
-        "fr": "personnel",
-        "pos": "名詞",
-        "lemma": "personnel",
-        "cognate": "英・仏同型（personnel）",
-        "ja": "職員、人員",
-        "note": "フランス語でも集合名詞（男性名詞）として組織の「職員全体」を指します。"
+        "en": "regime change",
+        "fr": "changement de régime",
+        "pos": "名詞句",
+        "lemma": "changement de régime",
+        "cognate": "レジーム・チェンジ",
+        "ja": "政権交代、体制変革",
+        "note": "政治・国際情勢のニュースで非常によく使われる表現です。"
       },
       "w32": {
-        "en": "sweeping across",
-        "fr": "balayer",
-        "pos": "動詞句",
-        "lemma": "balayer",
-        "cognate": "語根的同源語なし（英語 sweep / 仏 balayer）",
-        "ja": "〜を席巻する、猛威を振るって通過する",
-        "note": "元々は「ほうきで掃除する」の意味ですが、嵐や大雪などが広範囲を襲う様子にもよく使われます。"
+        "en": "objective",
+        "fr": "objectif",
+        "pos": "名詞",
+        "lemma": "objectif",
+        "cognate": "オブジェクティブ",
+        "ja": "目的、目標",
+        "note": "英語の objective と同語源の単語で、フランス語では男性名詞 (un objectif) です。"
       },
       "w33": {
-        "en": "holed up",
-        "fr": "terré(e)",
-        "pos": "形容詞句・過去分詞",
-        "lemma": "terrer",
-        "cognate": "語根 terra（地、穴）に由来",
-        "ja": "（家に）閉じこもって、潜んで",
-        "note": "se terrer（穴や家に身を隠す）の過去分詞。英語の hole up（穴にこもる）に対応します。"
+        "en": "weakened state",
+        "fr": "état affaibli",
+        "pos": "名詞句",
+        "lemma": "état affaibli",
+        "cognate": "なし",
+        "ja": "弱体化した状態",
+        "note": "affaibli は動詞 affaiblir（弱める）の過去分詞が形容詞化したものです。"
       },
       "w34": {
-        "en": "dumping",
-        "fr": "déverser",
-        "pos": "動詞",
-        "lemma": "déverser",
-        "cognate": "語根 verser（注ぐ・流す）",
-        "ja": "（雪などを）大量に降らせる、ぶちまける",
-        "note": "déverser de la neige で「ドカ雪を降らせる」という意味合いになります。"
+        "en": "taken over",
+        "fr": "pris le contrôle",
+        "pos": "動詞句",
+        "lemma": "prendre le contrôle",
+        "cognate": "コントロール",
+        "ja": "接収した、実権を握った",
+        "note": "take over（乗っ取る・支配する）は仏語で prendre le contrôle (de) と訳されるのが一般的です。"
       },
       "w35": {
-        "en": "recorded history",
-        "fr": "l'histoire des relevés",
-        "pos": "名詞句",
-        "lemma": "histoire",
-        "cognate": "histoire (history)",
-        "ja": "観測史上、記録に残る歴史",
-        "note": "気象データなどの「観測史上」は l'histoire des relevés (météorologiques) と表現するのが自然です。"
+        "en": "launching",
+        "fr": "lancement",
+        "pos": "名詞",
+        "lemma": "lancement",
+        "cognate": "ローンチ",
+        "ja": "（作戦などの）開始、着手",
+        "note": "英語 launch と仏語 lancer / lancement は同語源です。"
       },
       "w36": {
-        "en": "unseasonably",
-        "fr": "anormalement chaud pour la saison",
-        "pos": "副詞句",
-        "lemma": "saison",
-        "cognate": "saison (season)",
-        "ja": "季節外れに",
-        "note": "hors de saison や pour la saison などのフレーズを使って「この時期としては不自然に」を表します。"
+        "en": "mounting pressure",
+        "fr": "pression croissante",
+        "pos": "名詞句",
+        "lemma": "pression croissante",
+        "cognate": "プレッシャー",
+        "ja": "高まる圧力、増大する負担",
+        "note": "croissante は動詞 croître（増大する）の現在分詞に由来する形容詞です。"
       },
       "w37": {
-        "en": "immense chaos",
-        "fr": "chaos immense",
+        "en": "blackouts",
+        "fr": "pannes de courant",
         "pos": "名詞句",
-        "lemma": "chaos",
-        "cognate": "chaos (chaos), immense (immense)",
-        "ja": "大混乱、莫大な混乱",
-        "note": "immense はフランス語でも「非常に巨大な、莫大な」を意味し、通常は名詞の後ろに置かれます。"
+        "lemma": "panne de courant",
+        "cognate": "ブラックアウト",
+        "ja": "停電",
+        "note": "大規模な停電は une panne de courant や une coupure d'électricité と表現します。"
       }
     },
     "paragraphs": [
       {
-        "en_tagged": "Severe storms are <w id='w1'>sweeping across</w> parts of the US, <w id='w2'>disrupting</w> Christmas travel plans for millions of Americans, with Wednesday expected to be among the busiest travel days of the year.",
-        "fr_b2_tagged": "De violentes tempêtes <w id='w1'>balayent une partie</w> des États-Unis, <w id='w2'>perturbant</w> les projets de voyage de Noël de millions d'Américains, alors que le mercredi devrait être l'un des jours de déplacement les plus chargés de l'année.",
-        "fr_a2_tagged": "De fortes tempêtes <w id='w1'>traversent</w> des régions des États-Unis et <w id='w2'>perturbent</w> les voyages de Noël de millions d'Américains. Le mercredi doit être un jour très chargé."
+        "en_tagged": "US president does not rule out seeking <w id='w1'>regime change</w> during remarks on Christmas Eve.",
+        "fr_b2_tagged": "Le président américain n'exclut pas d'envisager un <w id='w1'>changement de régime</w> lors de déclarations faites la veille de Noël.",
+        "fr_a2_tagged": "Le président des États-Unis n'exclut pas un <w id='w1'>changement de régime</w> pendant ses propos le soir de Noël."
       },
       {
-        "en_tagged": "<w id='w3'>Blizzard warnings</w> are in effect across large parts of the central US, while the south faces the threat of <w id='w4'>flash flooding</w> and tornadoes. Heavy snow is hitting Minnesota and Iowa, where <w id='w5'>hazardous conditions</w> have forced the closure of some highways.",
-        "fr_b2_tagged": "Des <w id='w3'>alertes au blizzard</w> sont en vigueur dans une grande partie du centre des États-Unis, tandis que le Sud est menacé par des <w id='w4'>inondations éclair</w> et des tornades. D'abondantes chutes de neige touchent le Minnesota et l'Iowa, où des <w id='w5'>conditions dangereuses</w> ont contraint à la fermeture de certaines autoroutes.",
-        "fr_a2_tagged": "Des <w id='w3'>alertes au blizzard</w> sont données dans le centre des États-Unis, et le Sud a peur des <w id='w4'>inondations soudaines</w> et des tornades. Il neige beaucoup au Minnesota et en Iowa, où des <w id='w5'>conditions dangereuses</w> ont fermé des routes."
+        "en_tagged": "US President Donald Trump has said his secretary of state, Marco Rubio, has been speaking to Cuba “a lot”, as Washington <w id='w2'>ramps up</w> pressure on Havana and pushes for its government to leave power.",
+        "fr_b2_tagged": "Le président américain Donald Trump a déclaré que son secrétaire d'État, Marco Rubio, avait « beaucoup » parlé avec Cuba, alors que Washington <w id='w2'>intensifie</w> la pression sur La Havane et incite son gouvernement à quitter le pouvoir.",
+        "fr_a2_tagged": "Le président Donald Trump a dit que Marco Rubio parle « beaucoup » avec Cuba, pendant que Washington <w id='w2'>intensifie</w> la pression sur La Havane pour faire partir son gouvernement."
       },
       {
-        "en_tagged": "The East Coast is <w id='w6'>braced for</w> strong winds and heavy rain. New Jersey's governor has <w id='w7'>declared a state of emergency</w> beginning 22:00 local time (03:00GMT).",
-        "fr_b2_tagged": "La côte Est <w id='w6'>se prépare à</w> affronter des vents violents et de fortes pluies. Le gouverneur du New Jersey a <w id='w7'>déclaré l'état d'urgence</w> à partir de 22 h 00 heure locale (03 h 00 GMT).",
-        "fr_a2_tagged": "La côte Est <w id='w6'>s'attend à</w> avoir de grands vents et beaucoup de pluie. Le gouverneur du New Jersey a <w id='w7'>déclaré l'état d'urgence</w> à 22 h 00 heure locale (03 h 00 GMT)."
+        "en_tagged": "Trump did not rule out regime change and called Cuba a “<w id='w3'>failed nation</w>” in a “very weakened state” while speaking to reporters on Christmas Eve at his Mar-a-Lago estate in Florida.",
+        "fr_b2_tagged": "Trump n'a pas exclu un changement de régime et a qualifié Cuba d'« <w id='w3'>État failli</w> » dans un « état très affaibli », s'adressant aux journalistes la veille de Noël dans sa propriété de Mar-a-Lago en Floride.",
+        "fr_a2_tagged": "Trump n'a pas exclu ce changement et a appelé Cuba une « <w id='w3'>nation défaillante</w> » très faible, lorsqu'il a parlé aux journalistes le soir de Noël en Floride."
       },
       {
-        "en_tagged": "More than 7,000 flights have been cancelled or delayed, according to flight tracking site FlightAware.",
-        "fr_b2_tagged": "Plus de 7 000 vols ont été annulés ou retardés, selon le site de suivi des vols FlightAware.",
-        "fr_a2_tagged": "Plus de 7 000 vols sont annulés ou en retard, selon le site FlightAware."
+        "en_tagged": "“We talked to Cuba, and Marco has been speaking to Cuba a lot,” Trump said, referring to Washington’s top <w id='w4'>diplomat</w>, who is Cuban American, adding: “He speaks the language, and he speaks the language in two ways: both the language and <w id='w5'>attitude</w>.”",
+        "fr_b2_tagged": "« Nous avons parlé à Cuba, et Marco a beaucoup parlé à Cuba », a dit Trump, évoquant le chef de la diplomatie de Washington, d'origine cubano-américaine, avant d'ajouter : « Il parle la langue, et il la parle de deux manières : la langue elle-même et l'<w id='w5'>attitude</w>. »",
+        "fr_a2_tagged": "« Nous avons parlé avec Cuba, et Marco parle beaucoup à Cuba », a dit Trump sur le chef <w id='w4'>diplomate</w> américain. Il a ajouté : « Il parle la langue et il a la bonne <w id='w5'>attitude</w>. »"
       },
       {
-        "en_tagged": "Travelers make their way through Boston Logan International Airport during the holiday travel rush on 23 December",
-        "fr_b2_tagged": "Les voyageurs se frayent un chemin à travers l'aéroport international Logan de Boston pendant la ruée des départs en vacances le 23 décembre",
-        "fr_a2_tagged": "Les voyageurs passent par l'aéroport international de Boston pendant les départs en vacances le 23 décembre"
+        "en_tagged": "Fears of possible US military action against Cuba have grown in recent days after the US Southern Command said its troops would be conducting a series of maritime and <w id='w6'>amphibious</w> training <w id='w7'>exercises</w> in the Caribbean, including near Cuba and the US naval base at Guantanamo Bay.",
+        "fr_b2_tagged": "Les craintes d'une possible action militaire américaine contre Cuba se sont accrues ces derniers jours, après que le Commandement Sud des États-Unis a annoncé que ses troupes mèneraient une série d'<w id='w7'>exercices</w> d'entraînement maritimes et <w id='w6'>amphibies</w> dans les Caraïbes, notamment près de Cuba et de la base navale américaine de Guantánamo.",
+        "fr_a2_tagged": "La peur d'une action militaire américaine a grandi. Le Commandement Sud a dit que ses soldats feraient des <w id='w7'>exercices</w> maritimes et <w id='w6'>amphibies</w> dans les Caraïbes et près de Guantánamo."
       },
       {
-        "en_tagged": "Several airlines, including American, Southwest, Delta, and JetBlue are offering many passengers the option to change or cancel their flights.",
-        "fr_b2_tagged": "Plusieurs compagnies aériennes, dont American, Southwest, Delta et JetBlue, offrent à de nombreux passagers la possibilité de modifier ou d'annuler leurs vols.",
-        "fr_a2_tagged": "Plusieurs compagnies aériennes, comme American, Southwest, Delta et JetBlue, proposent d'aider les passagers à changer ou annuler leurs vols."
+        "en_tagged": "In an interview with Al Jazeera , Havana’s top diplomat in Washington, Lianys Torres Rivera, said Cuba was “not a <w id='w8'>threat</w>” to the US and remained open to <w id='w9'>dialogue</w> despite Washington’s ongoing sanctions and fuel <w id='w10'>blockade</w> against the Caribbean island.",
+        "fr_b2_tagged": "Dans un entretien accordé à Al Jazeera, la principale diplomate de La Havane à Washington, Lianys Torres Rivera, a affirmé que Cuba n'était pas une « <w id='w8'>menace</w> » pour les États-Unis et restait ouverte au <w id='w9'>dialogue</w> malgré les sanctions continues et le <w id='w10'>blocus</w> sur les carburants imposés par Washington.",
+        "fr_a2_tagged": "Dans une interview pour Al Jazeera, la diplomate de Cuba a dit que Cuba n'est pas une <w id='w8'>menace</w> pour les États-Unis. Cuba veut le <w id='w9'>dialogue</w> malgré les sanctions et le <w id='w10'>blocus</w> sur le pétrole."
       },
       {
-        "en_tagged": "The Federal Aviation Administration (FAA) said last week there would be more than 305,000 flights <w id='w8'>scheduled</w> between 21-27 December - and Wednesday was expected to be the busiest with 49,297 flights.",
-        "fr_b2_tagged": "La Federal Aviation Administration (FAA) a déclaré la semaine dernière que plus de 305 000 vols étaient <w id='w8'>programmés</w> entre le 21 et le 27 décembre, le mercredi devant être la journée la plus chargée avec 49 297 vols.",
-        "fr_a2_tagged": "La FAA a dit la semaine dernière qu'il y aurait plus de 305 000 vols <w id='w8'>prévus</w> entre le 21 et le 27 décembre. Le mercredi sera le jour le plus chargé."
+        "en_tagged": "“We don’t want [Cuba] to have weapons. We don’t want them to have a military where there’s any <w id='w30'>threat</w>, even a small threat to the United States,” Trump said.",
+        "fr_b2_tagged": "« Nous ne voulons pas que [Cuba] ait des armes. Nous ne voulons pas qu'ils aient une armée constituant une quelconque <w id='w30'>menace</w>, même minime, pour les États-Unis », a déclaré Trump.",
+        "fr_a2_tagged": "« Nous ne voulons pas que Cuba ait des armes. Nous ne voulons pas d'une armée qui soit une <w id='w30'>menace</w> pour les États-Unis », a dit Trump."
       },
       {
-        "en_tagged": "The FAA warned bad weather was likely to be the \"<w id='w9'>leading cause</w> of flight delays\" - and it <w id='w10'>urged</w> passengers to check their flight status before heading to the airport.",
-        "fr_b2_tagged": "La FAA a prévenu que la mauvaise météo serait probablement la \"<w id='w9'>cause principale</w> des retards de vol\", et elle a <w id='w10'>incité</w> les passagers à vérifier le statut de leur vol avant de se rendre à l'aéroport.",
-        "fr_a2_tagged": "La FAA a dit que le mauvais temps serait la \"<w id='w9'>cause principale</w> des retards\". Elle a <w id='w10'>demandé aux</w> passagers de vérifier leur vol avant de partir."
+        "en_tagged": "When asked whether <w id='w31'>regime change</w> was the <w id='w32'>objective</w>, the US president replied: “We’ll see what happens.”",
+        "fr_b2_tagged": "Lorsqu'on lui a demandé si un <w id='w31'>changement de régime</w> était l'<w id='w32'>objectif</w>, le président américain a répondu : « Nous verrons ce qui se passera. »",
+        "fr_a2_tagged": "Quand on a demandé si le <w id='w31'>changement de régime</w> était l'<w id='w32'>objectif</w>, le président a répondu : « On verra bien. »"
       },
       {
-        "en_tagged": "\"Travelers should do their part and <w id='w30'>plan ahead</w>, be patient and treat fellow passengers and airport <w id='w31'>personnel</w> with respect,\" Transport Secretary Sean Duffy said.",
-        "fr_b2_tagged": "« Les voyageurs doivent y mettre du leur et <w id='w30'>anticiper</w>, faire preuve de patience et traiter les autres passagers ainsi que le <w id='w31'>personnel</w> aéroportuaire avec respect », a déclaré le secrétaire aux Transports, Sean Duffy.",
-        "fr_a2_tagged": "« Les voyageurs doivent <w id='w30'>préparer leur voyage à l'avance</w>, être patients et respecter les autres passagers et le <w id='w31'>personnel</w> de l'aéroport », a dit Sean Duffy."
+        "en_tagged": "“We have Cuba in a very <w id='w33'>weakened state</w>. We’ve <w id='w34'>taken over</w> Venezuela. Venezuela used to support Cuba. They don’t support them anymore,” he added.",
+        "fr_b2_tagged": "« Cuba est dans un <w id='w33'>état très affaibli</w>. Nous avons <w id='w34'>pris le contrôle du</w> Venezuela. Le Venezuela soutenait Cuba autrefois. Ils ne les soutiennent plus », a-t-il ajouté.",
+        "fr_a2_tagged": "« Cuba est très faible (<w id='w33'>état affaibli</w>). Nous avons <w id='w34'>pris le contrôle du</w> Venezuela. Avant, le Venezuela aidait Cuba. Maintenant, c'est fini », a-t-il ajouté."
       },
       {
-        "en_tagged": "Heavy snow is <w id='w32'>sweeping across</w> parts of Minnesota, Wisconsin, Iowa, Nebraska and western upstate New York.",
-        "fr_b2_tagged": "De fortes chutes de neige sont en train de <w id='w32'>balayer</w> plusieurs régions du Minnesota, du Wisconsin, de l'Iowa, du Nebraska et de l'ouest de l'État de New York.",
-        "fr_a2_tagged": "Beaucoup de neige <w id='w32'>tombe sur</w> le Minnesota, le Wisconsin, l'Iowa, le Nebraska et le nord de l'État de New York."
+        "en_tagged": "Earlier on Thursday, Trump told US broadcaster NBC that he would decide in the “next couple of weeks” whether <w id='w35'>launching</w> military operations against Cuba was necessary.",
+        "fr_b2_tagged": "Plus tôt jeudi, Trump a déclaré au diffuseur américain NBC qu'il déciderait au cours des « prochaines semaines » si le <w id='w35'>lancement</w> d'opérations militaires contre Cuba était nécessaire.",
+        "fr_a2_tagged": "Plus tôt jeudi, Trump a dit à la chaîne NBC qu'il déciderait bientôt si <w id='w35'>lancer</w> des opérations militaires contre Cuba était nécessaire."
       },
       {
-        "en_tagged": "In Minneapolis, 32-year-old mother Kate Cleary said she had been <w id='w33'>holed up</w> in her house all day Wednesday since the storm started <w id='w34'>dumping</w> snow in the morning.",
-        "fr_b2_tagged": "À Minneapolis, Kate Cleary, une mère de 32 ans, a raconté qu'elle était restée <w id='w33'>terrée</w> chez elle toute la journée de mercredi, depuis que la tempête a commencé à <w id='w34'>déverser</w> de la neige dans la matinée.",
-        "fr_a2_tagged": "À Minneapolis, Kate Cleary, 32 ans, dit qu'elle est restée <w id='w33'>enfermée</w> chez elle mercredi, parce que la tempête a commencé à <w id='w34'>faire tomber</w> de la neige le matin."
-      },
-      {
-        "en_tagged": "Even though she grew up in Minnesota, Cleary says this storm \"feels bigger than usual\".",
-        "fr_b2_tagged": "Même si elle a grandi dans le Minnesota, Cleary affirme que cette tempête « semble plus impressionnante que d'habitude ».",
-        "fr_a2_tagged": "Même si elle a grandi au Minnesota, Cleary dit que cette tempête « semble plus grande que d'habitude »."
-      },
-      {
-        "en_tagged": "The region got its first snow of the year just over a week ago, setting a new record for the latest first snowfall of the season in <w id='w35'>recorded history</w>.",
-        "fr_b2_tagged": "La région a reçu sa première neige de l'année il y a un peu plus d'une semaine, établissant un nouveau record pour la première chute de neige la plus tardive de la saison dans <w id='w35'>l'histoire des relevés</w>.",
-        "fr_a2_tagged": "La région a eu sa première neige il y a une semaine. C'est un record pour la première neige la plus tardive de <w id='w35'>l'histoire</w>."
-      },
-      {
-        "en_tagged": "\"So it's an abnormal year in the sense that it's been <w id='w36'>unseasonably</w> warm,\" Cleary said.",
-        "fr_b2_tagged": "« C'est donc une année anormale dans le sens où il a fait un temps <w id='w36'>anormalement chaud pour la saison</w> », a expliqué Cleary.",
-        "fr_a2_tagged": "« C'est une année bizarre parce qu'il a fait très chaud <w id='w36'>hors de saison</w> », a dit Cleary."
-      },
-      {
-        "en_tagged": "Des Moines, Iowa resident Kate Garner, who hosts a Christmas music show on a local radio station, says the highways being closed causes \"<w id='w37'>immense chaos</w>\".",
-        "fr_b2_tagged": "Kate Garner, résidente de Des Moines dans l'Iowa et animatrice d'une émission de musique de Noël sur une station de radio locale, explique que la fermeture des autoroutes provoque un « <w id='w37'>chaos immense</w> ».",
-        "fr_a2_tagged": "Kate Garner habite à Des Moines dans l'Iowa. Elle travaille à la radio. Elle dit que la fermeture des routes cause un « <w id='w37'>grand chaos</w> »."
+        "en_tagged": "The United Nations has warned that Cuba has been experiencing a “fuel emergency” that has placed <w id='w36'>mounting pressure</w> on its healthcare system as the country suffers nationwide <w id='w37'>blackouts</w>.",
+        "fr_b2_tagged": "L'Organisation des Nations unies a averti que Cuba traversait une « urgence de carburant » qui exerçait une <w id='w36'>pression croissante</w> sur son système de santé, alors que le pays subit des <w id='w37'>pannes de courant</w> nationales.",
+        "fr_a2_tagged": "L'ONU a dit que Cuba a des problèmes d'essence. Cela met une <w id='w36'>pression croissante</w> sur les hôpitaux alors que le pays a de nombreuses <w id='w37'>pannes de courant</w>."
       }
     ],
     "expressions": [
       {
-        "en_phrase": "disrupt travel plans",
-        "academic_alt": "impede travel itineraries",
-        "fr_phrase": "perturber les plans de voyage",
-        "cognate_hint": "disrupt -> perturber（英語の disrupt とフランス語の perturber は共にラテン語起源で「乱す」）",
-        "ja_explanation": "「旅行計画を乱す・妨げる」の意。disrupt はアカデミックやビジネスでも供給網や予定の「混乱・中断」を表す頻出動詞です。"
+        "en_phrase": "rule out",
+        "academic_alt": "preclude / exclude from consideration",
+        "fr_phrase": "exclure / écarter",
+        "cognate_hint": "英語の exclude とフランス語の exclure はラテン語 excludere を語源とする同語源語（コグネート）です。",
+        "ja_explanation": "「（可能性や選択肢を）除外する」を意味する重要な句動詞。学術論文や公式声明では preclude や exclude が好まれて使用されます。"
       },
       {
-        "en_phrase": "in effect",
-        "academic_alt": "currently operational",
-        "fr_phrase": "en vigueur",
-        "cognate_hint": "effect -> effet / en vigueur (英語の into force / in effect に相当)",
-        "ja_explanation": "警報や法律などが「発令中である・効力を持っている」状態を示します。"
+        "en_phrase": "failed nation",
+        "academic_alt": "fragile state / dysfunctional state",
+        "fr_phrase": "État défaillant / nation en échec",
+        "cognate_hint": "nation（国家）は英語とフランス語で同形同義のコグネートです。",
+        "ja_explanation": "統治能力を維持できなくなった「破綻国家」を意味する表現。学術・外交文脈ではより中立的な fragile state（脆弱国家）がよく使われます。"
       },
       {
-        "en_phrase": "brace for",
-        "academic_alt": "prepare proactively for",
-        "fr_phrase": "se préparer à",
-        "cognate_hint": "brace -> 身体を固定して衝撃に備えるイメージ。フランス語では se préparer à",
-        "ja_explanation": "「（悪天候や試練などに）備える、覚悟を決める」という意味の重要句動詞。英検準1級以上の論説文で頻出します。"
+        "en_phrase": "in a very weakened state",
+        "academic_alt": "in a severely compromised condition",
+        "fr_phrase": "dans un état très affaibli",
+        "cognate_hint": "state と état はラテン語 status 由来のコグネート（仏語の é は古フランス語の s 音脱落を示します）。",
+        "ja_explanation": "「非常に弱体化した状態にある」という意味。論文等では in a severely compromised condition や in a debilitated state などの語彙が使われます。"
       },
       {
-        "en_phrase": "plan ahead",
-        "academic_alt": "make prior arrangements",
-        "fr_phrase": "planifier à l'avance",
-        "cognate_hint": "plan -> planifier (英語の plan と同根のラテン語 planum 起源)",
-        "ja_explanation": "「事前に計画を立てる」という意味の表現。学術的な文章では make advance preparations などと言い換えられます。"
+        "en_phrase": "remain open to dialogue",
+        "academic_alt": "maintain a receptive stance toward diplomatic negotiation",
+        "fr_phrase": "rester ouvert au dialogue",
+        "cognate_hint": "dialogue は英語・フランス語で共通するコグネートです。",
+        "ja_explanation": "「対話に前向きな姿勢を保つ」という外交上の定番表現。アカデミックな文章では maintain a receptive stance... のように論理的かつフォーマルに言い換えられます。"
       }
     ],
     "slash_reading": [
       {
-        "fr_original": "De tempêtes violentes balayent le centre des États-Unis et perturbent les voyages de Noël.",
-        "en_meaning": "Severe storms are sweeping across the central US and disrupting Christmas travel.",
-        "ja_meaning": "激しい暴風雨がアメリカ中部を吹き荒れ、クリスマス旅行を混乱させています。",
+        "fr_original": "Le gouvernement américain n'exclut pas une intervention diplomatique.",
+        "en_meaning": "The US government does not rule out a diplomatic intervention.",
+        "ja_meaning": "米国政府は外交的介入を除外していません。",
         "chunks": [
           {
             "role": "S",
-            "text": "De tempêtes violentes",
-            "note": "主語：激しい暴風雨が"
+            "text": "Le gouvernement américain",
+            "note": "主語：「米国政府は」"
           },
           {
             "role": "V",
-            "text": "balayent",
-            "note": "動詞1：吹き荒れており"
+            "text": "n'exclut pas",
+            "note": "動詞（否定形）：「除外しない」"
           },
           {
             "role": "O",
-            "text": "le centre des États-Unis",
-            "note": "目的語：アメリカ中部を"
-          },
-          {
-            "role": "V",
-            "text": "et perturbent",
-            "note": "動詞2：そして〜を乱している"
-          },
-          {
-            "role": "O",
-            "text": "les voyages de Noël",
-            "note": "目的語：クリスマスの旅行を"
+            "text": "une intervention diplomatique",
+            "note": "目的語：「外交的介入を」"
           }
         ],
         "verbs": [
           {
-            "word": "balayent",
-            "lemma": "balayer",
+            "word": "exclut",
+            "lemma": "exclure",
             "tense": "直説法現在",
-            "meaning": "吹き荒れる・掃く"
-          },
-          {
-            "word": "perturbent",
-            "lemma": "perturber",
-            "tense": "直説法現在",
-            "meaning": "混乱させる・乱す"
+            "meaning": "除外する"
           }
         ]
       },
       {
-        "fr_original": "Les compagnies aériennes annulent des milliers de vols en raison du mauvais temps.",
-        "en_meaning": "Airlines are cancelling thousands of flights due to bad weather.",
-        "ja_meaning": "航空会社は悪天候のため何千もの便をキャンセルしています。",
+        "fr_original": "La situation d'urgence énergétique met une forte pression sur le pays.",
+        "en_meaning": "The energy emergency situation puts strong pressure on the country.",
+        "ja_meaning": "エネルギー緊急事態が国に強い圧力をかけています。",
         "chunks": [
           {
             "role": "S",
-            "text": "Les compagnies aériennes",
-            "note": "主語：航空会社は"
+            "text": "La situation d'urgence énergétique",
+            "note": "主語：「エネルギー緊急事態が」"
           },
           {
             "role": "V",
-            "text": "annulent",
-            "note": "動詞：取り消している"
+            "text": "met",
+            "note": "動詞：「置く・かける」"
           },
           {
             "role": "O",
-            "text": "des milliers de vols",
-            "note": "目的語：何千もの便を"
+            "text": "une forte pression",
+            "note": "目的語：「強い圧力を」"
           },
           {
             "role": "M",
-            "text": "en raison du mauvais temps",
-            "note": "修飾語：悪天候のために"
+            "text": "sur le pays",
+            "note": "修飾語：「国に対して」"
           }
         ],
         "verbs": [
           {
-            "word": "annulent",
-            "lemma": "annuler",
+            "word": "met",
+            "lemma": "mettre",
             "tense": "直説法現在",
-            "meaning": "キャンセルする・取り消す"
+            "meaning": "置く、かける"
           }
         ]
       }
     ],
     "travel_apps": [
       {
-        "from_news_fr": "annuler un vol",
-        "from_news_ja": "フライトをキャンセルする",
-        "situation": "空港や駅の窓口で変更・返金を依頼するとき",
-        "travel_fr": "Est-ce que je peux annuler ou modifier mon billet ?",
-        "travel_ja": "チケットのキャンセルや変更は可能ですか？",
-        "tip": "annuler（キャンセルする）と modifier（変更する）は旅行中の手続きでセットでよく使われます。"
+        "from_news_fr": "le dialogue",
+        "from_news_ja": "対話、話し合い",
+        "situation": "ホテルや店舗で問題が生じ、責任者と直接話し合いたい時",
+        "travel_fr": "Est-il possible d'avoir un dialogue avec le responsable ?",
+        "travel_ja": "責任者の方とお話しすることは可能ですか？",
+        "tip": "フランスでは苦情を言う際、感情的にならず「責任者（le responsable）との対話」を求める姿勢が尊重されます。"
       },
       {
-        "from_news_fr": "le mauvais temps",
-        "from_news_ja": "悪天候",
-        "situation": "悪天候時に施設が開いているかフロントで尋ねるとき",
-        "travel_fr": "Le musée est-il ouvert malgré le mauvais temps ?",
-        "travel_ja": "悪天候ですが、美術館は開館していますか？",
-        "tip": "malgré（〜にもかかわらず）を使うと、旅行時のトラブル時にも丁寧かつ的確に状況を質問できます。"
+        "from_news_fr": "une situation d'urgence",
+        "from_news_ja": "緊急事態",
+        "situation": "旅先で急病や事故に遭い、助けを求める時",
+        "travel_fr": "C'est une situation d'urgence, j'ai besoin d'un médecin.",
+        "travel_ja": "緊急事態です、医師が必要です。",
+        "tip": "« urgence »（緊急）は病院の救急外来（les urgences）の看板でも街中でよく目にする重要単語です。"
       }
     ],
     "quiz": {
       "q1": {
-        "question": "Travelers are strongly advised to _____ ahead to minimize the risk of holiday travel delays.",
+        "question": "The spokesperson stated that the administration does not _____ out the possibility of further military action.",
         "options": [
-          "plan",
-          "look",
-          "stay",
-          "turn"
+          "rule",
+          "take",
+          "call",
+          "set"
         ],
         "answer": 0,
-        "explanation": "「plan ahead」で「あらかじめ計画を立てる」という意味のイディオムになります。"
+        "explanation": "「rule out」で「〜を除外する・可能性を排除する」という意味になります。"
       },
       "q2": {
-        "question": "フランス語の動詞「annuler」の意味として最も適切なものはどれですか？",
+        "question": "フランス語の「urgence」（英語の urgency）の日本語訳として最も適切なものはどれですか？",
         "options": [
-          "予約する",
-          "出発する",
-          "取り消す・キャンセルする",
-          "遅延する"
+          "対話",
+          "緊急・切迫",
+          "撤退",
+          "協議"
         ],
-        "answer": 2,
-        "explanation": "annuler は英語の cancel や annul に相当し、「取り消す・キャンセルする」を意味します。"
+        "answer": 1,
+        "explanation": "「urgence」は「緊急・切迫」を意味し、病院の「救急窓口（les urgences）」などでもよく使われます。"
       },
       "q3": {
-        "prompt": "悪天候が交通網や旅行計画に及ぼす影響について、学術的・フォーマルな英語で1文記述してください。",
-        "model_answer": "Severe meteorological conditions frequently impede regional transportation networks, compelling travelers to revise their itineraries well in advance.",
-        "notes": "meteorological conditions（気象条件）、impede（阻害する）、compel O to V（OにVすることを余儀なくさせる）、revise itineraries（旅程を変更する）といった学術論文調の語彙・構文を活用しています。"
+        "prompt": "ニュース記事の「外交交渉への姿勢」に関連して、学術的な英語で1文を作成してください。",
+        "model_answer": "Although political tensions remain high, both nations should maintain a receptive stance toward diplomatic negotiation to prevent further escalation.",
+        "notes": "「maintain a receptive stance toward diplomatic negotiation」（外交交渉に前向きな姿勢を保つ）や「prevent further escalation」（更なる事態の悪化を防ぐ）といった論理的でフォーマルな表現を活用しています。"
       }
     }
   }

@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-25",
+  "category": "Military & Geopolitics",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+  "lesson": {
+    "title_en": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+    "title_fr": "Trump affirme que Rubio parle « beaucoup » à Cuba et qualifie l'île d'« État défaillant »",
+    "vocab": {
+      "w1": {
+        "en": "regime change",
+        "fr": "changement de régime",
+        "pos": "名詞（句）",
+        "lemma": "changement de régime",
+        "cognate": "英語 regime change と同一の構成（régime + changement）。",
+        "ja": "政権交代、体制転換",
+        "note": "政治学や外交報道でよく用いられるフォーマルな言語表現です。"
+      },
+      "w2": {
+        "en": "ramps up",
+        "fr": "intensifie",
+        "pos": "動詞",
+        "lemma": "intensifier",
+        "cognate": "英語 intense / intensify と同語源。",
+        "ja": "（圧力・活動などを）強化する、急増させる",
+        "note": "句動詞 ramp up に相当する仏語として intensifier や accroître が使われます。"
+      },
+      "w3": {
+        "en": "failed nation",
+        "fr": "État failli",
+        "pos": "名詞（句）",
+        "lemma": "État failli",
+        "cognate": "英語 fail (faillir) と同語源の過去分詞 failli。",
+        "ja": "破綻国家、機能不全国家",
+        "note": "「failed state」の標準的な仏訳は « État failli » です。"
+      },
+      "w4": {
+        "en": "diplomat",
+        "fr": "diplomate",
+        "pos": "名詞",
+        "lemma": "diplomate",
+        "cognate": "英語 diplomat と同形同義のコグネイト（ギリシャ語 diplōma 由来）。",
+        "ja": "外交官",
+        "note": "フランス語では名詞だけでなく「外交的な、駆け引き上手な」という形容詞としても使われます。"
+      },
+      "w5": {
+        "en": "attitude",
+        "fr": "attitude",
+        "pos": "名詞（女性形）",
+        "lemma": "attitude",
+        "cognate": "英語 attitude と完全同形のコグネイト（ラテン語 aptitudo 由来）。",
+        "ja": "態度、姿勢",
+        "note": "英語と仏語で綴りが完全一致する単語です。"
+      },
+      "w6": {
+        "en": "amphibious",
+        "fr": "amphibie",
+        "pos": "形容詞",
+        "lemma": "amphibie",
+        "cognate": "英語 amphibious と同語源（ギリシャ語 amphi+bios 由来）。",
+        "ja": "水陸両用の、両生類の",
+        "note": "軍事用語の「水陸両用作戦（opérations amphibies）」などでよく使われます。"
+      },
+      "w7": {
+        "en": "exercises",
+        "fr": "exercices",
+        "pos": "名詞（男性形・複数）",
+        "lemma": "exercice",
+        "cognate": "英語 exercise と同語源（ラテン語 exercitium 由来）。",
+        "ja": "演習、訓練、練習",
+        "note": "軍事・治安文脈での「軍事演習」を指します。"
+      },
+      "w8": {
+        "en": "threat",
+        "fr": "menace",
+        "pos": "名詞（女性形）",
+        "lemma": "menace",
+        "cognate": "英語の借用語 menace（脅威）と同語源（ラテン語 minacia 由来）。",
+        "ja": "脅威",
+        "note": "動詞形は menacer（脅かす）。"
+      },
+      "w9": {
+        "en": "dialogue",
+        "fr": "dialogue",
+        "pos": "名詞（男性形）",
+        "lemma": "dialogue",
+        "cognate": "英語 dialogue と完全同形のコグネイト。",
+        "ja": "対話",
+        "note": "外交交渉において « être ouvert au dialogue »（対話に前向きである）のように頻出します。"
+      },
+      "w10": {
+        "en": "blockade",
+        "fr": "blocus",
+        "pos": "名詞（男性形）",
+        "lemma": "blocus",
+        "cognate": "英語 block / blockade と同根（ゲルマン系由来）。",
+        "ja": "封鎖、経済封鎖",
+        "note": "« blocus pétrolier »（燃料封鎖）や « blocus économique »（経済封鎖）の形で用いられます。"
+      },
+      "w30": {
+        "en": "threat",
+        "fr": "menace",
+        "pos": "名詞",
+        "lemma": "menace",
+        "cognate": "なし",
+        "ja": "脅威、恐れ",
+        "note": "フランス語の menace は女性名詞 (une menace) です。"
+      },
+      "w31": {
+        "en": "regime change",
+        "fr": "changement de régime",
+        "pos": "名詞句",
+        "lemma": "changement de régime",
+        "cognate": "レジーム・チェンジ",
+        "ja": "政権交代、体制変革",
+        "note": "政治・国際情勢のニュースで非常によく使われる表現です。"
+      },
+      "w32": {
+        "en": "objective",
+        "fr": "objectif",
+        "pos": "名詞",
+        "lemma": "objectif",
+        "cognate": "オブジェクティブ",
+        "ja": "目的、目標",
+        "note": "英語の objective と同語源の単語で、フランス語では男性名詞 (un objectif) です。"
+      },
+      "w33": {
+        "en": "weakened state",
+        "fr": "état affaibli",
+        "pos": "名詞句",
+        "lemma": "état affaibli",
+        "cognate": "なし",
+        "ja": "弱体化した状態",
+        "note": "affaibli は動詞 affaiblir（弱める）の過去分詞が形容詞化したものです。"
+      },
+      "w34": {
+        "en": "taken over",
+        "fr": "pris le contrôle",
+        "pos": "動詞句",
+        "lemma": "prendre le contrôle",
+        "cognate": "コントロール",
+        "ja": "接収した、実権を握った",
+        "note": "take over（乗っ取る・支配する）は仏語で prendre le contrôle (de) と訳されるのが一般的です。"
+      },
+      "w35": {
+        "en": "launching",
+        "fr": "lancement",
+        "pos": "名詞",
+        "lemma": "lancement",
+        "cognate": "ローンチ",
+        "ja": "（作戦などの）開始、着手",
+        "note": "英語 launch と仏語 lancer / lancement は同語源です。"
+      },
+      "w36": {
+        "en": "mounting pressure",
+        "fr": "pression croissante",
+        "pos": "名詞句",
+        "lemma": "pression croissante",
+        "cognate": "プレッシャー",
+        "ja": "高まる圧力、増大する負担",
+        "note": "croissante は動詞 croître（増大する）の現在分詞に由来する形容詞です。"
+      },
+      "w37": {
+        "en": "blackouts",
+        "fr": "pannes de courant",
+        "pos": "名詞句",
+        "lemma": "panne de courant",
+        "cognate": "ブラックアウト",
+        "ja": "停電",
+        "note": "大規模な停電は une panne de courant や une coupure d'électricité と表現します。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "US president does not rule out seeking <w id='w1'>regime change</w> during remarks on Christmas Eve.",
+        "fr_b2_tagged": "Le président américain n'exclut pas d'envisager un <w id='w1'>changement de régime</w> lors de déclarations faites la veille de Noël.",
+        "fr_a2_tagged": "Le président des États-Unis n'exclut pas un <w id='w1'>changement de régime</w> pendant ses propos le soir de Noël."
+      },
+      {
+        "en_tagged": "US President Donald Trump has said his secretary of state, Marco Rubio, has been speaking to Cuba “a lot”, as Washington <w id='w2'>ramps up</w> pressure on Havana and pushes for its government to leave power.",
+        "fr_b2_tagged": "Le président américain Donald Trump a déclaré que son secrétaire d'État, Marco Rubio, avait « beaucoup » parlé avec Cuba, alors que Washington <w id='w2'>intensifie</w> la pression sur La Havane et incite son gouvernement à quitter le pouvoir.",
+        "fr_a2_tagged": "Le président Donald Trump a dit que Marco Rubio parle « beaucoup » avec Cuba, pendant que Washington <w id='w2'>intensifie</w> la pression sur La Havane pour faire partir son gouvernement."
+      },
+      {
+        "en_tagged": "Trump did not rule out regime change and called Cuba a “<w id='w3'>failed nation</w>” in a “very weakened state” while speaking to reporters on Christmas Eve at his Mar-a-Lago estate in Florida.",
+        "fr_b2_tagged": "Trump n'a pas exclu un changement de régime et a qualifié Cuba d'« <w id='w3'>État failli</w> » dans un « état très affaibli », s'adressant aux journalistes la veille de Noël dans sa propriété de Mar-a-Lago en Floride.",
+        "fr_a2_tagged": "Trump n'a pas exclu ce changement et a appelé Cuba une « <w id='w3'>nation défaillante</w> » très faible, lorsqu'il a parlé aux journalistes le soir de Noël en Floride."
+      },
+      {
+        "en_tagged": "“We talked to Cuba, and Marco has been speaking to Cuba a lot,” Trump said, referring to Washington’s top <w id='w4'>diplomat</w>, who is Cuban American, adding: “He speaks the language, and he speaks the language in two ways: both the language and <w id='w5'>attitude</w>.”",
+        "fr_b2_tagged": "« Nous avons parlé à Cuba, et Marco a beaucoup parlé à Cuba », a dit Trump, évoquant le chef de la diplomatie de Washington, d'origine cubano-américaine, avant d'ajouter : « Il parle la langue, et il la parle de deux manières : la langue elle-même et l'<w id='w5'>attitude</w>. »",
+        "fr_a2_tagged": "« Nous avons parlé avec Cuba, et Marco parle beaucoup à Cuba », a dit Trump sur le chef <w id='w4'>diplomate</w> américain. Il a ajouté : « Il parle la langue et il a la bonne <w id='w5'>attitude</w>. »"
+      },
+      {
+        "en_tagged": "Fears of possible US military action against Cuba have grown in recent days after the US Southern Command said its troops would be conducting a series of maritime and <w id='w6'>amphibious</w> training <w id='w7'>exercises</w> in the Caribbean, including near Cuba and the US naval base at Guantanamo Bay.",
+        "fr_b2_tagged": "Les craintes d'une possible action militaire américaine contre Cuba se sont accrues ces derniers jours, après que le Commandement Sud des États-Unis a annoncé que ses troupes mèneraient une série d'<w id='w7'>exercices</w> d'entraînement maritimes et <w id='w6'>amphibies</w> dans les Caraïbes, notamment près de Cuba et de la base navale américaine de Guantánamo.",
+        "fr_a2_tagged": "La peur d'une action militaire américaine a grandi. Le Commandement Sud a dit que ses soldats feraient des <w id='w7'>exercices</w> maritimes et <w id='w6'>amphibies</w> dans les Caraïbes et près de Guantánamo."
+      },
+      {
+        "en_tagged": "In an interview with Al Jazeera , Havana’s top diplomat in Washington, Lianys Torres Rivera, said Cuba was “not a <w id='w8'>threat</w>” to the US and remained open to <w id='w9'>dialogue</w> despite Washington’s ongoing sanctions and fuel <w id='w10'>blockade</w> against the Caribbean island.",
+        "fr_b2_tagged": "Dans un entretien accordé à Al Jazeera, la principale diplomate de La Havane à Washington, Lianys Torres Rivera, a affirmé que Cuba n'était pas une « <w id='w8'>menace</w> » pour les États-Unis et restait ouverte au <w id='w9'>dialogue</w> malgré les sanctions continues et le <w id='w10'>blocus</w> sur les carburants imposés par Washington.",
+        "fr_a2_tagged": "Dans une interview pour Al Jazeera, la diplomate de Cuba a dit que Cuba n'est pas une <w id='w8'>menace</w> pour les États-Unis. Cuba veut le <w id='w9'>dialogue</w> malgré les sanctions et le <w id='w10'>blocus</w> sur le pétrole."
+      },
+      {
+        "en_tagged": "“We don’t want [Cuba] to have weapons. We don’t want them to have a military where there’s any <w id='w30'>threat</w>, even a small threat to the United States,” Trump said.",
+        "fr_b2_tagged": "« Nous ne voulons pas que [Cuba] ait des armes. Nous ne voulons pas qu'ils aient une armée constituant une quelconque <w id='w30'>menace</w>, même minime, pour les États-Unis », a déclaré Trump.",
+        "fr_a2_tagged": "« Nous ne voulons pas que Cuba ait des armes. Nous ne voulons pas d'une armée qui soit une <w id='w30'>menace</w> pour les États-Unis », a dit Trump."
+      },
+      {
+        "en_tagged": "When asked whether <w id='w31'>regime change</w> was the <w id='w32'>objective</w>, the US president replied: “We’ll see what happens.”",
+        "fr_b2_tagged": "Lorsqu'on lui a demandé si un <w id='w31'>changement de régime</w> était l'<w id='w32'>objectif</w>, le président américain a répondu : « Nous verrons ce qui se passera. »",
+        "fr_a2_tagged": "Quand on a demandé si le <w id='w31'>changement de régime</w> était l'<w id='w32'>objectif</w>, le président a répondu : « On verra bien. »"
+      },
+      {
+        "en_tagged": "“We have Cuba in a very <w id='w33'>weakened state</w>. We’ve <w id='w34'>taken over</w> Venezuela. Venezuela used to support Cuba. They don’t support them anymore,” he added.",
+        "fr_b2_tagged": "« Cuba est dans un <w id='w33'>état très affaibli</w>. Nous avons <w id='w34'>pris le contrôle du</w> Venezuela. Le Venezuela soutenait Cuba autrefois. Ils ne les soutiennent plus », a-t-il ajouté.",
+        "fr_a2_tagged": "« Cuba est très faible (<w id='w33'>état affaibli</w>). Nous avons <w id='w34'>pris le contrôle du</w> Venezuela. Avant, le Venezuela aidait Cuba. Maintenant, c'est fini », a-t-il ajouté."
+      },
+      {
+        "en_tagged": "Earlier on Thursday, Trump told US broadcaster NBC that he would decide in the “next couple of weeks” whether <w id='w35'>launching</w> military operations against Cuba was necessary.",
+        "fr_b2_tagged": "Plus tôt jeudi, Trump a déclaré au diffuseur américain NBC qu'il déciderait au cours des « prochaines semaines » si le <w id='w35'>lancement</w> d'opérations militaires contre Cuba était nécessaire.",
+        "fr_a2_tagged": "Plus tôt jeudi, Trump a dit à la chaîne NBC qu'il déciderait bientôt si <w id='w35'>lancer</w> des opérations militaires contre Cuba était nécessaire."
+      },
+      {
+        "en_tagged": "The United Nations has warned that Cuba has been experiencing a “fuel emergency” that has placed <w id='w36'>mounting pressure</w> on its healthcare system as the country suffers nationwide <w id='w37'>blackouts</w>.",
+        "fr_b2_tagged": "L'Organisation des Nations unies a averti que Cuba traversait une « urgence de carburant » qui exerçait une <w id='w36'>pression croissante</w> sur son système de santé, alors que le pays subit des <w id='w37'>pannes de courant</w> nationales.",
+        "fr_a2_tagged": "L'ONU a dit que Cuba a des problèmes d'essence. Cela met une <w id='w36'>pression croissante</w> sur les hôpitaux alors que le pays a de nombreuses <w id='w37'>pannes de courant</w>."
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "rule out",
+        "academic_alt": "preclude / exclude from consideration",
+        "fr_phrase": "exclure / écarter",
+        "cognate_hint": "英語の exclude とフランス語の exclure はラテン語 excludere を語源とする同語源語（コグネート）です。",
+        "ja_explanation": "「（可能性や選択肢を）除外する」を意味する重要な句動詞。学術論文や公式声明では preclude や exclude が好まれて使用されます。"
+      },
+      {
+        "en_phrase": "failed nation",
+        "academic_alt": "fragile state / dysfunctional state",
+        "fr_phrase": "État défaillant / nation en échec",
+        "cognate_hint": "nation（国家）は英語とフランス語で同形同義のコグネートです。",
+        "ja_explanation": "統治能力を維持できなくなった「破綻国家」を意味する表現。学術・外交文脈ではより中立的な fragile state（脆弱国家）がよく使われます。"
+      },
+      {
+        "en_phrase": "in a very weakened state",
+        "academic_alt": "in a severely compromised condition",
+        "fr_phrase": "dans un état très affaibli",
+        "cognate_hint": "state と état はラテン語 status 由来のコグネート（仏語の é は古フランス語の s 音脱落を示します）。",
+        "ja_explanation": "「非常に弱体化した状態にある」という意味。論文等では in a severely compromised condition や in a debilitated state などの語彙が使われます。"
+      },
+      {
+        "en_phrase": "remain open to dialogue",
+        "academic_alt": "maintain a receptive stance toward diplomatic negotiation",
+        "fr_phrase": "rester ouvert au dialogue",
+        "cognate_hint": "dialogue は英語・フランス語で共通するコグネートです。",
+        "ja_explanation": "「対話に前向きな姿勢を保つ」という外交上の定番表現。アカデミックな文章では maintain a receptive stance... のように論理的かつフォーマルに言い換えられます。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "Le gouvernement américain n'exclut pas une intervention diplomatique.",
+        "en_meaning": "The US government does not rule out a diplomatic intervention.",
+        "ja_meaning": "米国政府は外交的介入を除外していません。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Le gouvernement américain",
+            "note": "主語：「米国政府は」"
+          },
+          {
+            "role": "V",
+            "text": "n'exclut pas",
+            "note": "動詞（否定形）：「除外しない」"
+          },
+          {
+            "role": "O",
+            "text": "une intervention diplomatique",
+            "note": "目的語：「外交的介入を」"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "exclut",
+            "lemma": "exclure",
+            "tense": "直説法現在",
+            "meaning": "除外する"
+          }
+        ]
+      },
+      {
+        "fr_original": "La situation d'urgence énergétique met une forte pression sur le pays.",
+        "en_meaning": "The energy emergency situation puts strong pressure on the country.",
+        "ja_meaning": "エネルギー緊急事態が国に強い圧力をかけています。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "La situation d'urgence énergétique",
+            "note": "主語：「エネルギー緊急事態が」"
+          },
+          {
+            "role": "V",
+            "text": "met",
+            "note": "動詞：「置く・かける」"
+          },
+          {
+            "role": "O",
+            "text": "une forte pression",
+            "note": "目的語：「強い圧力を」"
+          },
+          {
+            "role": "M",
+            "text": "sur le pays",
+            "note": "修飾語：「国に対して」"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "met",
+            "lemma": "mettre",
+            "tense": "直説法現在",
+            "meaning": "置く、かける"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "le dialogue",
+        "from_news_ja": "対話、話し合い",
+        "situation": "ホテルや店舗で問題が生じ、責任者と直接話し合いたい時",
+        "travel_fr": "Est-il possible d'avoir un dialogue avec le responsable ?",
+        "travel_ja": "責任者の方とお話しすることは可能ですか？",
+        "tip": "フランスでは苦情を言う際、感情的にならず「責任者（le responsable）との対話」を求める姿勢が尊重されます。"
+      },
+      {
+        "from_news_fr": "une situation d'urgence",
+        "from_news_ja": "緊急事態",
+        "situation": "旅先で急病や事故に遭い、助けを求める時",
+        "travel_fr": "C'est une situation d'urgence, j'ai besoin d'un médecin.",
+        "travel_ja": "緊急事態です、医師が必要です。",
+        "tip": "« urgence »（緊急）は病院の救急外来（les urgences）の看板でも街中でよく目にする重要単語です。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "The spokesperson stated that the administration does not _____ out the possibility of further military action.",
+        "options": [
+          "rule",
+          "take",
+          "call",
+          "set"
+        ],
+        "answer": 0,
+        "explanation": "「rule out」で「〜を除外する・可能性を排除する」という意味になります。"
+      },
+      "q2": {
+        "question": "フランス語の「urgence」（英語の urgency）の日本語訳として最も適切なものはどれですか？",
+        "options": [
+          "対話",
+          "緊急・切迫",
+          "撤退",
+          "協議"
+        ],
+        "answer": 1,
+        "explanation": "「urgence」は「緊急・切迫」を意味し、病院の「救急窓口（les urgences）」などでもよく使われます。"
+      },
+      "q3": {
+        "prompt": "ニュース記事の「外交交渉への姿勢」に関連して、学術的な英語で1文を作成してください。",
+        "model_answer": "Although political tensions remain high, both nations should maintain a receptive stance toward diplomatic negotiation to prevent further escalation.",
+        "notes": "「maintain a receptive stance toward diplomatic negotiation」（外交交渉に前向きな姿勢を保つ）や「prevent further escalation」（更なる事態の悪化を防ぐ）といった論理的でフォーマルな表現を活用しています。"
+      }
+    }
+  }
+}
