@@ -1,0 +1,395 @@
+{
+  "date": "2026-12-26",
+  "category": "Technology",
+  "source": "BBC Technology",
+  "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+  "lesson": {
+    "title_en": "German voice actors who fear being dubbed out of existence by AI",
+    "title_fr": "Les acteurs de doublage allemands craignent d'être remplacés par l'IA",
+    "vocab": {
+      "w1": {
+        "en": "dubbing actors",
+        "fr": "comédiens de doublage",
+        "pos": "名詞句",
+        "lemma": "comédien de doublage",
+        "cognate": "英語 dubbing + actor に相当",
+        "ja": "吹き替え俳優、声優",
+        "note": "フランス語では film de doublage（吹き替え映画）や comédien(ne) de doublage（吹き替え俳優）のように表現します。"
+      },
+      "w2": {
+        "en": "feared",
+        "fr": "craignaient",
+        "pos": "動詞",
+        "lemma": "craindre",
+        "cognate": "なし",
+        "ja": "恐れていた、懸念していた",
+        "note": "craindre que + 接続法（主節が過去の場合は半過去接続法または現在接続法）をとる典型的な感情表現の動詞です。"
+      },
+      "w3": {
+        "en": "replaced",
+        "fr": "remplacées",
+        "pos": "動詞（過去分詞）",
+        "lemma": "remplacer",
+        "cognate": "英語 re-place と同語源",
+        "ja": "取って代わられる、置き換えられる",
+        "note": "être remplacé(e) par... で「〜によって置き換えられる」という受動態を形作ります。"
+      },
+      "w4": {
+        "en": "amounted to",
+        "fr": "s'apparentait à",
+        "pos": "動詞句",
+        "lemma": "s'apparenter à",
+        "cognate": "英語 apparent と同語源",
+        "ja": "〜に相当した、実質的に〜も同然であった",
+        "note": "amount to は「合計〜になる」「事実上〜と同等である」という意味を持ちます。"
+      },
+      "w5": {
+        "en": "impetus",
+        "fr": "élan",
+        "pos": "名詞",
+        "lemma": "élan",
+        "cognate": "英語 impetus（ラテン語由来）",
+        "ja": "勢い、推進力",
+        "note": "perdre son élan は「勢いを失う」という意味の定型文句です。"
+      },
+      "w6": {
+        "en": "negotiated",
+        "fr": "a négocié",
+        "pos": "動詞",
+        "lemma": "négocier",
+        "cognate": "英語 negotiate と同語源",
+        "ja": "交渉した、取り決めた",
+        "note": "négocier un contrat で「契約を交渉して妥結する」という意味になります。"
+      },
+      "w7": {
+        "en": "object to",
+        "fr": "s'opposer à",
+        "pos": "動詞句",
+        "lemma": "s'opposer à",
+        "cognate": "英語 oppose と同語源",
+        "ja": "〜に反対する、異議を唱える",
+        "note": "object to + 名詞/動名詞 に対応し、フランス語では s'opposer à や émettre des objections à が使われます。"
+      },
+      "w8": {
+        "en": "in accordance with",
+        "fr": "conformément à",
+        "pos": "前置詞句",
+        "lemma": "conformément à",
+        "cognate": "英語 conform と同語源",
+        "ja": "〜に従って、〜に準拠して",
+        "note": "法律や規則に「〜に従って遵守している」と述べる際の公式な表現です。"
+      },
+      "w9": {
+        "en": "divided",
+        "fr": "divisé",
+        "pos": "動詞",
+        "lemma": "diviser",
+        "cognate": "英語 divide と同語源",
+        "ja": "二分した、意見を割らせた",
+        "note": "diviser une communauté で「意見を分割・対立させる」を意味します。"
+      },
+      "w10": {
+        "en": "prominent",
+        "fr": "éminentes",
+        "pos": "形容詞",
+        "lemma": "éminent",
+        "cognate": "英語 prominent / eminent と同語源",
+        "ja": "著名な、重要な、傑出した",
+        "note": "フランス語の éminent は社会的に著名・重要であることを表します。"
+      },
+      "w30": {
+        "en": "contribution",
+        "fr": "contribution",
+        "pos": "名詞",
+        "lemma": "contribution",
+        "cognate": "英仏同形語。ラテン語 contributio（貢献・寄与）に由来。",
+        "ja": "貢献、寄与",
+        "note": "フランス語でも女性名詞（une contribution）として同形で使用されます。"
+      },
+      "w31": {
+        "en": "dubbing",
+        "fr": "doublage",
+        "pos": "名詞",
+        "lemma": "doublage",
+        "cognate": "英語 dubbing と同義。フランス語の動詞 doubler（二重にする、吹き替える）派生。",
+        "ja": "吹き替え、吹替作業",
+        "note": "映画や映像コンテンツの声の吹き替えを指す男性名詞（le doublage）です。"
+      },
+      "w32": {
+        "en": "boycott",
+        "fr": "boycott",
+        "pos": "名詞",
+        "lemma": "boycott",
+        "cognate": "英語からの借用語。フランス語でも le boycott または le boycottage として定着。",
+        "ja": "ボイコット、拒否・不参加運動",
+        "note": "フランス語でも男性名詞としてそのまま用いられます。"
+      },
+      "w33": {
+        "en": "colleagues",
+        "fr": "collègues",
+        "pos": "名詞",
+        "lemma": "collègue",
+        "cognate": "英語 colleague と同源（ラテン語 collega）。",
+        "ja": "同僚",
+        "note": "フランス語では男性・女性同形で un/une collègue となります。"
+      },
+      "w34": {
+        "en": "remuneration",
+        "fr": "rémunération",
+        "pos": "名詞",
+        "lemma": "rémunération",
+        "cognate": "英仏同源語（ラテン語 remuneratio）。",
+        "ja": "報酬、給与",
+        "note": "労務に対する対価や給料を意味する硬い表現の女性名詞です。"
+      },
+      "w35": {
+        "en": "explicit consent",
+        "fr": "consentement explicite",
+        "pos": "名詞句",
+        "lemma": "consentement explicite",
+        "cognate": "consent/consentement, explicit/explicite ともに英仏同源。",
+        "ja": "明示的な同意",
+        "note": "契約や法的文書で「本人の明白な意思表示による同意」を表す重要表現です。"
+      },
+      "w36": {
+        "en": "royalties",
+        "fr": "redevances",
+        "pos": "名詞",
+        "lemma": "redevance",
+        "cognate": "英語 royalty に対応するフランス語が redevance (f.)。",
+        "ja": "ロイヤリティ、印税、使用料",
+        "note": "権利や著作物（またはAI技術での音声使用）に対する対価支払いを指します。"
+      },
+      "w37": {
+        "en": "pledge",
+        "fr": "engagement",
+        "pos": "名詞",
+        "lemma": "engagement",
+        "cognate": "英語 pledge に対し、フランス語では engagement (m.) が対応。",
+        "ja": "誓約、公約、約束",
+        "note": "契約や交渉において、双方が果たすべき約束・コミットメントを指します。"
+      }
+    },
+    "paragraphs": [
+      {
+        "en_tagged": "The voices of Natascha Geisler (L), Claudia Urbschat-Mingues (C) and Patrick Winczewski (R) are well known to German film and TV audiences",
+        "fr_b2_tagged": "Les voix de Natascha Geisler (G), Claudia Urbschat-Mingues (C) et Patrick Winczewski (D) sont bien connues du public allemand du cinéma et de la télévision.",
+        "fr_a2_tagged": "Les voix de Natascha Geisler (G), Claudia Urbschat-Mingues (C) et Patrick Winczewski (D) sont très connues en Allemagne au cinéma et à la télévision."
+      },
+      {
+        "en_tagged": "At the beginning of this year, hundreds of German <w id='w1'>dubbing actors</w> stopped working for Netflix. The streaming giant had introduced new AI contracts and the actors <w id='w2'>feared</w> that, if they were signed, their voices would eventually end up being <w id='w3'>replaced</w> by an AI version of themselves.",
+        "fr_b2_tagged": "Au début de cette année, des centaines de <w id='w1'>comédiens de doublage</w> allemands ont cessé de travailler pour Netflix. Le géant du streaming avait introduit de nouveaux contrats liés à l'IA, et les acteurs <w id='w2'>craignaient</w> que, s'ils étaient signés, leurs voix finissent par être <w id='w3'>remplacées</w> par une version générée par IA.",
+        "fr_a2_tagged": "Au début de l'année, des centaines de <w id='w1'>comédiens de doublage</w> allemands ont arrêté de travailler pour Netflix. Le géant du streaming a proposé de nouveaux contrats d'IA, et les acteurs <w id='w2'>craignaient</w> que leurs voix soient <w id='w3'>remplacées</w> par l'IA."
+      },
+      {
+        "en_tagged": "In Germany, nearly all international movies, films and series are dubbed, so the role of the dubbing artist - or Synchronsprecher - is central to the audience's experience. Each foreign actor tends to have the same German voice throughout their career.",
+        "fr_b2_tagged": "En Allemagne, presque tous les films et séries internationaux sont doublés, de sorte que le rôle du comédien de doublage — ou Synchronsprecher — est essentiel pour l'expérience du public. Chaque acteur étranger a tendance à conserver la même voix allemande tout au long de sa carrière.",
+        "fr_a2_tagged": "En Allemagne, presque tous les films et séries étrangers sont doublés. Le rôle de l'acteur de doublage est donc très important pour le public. Chaque acteur étranger a souvent la même voix allemande pendant toute sa carrière."
+      },
+      {
+        "en_tagged": "What <w id='w4'>amounted to</w> a boycott at the start has since lost some of its <w id='w5'>impetus</w>. Some voice actors struggled with the loss of work. Then, last month, German film and TV actors' union BFFS <w id='w6'>negotiated</w> a new contract with Netflix to add further protection for them.",
+        "fr_b2_tagged": "Ce qui <w id='w4'>s'apparentait à</w> un boycott au départ a perdu depuis un peu de son <w id='w5'>élan</w>. Certains comédiens ont souffert de la perte de travail. Puis, le mois dernier, le syndicat des acteurs allemands BFFS a <w id='w6'>négocié</w> un nouveau contrat avec Netflix afin de mieux les protéger.",
+        "fr_a2_tagged": "Ce qui <w id='w4'>s'apparentait à</w> un boycott au début a perdu un peu de son <w id='w5'>élan</w>. Des acteurs ont eu du mal sans travail. Mais le mois dernier, le syndicat BFFS a <w id='w6'>négocié</w> un contrat avec Netflix pour les protéger."
+      },
+      {
+        "en_tagged": "The deal did not include an option to <w id='w7'>object to</w> AI being trained on recordings of their voices.",
+        "fr_b2_tagged": "L'accord n'incluait pas la possibilité de <w id='w7'>s'opposer à</w> ce que l'IA soit entraînée sur les enregistrements de leurs voix.",
+        "fr_a2_tagged": "L'accord ne permettait pas de <w id='w7'>s'opposer à</w> l'entraînement de l'IA avec leurs voix."
+      },
+      {
+        "en_tagged": "Netflix says its use of AI is <w id='w8'>in accordance with</w> the law in the relevant territory.",
+        "fr_b2_tagged": "Netflix affirme que son utilisation de l'IA se fait <w id='w8'>conformément à</w> la loi dans le territoire concerné.",
+        "fr_a2_tagged": "Netflix dit que l'utilisation de l'IA est faite <w id='w8'>conformément à</w> la loi du pays."
+      },
+      {
+        "en_tagged": "That contract has <w id='w9'>divided</w> Germany's dubbing community, and some of the country's most <w id='w10'>prominent</w> voices have continued to oppose it and take on Netflix independently.",
+        "fr_b2_tagged": "Ce contrat a <w id='w9'>divisé</w> la communauté du doublage en Allemagne, et certaines des voix les plus <w id='w10'>éminentes</w> du pays ont continué de s'y opposer et d'affronter Netflix individuellement.",
+        "fr_a2_tagged": "Ce contrat a <w id='w9'>divisé</w> les acteurs de doublage, et certaines voix très <w id='w10'>éminentes</w> continuent de s'opposer à Netflix."
+      },
+      {
+        "en_tagged": "\"We don't just want our culture to be taken away,\" says Patrick Winczewski, the German voice actor for Hugh Grant and Tom Cruise, who continues to object to the Netflix contract.",
+        "fr_b2_tagged": "« Nous ne voulons pas simplement que notre culture nous soit enlevée », déclare Patrick Winczewski, la voix allemande de Hugh Grant et Tom Cruise, qui continue de s'opposer au contrat de Netflix.",
+        "fr_a2_tagged": "« Nous ne voulons pas qu'on nous enlève notre culture », dit Patrick Winczewski, la voix allemande de Hugh Grant et Tom Cruise, qui s'oppose toujours au contrat de Netflix."
+      },
+      {
+        "en_tagged": "For Winczewski, the voice actor's <w id='w30'>contribution</w> to German culture is in danger. He believes <w id='w31'>dubbing</w> is an art form that goes beyond translating words to passing on cultural references and jokes.",
+        "fr_b2_tagged": "Pour Winczewski, la <w id='w30'>contribution</w> des comédiens de doublage à la culture allemande est en danger. Il estime que le <w id='w31'>doublage</w> est une forme d'art qui dépasse la simple traduction de mots pour transmettre des références culturelles et des plaisanteries.",
+        "fr_a2_tagged": "Pour Winczewski, la <w id='w30'>contribution</w> des acteurs à la culture est en danger. Il pense que le <w id='w31'>doublage</w> est un art. Ce n'est pas seulement traduire des mots, c'est aussi partager des histoires et des blagues."
+      },
+      {
+        "en_tagged": "But continuing the <w id='w32'>boycott</w> also means \"great financial losses\", says Natascha Geisler, the German voice of Jennifer Lopez.",
+        "fr_b2_tagged": "Mais poursuivre le <w id='w32'>boycott</w> signifie également d'« importantes pertes financières », explique Natascha Geisler, la voix allemande de Jennifer Lopez.",
+        "fr_a2_tagged": "Mais continuer le <w id='w32'>boycott</w> apporte aussi de grosses pertes d'argent, dit Natascha Geisler, la voix allemande de Jennifer Lopez."
+      },
+      {
+        "en_tagged": "A new German voice actor features in Lopez's 2026 film Office Romance, and Geisler understands why some of her <w id='w33'>colleagues</w> have decided they \"can't take it anymore\" and have signed the contract.",
+        "fr_b2_tagged": "Un nouvel acteur allemand prête sa voix dans le film Office Romance de Lopez prévu pour 2026, et Geisler comprend pourquoi certains de ses <w id='w33'>collègues</w> ont décidé qu'ils « n'en pouvaient plus » et ont signé le contrat.",
+        "fr_a2_tagged": "Un nouvel acteur allemand fait la voix de Lopez dans son film de 2026. Geisler comprend pourquoi certains <w id='w33'>collègues</w> ont signé le contrat."
+      },
+      {
+        "en_tagged": "\"When you are not signing the contract, then goodbye,\" says Katrin FrÃ¶hlich, the German voice of Hollywood actor Cameron Diaz.",
+        "fr_b2_tagged": "« Si vous ne signez pas le contrat, c'est au revoir », affirme Katrin Fröhlich, la voix allemande de l'actrice hollywoodienne Cameron Diaz.",
+        "fr_a2_tagged": "« Si tu ne signes pas le contrat, c'est au revoir », dit Katrin Fröhlich, la voix allemande de Cameron Diaz."
+      },
+      {
+        "en_tagged": "FrÃ¶hlich, like many of her colleagues, is not a member of the BFFS union that agreed last month's new \"joint <w id='w34'>remuneration</w> deal\" for dubbing actors with Netflix, and feels the decision was made without their input.",
+        "fr_b2_tagged": "Fröhlich, comme beaucoup de ses confrères, n'est pas membre du syndicat BFFS qui a approuvé le nouvel « accord de <w id='w34'>rémunération</w> conjointe » le mois dernier pour les comédiens de doublage avec Netflix, et estime que cette décision a été prise sans leur avis.",
+        "fr_a2_tagged": "Fröhlich n'est pas membre du syndicat BFFS. Ce syndicat a accepté un accord de <w id='w34'>rémunération</w> avec Netflix. Elle pense que la décision a été prise sans eux."
+      },
+      {
+        "en_tagged": "Under the negotiated AI clause that comes into effect in January, Netflix needs to seek \"separate and <w id='w35'>explicit consent</w>\" from voice actors, with a \"significant increase\" in future <w id='w36'>royalties</w> if an AI clone of their voice is generated. It also includes a <w id='w37'>pledge</w> by both Netflix and the union to develop initiatives to support the dubbing industry and provide opportunities for voice actors.",
+        "fr_b2_tagged": "En vertu de la clause sur l'IA négociée qui entrera en vigueur en janvier, Netflix doit obtenir un « <w id='w35'>consentement explicite</w> et séparé » des comédiens de doublage, avec une « augmentation significative » des futures <w id='w36'>redevances</w> si un clone IA de leur voix est généré. Cela inclut également un <w id='w37'>engagement</w> de Netflix et du syndicat à développer des initiatives pour soutenir l'industrie du doublage.",
+        "fr_a2_tagged": "En janvier, une règle sur l'IA va commencer. Netflix doit demander un <w id='w35'>consentement explicite</w> aux acteurs. Netflix paiera plus de <w id='w36'>redevances</w> s'il utilise une voix IA. Il y a aussi un <w id='w37'>engagement</w> pour aider le secteur du doublage."
+      },
+      {
+        "en_tagged": "Katrin FrÃ¶hlich has been the German voice of Cameron Diaz for more than 25 years",
+        "fr_b2_tagged": "Katrin Fröhlich est la voix allemande de Cameron Diaz depuis plus de 25 ans.",
+        "fr_a2_tagged": "Katrin Fröhlich fait la voix allemande de Cameron Diaz depuis plus de 25 ans."
+      }
+    ],
+    "expressions": [
+      {
+        "en_phrase": "dubbed out of existence",
+        "academic_alt": "rendered obsolete or replaced entirely by artificial intelligence",
+        "fr_phrase": "remplacés par l'IA",
+        "cognate_hint": "existence (existence / 存在)",
+        "ja_explanation": "「存在から吹き替えによって消去される」という意味で、AI技術の急激な進化によって人間の仕事や職業そのものが奪われる危機感を表現するインパクトのある言い回しです。"
+      },
+      {
+        "en_phrase": "lost some of its impetus",
+        "academic_alt": "diminished in momentum and intensity",
+        "fr_phrase": "a perdu de son élan",
+        "cognate_hint": "impetus (impulsion / 勢い)",
+        "ja_explanation": "impetus（勢い、弾み）を用いた表現。運動や活動などが盛んだった状態から勢いが衰え始めた状況を表す際に、ニュースや学術論文でよく使われます。"
+      },
+      {
+        "en_phrase": "without their input",
+        "academic_alt": "without their active participation or consultation",
+        "fr_phrase": "sans leur participation",
+        "cognate_hint": "input (apport / インプット)",
+        "ja_explanation": "当事者の意見や貢献（input）なしに物事が進められる様子を表します。労働組合などの決定プロセスにおいて不満を示す際によく用いられる定型表現です。"
+      },
+      {
+        "en_phrase": "separate and explicit consent",
+        "academic_alt": "distinct and unambiguous authorization",
+        "fr_phrase": "un consentement séparé et explicite",
+        "cognate_hint": "consent (consentement / 同意)",
+        "ja_explanation": "契約において包括的な同意ではなく、個別の項目に対して明確かつ別個に同意を得ることを指す法的な文脈で重要な表現です。"
+      }
+    ],
+    "slash_reading": [
+      {
+        "fr_original": "La communauté de doublage allemande craint l'impact de l'intelligence artificielle.",
+        "en_meaning": "The German dubbing community fears the impact of artificial intelligence.",
+        "ja_meaning": "ドイツの声優コミュニティは人工知能の影響を恐れている。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "La communauté de doublage allemande",
+            "note": "主語：ドイツの声優コミュニティ"
+          },
+          {
+            "role": "V",
+            "text": "craint",
+            "note": "動詞：恐れている"
+          },
+          {
+            "role": "O",
+            "text": "l'impact de l'intelligence artificielle",
+            "note": "目的語：人工知能の影響"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "craint",
+            "lemma": "craindre",
+            "tense": "現在形",
+            "meaning": "恐れる"
+          }
+        ]
+      },
+      {
+        "fr_original": "Plusieurs artistes refusent de signer le nouveau contrat avec Netflix.",
+        "en_meaning": "Several artists refuse to sign the new contract with Netflix.",
+        "ja_meaning": "何人かのアーティストがNetflixとの新しい契約への署名を拒否している。",
+        "chunks": [
+          {
+            "role": "S",
+            "text": "Plusieurs artistes",
+            "note": "主語：何人かのアーティスト"
+          },
+          {
+            "role": "V",
+            "text": "refusent",
+            "note": "動詞：拒絶する"
+          },
+          {
+            "role": "O",
+            "text": "de signer le nouveau contrat",
+            "note": "目的語：新しい契約に署名すること"
+          },
+          {
+            "role": "M",
+            "text": "avec Netflix",
+            "note": "修飾語：Netflixとの"
+          }
+        ],
+        "verbs": [
+          {
+            "word": "refusent",
+            "lemma": "refuser",
+            "tense": "現在形",
+            "meaning": "拒否する"
+          }
+        ]
+      }
+    ],
+    "travel_apps": [
+      {
+        "from_news_fr": "un nouveau contrat",
+        "from_news_ja": "新しい契約",
+        "situation": "ホテルやレンタカーの受付で手続きをする時",
+        "travel_fr": "Je voudrais lire les conditions de ce nouveau contrat avant de signer.",
+        "travel_ja": "署名する前に、この新しい契約の条件を確認したいのですが。",
+        "tip": "contract（contrat）や条件に関するフランス語は、海外での諸手続きの際にトラブルを防ぐため覚えておくと便利です。"
+      },
+      {
+        "from_news_fr": "sans leur input",
+        "from_news_ja": "彼らの意見なしに",
+        "situation": "レストランで注文を変更したい時や意見を伝えたい時",
+        "travel_fr": "Puis-je donner mon avis sur le menu sans problème ?",
+        "travel_ja": "メニューについて意見を伝えても問題ありませんか？",
+        "tip": "自分の意思や意見（avis）をしっかりと伝えることで、旅行中のコミュニケーションがスムーズになります。"
+      }
+    ],
+    "quiz": {
+      "q1": {
+        "question": "Many professionals fear being _____ out of existence by rapid technological advancements.",
+        "options": [
+          "dubbed",
+          "pushed",
+          "phased",
+          "forced"
+        ],
+        "answer": 0,
+        "explanation": "記事のタイトルにもある「dubbed out of existence（吹き替えによって存在を消される）」という文脈に合致する表現です。"
+      },
+      "q2": {
+        "question": "フランス語の「consentement」の意味として正しいものはどれか？",
+        "options": [
+          "契約",
+          "同意",
+          "拒絶",
+          "報酬"
+        ],
+        "answer": 1,
+        "explanation": "consentementは英語の consent（同意）にあたり、法的・契約的な文脈でよく使われる重要な単語です。"
+      },
+      "q3": {
+        "prompt": "AIが人間の芸術的表現や職業に与える影響について、英語で1文で述べてください。",
+        "model_answer": "The rapid proliferation of artificial intelligence poses an existential threat to traditional creative industries by potentially replacing human nuance with synthetic clones.",
+        "notes": "existential threat（存在を揺るがす脅威）や synthetic clones（合成クローン）といった英検準1級レベルの高度な語彙を活用しています。"
+      }
+    }
+  }
+}
